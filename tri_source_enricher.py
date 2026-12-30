@@ -58,7 +58,9 @@ def is_team_match(target, candidate):
     return any(w in c_str for w in t_words)
 
 with open(INPUT_FILE, "r", encoding="utf-8") as f:
-    active_matches = json.load(f)
+    _loaded = json.load(f)
+# Nhan ca mang tran [...] lan {matches: [...]} (fetch_railway_matches.py ghi mang tran)
+active_matches = _loaded.get("matches", []) if isinstance(_loaded, dict) else _loaded
 
 fotmob = ls.FotMob()
 s365 = ls.ThreeSixFiveScores()
@@ -66,7 +68,7 @@ s365 = ls.ThreeSixFiveScores()
 # 1. TẢI SẴN BẢNG TỶ SỐ TỔNG CỦA 365SCORES CHO TẤT CẢ CÁC MÔN (Tốc độ cực nhanh, khớp mọi giải)
 print("Đang tải kho trận đấu toàn cầu trong ngày từ 365Scores...")
 s365_global_games = []
-for sport_id in: # 1:Bóng đá, 2:Bóng rổ, 3:Tennis, 4:Hockey, 5:Bóng chuyền, 144:Esports
+for sport_id in [1, 2, 3, 4, 5, 144]: # 1:Bóng đá, 2:Bóng rổ, 3:Tennis, 4:Hockey, 5:Bóng chuyền, 144:Esports
     try:
         url = f"{S365_HOST}/web/games/current/?sportId={sport_id}&langId=1"
         res = s365._get_json(url)
