@@ -1,0 +1,201 @@
+import os
+import json
+import time
+import unicodedata
+import urllib.parse
+import requests
+import LanusStats as ls
+
+INPUT_FILE = "active_matches.json"
+OUT_DIR = "data/enriched"
+os.makedirs(OUT_DIR, exist_ok=True)
+
+DOT = chr(46)
+S365_HOST = "https://webws" + DOT + "365scores" + DOT + "com"
+ESPN_HOST = "https://site" + DOT + "api" + DOT + "espn" + DOT + "com"
+HEADERS = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)"}
+
+VN_TEAM_MAP = {
+    "công an hà nội": "Cong An Ha Noi",
+    "hà nội": "Ha Noi FC",
+    "hà nội fc": "Ha Noi FC",
+    "hanoi fc": "Ha Noi FC",
+    "thép xanh nam định": "Nam Dinh",
+    "nam định": "Nam Dinh",
+    "thể công viettel": "The Cong-Viettel",
+    "viettel": "The Cong-Viettel",
+    "hải phòng": "Hai Phong",
+    "đông á thanh hóa": "Thanh Hoa",
+    "thanh hóa": "Thanh Hoa",
+    "sông lam nghệ an": "Song Lam Nghe An",
+    "hồng lĩnh hà tĩnh": "Hong Linh Ha Tinh",
+    "hoàng anh gia lai": "Hoang Anh Gia Lai",
+    "hagl": "Hoang Anh Gia Lai",
+    "shb đà nẵng": "SHB Da Nang",
+    "đà nẵng": "SHB Da Nang",
+    "công an tp.hcm": "Cong An TP HCM",
+    "ninh bình": "Phu Dong Ninh Binh",
+    "bắc ninh": "Bac Ninh",
+    "trường tươi đồng nai": "Truong Tuoi Binh Phuoc"
+}
+
+def strip_accents(text):
+    text = text.replace("đ", "d").replace("Đ", "D")
+    return "".join(c for c in unicodedata.normalize("NFD", text) if unicodedata.category(c) != "Mn").lower()
+
+def normalize_name(name):
+    return VN_TEAM_MAP.get(name.strip().lower(), name)
+
+with open(INPUT_FILE, "r", encoding="utf-8") as f:
+    active_matches = json.load(f)
+
+fotmob = ls.FotMob()
+s365 = ls.ThreeSixFiveScores()
+
+# --- NGUỒN 1: FOTMOB (Bóng đá chuyên sâu: Sơ đồ, Tọa độ sân, Ảnh cầu thủ, H2H) ---
+def fetch_fotmob(home, away):
+    try:
+        df = fotmob.search_team(home)
+        if df is None or df.empty:
+            return None
+
+        league_id = int(df.iloc[0]["league_id"])
+        league_data = fotmob._get_league_page(league_id, "2026/2027")
+        matches = league_data.get("fixtures", {}).get("allMatches", [])
+
+        fm_id = None
+        home_words = [w for w in strip_accents(home).split() if len(w) > 2]
+        away_words = [w for w in strip_accents(away).split() if len(w) > 2]
+
+        for m in reversed(matches):
+            full_str = strip_accents(m.get("home", {}).get("name", "") + " " + m.get("away", {}).get("name", ""))
+            if any(w in full_str for w in home_words) and any(w in full_str for w in away_words):
+                fm_id = int(m.get("id"))
+                break
+
+        if not fm_id:
+            return None
+
+        raw = fotmob.request_match_details(fm_id)
+        details = raw.json() if hasattr(raw, "json") and callable(raw.json) else dict(raw)
+        content = details.get("content", {})
+        return {
+            "match_id": fm_id,
+            "lineup": content.get("lineup", {}),
+            "stats": content.get("stats", {}),
+            "h2h": content.get("h2h", {}),
+            "events": content.get("matchFacts", {}).get("events", {})
+        }
+    except Exception:
+        return None
+
+# --- NGUỒN 2: 365SCORES (Quét cả kết quả cũ & lịch sắp tới của đội bóng / VĐV) ---
+def fetch_365scores(home, away):
+    try:
+        keyword = home.split()[-1] if "Los Angeles" in home else home.replace("FC", "").strip()
+        q = urllib.parse.quote(keyword)
+        res = s365._get_json(f"{S365_HOST}/web/search/?query={q}&langId=1")
+        games = res.get("games", [])
+
+        if res.get("competitors"):
+            comp_id = res["competitors"][0].get("id")
+            if comp_id:
+                r_past = s365._get_json(f"{S365_HOST}/web/games/results/?competitors={comp_id}&langId=1")
+                r_next = s365._get_json(f"{S365_HOST}/web/games/fixtures/?competitors={comp_id}&langId=1")
+                games.extend(r_past.get("games", []) + r_next.get("games", []))
+
+        away_words = [w for w in strip_accents(away).split() if len(w) > 2]
+        for g in games:
+            names = strip_accents(g.get("homeCompetitor", {}).get("name", "") + " " + g.get("awayCompetitor", {}).get("name", ""))
+            if any(w in names for w in away_words):
+                gid = g.get("id")
+                detail_url = f"{S365_HOST}/web/game/?gameId={gid}&langId=1"
+                full = s365._get_json(detail_url).get("game", g)
+                return {
+                    "game_id": gid,
+                    "sport": full.get("sportName"),
+                    "competition": full.get("competitionDisplayName"),
+                    "status": full.get("statusText"),
+                    "scores": {
+                        "home": full.get("homeCompetitor", {}).get("score"),
+                        "away": full.get("awayCompetitor", {}).get("score"),
+                        "stages": full.get("stages", [])
+                    },
+                    "statistics": full.get("statistics", []),
+                    "lineups": full.get("lineups", {})
+                }
+        return None
+    except Exception:
+        return None
+
+# --- NGUỒN 3: ESPN API (Quét theo ngày trận đấu hoặc bảng tổng hợp) ---
+def fetch_espn_multisport(sport, home, away, match_date=""):
+    sport_map = {
+        "basketball": ("basketball", "nba"),
+        "mma": ("mma", "ufc"),
+        "ufc": ("mma", "ufc"),
+        "f1": ("racing", "f1"),
+        "tennis": ("tennis", "atp")
+    }
+    if sport not in sport_map:
+        return None
+    sp, lg = sport_map[sport]
+    try:
+        date_param = f"?dates={match_date.replace('-', '')}" if match_date else ""
+        url = f"{ESPN_HOST}/apis/site/v2/sports/{sp}/{lg}/scoreboard{date_param}"
+        res = requests.get(url, headers=HEADERS, timeout=10).json()
+        home_words = [w for w in strip_accents(home).split() if len(w) > 3]
+        for ev in res.get("events", []):
+            ev_name = strip_accents(ev.get("name", ""))
+            if any(w in ev_name for w in home_words):
+                return {
+                    "espn_id": ev.get("id"),
+                    "name": ev.get("name"),
+                    "status": ev.get("status", {}).get("type", {}).get("description"),
+                    "competitions": ev.get("competitions", [])
+                }
+    except Exception:
+        pass
+    return None
+
+try:
+    for match in active_matches:
+        web_id = str(match["web_match_id"])
+        sport = match.get("sport", "football").lower()
+        home = normalize_name(match["home"])
+        away = normalize_name(match["away"])
+        m_date = match.get("date", "")
+
+        print(f"\n>>> Đang hợp nhất dữ liệu cho trận [{web_id}]: {home} vs {away} ({sport})")
+
+        fused_record = {
+            "web_match_id": web_id,
+            "sport": sport,
+            "home": home,
+            "away": away,
+            "sources": {
+                "fotmob": None,
+                "scores365": None,
+                "espn": None
+            }
+        }
+
+        if sport == "football":
+            fused_record["sources"]["fotmob"] = fetch_fotmob(home, away)
+            fused_record["sources"]["scores365"] = fetch_365scores(home, away)
+        else:
+            fused_record["sources"]["scores365"] = fetch_365scores(home, away)
+            fused_record["sources"]["espn"] = fetch_espn_multisport(sport, home, away, m_date)
+
+        ok_sources = [k for k, v in fused_record["sources"].items() if v is not None]
+        print(f"    => Thành công {len(ok_sources)} nguồn: {ok_sources}")
+
+        out_path = os.path.join(OUT_DIR, f"{web_id}.json")
+        with open(out_path, "w", encoding="utf-8") as f:
+            json.dump(fused_record, f, ensure_ascii=False, indent=2)
+
+        time.sleep(1.5)
+
+finally:
+    fotmob.close()
+    print("\nHOÀN TẤT HỢP NHẤT DỮ LIỆU ĐA NGUỒN!")

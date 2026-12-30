@@ -1,0 +1,36 @@
+name: Auto Enrich Match Data
+
+on:
+  # Tự động chạy ngay lập tức khi Web/App cập nhật danh sách trận trong active_matches.json
+  push:
+    paths:
+      - 'active_matches.json'
+  # Tự động chạy bù mỗi 3 tiếng để cập nhật tỷ số và đội hình mới nhất
+  schedule:
+    - cron: '0 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  enrich:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Cài môi trường & LanusStats
+        run: |
+          sudo apt-get update && sudo apt-get install -y google-chrome-stable
+          pip install --upgrade pip
+          pip install LanusStats requests
+      - name: Chạy hợp nhất dữ liệu trận đấu
+        run: python tri_source_enricher.py
+      - name: Đẩy dữ liệu lên GitHub & Kích hoạt Cloudflare
+        run: |
+          git config --global user.name "Enrich-Bot"
+          git config --global user.email "bot@https://github.com"
+          git add data/enriched/
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: cap nhat du lieu sau tran dau" && git push)
