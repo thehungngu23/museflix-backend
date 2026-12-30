@@ -52,7 +52,7 @@ with open(INPUT_FILE, "r", encoding="utf-8") as f:
 fotmob = ls.FotMob()
 s365 = ls.ThreeSixFiveScores()
 
-# --- NGUỒN 1: FOTMOB (Bóng đá chuyên sâu: Sơ đồ, Tọa độ sân, Ảnh cầu thủ, H2H) ---
+# --- NGUỒN 1: FOTMOB (Bóng đá: Sơ đồ, Tọa độ sân, Ảnh cầu thủ, H2H, Stats) ---
 def fetch_fotmob(home, away):
     try:
         df = fotmob.search_team(home)
@@ -60,8 +60,12 @@ def fetch_fotmob(home, away):
             return None
 
         league_id = int(df.iloc[0]["league_id"])
+        # Thử lấy mùa 2026/2027, nếu rỗng thử 2026
         league_data = fotmob._get_league_page(league_id, "2026/2027")
         matches = league_data.get("fixtures", {}).get("allMatches", [])
+        if not matches:
+            league_data = fotmob._get_league_page(league_id, "2026")
+            matches = league_data.get("fixtures", {}).get("allMatches", [])
 
         fm_id = None
         home_words = [w for w in strip_accents(home).split() if len(w) > 2]
@@ -89,7 +93,7 @@ def fetch_fotmob(home, away):
     except Exception:
         return None
 
-# --- NGUỒN 2: 365SCORES (Quét cả kết quả cũ & lịch sắp tới của đội bóng / VĐV) ---
+# --- NGUỒN 2: 365SCORES (Đa môn: Đội hình, Thống kê, Tỷ số từng hiệp/set/map) ---
 def fetch_365scores(home, away):
     try:
         keyword = home.split()[-1] if "Los Angeles" in home else home.replace("FC", "").strip()
@@ -128,35 +132,48 @@ def fetch_365scores(home, away):
     except Exception:
         return None
 
-# --- NGUỒN 3: ESPN API (Quét theo ngày trận đấu hoặc bảng tổng hợp) ---
-def fetch_espn_multisport(sport, home, away, match_date=""):
+# --- NGUỒN 3: ESPN SUMMARY API (Lấy đủ Boxscore Statistics & Rosters/Lineups) ---
+def fetch_espn_deep(sport, home, away, match_date=""):
     sport_map = {
         "basketball": ("basketball", "nba"),
+        "nba": ("basketball", "nba"),
         "mma": ("mma", "ufc"),
         "ufc": ("mma", "ufc"),
         "f1": ("racing", "f1"),
-        "tennis": ("tennis", "atp")
+        "racing": ("racing", "f1"),
+        "tennis": ("tennis", "atp"),
+        "football": ("soccer", "eng.1")
     }
-    if sport not in sport_map:
-        return None
-    sp, lg = sport_map[sport]
+    sp, lg = sport_map.get(sport, ("basketball", "nba"))
     try:
         date_param = f"?dates={match_date.replace('-', '')}" if match_date else ""
-        url = f"{ESPN_HOST}/apis/site/v2/sports/{sp}/{lg}/scoreboard{date_param}"
-        res = requests.get(url, headers=HEADERS, timeout=10).json()
+        sb_url = f"{ESPN_HOST}/apis/site/v2/sports/{sp}/{lg}/scoreboard{date_param}"
+        sb_res = requests.get(sb_url, headers=HEADERS, timeout=10).json()
+        
         home_words = [w for w in strip_accents(home).split() if len(w) > 3]
-        for ev in res.get("events", []):
+        event_id = None
+        for ev in sb_res.get("events", []):
             ev_name = strip_accents(ev.get("name", ""))
             if any(w in ev_name for w in home_words):
-                return {
-                    "espn_id": ev.get("id"),
-                    "name": ev.get("name"),
-                    "status": ev.get("status", {}).get("type", {}).get("description"),
-                    "competitions": ev.get("competitions", [])
-                }
+                event_id = ev.get("id")
+                break
+                
+        if not event_id:
+            return None
+
+        # Gọi tiếp endpoint /summary để lấy đủ statistics (boxscore) và lineups (rosters)
+        sum_url = f"{ESPN_HOST}/apis/site/v2/sports/{sp}/{lg}/summary?event={event_id}"
+        sum_res = requests.get(sum_url, headers=HEADERS, timeout=12).json()
+        
+        return {
+            "espn_id": event_id,
+            "statistics": sum_res.get("boxscore", {}).get("teams", []),
+            "lineups": sum_res.get("boxscore", {}).get("players", []) or sum_res.get("rosters", []),
+            "leaders": sum_res.get("leaders", []),
+            "standings": sum_res.get("standings", {})
+        }
     except Exception:
-        pass
-    return None
+        return None
 
 try:
     for match in active_matches:
@@ -166,7 +183,7 @@ try:
         away = normalize_name(match["away"])
         m_date = match.get("date", "")
 
-        print(f"\n>>> Đang hợp nhất dữ liệu cho trận [{web_id}]: {home} vs {away} ({sport})")
+        print(f"\n>>> Hợp nhất dữ liệu [{web_id}]: {home} vs {away} ({sport})")
 
         fused_record = {
             "web_match_id": web_id,
@@ -185,7 +202,7 @@ try:
             fused_record["sources"]["scores365"] = fetch_365scores(home, away)
         else:
             fused_record["sources"]["scores365"] = fetch_365scores(home, away)
-            fused_record["sources"]["espn"] = fetch_espn_multisport(sport, home, away, m_date)
+            fused_record["sources"]["espn"] = fetch_espn_deep(sport, home, away, m_date)
 
         ok_sources = [k for k, v in fused_record["sources"].items() if v is not None]
         print(f"    => Thành công {len(ok_sources)} nguồn: {ok_sources}")
@@ -194,7 +211,7 @@ try:
         with open(out_path, "w", encoding="utf-8") as f:
             json.dump(fused_record, f, ensure_ascii=False, indent=2)
 
-        time.sleep(1.5)
+        time.sleep(1)
 
 finally:
     fotmob.close()
