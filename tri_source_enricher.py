@@ -46,15 +46,34 @@ def strip_accents(text):
 def normalize_name(name):
     return VN_TEAM_MAP.get(name.strip().lower(), name)
 
+def is_already_enriched(filepath, sport):
+    """Kiểm tra xem trận này đã có file dữ liệu hợp lệ chưa để bỏ qua cho nhanh"""
+    if not os.path.exists(filepath):
+        return False
+    try:
+        with open(filepath, "r", encoding="utf-8") as f:
+            old_data = json.load(f)
+        sources = old_data.get("sources", {})
+        if sport == "football":
+            fm = sources.get("fotmob")
+            # Nếu FotMob đã lấy được đội hình (lineup) hoặc 365Scores đã có dữ liệu -> bỏ qua
+            if fm and fm.get("lineup"):
+                return True
+            if sources.get("scores365") and fm is not None:
+                return True
+        else:
+            if sources.get("scores365") or sources.get("espn"):
+                return True
+    except Exception:
+        pass
+    return False
+
 with open(INPUT_FILE, "r", encoding="utf-8") as f:
-    _active_raw = json.load(f)
-# Chap nhan ca mang tran [...] lan {matches:[...]} tu backend tu xuat
-active_matches = _active_raw.get("matches", []) if isinstance(_active_raw, dict) else _active_raw
+    active_matches = json.load(f)
 
 fotmob = ls.FotMob()
 s365 = ls.ThreeSixFiveScores()
 
-# --- NGUỒN 1: FOTMOB (Bóng đá: Sơ đồ, Tọa độ sân, Ảnh cầu thủ, H2H, Stats) ---
 def fetch_fotmob(home, away):
     try:
         df = fotmob.search_team(home)
@@ -62,7 +81,6 @@ def fetch_fotmob(home, away):
             return None
 
         league_id = int(df.iloc[0]["league_id"])
-        # Thử lấy mùa 2026/2027, nếu rỗng thử 2026
         league_data = fotmob._get_league_page(league_id, "2026/2027")
         matches = league_data.get("fixtures", {}).get("allMatches", [])
         if not matches:
@@ -95,7 +113,6 @@ def fetch_fotmob(home, away):
     except Exception:
         return None
 
-# --- NGUỒN 2: 365SCORES (Đa môn: Đội hình, Thống kê, Tỷ số từng hiệp/set/map) ---
 def fetch_365scores(home, away):
     try:
         keyword = home.split()[-1] if "Los Angeles" in home else home.replace("FC", "").strip()
@@ -134,7 +151,6 @@ def fetch_365scores(home, away):
     except Exception:
         return None
 
-# --- NGUỒN 3: ESPN SUMMARY API (Lấy đủ Boxscore Statistics & Rosters/Lineups) ---
 def fetch_espn_deep(sport, home, away, match_date=""):
     sport_map = {
         "basketball": ("basketball", "nba"),
@@ -163,7 +179,6 @@ def fetch_espn_deep(sport, home, away, match_date=""):
         if not event_id:
             return None
 
-        # Gọi tiếp endpoint /summary để lấy đủ statistics (boxscore) và lineups (rosters)
         sum_url = f"{ESPN_HOST}/apis/site/v2/sports/{sp}/{lg}/summary?event={event_id}"
         sum_res = requests.get(sum_url, headers=HEADERS, timeout=12).json()
         
@@ -177,15 +192,25 @@ def fetch_espn_deep(sport, home, away, match_date=""):
     except Exception:
         return None
 
+skipped_count = 0
+updated_count = 0
+
 try:
     for match in active_matches:
         web_id = str(match["web_match_id"])
         sport = match.get("sport", "football").lower()
+        out_path = os.path.join(OUT_DIR, f"{web_id}.json")
+
+        # Bỏ qua ngay lập tức nếu trận đã có đủ dữ liệu
+        if is_already_enriched(out_path, sport):
+            skipped_count += 1
+            continue
+
         home = normalize_name(match["home"])
         away = normalize_name(match["away"])
         m_date = match.get("date", "")
 
-        print(f"\n>>> Hợp nhất dữ liệu [{web_id}]: {home} vs {away} ({sport})")
+        print(f">>> Kéo dữ liệu mới [{web_id}]: {home} vs {away} ({sport})")
 
         fused_record = {
             "web_match_id": web_id,
@@ -209,12 +234,12 @@ try:
         ok_sources = [k for k, v in fused_record["sources"].items() if v is not None]
         print(f"    => Thành công {len(ok_sources)} nguồn: {ok_sources}")
 
-        out_path = os.path.join(OUT_DIR, f"{web_id}.json")
         with open(out_path, "w", encoding="utf-8") as f:
             json.dump(fused_record, f, ensure_ascii=False, indent=2)
 
-        time.sleep(1)
+        updated_count += 1
+        time.sleep(0.5)
 
 finally:
     fotmob.close()
-    print("\nHOÀN TẤT HỢP NHẤT DỮ LIỆU ĐA NGUỒN!")
+    print(f"\nHOÀN TẤT! Cập nhật mới: {updated_count} trận | Bỏ qua (đã có sẵn): {skipped_count} trận.")
