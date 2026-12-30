@@ -2,6 +2,8 @@ from fastapi import FastAPI, HTTPException
 import os
 import httpx
 from datetime import datetime, timezone
+import odds_fallback
+
 from supabase import create_client
 
 app = FastAPI(title="Museflix Sports Sync API")
@@ -94,6 +96,12 @@ async def sync_sports():
                 # Fallback to ESPN Public API
                 try:
                     matches = await fetch_from_espn(sport_key)
+                    # Use fallback if odds are missing
+                    for m in matches:
+                        if not m.get("odds"):
+                            m["odds"] = await odds_fallback.get_fallback_odds(
+                                str(m["match_id"]), m["home_team"], m["away_team"], sport_key
+                            )
                 except Exception as e:
                     results[sport_key] = {"status": "error", "message": str(e)}
                     continue
