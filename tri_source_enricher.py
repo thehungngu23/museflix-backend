@@ -238,8 +238,3 @@ try:
 finally:
     fotmob.close()
     print(f"\nHOÀN TẤT! Đã có dữ liệu đầy đủ cho {success_count}/{len(active_matches)} trận.")
-EOF
-
-git add tri_source_enricher.py
-git commit -m "feat: quet bang ty so toan cau 365Scores + da giai FotMob giam ruot rong"
-git push origin main
