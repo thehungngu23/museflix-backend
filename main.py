@@ -133,3 +133,24 @@ async def sync_sports():
 if __name__ == "__main__":
     import uvicorn
     uvicorn.run(app, host="0.0.0.0", port=8000)
+
+# 31/12 keo du phong 3 tang (Oddspedia + Nowgoal + 365Scores, cache 45s
+# trong odds_fallback): endpoint HTTP de stremio-vip-addon goi khi nguon
+# keo chinh loi/rong/thieu tran. Chi tra du lieu that tu provider,
+# khong co thi available:false (khong bia gia).
+@app.get("/api/odds/fallback")
+async def odds_fallback_endpoint(home: str = "", away: str = "", sport: str = "football", match_id: str = ""):
+    home = (home or "").strip()
+    away = (away or "").strip()
+    if not home or not away:
+        return {"available": False, "reason": "missing-teams", "markets": None}
+    key = match_id or (home + "|" + away)
+    try:
+        data = await odds_fallback.get_fallback_odds(key, home, away, sport or "football")
+    except Exception as e:
+        return {"available": False, "reason": "fallback-error", "error": str(e)[:200], "markets": None}
+    if not data:
+        return {"available": False, "reason": "no-fallback-odds", "markets": None}
+    return {"available": True, "provider": data.get("provider", ""), "markets": data.get("markets"),
+            "raw_feed_available": bool(data.get("raw_feed_available")),
+            "updated_at": data.get("updated_at")}
