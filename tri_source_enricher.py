@@ -57,7 +57,9 @@ def is_team_match(target, candidate):
     return any(w in c_str for w in t_words)
 
 with open(INPUT_FILE, "r", encoding="utf-8") as f:
-    active_matches = json.load(f)
+    _loaded = json.load(f)
+# Nhan ca mang tran [...] lan {matches: [...]} (fetch_railway_matches.py ghi mang tran)
+active_matches = _loaded.get("matches", []) if isinstance(_loaded, dict) else _loaded
 
 fotmob = ls.FotMob()
 s365 = ls.ThreeSixFiveScores()
