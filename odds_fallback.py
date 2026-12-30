@@ -38,15 +38,16 @@ async def fetch_365scores_odds(client: httpx.AsyncClient, home: str, away: str):
     # /web/games/current/?competitors=<id> tra tran; gia that nam o
     # game.promotedPredictions[].odds.options[].rate.decimal.
     try:
-        kw = home.split()[-1] if len(home.split()) > 1 else home
-        res = await client.get(f"{S365_HOST}/web/search/?query={urllib.parse.quote(kw)}&langId=1", headers=HEADERS, timeout=8)
+        words = _team_words(home)
+        kw = words[0] if words else home
+        res = await client.get(f"{S365_HOST}/web/search/?query={urllib.parse.quote(kw)}&langId=1", headers=HEADERS, timeout=5)
         comps = [c for c in (res.json().get("competitors") or []) if c.get("sportId") == 1]
         comp = next((c for c in comps if _name_match(c.get("name", ""), home)), comps[0] if comps else None)
         if not comp:
             return None
         games_res = await client.get(
             f"{S365_HOST}/web/games/current/?appTypeId=5&langId=1&competitors={comp.get('id')}",
-            headers=HEADERS, timeout=8)
+            headers=HEADERS, timeout=5)
         gid = None
         for g in games_res.json().get("games") or []:
             hn = (g.get("homeCompetitor") or {}).get("name", "")
@@ -56,7 +57,8 @@ async def fetch_365scores_odds(client: httpx.AsyncClient, home: str, away: str):
                 break
         if not gid:
             return None
-        detail = await client.get(f"{S365_HOST}/web/game/?appTypeId=5&langId=1&gameId={gid}", headers=HEADERS, timeout=8)
+        # 31/12 ktra lai: thieu userCountryId thi 365Scores tra hasBets=False, chi co vote khong odds (0/100 tran). Co param nay gia Bet365 that.
+        detail = await client.get(f"{S365_HOST}/web/game/?appTypeId=5&langId=1&userCountryId=1&gameId={gid}", headers=HEADERS, timeout=6)
         game = detail.json().get("game") or {}
         markets = []
         for p in ((game.get("promotedPredictions") or {}).get("predictions") or []):
@@ -107,14 +109,14 @@ async def fetch_365scores_odds(client: httpx.AsyncClient, home: str, away: str):
 async def fetch_oddspedia_odds(client: httpx.AsyncClient, home: str, away: str):
     try:
         q = urllib.parse.quote(f"{home} {away}")
-        res = await client.get(f"{ODDSPEDIA_HOST}/api/v1/getSearchResults?q={q}&language=en", headers=HEADERS, timeout=8)
+        res = await client.get(f"{ODDSPEDIA_HOST}/api/v1/getSearchResults?q={q}&language=en", headers=HEADERS, timeout=5)
         if res.status_code != 200:
             return None
         matches = res.json().get("data", {}).get("matches", [])
         if not matches:
             return None
         match_id = matches[0].get("id")
-        odds_res = await client.get(f"{ODDSPEDIA_HOST}/api/v1/getMatchOdds?matchId={match_id}&language=en", headers=HEADERS, timeout=8)
+        odds_res = await client.get(f"{ODDSPEDIA_HOST}/api/v1/getMatchOdds?matchId={match_id}&language=en", headers=HEADERS, timeout=5)
         if odds_res.status_code == 200:
             return {"provider": "Oddspedia", "match_id": match_id, "markets": odds_res.json().get("data", {})}
     except Exception:
@@ -123,7 +125,7 @@ async def fetch_oddspedia_odds(client: httpx.AsyncClient, home: str, away: str):
 
 async def fetch_nowgoal_odds(client: httpx.AsyncClient, home: str, away: str):
     try:
-        res = await client.get(f"{NOWGOAL_HOST}/gf/data/odds/en/goal.txt", headers=HEADERS, timeout=8)
+        res = await client.get(f"{NOWGOAL_HOST}/gf/data/odds/en/goal.txt", headers=HEADERS, timeout=5)
         if res.status_code == 200 and res.text:
             return {"provider": "Nowgoal", "raw_feed_available": True}
     except Exception:
@@ -143,15 +145,18 @@ async def get_fallback_odds(match_id: str, home: str, away: str, sport: str = "f
 
     async with httpx.AsyncClient(follow_redirects=True) as client:
         result = None
-        if sport in ("football", "soccer"):
-            for fetcher in (fetch_oddspedia_odds, fetch_nowgoal_odds, fetch_365scores_odds):
-                cand = await fetcher(client, home, away)
+        # 31/12 ktra lai: 3 tang tuan tu ton 13-17s (Oddspedia/Nowgoal bi chan)
+        # vuot timeout 9s cua Node, khong bao gio toi 365Scores. Chay 365 truoc,
+        # rong moi thu 2 tang kia song song.
+        cand = await fetch_365scores_odds(client, home, away)
+        if _has_markets(cand):
+            result = cand
+        elif sport in ("football", "soccer"):
+            import asyncio as _aio
+            for cand in await _aio.gather(fetch_oddspedia_odds(client, home, away), fetch_nowgoal_odds(client, home, away), return_exceptions=True):
                 if _has_markets(cand):
                     result = cand
                     break
-        else:
-            cand = await fetch_365scores_odds(client, home, away)
-            result = cand if _has_markets(cand) else None
 
     if result:
         result["updated_at"] = int(now)
