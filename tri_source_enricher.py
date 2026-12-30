@@ -47,7 +47,9 @@ def normalize_name(name):
     return VN_TEAM_MAP.get(name.strip().lower(), name)
 
 with open(INPUT_FILE, "r", encoding="utf-8") as f:
-    active_matches = json.load(f)
+    _active_raw = json.load(f)
+# Chap nhan ca mang tran [...] lan {matches:[...]} tu backend tu xuat
+active_matches = _active_raw.get("matches", []) if isinstance(_active_raw, dict) else _active_raw
 
 fotmob = ls.FotMob()
 s365 = ls.ThreeSixFiveScores()
