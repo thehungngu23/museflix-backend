@@ -22,26 +22,85 @@ def strip_accents(text):
     text = str(text).replace("đ", "d").replace("Đ", "D")
     return "".join(c for c in unicodedata.normalize("NFD", text) if unicodedata.category(c) != "Mn").lower()
 
+def _team_words(name):
+    stop = {"fc", "cf", "sc", "afc", "city", "united", "town", "rovers", "wanderers", "the"}
+    return [w for w in strip_accents(name).replace("-", " ").split() if len(w) > 2 and w not in stop]
+
+def _name_match(a, b):
+    ka, kb = strip_accents(a).strip(), strip_accents(b).strip()
+    if ka and ka == kb:
+        return True
+    wa, wb = set(_team_words(a)), set(_team_words(b))
+    return bool(wa and wb and (wa <= wb or wb <= wa))
+
 async def fetch_365scores_odds(client: httpx.AsyncClient, home: str, away: str):
+    # 31/12 shape that: /web/search/ tra competitors (khong co games);
+    # /web/games/current/?competitors=<id> tra tran; gia that nam o
+    # game.promotedPredictions[].odds.options[].rate.decimal.
     try:
         kw = home.split()[-1] if len(home.split()) > 1 else home
         res = await client.get(f"{S365_HOST}/web/search/?query={urllib.parse.quote(kw)}&langId=1", headers=HEADERS, timeout=8)
-        games = res.json().get("games", [])
-        away_words = [w for w in strip_accents(away).split() if len(w) > 2]
+        comps = [c for c in (res.json().get("competitors") or []) if c.get("sportId") == 1]
+        comp = next((c for c in comps if _name_match(c.get("name", ""), home)), comps[0] if comps else None)
+        if not comp:
+            return None
+        games_res = await client.get(
+            f"{S365_HOST}/web/games/current/?appTypeId=5&langId=1&competitors={comp.get('id')}",
+            headers=HEADERS, timeout=8)
         gid = None
-        for g in games:
-            names = strip_accents(g.get("homeCompetitor", {}).get("name", "") + " " + g.get("awayCompetitor", {}).get("name", ""))
-            if any(w in names for w in away_words):
+        for g in games_res.json().get("games") or []:
+            hn = (g.get("homeCompetitor") or {}).get("name", "")
+            an = (g.get("awayCompetitor") or {}).get("name", "")
+            if _name_match(hn, home) and _name_match(an, away):
                 gid = g.get("id")
                 break
         if not gid:
             return None
-        detail = await client.get(f"{S365_HOST}/web/game/?gameId={gid}&langId=1", headers=HEADERS, timeout=8)
-        game_data = detail.json().get("game", {})
-        main_odds = game_data.get("mainOdds", {}) or game_data.get("odds", {})
-        if not main_odds:
+        detail = await client.get(f"{S365_HOST}/web/game/?appTypeId=5&langId=1&gameId={gid}", headers=HEADERS, timeout=8)
+        game = detail.json().get("game") or {}
+        markets = []
+        for p in ((game.get("promotedPredictions") or {}).get("predictions") or []):
+            o = p.get("odds") or {}
+            opts = o.get("options") or []
+            if not opts:
+                continue
+            lt = o.get("lineType") or {}
+            title = str(p.get("title") or lt.get("name") or "")
+            bk = (o.get("bookmaker") or {}).get("name") or "365Scores"
+            vals = []
+            for x in opts:
+                dec = (x.get("rate") or {}).get("decimal")
+                if not dec:
+                    continue
+                nm = str(x.get("name") or "")
+                if nm == "1":
+                    nm = home
+                elif nm == "2":
+                    nm = away
+                elif nm.upper() == "X":
+                    nm = "Hòa"
+                vals.append({"value": nm, "odd": str(dec)})
+            if len(vals) < 2:
+                continue
+            low = title.lower()
+            if "who will win" in low or "full time result" in low or "1x2" in low:
+                markets.append({"id": "1x2", "name": "1X2", "bookmaker": bk, "values": vals})
+            elif "total goals" in low or "over" in low:
+                import re as _re
+                m = _re.search(r"(\d+(?:\.\d+)?)", title)
+                pt = m.group(1) if m else ""
+                vv = []
+                for v in vals:
+                    lab = v["value"].lower()
+                    if "over" in lab:
+                        vv.append({"value": ("Tài " + pt).strip(), "odd": v["odd"]})
+                    elif "under" in lab:
+                        vv.append({"value": ("Xỉu " + pt).strip(), "odd": v["odd"]})
+                if len(vv) >= 2:
+                    markets.append({"id": "over-under", "name": "Tài xỉu", "bookmaker": bk, "values": vv})
+        if not markets:
             return None
-        return {"provider": "365Scores", "markets": main_odds}
+        return {"provider": "365Scores", "markets": markets}
     except Exception:
         return None
 
@@ -77,16 +136,22 @@ async def get_fallback_odds(match_id: str, home: str, away: str, sport: str = "f
     if cached and (now - cached["ts"] < CACHE_TTL):
         return cached["data"]
 
+    def _has_markets(r):
+        # 31/12: tang chi tinh khi co markets that; Nowgoal raw-only
+        # khong duoc chan 365Scores o tang sau.
+        return bool(r and r.get("markets"))
+
     async with httpx.AsyncClient(follow_redirects=True) as client:
         result = None
         if sport in ("football", "soccer"):
-            result = await fetch_oddspedia_odds(client, home, away)
-            if not result:
-                result = await fetch_nowgoal_odds(client, home, away)
-            if not result:
-                result = await fetch_365scores_odds(client, home, away)
+            for fetcher in (fetch_oddspedia_odds, fetch_nowgoal_odds, fetch_365scores_odds):
+                cand = await fetcher(client, home, away)
+                if _has_markets(cand):
+                    result = cand
+                    break
         else:
-            result = await fetch_365scores_odds(client, home, away)
+            cand = await fetch_365scores_odds(client, home, away)
+            result = cand if _has_markets(cand) else None
 
     if result:
         result["updated_at"] = int(now)
