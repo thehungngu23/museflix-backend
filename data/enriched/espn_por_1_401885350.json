@@ -1,0 +1,91 @@
+{
+  "web_match_id": "espn_por_1_401885350",
+  "sport": "football",
+  "home": "Benfica",
+  "away": "Sporting CP",
+  "sources": {
+    "fotmob": {
+      "match_id": 5887877,
+      "lineup": {
+        "matchId": 5887877,
+        "lineupType": "standard",
+        "availableFilters": [
+          "match"
+        ],
+        "homeTeam": {
+          "id": 9768,
+          "name": "Sporting CP",
+          "unavailable": []
+        },
+        "awayTeam": {
+          "id": 9772,
+          "name": "Benfica",
+          "unavailable": [
+            {
+              "id": 930065,
+              "name": "Leandro Barreiro",
+              "unavailability": {
+                "injuryId": 76,
+                "lastUpdated": "2026-12-28T11:25:52Z",
+                "type": "injury",
+                "expectedReturn": "Mid July 2027"
+              },
+              "firstName": "Leandro",
+              "lastName": "Barreiro"
+            }
+          ]
+        }
+      },
+      "stats": null,
+      "h2h": false,
+      "events": {
+        "ongoing": true,
+        "events": [],
+        "eventTypes": [
+          "Injuries"
+        ],
+        "penaltyShootoutEvents": null
+      }
+    },
+    "scores365": {
+      "game_id": 4757247,
+      "sport": null,
+      "competition": "Portugal, Liga Portugal",
+      "status": "Ended",
+      "scores": {
+        "home": 3.0,
+        "away": 1.0,
+        "stages": [
+          {
+            "id": 7,
+            "name": "Halftime",
+            "shortName": "HT",
+            "homeCompetitorScore": 2.0,
+            "awayCompetitorScore": 1.0,
+            "isEnded": true
+          },
+          {
+            "id": 9,
+            "name": "End of 90 Minutes",
+            "shortName": "90 Min.",
+            "homeCompetitorScore": 3.0,
+            "awayCompetitorScore": 1.0,
+            "isEnded": true
+          },
+          {
+            "id": 1,
+            "name": "Current",
+            "shortName": "Current",
+            "homeCompetitorScore": 3.0,
+            "awayCompetitorScore": 1.0,
+            "isCurrent": true,
+            "isEnded": true
+          }
+        ]
+      },
+      "statistics": [],
+      "lineups": {}
+    },
+    "espn": null
+  }
+}
