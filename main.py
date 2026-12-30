@@ -133,3 +133,14 @@ async def sync_sports():
 if __name__ == "__main__":
     import uvicorn
     uvicorn.run(app, host="0.0.0.0", port=8000)
+
+
+@app.get("/api/odds")
+async def api_get_fallback_odds(match_id: str = "", home: str = "", away: str = "", sport: str = "football"):
+    if not home or not away:
+        return {"status": "error", "message": "Missing home or away team name"}
+    key = match_id or f"{home}_{away}"
+    data = await odds_fallback.get_fallback_odds(key, home, away, sport)
+    if data:
+        return {"status": "success", "data": data}
+    return {"status": "empty", "data": None}
