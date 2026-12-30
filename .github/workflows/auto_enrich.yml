@@ -1,13 +1,11 @@
 name: Auto Enrich Match Data
 
 on:
-  # Tự động chạy ngay lập tức khi Web/App cập nhật danh sách trận trong active_matches.json
   push:
     paths:
       - 'active_matches.json'
-  # Tự động chạy bù mỗi 3 tiếng để cập nhật tỷ số và đội hình mới nhất
   schedule:
-    - cron: '0 */3 * * *'
+    - cron: '*/20 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -33,4 +31,4 @@ jobs:
           git config --global user.name "Enrich-Bot"
           git config --global user.email "bot@https://github.com"
           git add data/enriched/
-          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: cap nhat du lieu sau tran dau" && git push)
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: cap nhat du lieu 111 tran dau" && git push)
