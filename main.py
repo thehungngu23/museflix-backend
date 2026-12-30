@@ -98,14 +98,8 @@ async def sync_sports():
                     matches = await fetch_from_espn(sport_key)
                     # Use fallback if odds are missing
                     for m in matches:
-                        if not m.get("odds"):
-                            m["odds"] = await odds_fallback.get_fallback_odds(
-                                str(m["match_id"]), m["home_team"], m["away_team"], sport_key
-                            )
-                except Exception as e:
-                    results[sport_key] = {"status": "error", "message": str(e)}
-                    continue
-
+                        if not m.get('odds'):
+                            m['odds'] = await odds_fallback.get_fallback_odds(str(m.get('match_id', '')), m.get('home_team', ''), m.get('away_team', ''), sport_key)
             if matches:
                 all_rows.extend(matches)
                 results[sport_key] = {"status": "success", "count": len(matches)}
