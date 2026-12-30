@@ -1,4 +1,3 @@
-cat << 'EOF' > tri_source_enricher.py
 import os
 import json
 import time
@@ -66,7 +65,7 @@ s365 = ls.ThreeSixFiveScores()
 # 1. TẢI SẴN BẢNG TỶ SỐ TỔNG CỦA 365SCORES CHO TẤT CẢ CÁC MÔN (Tốc độ cực nhanh, khớp mọi giải)
 print("Đang tải kho trận đấu toàn cầu trong ngày từ 365Scores...")
 s365_global_games = []
-for sport_id in: # 1:Bóng đá, 2:Bóng rổ, 3:Tennis, 4:Hockey, 5:Bóng chuyền, 144:Esports
+for sport_id in (1, 2, 3, 4, 5, 30, 144): # 1:Bóng đá, 2:Bóng rổ, 3:Tennis, 4:Hockey, 5:Bóng chuyền, 144:Esports
     try:
         url = f"{S365_HOST}/web/games/current/?sportId={sport_id}&langId=1"
         res = s365._get_json(url)
