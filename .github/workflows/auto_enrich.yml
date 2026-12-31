@@ -38,6 +38,8 @@ jobs:
           pip install LanusStats requests
       - name: Hút 100% trận đấu từ Railway
         run: python fetch_railway_matches.py
+      - name: Bổ sung toàn bộ môn/giải 365Scores
+        run: python fetch_365_supplement.py
       - name: Chạy hợp nhất dữ liệu trận đấu
         run: python tri_source_enricher.py
       - name: Đẩy dữ liệu lên GitHub
