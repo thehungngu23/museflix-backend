@@ -4,936 +4,456 @@
   "home": "Dunkerque",
   "away": "Boulogne",
   "sources": {
-    "fotmob": {
-      "match_id": 5803347,
-      "lineup": null,
-      "stats": null,
-      "h2h": {
-        "summary": [
-          7,
-          6,
-          2
-        ],
-        "matches": [
-          {
-            "time": {
-              "utcTime": "2027-04-23T18:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/boulogne-vs-dunkerque/lu14h6#5803470",
-            "league": {
-              "name": "Ligue 2",
-              "id": "110",
-              "pageUrl": "/leagues/110/overview/ligue-2"
-            },
-            "home": {
-              "name": "Boulogne",
-              "id": "4170"
-            },
-            "status": {
-              "utcTime": "2027-04-23T18:00:00.000Z",
-              "timezone": "UTC",
-              "started": false,
-              "cancelled": false,
-              "finished": false
-            },
-            "finished": false,
-            "away": {
-              "name": "Dunkerque",
-              "id": "47214"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2026-04-27T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/boulogne-vs-dunkerque/lu14h6#4916431",
-            "league": {
-              "name": "Ligue 2",
-              "id": "110",
-              "pageUrl": "/leagues/110/overview/ligue-2"
-            },
-            "home": {
-              "name": "Boulogne",
-              "id": "4170"
-            },
-            "status": {
-              "utcTime": "2026-04-27T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 6",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Dunkerque",
-              "id": "47214"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-11-07T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/boulogne-vs-dunkerque/lu14h6#4916413",
-            "league": {
-              "name": "Ligue 2",
-              "id": "110",
-              "pageUrl": "/leagues/110/overview/ligue-2"
-            },
-            "home": {
-              "name": "Dunkerque",
-              "id": "47214"
-            },
-            "status": {
-              "utcTime": "2025-11-07T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Boulogne",
-              "id": "4170"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2019-12-13T17:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/boulogne-vs-dunkerque/lu14h6#3113310",
-            "league": {
-              "name": "National",
-              "id": "8970",
-              "pageUrl": "/leagues/8970/overview/national"
-            },
-            "home": {
-              "name": "Dunkerque",
-              "id": "47214"
-            },
-            "status": {
-              "utcTime": "2019-12-13T17:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Boulogne",
-              "id": "4170"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2019-03-08T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/boulogne-vs-dunkerque/lu14h6#2828199",
-            "league": {
-              "name": "National",
-              "id": "8970",
-              "pageUrl": "/leagues/8970/overview/national"
-            },
-            "home": {
-              "name": "Boulogne",
-              "id": "4170"
-            },
-            "status": {
-              "utcTime": "2019-03-08T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Dunkerque",
-              "id": "47214"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2018-09-28T18:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/boulogne-vs-dunkerque/lu14h6#2828058",
-            "league": {
-              "name": "National",
-              "id": "8970",
-              "pageUrl": "/leagues/8970/overview/national"
-            },
-            "home": {
-              "name": "Dunkerque",
-              "id": "47214"
-            },
-            "status": {
-              "utcTime": "2018-09-28T18:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Boulogne",
-              "id": "4170"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2018-03-30T18:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/boulogne-vs-dunkerque/lu14h6#2577044",
-            "league": {
-              "name": "National",
-              "id": "8970",
-              "pageUrl": "/leagues/8970/overview/national"
-            },
-            "home": {
-              "name": "Dunkerque",
-              "id": "47214"
-            },
-            "status": {
-              "utcTime": "2018-03-30T18:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Boulogne",
-              "id": "4170"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2017-11-03T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/boulogne-vs-dunkerque/lu14h6#2576897",
-            "league": {
-              "name": "National",
-              "id": "8970",
-              "pageUrl": "/leagues/8970/overview/national"
-            },
-            "home": {
-              "name": "Boulogne",
-              "id": "4170"
-            },
-            "status": {
-              "utcTime": "2017-11-03T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Dunkerque",
-              "id": "47214"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2017-05-19T16:15:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/boulogne-vs-dunkerque/lu14h6#2305959",
-            "league": {
-              "name": "National",
-              "id": "8970",
-              "pageUrl": "/leagues/8970/overview/national"
-            },
-            "home": {
-              "name": "Dunkerque",
-              "id": "47214"
-            },
-            "status": {
-              "utcTime": "2017-05-19T16:15:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Boulogne",
-              "id": "4170"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2016-08-05T18:05:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/boulogne-vs-dunkerque/lu14h6#2305968",
-            "league": {
-              "name": "National",
-              "id": "8970",
-              "pageUrl": "/leagues/8970/overview/national"
-            },
-            "home": {
-              "name": "Boulogne",
-              "id": "4170"
-            },
-            "status": {
-              "utcTime": "2016-08-05T18:05:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Dunkerque",
-              "id": "47214"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2016-04-15T18:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/boulogne-vs-dunkerque/lu14h6#2035547",
-            "league": {
-              "name": "National",
-              "id": "8970",
-              "pageUrl": "/leagues/8970/overview/national"
-            },
-            "home": {
-              "name": "Boulogne",
-              "id": "4170"
-            },
-            "status": {
-              "utcTime": "2016-04-15T18:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Dunkerque",
-              "id": "47214"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2015-11-06T19:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/boulogne-vs-dunkerque/lu14h6#2035403",
-            "league": {
-              "name": "National",
-              "id": "8970",
-              "pageUrl": "/leagues/8970/overview/national"
-            },
-            "home": {
-              "name": "Dunkerque",
-              "id": "47214"
-            },
-            "status": {
-              "utcTime": "2015-11-06T19:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Boulogne",
-              "id": "4170"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2015-03-06T18:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/boulogne-vs-dunkerque/lu14h6#1768439",
-            "league": {
-              "name": "National",
-              "id": "8970",
-              "pageUrl": "/leagues/8970/overview/national"
-            },
-            "home": {
-              "name": "Dunkerque",
-              "id": "47214"
-            },
-            "status": {
-              "utcTime": "2015-03-06T18:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Boulogne",
-              "id": "4170"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2014-09-19T18:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/boulogne-vs-dunkerque/lu14h6#1768289",
-            "league": {
-              "name": "National",
-              "id": "8970",
-              "pageUrl": "/leagues/8970/overview/national"
-            },
-            "home": {
-              "name": "Boulogne",
-              "id": "4170"
-            },
-            "status": {
-              "utcTime": "2014-09-19T18:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Dunkerque",
-              "id": "47214"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2014-01-31T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/boulogne-vs-dunkerque/lu14h6#1521707",
-            "league": {
-              "name": "National",
-              "id": "8970",
-              "pageUrl": "/leagues/8970/overview/national"
-            },
-            "home": {
-              "name": "Boulogne",
-              "id": "4170"
-            },
-            "status": {
-              "utcTime": "2014-01-31T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Dunkerque",
-              "id": "47214"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2013-08-23T18:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/boulogne-vs-dunkerque/lu14h6#1521563",
-            "league": {
-              "name": "National",
-              "id": "8970",
-              "pageUrl": "/leagues/8970/overview/national"
-            },
-            "home": {
-              "name": "Dunkerque",
-              "id": "47214"
-            },
-            "status": {
-              "utcTime": "2013-08-23T18:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Boulogne",
-              "id": "4170"
-            }
-          }
-        ]
-      },
-      "table": {
-        "leagueId": "110",
-        "url": "https://data.fotmob.com/historic/110/season/37299/table.fot.gz",
-        "teams": [
-          47214,
-          4170
-        ],
-        "tournamentNameForUrl": "Ligue 2",
-        "parentLeagueId": 110,
-        "countryCode": "FRA"
-      },
-      "top_players": {
-        "homeTopPlayers": [],
-        "awayTopPlayers": []
-      },
-      "team_form": [
-        [
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9747.png",
-            "linkToMatch": "/matches/guingamp-vs-dunkerque/qtvv10#5803311",
-            "date": {
-              "utcTime": "2026-11-06T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/9747/overview/guingamp",
-            "tooltipText": {
-              "utcTime": "2026-11-06T19:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Dunkerque",
-              "homeTeamId": 47214,
-              "homeScore": "3",
-              "awayTeam": "Guingamp",
-              "awayTeamId": 9747,
-              "awayScore": "0"
-            },
-            "score": "3 - 0",
-            "home": {
-              "id": "47214",
-              "name": "Dunkerque",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "9747",
-              "name": "Guingamp",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/2517.png",
-            "linkToMatch": "/matches/quevilly-vs-dunkerque/kg9vmc#6533482",
-            "date": {
-              "utcTime": "2026-11-14T17:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/2517/overview/quevilly",
-            "tooltipText": {
-              "utcTime": "2026-11-14T17:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Dunkerque",
-              "homeTeamId": 47214,
-              "homeScore": "0",
-              "awayTeam": "Quevilly",
-              "awayTeamId": 2517,
-              "awayScore": "3"
-            },
-            "score": "0 - 3",
-            "home": {
-              "id": "47214",
-              "name": "Dunkerque",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "2517",
-              "name": "Quevilly",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9874.png",
-            "linkToMatch": "/matches/sochaux-vs-dunkerque/qy7382#5803325",
-            "date": {
-              "utcTime": "2026-11-23T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/9874/overview/sochaux",
-            "tooltipText": {
-              "utcTime": "2026-11-23T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Sochaux",
-              "homeTeamId": 9874,
-              "homeScore": "2",
-              "awayTeam": "Dunkerque",
-              "awayTeamId": 47214,
-              "awayScore": "3"
-            },
-            "score": "2 - 3",
-            "home": {
-              "id": "9874",
-              "name": "Sochaux",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "47214",
-              "name": "Dunkerque",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6390.png",
-            "linkToMatch": "/matches/red-star-vs-dunkerque/nre240#5803330",
-            "date": {
-              "utcTime": "2026-12-05T13:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/6390/overview/red-star",
-            "tooltipText": {
-              "utcTime": "2026-12-05T13:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Dunkerque",
-              "homeTeamId": 47214,
-              "homeScore": "3",
-              "awayTeam": "Red Star",
-              "awayTeamId": 6390,
-              "awayScore": "2"
-            },
-            "score": "3 - 2",
-            "home": {
-              "id": "47214",
-              "name": "Dunkerque",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "6390",
-              "name": "Red Star",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7853.png",
-            "linkToMatch": "/matches/laval-vs-dunkerque/p2pwvb#5803337",
-            "date": {
-              "utcTime": "2026-12-11T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/7853/overview/laval",
-            "tooltipText": {
-              "utcTime": "2026-12-11T19:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Laval",
-              "homeTeamId": 7853,
-              "homeScore": "2",
-              "awayTeam": "Dunkerque",
-              "awayTeamId": 47214,
-              "awayScore": "4"
-            },
-            "score": "2 - 4",
-            "home": {
-              "id": "7853",
-              "name": "Laval",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "47214",
-              "name": "Dunkerque",
-              "isOurTeam": true
-            }
-          }
-        ],
-        [
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/293352.png",
-            "linkToMatch": "/matches/boulogne-vs-annecy-fc/kbz5m4l#5803308",
-            "date": {
-              "utcTime": "2026-11-06T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/293352/overview/annecy-fc",
-            "tooltipText": {
-              "utcTime": "2026-11-06T19:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Boulogne",
-              "homeTeamId": 4170,
-              "homeScore": "3",
-              "awayTeam": "Annecy FC",
-              "awayTeamId": 293352,
-              "awayScore": "0"
-            },
-            "score": "3 - 0",
-            "home": {
-              "id": "4170",
-              "name": "Boulogne",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "293352",
-              "name": "Annecy FC",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/191091.png",
-            "linkToMatch": "/matches/boulogne-vs-saint-ouen-i-aumone/8r9xmjx#6533479",
-            "date": {
-              "utcTime": "2026-11-14T17:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/191091/overview/saint-ouen-i-aumone",
-            "tooltipText": {
-              "utcTime": "2026-11-14T17:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Saint Ouen I Aumone",
-              "homeTeamId": 191091,
-              "homeScore": "1",
-              "awayTeam": "Boulogne",
-              "awayTeamId": 4170,
-              "awayScore": "0"
-            },
-            "score": "1 - 0",
-            "home": {
-              "id": "191091",
-              "name": "Saint Ouen I Aumone",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "4170",
-              "name": "Boulogne",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8550.png",
-            "linkToMatch": "/matches/boulogne-vs-metz/1c69q6#5803320",
-            "date": {
-              "utcTime": "2026-11-20T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8550/overview/metz",
-            "tooltipText": {
-              "utcTime": "2026-11-20T19:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Metz",
-              "homeTeamId": 8550,
-              "homeScore": "2",
-              "awayTeam": "Boulogne",
-              "awayTeamId": 4170,
-              "awayScore": "1"
-            },
-            "score": "2 - 1",
-            "home": {
-              "id": "8550",
-              "name": "Metz",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "4170",
-              "name": "Boulogne",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6355.png",
-            "linkToMatch": "/matches/boulogne-vs-pau/wzeh2#5803327",
-            "date": {
-              "utcTime": "2026-12-04T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/6355/overview/pau",
-            "tooltipText": {
-              "utcTime": "2026-12-04T19:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Boulogne",
-              "homeTeamId": 4170,
-              "homeScore": "4",
-              "awayTeam": "Pau",
-              "awayTeamId": 6355,
-              "awayScore": "3"
-            },
-            "score": "4 - 3",
-            "home": {
-              "id": "4170",
-              "name": "Boulogne",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "6355",
-              "name": "Pau",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/4120.png",
-            "linkToMatch": "/matches/rodez-vs-boulogne/kgocd#5803335",
-            "date": {
-              "utcTime": "2026-12-11T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/4120/overview/rodez",
-            "tooltipText": {
-              "utcTime": "2026-12-11T19:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Boulogne",
-              "homeTeamId": 4170,
-              "homeScore": "3",
-              "awayTeam": "Rodez",
-              "awayTeamId": 4120,
-              "awayScore": "2"
-            },
-            "score": "3 - 2",
-            "home": {
-              "id": "4170",
-              "name": "Boulogne",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "4120",
-              "name": "Rodez",
-              "isOurTeam": false
-            }
-          }
-        ]
-      ],
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [],
-        "penaltyShootoutEvents": null
-      }
-    },
     "scores365": null,
-    "espn": null
+    "espn": {
+      "espn_id": "401876661",
+      "league": "fra.2",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Dunkerque",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "goalDifference",
+              "displayValue": "4"
+            },
+            {
+              "name": "totalGoals",
+              "displayValue": "27"
+            },
+            {
+              "name": "goalAssists",
+              "displayValue": "22"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "23"
+            }
+          ]
+        },
+        {
+          "team": "Boulogne",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "goalDifference",
+              "displayValue": "3"
+            },
+            {
+              "name": "totalGoals",
+              "displayValue": "18"
+            },
+            {
+              "name": "goalAssists",
+              "displayValue": "14"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "15"
+            }
+          ]
+        }
+      ],
+      "h2h": [
+        {
+          "title": "Dunkerque vs. Boulogne",
+          "summary": "DUN leads series 1-0-1",
+          "events": [
+            {
+              "id": "747741",
+              "date": "2026-04-27T18:45:00Z",
+              "competitors": [
+                {
+                  "team": "Boulogne",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": false
+                },
+                {
+                  "team": "Dunkerque",
+                  "homeAway": "away",
+                  "score": "6",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "747579",
+              "date": "2025-11-07T19:00:00Z",
+              "competitors": [
+                {
+                  "team": "Dunkerque",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": false
+                },
+                {
+                  "team": "Boulogne",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "French Ligue 2 Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Saint-Étienne",
+                "id": "178",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 2.0,
+                  "pointDifferential": 15.0,
+                  "points": 33.0,
+                  "ties": 3.0,
+                  "wins": 10.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "AS Nancy Lorraine",
+                "id": "3267",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 3.0,
+                  "pointDifferential": 9.0,
+                  "points": 30.0,
+                  "ties": 3.0,
+                  "wins": 9.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Stade de Reims",
+                "id": "3243",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 2.0,
+                  "pointDifferential": 10.0,
+                  "points": 27.0,
+                  "ties": 6.0,
+                  "wins": 7.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Montpellier",
+                "id": "274",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 3.0,
+                  "pointDifferential": 8.0,
+                  "points": 26.0,
+                  "ties": 5.0,
+                  "wins": 7.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Dunkerque",
+                "id": "7732",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 5.0,
+                  "pointDifferential": 4.0,
+                  "points": 24.0,
+                  "ties": 3.0,
+                  "wins": 7.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Metz",
+                "id": "177",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 4.0,
+                  "pointDifferential": 4.0,
+                  "points": 23.0,
+                  "ties": 5.0,
+                  "wins": 6.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Red Star FC 93",
+                "id": "11884",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 6.0,
+                  "pointDifferential": -2.0,
+                  "points": 23.0,
+                  "ties": 2.0,
+                  "wins": 7.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Dijon FCO",
+                "id": "3170",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 5.0,
+                  "pointDifferential": 2.0,
+                  "points": 22.0,
+                  "ties": 4.0,
+                  "wins": 6.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Pau",
+                "id": "10678",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 6.0,
+                  "pointDifferential": 1.0,
+                  "points": 21.0,
+                  "ties": 3.0,
+                  "wins": 6.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Annecy",
+                "id": "18066",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 6.0,
+                  "pointDifferential": -2.0,
+                  "points": 21.0,
+                  "ties": 3.0,
+                  "wins": 6.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Boulogne",
+                "id": "7869",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 4.0,
+                  "pointDifferential": 3.0,
+                  "points": 19.0,
+                  "ties": 7.0,
+                  "wins": 4.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Nantes",
+                "id": "165",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 6.0,
+                  "pointDifferential": -3.0,
+                  "points": 17.0,
+                  "ties": 5.0,
+                  "wins": 4.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Guingamp",
+                "id": "171",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 8.0,
+                  "pointDifferential": -4.0,
+                  "points": 17.0,
+                  "ties": 2.0,
+                  "wins": 5.0,
+                  "rank": 13.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Rodez Aveyron",
+                "id": "7719",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 9.0,
+                  "pointDifferential": -6.0,
+                  "points": 16.0,
+                  "ties": 1.0,
+                  "wins": 5.0,
+                  "rank": 14.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Sochaux",
+                "id": "272",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 6.0,
+                  "pointDifferential": -8.0,
+                  "points": 13.0,
+                  "ties": 7.0,
+                  "wins": 2.0,
+                  "rank": 15.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Stade Laval",
+                "id": "3266",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 8.0,
+                  "pointDifferential": -10.0,
+                  "points": 13.0,
+                  "ties": 4.0,
+                  "wins": 3.0,
+                  "rank": 16.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Clermont Foot",
+                "id": "3171",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 5.0,
+                  "pointDifferential": -9.0,
+                  "points": 12.0,
+                  "ties": 9.0,
+                  "wins": 1.0,
+                  "rank": 17.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Grenoble",
+                "id": "6994",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 10.0,
+                  "pointDifferential": -12.0,
+                  "points": 11.0,
+                  "ties": 2.0,
+                  "wins": 3.0,
+                  "rank": 18.0,
+                  "overall": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Dunkerque",
+          "events": [
+            {
+              "id": "401876697",
+              "date": "2026-11-06T19:00Z",
+              "opponent": "Guingamp",
+              "score": "3-0",
+              "result": "W"
+            },
+            {
+              "id": "401932839",
+              "date": "2026-11-14T17:00Z",
+              "opponent": "US Quevilly",
+              "score": "3-0",
+              "result": "L"
+            },
+            {
+              "id": "401876683",
+              "date": "2026-11-23T19:45Z",
+              "opponent": "Sochaux",
+              "score": "3-2",
+              "result": "W"
+            },
+            {
+              "id": "401876678",
+              "date": "2026-12-05T13:00Z",
+              "opponent": "Red Star FC 93",
+              "score": "3-2",
+              "result": "W"
+            },
+            {
+              "id": "401876671",
+              "date": "2026-12-11T19:00Z",
+              "opponent": "Stade Laval",
+              "score": "4-2",
+              "result": "W"
+            }
+          ]
+        },
+        {
+          "team": "Boulogne",
+          "events": [
+            {
+              "id": "401876700",
+              "date": "2026-11-06T19:00Z",
+              "opponent": "Annecy",
+              "score": "3-0",
+              "result": "W"
+            },
+            {
+              "id": "401932830",
+              "date": "2026-11-14T17:00Z",
+              "opponent": "St-Ouen L'Aumone",
+              "score": "1-0",
+              "result": "L"
+            },
+            {
+              "id": "401876688",
+              "date": "2026-11-20T19:00Z",
+              "opponent": "Metz",
+              "score": "2-1",
+              "result": "L"
+            },
+            {
+              "id": "401876681",
+              "date": "2026-12-04T19:00Z",
+              "opponent": "Pau",
+              "score": "4-3",
+              "result": "W"
+            },
+            {
+              "id": "401876673",
+              "date": "2026-12-11T19:00Z",
+              "opponent": "Rodez Aveyron",
+              "score": "3-2",
+              "result": "W"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:15:46.609609+00:00",
+    "missing_fields": [
+      "lineup",
+      "score",
+      "injuries"
+    ]
   }
 }

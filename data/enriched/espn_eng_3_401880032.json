@@ -4,636 +4,8 @@
   "home": "Leyton Orient",
   "away": "Leicester City",
   "sources": {
-    "fotmob": {
-      "match_id": 5837816,
-      "lineup": {
-        "matchId": 5837816,
-        "lineupType": "standard",
-        "availableFilters": [
-          "match"
-        ],
-        "homeTeam": {
-          "id": 8351,
-          "name": "Leyton Orient",
-          "unavailable": []
-        },
-        "awayTeam": {
-          "id": 8484,
-          "name": "Bradford City",
-          "unavailable": [
-            {
-              "id": 1113778,
-              "name": "Reece Welch",
-              "unavailability": {
-                "injuryId": 6,
-                "lastUpdated": "2026-12-15T08:42:38Z",
-                "type": "injury",
-                "expectedReturn": "Mid January 2027"
-              },
-              "firstName": "Reece",
-              "lastName": "Welch"
-            },
-            {
-              "id": 1592161,
-              "name": "Kieran Morgan",
-              "unavailability": {
-                "injuryId": 21,
-                "lastUpdated": "2026-12-15T08:41:57Z",
-                "type": "injury",
-                "expectedReturn": "Mid January 2027"
-              },
-              "firstName": "Kieran",
-              "lastName": "Morgan"
-            },
-            {
-              "id": 1089611,
-              "name": "Tyreik Wright",
-              "unavailability": {
-                "injuryId": 87,
-                "lastUpdated": "2026-12-13T20:06:23Z",
-                "type": "injury",
-                "expectedReturn": "Late December 2026"
-              },
-              "firstName": "Tyreik",
-              "lastName": "Wright"
-            },
-            {
-              "id": 1519290,
-              "name": "Bobby Pointon",
-              "unavailability": {
-                "injuryId": 14,
-                "lastUpdated": "2026-12-13T20:01:31Z",
-                "type": "injury",
-                "expectedReturn": "Early January 2027"
-              },
-              "firstName": "Bobby",
-              "lastName": "Pointon"
-            }
-          ]
-        }
-      },
-      "stats": null,
-      "h2h": {
-        "summary": [
-          4,
-          5,
-          6
-        ],
-        "matches": [
-          {
-            "time": {
-              "utcTime": "2026-10-10T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/leyton-orient-vs-bradford-city/2cdo3u#5837195",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Bradford City",
-              "id": "8484"
-            },
-            "status": {
-              "utcTime": "2026-10-10T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Leyton Orient",
-              "id": "8351"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2026-09-08T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/leyton-orient-vs-bradford-city/2cdo3u#6099339",
-            "league": {
-              "name": "EFL Cup",
-              "id": "133",
-              "pageUrl": "/leagues/133/overview/efl-cup"
-            },
-            "home": {
-              "name": "Leyton Orient",
-              "id": "8351"
-            },
-            "status": {
-              "utcTime": "2026-09-08T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Bradford City",
-              "id": "8484"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2026-03-07T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/leyton-orient-vs-bradford-city/2cdo3u#4826001",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Bradford City",
-              "id": "8484"
-            },
-            "status": {
-              "utcTime": "2026-03-07T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Leyton Orient",
-              "id": "8351"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-12-20T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/leyton-orient-vs-bradford-city/2cdo3u#4825818",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Leyton Orient",
-              "id": "8351"
-            },
-            "status": {
-              "utcTime": "2025-12-20T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Bradford City",
-              "id": "8484"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2023-05-08T11:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/leyton-orient-vs-bradford-city/2cdo3u#3916909",
-            "league": {
-              "name": "League Two",
-              "id": "109",
-              "pageUrl": "/leagues/109/overview/league-two"
-            },
-            "home": {
-              "name": "Bradford City",
-              "id": "8484"
-            },
-            "status": {
-              "utcTime": "2023-05-08T11:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Leyton Orient",
-              "id": "8351"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2022-12-03T12:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/leyton-orient-vs-bradford-city/2cdo3u#3916620",
-            "league": {
-              "name": "League Two",
-              "id": "109",
-              "pageUrl": "/leagues/109/overview/league-two"
-            },
-            "home": {
-              "name": "Leyton Orient",
-              "id": "8351"
-            },
-            "status": {
-              "utcTime": "2022-12-03T12:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Bradford City",
-              "id": "8484"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2022-02-01T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/leyton-orient-vs-bradford-city/2cdo3u#3620849",
-            "league": {
-              "name": "League Two",
-              "id": "109",
-              "pageUrl": "/leagues/109/overview/league-two"
-            },
-            "home": {
-              "name": "Bradford City",
-              "id": "8484"
-            },
-            "status": {
-              "utcTime": "2022-02-01T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Leyton Orient",
-              "id": "8351"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2021-08-28T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/leyton-orient-vs-bradford-city/2cdo3u#3620619",
-            "league": {
-              "name": "League Two",
-              "id": "109",
-              "pageUrl": "/leagues/109/overview/league-two"
-            },
-            "home": {
-              "name": "Leyton Orient",
-              "id": "8351"
-            },
-            "status": {
-              "utcTime": "2021-08-28T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Bradford City",
-              "id": "8484"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2021-02-23T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/leyton-orient-vs-bradford-city/2cdo3u#3413844",
-            "league": {
-              "name": "League Two",
-              "id": "109",
-              "pageUrl": "/leagues/109/overview/league-two"
-            },
-            "home": {
-              "name": "Bradford City",
-              "id": "8484"
-            },
-            "status": {
-              "utcTime": "2021-02-23T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Leyton Orient",
-              "id": "8351"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2020-11-24T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/leyton-orient-vs-bradford-city/2cdo3u#3413639",
-            "league": {
-              "name": "League Two",
-              "id": "109",
-              "pageUrl": "/leagues/109/overview/league-two"
-            },
-            "home": {
-              "name": "Leyton Orient",
-              "id": "8351"
-            },
-            "status": {
-              "utcTime": "2020-11-24T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Bradford City",
-              "id": "8484"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2019-12-14T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/leyton-orient-vs-bradford-city/2cdo3u#3067191",
-            "league": {
-              "name": "League Two",
-              "id": "109",
-              "pageUrl": "/leagues/109/overview/league-two"
-            },
-            "home": {
-              "name": "Leyton Orient",
-              "id": "8351"
-            },
-            "status": {
-              "utcTime": "2019-12-14T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Bradford City",
-              "id": "8484"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2015-02-18T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/leyton-orient-vs-bradford-city/2cdo3u#1725193",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Leyton Orient",
-              "id": "8351"
-            },
-            "status": {
-              "utcTime": "2015-02-18T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Bradford City",
-              "id": "8484"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2014-11-29T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/leyton-orient-vs-bradford-city/2cdo3u#1725140",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Bradford City",
-              "id": "8484"
-            },
-            "status": {
-              "utcTime": "2014-11-29T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Leyton Orient",
-              "id": "8351"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2014-03-29T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/leyton-orient-vs-bradford-city/2cdo3u#1476621",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Leyton Orient",
-              "id": "8351"
-            },
-            "status": {
-              "utcTime": "2014-03-29T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Bradford City",
-              "id": "8484"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2013-12-14T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/leyton-orient-vs-bradford-city/2cdo3u#1476383",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Bradford City",
-              "id": "8484"
-            },
-            "status": {
-              "utcTime": "2013-12-14T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Leyton Orient",
-              "id": "8351"
-            }
-          }
-        ]
-      },
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [
-          "Injuries"
-        ],
-        "penaltyShootoutEvents": null
-      }
-    },
     "scores365": {
       "game_id": 4746614,
-      "sport": null,
       "competition": "England, League One",
       "status": "Ended",
       "scores": {
@@ -666,10 +38,962 @@
             "isEnded": true
           }
         ]
-      },
-      "statistics": [],
-      "lineups": {}
+      }
     },
-    "espn": null
+    "espn": {
+      "espn_id": "401880032",
+      "league": "eng.3",
+      "score": {
+        "home": "1",
+        "away": "1",
+        "status": "STATUS_FULL_TIME"
+      },
+      "lineups": [
+        {
+          "team": "Leyton Orient",
+          "homeAway": "home",
+          "formation": "4-2-3-1",
+          "roster": [
+            {
+              "name": "Nathan Baxter",
+              "jersey": "1",
+              "position": "G",
+              "starter": true,
+              "formationPlace": "1"
+            },
+            {
+              "name": "Rarmani Edmonds-Green",
+              "jersey": "4",
+              "position": "CD-L",
+              "starter": true,
+              "formationPlace": "6"
+            },
+            {
+              "name": "William Forrester",
+              "jersey": "6",
+              "position": "CD-R",
+              "starter": true,
+              "formationPlace": "5"
+            },
+            {
+              "name": "Somtochukwu Boniface",
+              "jersey": "19",
+              "position": "LB",
+              "starter": true,
+              "formationPlace": "3"
+            },
+            {
+              "name": "Alfie Gilchrist",
+              "jersey": "12",
+              "position": "RB",
+              "starter": true,
+              "formationPlace": "2"
+            },
+            {
+              "name": "Aaron Connolly",
+              "jersey": "10",
+              "position": "AM",
+              "starter": true,
+              "formationPlace": "10"
+            },
+            {
+              "name": "Yusuf Akhamrich",
+              "jersey": "22",
+              "position": "LM",
+              "starter": true,
+              "formationPlace": "4"
+            },
+            {
+              "name": "Alex Gilbert",
+              "jersey": "20",
+              "position": "RM",
+              "starter": true,
+              "formationPlace": "8"
+            },
+            {
+              "name": "Dane Scarlett",
+              "jersey": "18",
+              "position": "F",
+              "starter": true,
+              "formationPlace": "9"
+            },
+            {
+              "name": "Idris El Mizouni",
+              "jersey": "8",
+              "position": "AM-L",
+              "starter": true,
+              "formationPlace": "11"
+            },
+            {
+              "name": "Charlie Wellens",
+              "jersey": "25",
+              "position": "AM-R",
+              "starter": true,
+              "formationPlace": "7"
+            },
+            {
+              "name": "Demetri Mitchell",
+              "jersey": "11",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "James Morris",
+              "jersey": "3",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Joseph Olowu",
+              "jersey": "5",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Jaedon Phillips",
+              "jersey": "13",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Sean Clare",
+              "jersey": "28",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Armando Dobra",
+              "jersey": "17",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Jaze Kabia",
+              "jersey": "9",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            }
+          ]
+        },
+        {
+          "team": "Leicester City",
+          "homeAway": "away",
+          "formation": "5-4-1",
+          "roster": [
+            {
+              "name": "David Cornell",
+              "jersey": "13",
+              "position": "G",
+              "starter": true,
+              "formationPlace": "1"
+            },
+            {
+              "name": "Harry Souttar",
+              "jersey": "15",
+              "position": "CD",
+              "starter": true,
+              "formationPlace": "5"
+            },
+            {
+              "name": "Warren O'Hora",
+              "jersey": "16",
+              "position": "CD-L",
+              "starter": true,
+              "formationPlace": "4"
+            },
+            {
+              "name": "Ilari Akseli Kangasniemi",
+              "jersey": "24",
+              "position": "CD-R",
+              "starter": true,
+              "formationPlace": "6"
+            },
+            {
+              "name": "Harry Howell",
+              "jersey": "20",
+              "position": "LB",
+              "starter": true,
+              "formationPlace": "3"
+            },
+            {
+              "name": "Olabade Aluko",
+              "jersey": "32",
+              "position": "RB",
+              "starter": true,
+              "formationPlace": "2"
+            },
+            {
+              "name": "John Lundstram",
+              "jersey": "6",
+              "position": "CM-L",
+              "starter": true,
+              "formationPlace": "10"
+            },
+            {
+              "name": "Sammy Braybrooke",
+              "jersey": "36",
+              "position": "CM-R",
+              "starter": true,
+              "formationPlace": "8"
+            },
+            {
+              "name": "Kamari Doyle",
+              "jersey": "27",
+              "position": "LM",
+              "starter": true,
+              "formationPlace": "11"
+            },
+            {
+              "name": "Conor Chaplin",
+              "jersey": "8",
+              "position": "RM",
+              "starter": true,
+              "formationPlace": "7"
+            },
+            {
+              "name": "Liam Cullen",
+              "jersey": "11",
+              "position": "F",
+              "starter": true,
+              "formationPlace": "9"
+            },
+            {
+              "name": "Louis Page",
+              "jersey": "25",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Jayden Joseph",
+              "jersey": "2",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Tommy Neale",
+              "jersey": "50",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Caleb Okoli",
+              "jersey": "5",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Emil Riis Jakobsen",
+              "jersey": "17",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Will Alves",
+              "jersey": "37",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Franco Ravizzoli",
+              "jersey": "21",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            }
+          ]
+        }
+      ],
+      "statistics": [
+        {
+          "team": "Leyton Orient",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "foulsCommitted",
+              "displayValue": "7"
+            },
+            {
+              "name": "yellowCards",
+              "displayValue": "3"
+            },
+            {
+              "name": "redCards",
+              "displayValue": "0"
+            },
+            {
+              "name": "offsides",
+              "displayValue": "5"
+            },
+            {
+              "name": "wonCorners",
+              "displayValue": "8"
+            },
+            {
+              "name": "saves",
+              "displayValue": "3"
+            },
+            {
+              "name": "possessionPct",
+              "displayValue": "34.7"
+            },
+            {
+              "name": "totalShots",
+              "displayValue": "16"
+            },
+            {
+              "name": "shotsOnTarget",
+              "displayValue": "5"
+            },
+            {
+              "name": "shotPct",
+              "displayValue": "0.3"
+            },
+            {
+              "name": "penaltyKickGoals",
+              "displayValue": "0"
+            },
+            {
+              "name": "penaltyKickShots",
+              "displayValue": "0"
+            },
+            {
+              "name": "accuratePasses",
+              "displayValue": "124"
+            },
+            {
+              "name": "totalPasses",
+              "displayValue": "199"
+            },
+            {
+              "name": "passPct",
+              "displayValue": "0.6"
+            },
+            {
+              "name": "crossPct",
+              "displayValue": "0.0"
+            },
+            {
+              "name": "longballPct",
+              "displayValue": "0.0"
+            },
+            {
+              "name": "blockedShots",
+              "displayValue": "6"
+            },
+            {
+              "name": "effectiveTackles",
+              "displayValue": "19"
+            },
+            {
+              "name": "totalTackles",
+              "displayValue": "27"
+            },
+            {
+              "name": "tacklePct",
+              "displayValue": "0.7"
+            },
+            {
+              "name": "effectiveClearance",
+              "displayValue": "0"
+            },
+            {
+              "name": "totalClearance",
+              "displayValue": "27"
+            }
+          ]
+        },
+        {
+          "team": "Leicester City",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "foulsCommitted",
+              "displayValue": "13"
+            },
+            {
+              "name": "yellowCards",
+              "displayValue": "2"
+            },
+            {
+              "name": "redCards",
+              "displayValue": "0"
+            },
+            {
+              "name": "offsides",
+              "displayValue": "2"
+            },
+            {
+              "name": "wonCorners",
+              "displayValue": "2"
+            },
+            {
+              "name": "saves",
+              "displayValue": "4"
+            },
+            {
+              "name": "possessionPct",
+              "displayValue": "65.3"
+            },
+            {
+              "name": "totalShots",
+              "displayValue": "8"
+            },
+            {
+              "name": "shotsOnTarget",
+              "displayValue": "5"
+            },
+            {
+              "name": "shotPct",
+              "displayValue": "0.6"
+            },
+            {
+              "name": "penaltyKickGoals",
+              "displayValue": "0"
+            },
+            {
+              "name": "penaltyKickShots",
+              "displayValue": "0"
+            },
+            {
+              "name": "accuratePasses",
+              "displayValue": "334"
+            },
+            {
+              "name": "totalPasses",
+              "displayValue": "416"
+            },
+            {
+              "name": "passPct",
+              "displayValue": "0.8"
+            },
+            {
+              "name": "crossPct",
+              "displayValue": "0.0"
+            },
+            {
+              "name": "longballPct",
+              "displayValue": "0.0"
+            },
+            {
+              "name": "blockedShots",
+              "displayValue": "1"
+            },
+            {
+              "name": "effectiveTackles",
+              "displayValue": "7"
+            },
+            {
+              "name": "totalTackles",
+              "displayValue": "7"
+            },
+            {
+              "name": "tacklePct",
+              "displayValue": "1.0"
+            },
+            {
+              "name": "effectiveClearance",
+              "displayValue": "0"
+            },
+            {
+              "name": "totalClearance",
+              "displayValue": "36"
+            }
+          ]
+        }
+      ],
+      "h2h": [
+        {
+          "title": "Leyton Orient vs. Leicester City",
+          "summary": "LEI leads series 2-0",
+          "events": [
+            {
+              "id": "243308",
+              "date": "2009-01-10T15:00:00Z",
+              "competitors": [
+                {
+                  "team": "Leicester City",
+                  "homeAway": "home",
+                  "score": "3",
+                  "winner": true
+                },
+                {
+                  "team": "Leyton Orient",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "242179",
+              "date": "2008-09-20T14:00:00Z",
+              "competitors": [
+                {
+                  "team": "Leyton Orient",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": false
+                },
+                {
+                  "team": "Leicester City",
+                  "homeAway": "away",
+                  "score": "3",
+                  "winner": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "English League One Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Stockport County",
+                "id": "400",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 5.0,
+                  "pointDifferential": 22.0,
+                  "points": 43.0,
+                  "ties": 4.0,
+                  "wins": 13.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Huddersfield Town",
+                "id": "335",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 2.0,
+                  "pointDifferential": 19.0,
+                  "points": 43.0,
+                  "ties": 7.0,
+                  "wins": 12.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Oxford United",
+                "id": "311",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 4.0,
+                  "pointDifferential": 12.0,
+                  "points": 40.0,
+                  "ties": 7.0,
+                  "wins": 11.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Luton Town",
+                "id": "301",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 5.0,
+                  "pointDifferential": 14.0,
+                  "points": 38.0,
+                  "ties": 5.0,
+                  "wins": 11.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Bradford City",
+                "id": "387",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 4.0,
+                  "pointDifferential": 8.0,
+                  "points": 37.0,
+                  "ties": 7.0,
+                  "wins": 10.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Reading",
+                "id": "338",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 8.0,
+                  "pointDifferential": 15.0,
+                  "points": 34.0,
+                  "ties": 4.0,
+                  "wins": 10.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Milton Keynes Dons",
+                "id": "390",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 4.0,
+                  "pointDifferential": 10.0,
+                  "points": 34.0,
+                  "ties": 10.0,
+                  "wins": 8.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Leicester City",
+                "id": "375",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 6.0,
+                  "pointDifferential": 6.0,
+                  "points": 33.0,
+                  "ties": 6.0,
+                  "wins": 9.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Cambridge United",
+                "id": "351",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 6.0,
+                  "pointDifferential": -2.0,
+                  "points": 33.0,
+                  "ties": 6.0,
+                  "wins": 9.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Sheffield Wednesday",
+                "id": "399",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 6.0,
+                  "pointDifferential": 11.0,
+                  "points": 32.0,
+                  "ties": 8.0,
+                  "wins": 8.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Notts County",
+                "id": "340",
+                "stats": {
+                  "gamesPlayed": 20.0,
+                  "losses": 5.0,
+                  "pointDifferential": 5.0,
+                  "points": 29.0,
+                  "ties": 8.0,
+                  "wins": 7.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Plymouth Argyle",
+                "id": "307",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 9.0,
+                  "pointDifferential": -3.0,
+                  "points": 29.0,
+                  "ties": 5.0,
+                  "wins": 8.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Leyton Orient",
+                "id": "309",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 9.0,
+                  "pointDifferential": 6.0,
+                  "points": 28.0,
+                  "ties": 4.0,
+                  "wins": 8.0,
+                  "rank": 13.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Wycombe Wanderers",
+                "id": "344",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 6.0,
+                  "pointDifferential": 0.0,
+                  "points": 27.0,
+                  "ties": 9.0,
+                  "wins": 6.0,
+                  "rank": 14.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Doncaster Rovers",
+                "id": "279",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 9.0,
+                  "pointDifferential": -5.0,
+                  "points": 26.0,
+                  "ties": 5.0,
+                  "wins": 7.0,
+                  "rank": 15.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Burton Albion",
+                "id": "2567",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 9.0,
+                  "pointDifferential": -10.0,
+                  "points": 25.0,
+                  "ties": 7.0,
+                  "wins": 6.0,
+                  "rank": 16.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Wigan Athletic",
+                "id": "350",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 10.0,
+                  "pointDifferential": -9.0,
+                  "points": 24.0,
+                  "ties": 6.0,
+                  "wins": 6.0,
+                  "rank": 17.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Stevenage",
+                "id": "285",
+                "stats": {
+                  "gamesPlayed": 20.0,
+                  "losses": 8.0,
+                  "pointDifferential": -4.0,
+                  "points": 22.0,
+                  "ties": 7.0,
+                  "wins": 5.0,
+                  "rank": 18.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Mansfield Town",
+                "id": "304",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 9.0,
+                  "pointDifferential": -9.0,
+                  "points": 22.0,
+                  "ties": 7.0,
+                  "wins": 5.0,
+                  "rank": 19.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Peterborough United",
+                "id": "342",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 10.0,
+                  "pointDifferential": -13.0,
+                  "points": 22.0,
+                  "ties": 7.0,
+                  "wins": 5.0,
+                  "rank": 20.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "AFC Wimbledon",
+                "id": "3802",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 11.0,
+                  "pointDifferential": -19.0,
+                  "points": 20.0,
+                  "ties": 5.0,
+                  "wins": 5.0,
+                  "rank": 21.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Barnsley",
+                "id": "397",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 12.0,
+                  "pointDifferential": -13.0,
+                  "points": 18.0,
+                  "ties": 6.0,
+                  "wins": 4.0,
+                  "rank": 22.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Bromley",
+                "id": "3129",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 11.0,
+                  "pointDifferential": -27.0,
+                  "points": 18.0,
+                  "ties": 6.0,
+                  "wins": 4.0,
+                  "rank": 23.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Blackpool",
+                "id": "346",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 12.0,
+                  "pointDifferential": -14.0,
+                  "points": 15.0,
+                  "ties": 6.0,
+                  "wins": 3.0,
+                  "rank": 24.0,
+                  "overall": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Leyton Orient",
+          "events": [
+            {
+              "id": "401933788",
+              "date": "2026-12-05T15:00Z",
+              "opponent": "Port Vale",
+              "score": "2-2",
+              "result": "W"
+            },
+            {
+              "id": "401880703",
+              "date": "2026-12-12T15:00Z",
+              "opponent": "Huddersfield Town",
+              "score": "1-0",
+              "result": "L"
+            },
+            {
+              "id": "401880056",
+              "date": "2026-12-19T15:00Z",
+              "opponent": "Notts County",
+              "score": "1-0",
+              "result": "L"
+            },
+            {
+              "id": "401880833",
+              "date": "2026-12-22T19:45Z",
+              "opponent": "Mansfield Town",
+              "score": "1-1",
+              "result": "D"
+            },
+            {
+              "id": "401880042",
+              "date": "2026-12-26T15:00Z",
+              "opponent": "Milton Keynes Dons",
+              "score": "3-1",
+              "result": "L"
+            }
+          ]
+        },
+        {
+          "team": "Leicester City",
+          "events": [
+            {
+              "id": "401933789",
+              "date": "2026-12-05T17:15Z",
+              "opponent": "Dover Athletic",
+              "score": "5-0",
+              "result": "W"
+            },
+            {
+              "id": "401880702",
+              "date": "2026-12-10T20:00Z",
+              "opponent": "Sheffield Wednesday",
+              "score": "2-0",
+              "result": "W"
+            },
+            {
+              "id": "401880054",
+              "date": "2026-12-19T15:00Z",
+              "opponent": "Reading",
+              "score": "2-1",
+              "result": "L"
+            },
+            {
+              "id": "401936562",
+              "date": "2026-12-22T19:00Z",
+              "opponent": "Barnet",
+              "score": "5-1",
+              "result": "W"
+            },
+            {
+              "id": "401880045",
+              "date": "2026-12-26T15:00Z",
+              "opponent": "AFC Wimbledon",
+              "score": "4-1",
+              "result": "W"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:10:15.399612+00:00",
+    "missing_fields": [
+      "injuries"
+    ]
   }
 }

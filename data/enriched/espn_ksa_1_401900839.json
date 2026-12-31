@@ -4,713 +4,492 @@
   "home": "Al Qadsiah",
   "away": "Al Khaleej",
   "sources": {
-    "fotmob": {
-      "match_id": 1000021510,
-      "lineup": {
-        "matchId": 1000021510,
-        "lineupType": "standard",
-        "availableFilters": [
-          "match"
-        ],
-        "homeTeam": {
-          "id": 101919,
-          "name": "Al Qadsiah",
-          "unavailable": []
-        },
-        "awayTeam": {
-          "id": 550433,
-          "name": "Al Khaleej",
-          "unavailable": [
+    "scores365": null,
+    "espn": {
+      "espn_id": "401900839",
+      "league": "ksa.1",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Al Qadsiah",
+          "homeAway": "home",
+          "statistics": [
             {
-              "id": 729192,
-              "name": "Majed Kanabah",
-              "unavailability": {
-                "lastUpdated": "0001-01-01T00:00:00",
-                "type": "suspension"
-              },
-              "firstName": "Majed",
-              "lastName": "Kanabah"
+              "name": "goalDifference",
+              "displayValue": "27"
+            },
+            {
+              "name": "totalGoals",
+              "displayValue": "42"
+            },
+            {
+              "name": "goalAssists",
+              "displayValue": "30"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "15"
+            }
+          ]
+        },
+        {
+          "team": "Al Khaleej",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "goalDifference",
+              "displayValue": "-12"
+            },
+            {
+              "name": "totalGoals",
+              "displayValue": "19"
+            },
+            {
+              "name": "goalAssists",
+              "displayValue": "9"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "31"
             }
           ]
         }
-      },
-      "stats": null,
-      "h2h": {
-        "summary": [
-          4,
-          3,
-          1
-        ],
-        "matches": [
-          {
-            "time": {
-              "utcTime": "2027-05-28T00:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/al-qadsiah-vs-al-khaleej/2pr167gh#1000021662",
-            "league": {
-              "name": "Saudi Pro League",
-              "id": "536",
-              "pageUrl": "/leagues/536/overview/saudi-pro-league"
-            },
-            "home": {
-              "name": "Al Khaleej",
-              "id": "550433"
-            },
-            "status": {
-              "utcTime": "2027-05-28T00:00:00.000Z",
-              "timezone": "UTC",
-              "started": false,
-              "cancelled": false,
-              "finished": false
-            },
-            "finished": false,
-            "away": {
-              "name": "Al Qadsiah",
-              "id": "101919"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2026-02-03T17:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/al-qadsiah-vs-al-khaleej/2pr167gh#4927481",
-            "league": {
-              "name": "Saudi Pro League",
-              "id": "536",
-              "pageUrl": "/leagues/536/overview/saudi-pro-league"
-            },
-            "home": {
-              "name": "Al Khaleej",
-              "id": "550433"
-            },
-            "status": {
-              "utcTime": "2026-02-03T17:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Al Qadsiah",
-              "id": "101919"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-09-19T15:15:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/al-qadsiah-vs-al-khaleej/2pr167gh#4927327",
-            "league": {
-              "name": "Saudi Pro League",
-              "id": "536",
-              "pageUrl": "/leagues/536/overview/saudi-pro-league"
-            },
-            "home": {
-              "name": "Al Qadsiah",
-              "id": "101919"
-            },
-            "status": {
-              "utcTime": "2025-09-19T15:15:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Al Khaleej",
-              "id": "550433"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-04-23T18:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/al-qadsiah-vs-al-khaleej/2pr167gh#4564132",
-            "league": {
-              "name": "Saudi Pro League",
-              "id": "536",
-              "pageUrl": "/leagues/536/overview/saudi-pro-league"
-            },
-            "home": {
-              "name": "Al Khaleej",
-              "id": "550433"
-            },
-            "status": {
-              "utcTime": "2025-04-23T18:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Al Qadsiah",
-              "id": "101919"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2024-11-29T14:25:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/al-qadsiah-vs-al-khaleej/2pr167gh#4563979",
-            "league": {
-              "name": "Saudi Pro League",
-              "id": "536",
-              "pageUrl": "/leagues/536/overview/saudi-pro-league"
-            },
-            "home": {
-              "name": "Al Qadsiah",
-              "id": "101919"
-            },
-            "status": {
-              "utcTime": "2024-11-29T14:25:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Al Khaleej",
-              "id": "550433"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2017-03-11T15:25:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/al-qadsiah-vs-al-khaleej/2pr167gh#2440078",
-            "league": {
-              "name": "Saudi Professional League",
-              "id": "536",
-              "pageUrl": "/leagues/536/overview/saudi-professional-league"
-            },
-            "home": {
-              "name": "Al Khaleej",
-              "id": "550433"
-            },
-            "status": {
-              "utcTime": "2017-03-11T15:25:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Al Qadsiah",
-              "id": "101919"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2016-11-04T14:35:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/al-qadsiah-vs-al-khaleej/2pr167gh#2272217",
-            "league": {
-              "name": "Saudi Professional League",
-              "id": "536",
-              "pageUrl": "/leagues/536/overview/saudi-professional-league"
-            },
-            "home": {
-              "name": "Al Qadsiah",
-              "id": "101919"
-            },
-            "status": {
-              "utcTime": "2016-11-04T14:35:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Al Khaleej",
-              "id": "550433"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2016-05-08T18:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/al-qadsiah-vs-al-khaleej/2pr167gh#2162911",
-            "league": {
-              "name": "Saudi Professional League",
-              "id": "536",
-              "pageUrl": "/leagues/536/overview/saudi-professional-league"
-            },
-            "home": {
-              "name": "Al Qadsiah",
-              "id": "101919"
-            },
-            "status": {
-              "utcTime": "2016-05-08T18:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Al Khaleej",
-              "id": "550433"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2015-12-15T14:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/al-qadsiah-vs-al-khaleej/2pr167gh#2021461",
-            "league": {
-              "name": "Saudi Professional League",
-              "id": "536",
-              "pageUrl": "/leagues/536/overview/saudi-professional-league"
-            },
-            "home": {
-              "name": "Al Khaleej",
-              "id": "550433"
-            },
-            "status": {
-              "utcTime": "2015-12-15T14:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Al Qadsiah",
-              "id": "101919"
-            }
-          }
-        ]
-      },
-      "table": {
-        "leagueId": "536",
-        "url": "https://data.fotmob.com/historic/536/season/1000000494/table.fot.gz",
-        "teams": [
-          101919,
-          550433
-        ],
-        "tournamentNameForUrl": "Saudi Pro League",
-        "parentLeagueId": 536,
-        "countryCode": "KSA"
-      },
-      "top_players": {
-        "homeTopPlayers": [],
-        "awayTopPlayers": []
-      },
-      "team_form": [
-        [
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/101918.png",
-            "linkToMatch": "/matches/al-nassr-fc-vs-al-qadsiah/9jkvloi#1000021481",
-            "date": {
-              "utcTime": "2026-12-04T17:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/101918/overview/al-nassr-fc",
-            "tooltipText": {
-              "utcTime": "2026-12-04T17:30:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Al Nassr FC",
-              "homeTeamId": 101918,
-              "homeScore": "1",
-              "awayTeam": "Al Qadsiah",
-              "awayTeamId": 101919,
-              "awayScore": "0"
-            },
-            "score": "1 - 0",
-            "home": {
-              "id": "101918",
-              "name": "Al Nassr FC",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "101919",
-              "name": "Al Qadsiah",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/101904.png",
-            "linkToMatch": "/matches/al-shamal-vs-al-qadsiah/9jj6ft3#6050105",
-            "date": {
-              "utcTime": "2026-12-07T16:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/101904/overview/al-shamal",
-            "tooltipText": {
-              "utcTime": "2026-12-07T16:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Al Qadsiah",
-              "homeTeamId": 101919,
-              "homeScore": "3",
-              "awayTeam": "Al-Shamal",
-              "awayTeamId": 101904,
-              "awayScore": "2"
-            },
-            "score": "3 - 2",
-            "home": {
-              "id": "101919",
-              "name": "Al Qadsiah",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "101904",
-              "name": "Al-Shamal",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/177356.png",
-            "linkToMatch": "/matches/al-qadsiah-vs-al-fateh-fc/hwy5h5q#1000021492",
-            "date": {
-              "utcTime": "2026-12-11T11:40:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/177356/overview/al-fateh-fc",
-            "tooltipText": {
-              "utcTime": "2026-12-11T11:40:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Al Qadsiah",
-              "homeTeamId": 101919,
-              "homeScore": "2",
-              "awayTeam": "Al Fateh FC",
-              "awayTeamId": 177356,
-              "awayScore": "1"
-            },
-            "score": "2 - 1",
-            "home": {
-              "id": "101919",
-              "name": "Al Qadsiah",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "177356",
-              "name": "Al Fateh FC",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/101911.png",
-            "linkToMatch": "/matches/al-hazem-vs-al-qadsiah/9jk10q4#1000021498",
-            "date": {
-              "utcTime": "2026-12-15T14:50:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/101911/overview/al-hazem",
-            "tooltipText": {
-              "utcTime": "2026-12-15T14:50:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Al Hazem",
-              "homeTeamId": 101911,
-              "homeScore": "1",
-              "awayTeam": "Al Qadsiah",
-              "awayTeamId": 101919,
-              "awayScore": "6"
-            },
-            "score": "1 - 6",
-            "home": {
-              "id": "101911",
-              "name": "Al Hazem",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "101919",
-              "name": "Al Qadsiah",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/2530.png",
-            "linkToMatch": "/matches/al-ahli-vs-al-qadsiah/2i7oeeb#6456725",
-            "date": {
-              "utcTime": "2026-12-19T16:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/2530/overview/al-ahli",
-            "tooltipText": {
-              "utcTime": "2026-12-19T16:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Al Qadsiah",
-              "homeTeamId": 101919,
-              "homeScore": "0",
-              "awayTeam": "Al Ahli",
-              "awayTeamId": 2530,
-              "awayScore": "2"
-            },
-            "score": "0 - 2",
-            "home": {
-              "id": "101919",
-              "name": "Al Qadsiah",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "2530",
-              "name": "Al Ahli",
-              "isOurTeam": false
-            }
-          }
-        ],
-        [
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/101911.png",
-            "linkToMatch": "/matches/al-hazem-vs-al-khaleej/2pqy2cm5#5970191",
-            "date": {
-              "utcTime": "2026-10-29T14:35:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/101911/overview/al-hazem",
-            "tooltipText": {
-              "utcTime": "2026-10-29T14:35:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Al Khaleej",
-              "homeTeamId": 550433,
-              "homeScore": "4",
-              "awayTeam": "Al Hazem",
-              "awayTeamId": 101911,
-              "awayScore": "2"
-            },
-            "score": "4 - 2",
-            "home": {
-              "id": "550433",
-              "name": "Al Khaleej",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "101911",
-              "name": "Al Hazem",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1523706.png",
-            "linkToMatch": "/matches/al-khaleej-vs-al-kholood/rg62gp0b#1000021474",
-            "date": {
-              "utcTime": "2026-11-27T12:15:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/1523706/overview/al-kholood",
-            "tooltipText": {
-              "utcTime": "2026-11-27T12:15:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Al Kholood",
-              "homeTeamId": 1523706,
-              "homeScore": "2",
-              "awayTeam": "Al Khaleej",
-              "awayTeamId": 550433,
-              "awayScore": "1"
-            },
-            "score": "2 - 1",
-            "home": {
-              "id": "1523706",
-              "name": "Al Kholood",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "550433",
-              "name": "Al Khaleej",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8577.png",
-            "linkToMatch": "/matches/al-ittihad-vs-al-khaleej/1zs124yc#1000021480",
-            "date": {
-              "utcTime": "2026-12-04T12:55:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8577/overview/al-ittihad",
-            "tooltipText": {
-              "utcTime": "2026-12-04T12:55:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Al Khaleej",
-              "homeTeamId": 550433,
-              "homeScore": "2",
-              "awayTeam": "Al Ittihad",
-              "awayTeamId": 8577,
-              "awayScore": "2"
-            },
-            "score": "2 - 2",
-            "home": {
-              "id": "550433",
-              "name": "Al Khaleej",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "8577",
-              "name": "Al Ittihad",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/205687.png",
-            "linkToMatch": "/matches/al-faisaly-vs-al-khaleej/3nblghzh#1000021490",
-            "date": {
-              "utcTime": "2026-12-10T14:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/205687/overview/al-faisaly",
-            "tooltipText": {
-              "utcTime": "2026-12-10T14:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Al-Faisaly",
-              "homeTeamId": 205687,
-              "homeScore": "3",
-              "awayTeam": "Al Khaleej",
-              "awayTeamId": 550433,
-              "awayScore": "1"
-            },
-            "score": "3 - 1",
-            "home": {
-              "id": "205687",
-              "name": "Al-Faisaly",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "550433",
-              "name": "Al Khaleej",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1787233.png",
-            "linkToMatch": "/matches/al-khaleej-vs-al-diriyah/yv7yellw#1000021500",
-            "date": {
-              "utcTime": "2026-12-18T13:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/1787233/overview/al-diriyah",
-            "tooltipText": {
-              "utcTime": "2026-12-18T13:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Al Khaleej",
-              "homeTeamId": 550433,
-              "homeScore": "1",
-              "awayTeam": "Al Diriyah",
-              "awayTeamId": 1787233,
-              "awayScore": "5"
-            },
-            "score": "1 - 5",
-            "home": {
-              "id": "550433",
-              "name": "Al Khaleej",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "1787233",
-              "name": "Al Diriyah",
-              "isOurTeam": false
-            }
-          }
-        ]
       ],
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [
-          "InternationalDuty"
-        ],
-        "penaltyShootoutEvents": null
-      }
-    },
-    "scores365": null,
-    "espn": null
+      "h2h": [
+        {
+          "title": "Al Qadsiah vs. Al Khaleej",
+          "summary": "QAD leads series 3-0-1",
+          "events": [
+            {
+              "id": "756076",
+              "date": "2026-02-03T17:30:00Z",
+              "competitors": [
+                {
+                  "team": "Al Khaleej",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "Al Qadsiah",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "755925",
+              "date": "2025-09-19T15:15:00Z",
+              "competitors": [
+                {
+                  "team": "Al Qadsiah",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": true
+                },
+                {
+                  "team": "Al Khaleej",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "716176",
+              "date": "2025-04-23T18:00:00Z",
+              "competitors": [
+                {
+                  "team": "Al Khaleej",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": false
+                },
+                {
+                  "team": "Al Qadsiah",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "716028",
+              "date": "2024-11-29T14:25:00Z",
+              "competitors": [
+                {
+                  "team": "Al Qadsiah",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": true
+                },
+                {
+                  "team": "Al Khaleej",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "Saudi Pro League Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Al Hilal",
+                "id": "929",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 1.0,
+                  "pointDifferential": 33.0,
+                  "points": 43.0,
+                  "ties": 1.0,
+                  "wins": 14.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Nassr",
+                "id": "817",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 2.0,
+                  "pointDifferential": 20.0,
+                  "points": 40.0,
+                  "ties": 1.0,
+                  "wins": 13.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Qadsiah",
+                "id": "22022",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 3.0,
+                  "pointDifferential": 27.0,
+                  "points": 37.0,
+                  "ties": 1.0,
+                  "wins": 12.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Ahli",
+                "id": "8346",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 4.0,
+                  "pointDifferential": 16.0,
+                  "points": 34.0,
+                  "ties": 1.0,
+                  "wins": 11.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Ittihad",
+                "id": "2276",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 1.0,
+                  "pointDifferential": 13.0,
+                  "points": 33.0,
+                  "ties": 6.0,
+                  "wins": 9.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Shabab",
+                "id": "793",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 4.0,
+                  "pointDifferential": 8.0,
+                  "points": 24.0,
+                  "ties": 6.0,
+                  "wins": 6.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Neom SC",
+                "id": "130899",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 7.0,
+                  "pointDifferential": 3.0,
+                  "points": 23.0,
+                  "ties": 2.0,
+                  "wins": 7.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Kholood",
+                "id": "22028",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 5.0,
+                  "pointDifferential": -5.0,
+                  "points": 23.0,
+                  "ties": 5.0,
+                  "wins": 6.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Ettifaq",
+                "id": "8363",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 6.0,
+                  "pointDifferential": -3.0,
+                  "points": 22.0,
+                  "ties": 4.0,
+                  "wins": 6.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Diriyah",
+                "id": "131746",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 6.0,
+                  "pointDifferential": -2.0,
+                  "points": 20.0,
+                  "ties": 5.0,
+                  "wins": 5.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Khaleej",
+                "id": "21829",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 6.0,
+                  "pointDifferential": -12.0,
+                  "points": 16.0,
+                  "ties": 7.0,
+                  "wins": 3.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Fayha",
+                "id": "21827",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 7.0,
+                  "pointDifferential": -6.0,
+                  "points": 15.0,
+                  "ties": 6.0,
+                  "wins": 3.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Faisaly",
+                "id": "21446",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 8.0,
+                  "pointDifferential": -12.0,
+                  "points": 14.0,
+                  "ties": 5.0,
+                  "wins": 3.0,
+                  "rank": 13.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Hazem",
+                "id": "21964",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 9.0,
+                  "pointDifferential": -9.0,
+                  "points": 13.0,
+                  "ties": 4.0,
+                  "wins": 3.0,
+                  "rank": 14.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Riyadh",
+                "id": "21965",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 9.0,
+                  "pointDifferential": -25.0,
+                  "points": 13.0,
+                  "ties": 4.0,
+                  "wins": 3.0,
+                  "rank": 15.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Taawoun",
+                "id": "18459",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 8.0,
+                  "pointDifferential": -13.0,
+                  "points": 12.0,
+                  "ties": 6.0,
+                  "wins": 2.0,
+                  "rank": 16.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Fateh",
+                "id": "13033",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 11.0,
+                  "pointDifferential": -18.0,
+                  "points": 9.0,
+                  "ties": 3.0,
+                  "wins": 2.0,
+                  "rank": 17.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Abha",
+                "id": "21833",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 11.0,
+                  "pointDifferential": -15.0,
+                  "points": 5.0,
+                  "ties": 5.0,
+                  "wins": 0.0,
+                  "rank": 18.0,
+                  "overall": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Al Qadsiah",
+          "events": [
+            {
+              "id": "401900870",
+              "date": "2026-11-27T14:20Z",
+              "opponent": "Al Fayha",
+              "score": "2-0",
+              "result": "W"
+            },
+            {
+              "id": "401900441",
+              "date": "2026-12-04T17:30Z",
+              "opponent": "Al Nassr",
+              "score": "1-0",
+              "result": "L"
+            },
+            {
+              "id": "401912589",
+              "date": "2026-12-07T16:00Z",
+              "opponent": "Al-Shamal",
+              "score": "3-2",
+              "result": "W"
+            },
+            {
+              "id": "401900857",
+              "date": "2026-12-11T11:40Z",
+              "opponent": "Al Fateh",
+              "score": "2-1",
+              "result": "W"
+            },
+            {
+              "id": "401900851",
+              "date": "2026-12-15T14:50Z",
+              "opponent": "Al Hazem",
+              "score": "6-1",
+              "result": "W"
+            }
+          ]
+        },
+        {
+          "team": "Al Khaleej",
+          "events": [
+            {
+              "id": "401900882",
+              "date": "2026-10-29T14:35Z",
+              "opponent": "Al Hazem",
+              "score": "4-2",
+              "result": "W"
+            },
+            {
+              "id": "401900872",
+              "date": "2026-11-27T12:15Z",
+              "opponent": "Al Kholood",
+              "score": "2-1",
+              "result": "L"
+            },
+            {
+              "id": "401900866",
+              "date": "2026-12-04T12:55Z",
+              "opponent": "Al Ittihad",
+              "score": "2-2",
+              "result": "D"
+            },
+            {
+              "id": "401900439",
+              "date": "2026-12-10T14:45Z",
+              "opponent": "Al Faisaly",
+              "score": "3-1",
+              "result": "L"
+            },
+            {
+              "id": "401900849",
+              "date": "2026-12-18T13:00Z",
+              "opponent": "Al Diriyah",
+              "score": "5-1",
+              "result": "L"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:16:05.556111+00:00",
+    "missing_fields": [
+      "lineup",
+      "score",
+      "injuries"
+    ]
   }
 }

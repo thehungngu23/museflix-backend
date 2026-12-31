@@ -4,2233 +4,538 @@
   "home": "Cagliari",
   "away": "Genoa",
   "sources": {
-    "fotmob": {
-      "match_id": 5749802,
-      "lineup": {
-        "matchId": 5749802,
-        "lineupType": "predicted",
-        "source": "enetpulse",
-        "availableFilters": [
-          "marketValue",
-          "age",
-          "country"
-        ],
-        "homeTeam": {
-          "id": 8529,
-          "name": "Cagliari",
-          "formation": "3-5-2",
-          "starters": [
-            {
-              "id": 958422,
-              "age": 25,
-              "name": "Elia Caprile",
-              "positionId": 11,
-              "usualPlayingPositionId": 0,
-              "shirtNumber": "1",
-              "countryName": "Albania",
-              "countryCode": "ALB",
-              "horizontalLayout": {
-                "x": 0.1,
-                "y": 0.5,
-                "height": 0.195,
-                "width": 0.2
-              },
-              "verticalLayout": {
-                "x": 0.5,
-                "y": 0.1,
-                "height": 0.2,
-                "width": 1
-              },
-              "marketValue": 15427612,
-              "firstName": "Elia",
-              "lastName": "Caprile",
-              "nationalTeamId": 10024,
-              "rankings": null
-            },
-            {
-              "id": 957107,
-              "age": 29,
-              "name": "Zé Pedro",
-              "positionId": 33,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "2",
-              "countryName": "Portugal",
-              "countryCode": "POR",
-              "horizontalLayout": {
-                "x": 0.357,
-                "y": 0.79,
-                "height": 0.195,
-                "width": 0.257
-              },
-              "verticalLayout": {
-                "x": 0.21,
-                "y": 0.357,
-                "height": 0.2,
-                "width": 0.29
-              },
-              "marketValue": 2282240,
-              "firstName": "Zé",
-              "lastName": "Pedro",
-              "nationalTeamId": 8361,
-              "rankings": null
-            },
-            {
-              "id": 485634,
-              "age": 32,
-              "name": "Roberto Gagliardini",
-              "positionId": 35,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "21",
-              "countryName": "Italy",
-              "countryCode": "ITA",
-              "horizontalLayout": {
-                "x": 0.357,
-                "y": 0.5,
-                "height": 0.195,
-                "width": 0.257
-              },
-              "verticalLayout": {
-                "x": 0.5,
-                "y": 0.357,
-                "height": 0.2,
-                "width": 0.29
-              },
-              "marketValue": 798620,
-              "firstName": "Roberto",
-              "lastName": "Gagliardini",
-              "nationalTeamId": 8204,
-              "rankings": null
-            },
-            {
-              "id": 1621219,
-              "age": 21,
-              "name": "Juan Rodríguez",
-              "positionId": 37,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "15",
-              "countryName": "Uruguay",
-              "countryCode": "URU",
-              "horizontalLayout": {
-                "x": 0.357,
-                "y": 0.21,
-                "height": 0.195,
-                "width": 0.257
-              },
-              "verticalLayout": {
-                "x": 0.79,
-                "y": 0.357,
-                "height": 0.2,
-                "width": 0.29
-              },
-              "marketValue": 18388400,
-              "firstName": "Juan",
-              "lastName": "Rodríguez",
-              "nationalTeamId": 5796,
-              "rankings": null
-            },
-            {
-              "id": 924610,
-              "age": 26,
-              "name": "Yukinari Sugawara",
-              "positionId": 71,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "28",
-              "countryName": "Japan",
-              "countryCode": "JPN",
-              "horizontalLayout": {
-                "x": 0.613,
-                "y": 0.89,
-                "height": 0.195,
-                "width": 0.773
-              },
-              "verticalLayout": {
-                "x": 0.11,
-                "y": 0.613,
-                "height": 0.2,
-                "width": 0.195
-              },
-              "marketValue": 4824741,
-              "firstName": "Yukinari",
-              "lastName": "Sugawara",
-              "nationalTeamId": 6715,
-              "rankings": null
-            },
-            {
-              "id": 936164,
-              "age": 26,
-              "name": "Michel Ndary Adopo",
-              "positionId": 73,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "8",
-              "countryName": "France",
-              "countryCode": "FRA",
-              "horizontalLayout": {
-                "x": 0.613,
-                "y": 0.695,
-                "height": 0.195,
-                "width": 0.257
-              },
-              "verticalLayout": {
-                "x": 0.305,
-                "y": 0.613,
-                "height": 0.2,
-                "width": 0.195
-              },
-              "marketValue": 10207475,
-              "firstName": "Michel Ndary",
-              "lastName": "Adopo",
-              "nationalTeamId": 6723,
-              "rankings": null
-            },
-            {
-              "id": 528453,
-              "age": 30,
-              "name": "Harry Winks",
-              "positionId": 75,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "6",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.613,
-                "y": 0.5,
-                "height": 0.195,
-                "width": 0.257
-              },
-              "verticalLayout": {
-                "x": 0.5,
-                "y": 0.613,
-                "height": 0.2,
-                "width": 0.195
-              },
-              "marketValue": 1728878,
-              "firstName": "Harry",
-              "lastName": "Winks",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 449283,
-              "age": 31,
-              "name": "Alessandro Deiola",
-              "positionId": 77,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "14",
-              "countryName": "Italy",
-              "countryCode": "ITA",
-              "horizontalLayout": {
-                "x": 0.613,
-                "y": 0.305,
-                "height": 0.195,
-                "width": 0.257
-              },
-              "verticalLayout": {
-                "x": 0.695,
-                "y": 0.613,
-                "height": 0.2,
-                "width": 0.195
-              },
-              "marketValue": 1335288,
-              "firstName": "Alessandro",
-              "lastName": "Deiola",
-              "nationalTeamId": 8204,
-              "rankings": null
-            },
-            {
-              "id": 1289961,
-              "age": 24,
-              "name": "Adam Obert",
-              "positionId": 79,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "33",
-              "countryName": "Slovakia",
-              "countryCode": "SVK",
-              "horizontalLayout": {
-                "x": 0.613,
-                "y": 0.11,
-                "height": 0.195,
-                "width": 0.257
-              },
-              "verticalLayout": {
-                "x": 0.89,
-                "y": 0.613,
-                "height": 0.2,
-                "width": 0.195
-              },
-              "marketValue": 11928306,
-              "firstName": "Adam",
-              "lastName": "Obert",
-              "nationalTeamId": 8497,
-              "rankings": null
-            },
-            {
-              "id": 613334,
-              "age": 30,
-              "name": "M'Bala Nzola",
-              "positionId": 104,
-              "usualPlayingPositionId": 3,
-              "shirtNumber": "18",
-              "countryName": "Angola",
-              "countryCode": "ANG",
-              "horizontalLayout": {
-                "x": 0.87,
-                "y": 0.7,
-                "height": 0.195,
-                "width": 0.257
-              },
-              "verticalLayout": {
-                "x": 0.3,
-                "y": 0.87,
-                "height": 0.2,
-                "width": 0.4
-              },
-              "marketValue": 1490031,
-              "firstName": "M'Bala",
-              "lastName": "Nzola",
-              "nationalTeamId": 6712,
-              "rankings": null
-            },
-            {
-              "id": 1072054,
-              "age": 25,
-              "name": "Daniel Maldini",
-              "positionId": 106,
-              "usualPlayingPositionId": 3,
-              "shirtNumber": "70",
-              "countryName": "Italy",
-              "countryCode": "ITA",
-              "horizontalLayout": {
-                "x": 0.87,
-                "y": 0.3,
-                "height": 0.195,
-                "width": 0.257
-              },
-              "verticalLayout": {
-                "x": 0.7,
-                "y": 0.87,
-                "height": 0.2,
-                "width": 0.4
-              },
-              "marketValue": 10561451,
-              "firstName": "Daniel",
-              "lastName": "Maldini",
-              "nationalTeamId": 8204,
-              "rankings": null
-            }
-          ],
-          "coach": {
-            "id": 41732,
-            "age": 40,
-            "name": "Fabio Pisacane",
-            "countryName": "Italy",
-            "countryCode": "ITA",
-            "firstName": "Fabio",
-            "lastName": "Pisacane",
-            "nationalTeamId": 8204,
-            "primaryTeamId": 8529,
-            "primaryTeamName": "Cagliari",
-            "usualPlayingPositionId": null,
-            "isCoach": true
-          },
-          "unavailable": [
-            {
-              "id": 1396084,
-              "age": 21,
-              "name": "Raphael Kofler",
-              "positionId": 1000,
-              "countryName": "Italy",
-              "countryCode": "ITA",
-              "marketValue": 6170557,
-              "unavailability": {
-                "injuryId": 70,
-                "type": "injury",
-                "expectedReturn": "Early March 2027"
-              },
-              "firstName": "Raphael",
-              "lastName": "Kofler",
-              "nationalTeamId": 8204
-            },
-            {
-              "id": 496042,
-              "age": 32,
-              "name": "Yerry Mina",
-              "positionId": 1000,
-              "countryName": "Colombia",
-              "countryCode": "COL",
-              "marketValue": 1862965,
-              "unavailability": {
-                "injuryId": 101,
-                "type": "injury",
-                "expectedReturn": "Mid January 2027"
-              },
-              "firstName": "Yerry",
-              "lastName": "Mina",
-              "nationalTeamId": 8258
-            },
-            {
-              "id": 1807301,
-              "age": 20,
-              "name": "Joseph Liteta",
-              "positionId": 1000,
-              "countryName": "Zambia",
-              "countryCode": "ZAM",
-              "marketValue": 4599433,
-              "unavailability": {
-                "injuryId": 76,
-                "type": "injury",
-                "expectedReturn": "Unknown"
-              },
-              "firstName": "Joseph",
-              "lastName": "Liteta",
-              "nationalTeamId": 6277
-            },
-            {
-              "id": 1021302,
-              "age": 25,
-              "name": "Mattia Felici",
-              "positionId": 1000,
-              "countryName": "Italy",
-              "countryCode": "ITA",
-              "marketValue": 1566874,
-              "unavailability": {
-                "injuryId": 76,
-                "type": "injury",
-                "expectedReturn": "Out for season"
-              },
-              "firstName": "Mattia",
-              "lastName": "Felici",
-              "nationalTeamId": 8204
-            },
-            {
-              "id": 1166344,
-              "age": 25,
-              "name": "Kevin Carlos",
-              "positionId": 1000,
-              "countryName": "Spain",
-              "countryCode": "ESP",
-              "marketValue": 4445639,
-              "unavailability": {
-                "injuryId": 87,
-                "type": "injury",
-                "expectedReturn": "Mid January 2027"
-              },
-              "firstName": "Kevin",
-              "lastName": "Carlos",
-              "nationalTeamId": 6720
-            }
-          ],
-          "averageStarterAge": 27.7,
-          "totalStarterMarketValue": 78973042
-        },
-        "awayTeam": {
-          "id": 10233,
-          "name": "Genoa",
-          "formation": "3-4-2-1",
-          "starters": [
-            {
-              "id": 721533,
-              "age": 28,
-              "name": "Justin Bijlow",
-              "positionId": 11,
-              "usualPlayingPositionId": 0,
-              "shirtNumber": "1",
-              "countryName": "Netherlands",
-              "countryCode": "NED",
-              "horizontalLayout": {
-                "x": 0.1,
-                "y": 0.5,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.5,
-                "y": 0.1,
-                "height": 0.192,
-                "width": 1
-              },
-              "marketValue": 2640315,
-              "firstName": "Justin",
-              "lastName": "Bijlow",
-              "nationalTeamId": 6708,
-              "rankings": null
-            },
-            {
-              "id": 586474,
-              "age": 31,
-              "name": "Kingsley Ehizibue",
-              "positionId": 33,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "3",
-              "countryName": "Netherlands",
-              "countryCode": "NED",
-              "horizontalLayout": {
-                "x": 0.292,
-                "y": 0.79,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.21,
-                "y": 0.292,
-                "height": 0.192,
-                "width": 0.29
-              },
-              "marketValue": 948584,
-              "firstName": "Kingsley",
-              "lastName": "Ehizibue",
-              "nationalTeamId": 6708,
-              "rankings": null
-            },
-            {
-              "id": 1436436,
-              "age": 24,
-              "name": "Alessandro Marcandalli",
-              "positionId": 35,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "27",
-              "countryName": "Italy",
-              "countryCode": "ITA",
-              "horizontalLayout": {
-                "x": 0.292,
-                "y": 0.5,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.5,
-                "y": 0.292,
-                "height": 0.192,
-                "width": 0.29
-              },
-              "marketValue": 15773735,
-              "firstName": "Alessandro",
-              "lastName": "Marcandalli",
-              "nationalTeamId": 8204,
-              "rankings": null
-            },
-            {
-              "id": 914103,
-              "age": 28,
-              "name": "Johan Vásquez",
-              "positionId": 37,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "22",
-              "countryName": "Mexico",
-              "countryCode": "MEX",
-              "horizontalLayout": {
-                "x": 0.292,
-                "y": 0.21,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.79,
-                "y": 0.292,
-                "height": 0.192,
-                "width": 0.29
-              },
-              "marketValue": 11726231,
-              "firstName": "Johan",
-              "lastName": "Vásquez",
-              "nationalTeamId": 6710,
-              "rankings": null
-            },
-            {
-              "id": 942193,
-              "age": 24,
-              "name": "Mikael Egill Ellertsson",
-              "positionId": 62,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "77",
-              "countryName": "Iceland",
-              "countryCode": "ISL",
-              "horizontalLayout": {
-                "x": 0.485,
-                "y": 0.875,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.125,
-                "y": 0.485,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 7042746,
-              "firstName": "Mikael Egill",
-              "lastName": "Ellertsson",
-              "nationalTeamId": 8536,
-              "rankings": null
-            },
-            {
-              "id": 921543,
-              "age": 25,
-              "name": "Morten Frendrup",
-              "positionId": 64,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "32",
-              "countryName": "Denmark",
-              "countryCode": "DEN",
-              "horizontalLayout": {
-                "x": 0.485,
-                "y": 0.625,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.375,
-                "y": 0.485,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 14140773,
-              "firstName": "Morten",
-              "lastName": "Frendrup",
-              "nationalTeamId": 8238,
-              "rankings": null
-            },
-            {
-              "id": 707970,
-              "age": 29,
-              "name": "Djibril Sow",
-              "positionId": 66,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "97",
-              "countryName": "Switzerland",
-              "countryCode": "SUI",
-              "horizontalLayout": {
-                "x": 0.485,
-                "y": 0.375,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.625,
-                "y": 0.485,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 7048044,
-              "firstName": "Djibril",
-              "lastName": "Sow",
-              "nationalTeamId": 6717,
-              "rankings": null
-            },
-            {
-              "id": 1184458,
-              "age": 23,
-              "name": "Mario Mitaj",
-              "positionId": 68,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "2",
-              "countryName": "Albania",
-              "countryCode": "ALB",
-              "horizontalLayout": {
-                "x": 0.485,
-                "y": 0.125,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.875,
-                "y": 0.485,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 6527036,
-              "firstName": "Mario",
-              "lastName": "Mitaj",
-              "nationalTeamId": 10024,
-              "rankings": null
-            },
-            {
-              "id": 1003368,
-              "age": 35,
-              "name": "Junior Messias",
-              "positionId": 84,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "10",
-              "countryName": "Brazil",
-              "countryCode": "BRA",
-              "horizontalLayout": {
-                "x": 0.678,
-                "y": 0.7,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.3,
-                "y": 0.678,
-                "height": 0.192,
-                "width": 0.4
-              },
-              "marketValue": 610139,
-              "firstName": "Junior",
-              "lastName": "Messias",
-              "nationalTeamId": 8256,
-              "rankings": null
-            },
-            {
-              "id": 875672,
-              "age": 26,
-              "name": "Hamed Traorè",
-              "positionId": 86,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "25",
-              "countryName": "Ivory Coast",
-              "countryCode": "CIV",
-              "horizontalLayout": {
-                "x": 0.678,
-                "y": 0.3,
-                "height": 0.25,
-                "width": 0.193
-              },
-              "verticalLayout": {
-                "x": 0.7,
-                "y": 0.678,
-                "height": 0.192,
-                "width": 0.4
-              },
-              "marketValue": 11256778,
-              "firstName": "Hamed",
-              "lastName": "Traorè",
-              "nationalTeamId": 6709,
-              "rankings": null
-            },
-            {
-              "id": 936603,
-              "age": 27,
-              "name": "Milutin Osmajić",
-              "positionId": 105,
-              "usualPlayingPositionId": 3,
-              "shirtNumber": "18",
-              "countryName": "Montenegro",
-              "countryCode": "MNE",
-              "horizontalLayout": {
-                "x": 0.87,
-                "y": 0.5,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.5,
-                "y": 0.87,
-                "height": 0.192,
-                "width": 1
-              },
-              "marketValue": 2651111,
-              "firstName": "Milutin",
-              "lastName": "Osmajić",
-              "nationalTeamId": 49437,
-              "rankings": null
-            }
-          ],
-          "coach": {
-            "id": 30682,
-            "age": 43,
-            "name": "Daniele De Rossi",
-            "countryName": "Italy",
-            "countryCode": "ITA",
-            "firstName": "Daniele",
-            "lastName": "De Rossi",
-            "nationalTeamId": 8204,
-            "primaryTeamId": 10233,
-            "primaryTeamName": "Genoa",
-            "usualPlayingPositionId": null,
-            "isCoach": true
-          },
-          "unavailable": [
-            {
-              "id": 1050163,
-              "age": 24,
-              "name": "Lorenzo Colombo",
-              "positionId": 1000,
-              "countryName": "Italy",
-              "countryCode": "ITA",
-              "marketValue": 11594049,
-              "unavailability": {
-                "injuryId": 76,
-                "type": "injury",
-                "expectedReturn": "Out for season"
-              },
-              "firstName": "Lorenzo",
-              "lastName": "Colombo",
-              "nationalTeamId": 8204
-            }
-          ],
-          "averageStarterAge": 27.9,
-          "totalStarterMarketValue": 80365492
-        }
-      },
-      "stats": null,
-      "h2h": {
-        "summary": [
-          9,
-          7,
-          14
-        ],
-        "matches": [
-          {
-            "time": {
-              "utcTime": "2027-05-09T16:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cagliari-vs-genoa/2wst60#5749982",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Genoa",
-              "id": "10233"
-            },
-            "status": {
-              "utcTime": "2027-05-09T16:30:00.000Z",
-              "timezone": "UTC",
-              "started": false,
-              "cancelled": false,
-              "finished": false
-            },
-            "finished": false,
-            "away": {
-              "name": "Cagliari",
-              "id": "8529"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2026-01-12T17:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cagliari-vs-genoa/2wst60#4803231",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Genoa",
-              "id": "10233"
-            },
-            "status": {
-              "utcTime": "2026-01-12T17:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Cagliari",
-              "id": "8529"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-11-22T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cagliari-vs-genoa/2wst60#4803149",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Cagliari",
-              "id": "8529"
-            },
-            "status": {
-              "utcTime": "2025-11-22T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Genoa",
-              "id": "10233"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-03-07T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cagliari-vs-genoa/2wst60#4535470",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Cagliari",
-              "id": "8529"
-            },
-            "status": {
-              "utcTime": "2025-03-07T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Genoa",
-              "id": "10233"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2024-11-24T11:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cagliari-vs-genoa/2wst60#4535392",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Genoa",
-              "id": "10233"
-            },
-            "status": {
-              "utcTime": "2024-11-24T11:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Cagliari",
-              "id": "8529"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2024-04-29T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cagliari-vs-genoa/2wst60#4230872",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Genoa",
-              "id": "10233"
-            },
-            "status": {
-              "utcTime": "2024-04-29T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Cagliari",
-              "id": "8529"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2023-11-05T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cagliari-vs-genoa/2wst60#4230636",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Cagliari",
-              "id": "8529"
-            },
-            "status": {
-              "utcTime": "2023-11-05T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Genoa",
-              "id": "10233"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2023-03-01T19:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cagliari-vs-genoa/2wst60#3959067",
-            "league": {
-              "name": "Serie B",
-              "id": "86",
-              "pageUrl": "/leagues/86/overview/serie-b"
-            },
-            "home": {
-              "name": "Cagliari",
-              "id": "8529"
-            },
-            "status": {
-              "utcTime": "2023-03-01T19:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Genoa",
-              "id": "10233"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2022-10-07T18:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cagliari-vs-genoa/2wst60#3958888",
-            "league": {
-              "name": "Serie B",
-              "id": "86",
-              "pageUrl": "/leagues/86/overview/serie-b"
-            },
-            "home": {
-              "name": "Genoa",
-              "id": "10233"
-            },
-            "status": {
-              "utcTime": "2022-10-07T18:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Cagliari",
-              "id": "8529"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2022-04-24T16:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cagliari-vs-genoa/2wst60#3657285",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Genoa",
-              "id": "10233"
-            },
-            "status": {
-              "utcTime": "2022-04-24T16:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Cagliari",
-              "id": "8529"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2021-09-12T13:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cagliari-vs-genoa/2wst60#3657013",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Cagliari",
-              "id": "8529"
-            },
-            "status": {
-              "utcTime": "2021-09-12T13:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Genoa",
-              "id": "10233"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2021-05-22T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cagliari-vs-genoa/2wst60#3429139",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Cagliari",
-              "id": "8529"
-            },
-            "status": {
-              "utcTime": "2021-05-22T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Genoa",
-              "id": "10233"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2021-01-24T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cagliari-vs-genoa/2wst60#3429129",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Genoa",
-              "id": "10233"
-            },
-            "status": {
-              "utcTime": "2021-01-24T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Cagliari",
-              "id": "8529"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2020-02-09T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cagliari-vs-genoa/2wst60#3135685",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Genoa",
-              "id": "10233"
-            },
-            "status": {
-              "utcTime": "2020-02-09T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Cagliari",
-              "id": "8529"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2019-09-20T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cagliari-vs-genoa/2wst60#3135458",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Cagliari",
-              "id": "8529"
-            },
-            "status": {
-              "utcTime": "2019-09-20T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Genoa",
-              "id": "10233"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2019-05-18T16:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cagliari-vs-genoa/2wst60#2848089",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Genoa",
-              "id": "10233"
-            },
-            "status": {
-              "utcTime": "2019-05-18T16:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Cagliari",
-              "id": "8529"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2018-12-26T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cagliari-vs-genoa/2wst60#2847016",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Cagliari",
-              "id": "8529"
-            },
-            "status": {
-              "utcTime": "2018-12-26T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Genoa",
-              "id": "10233"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2018-04-03T16:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cagliari-vs-genoa/2wst60#2588585",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Genoa",
-              "id": "10233"
-            },
-            "status": {
-              "utcTime": "2018-04-03T16:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Cagliari",
-              "id": "8529"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2017-10-15T13:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cagliari-vs-genoa/2wst60#2588388",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Cagliari",
-              "id": "8529"
-            },
-            "status": {
-              "utcTime": "2017-10-15T13:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Genoa",
-              "id": "10233"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2017-01-15T11:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cagliari-vs-genoa/2wst60#2319488",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Cagliari",
-              "id": "8529"
-            },
-            "status": {
-              "utcTime": "2017-01-15T11:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "4 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Genoa",
-              "id": "10233"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2016-08-21T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cagliari-vs-genoa/2wst60#2319478",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Genoa",
-              "id": "10233"
-            },
-            "status": {
-              "utcTime": "2016-08-21T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Cagliari",
-              "id": "8529"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2015-04-11T16:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cagliari-vs-genoa/2wst60#1786301",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Genoa",
-              "id": "10233"
-            },
-            "status": {
-              "utcTime": "2015-04-11T16:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Cagliari",
-              "id": "8529"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2014-11-09T11:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cagliari-vs-genoa/2wst60#1786073",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Cagliari",
-              "id": "8529"
-            },
-            "status": {
-              "utcTime": "2014-11-09T11:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Genoa",
-              "id": "10233"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2014-04-19T13:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cagliari-vs-genoa/2wst60#1536851",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Genoa",
-              "id": "10233"
-            },
-            "status": {
-              "utcTime": "2014-04-19T13:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Cagliari",
-              "id": "8529"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2013-12-08T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cagliari-vs-genoa/2wst60#1536661",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Cagliari",
-              "id": "8529"
-            },
-            "status": {
-              "utcTime": "2013-12-08T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Genoa",
-              "id": "10233"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2013-01-13T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cagliari-vs-genoa/2wst60#1287160",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Cagliari",
-              "id": "8529"
-            },
-            "status": {
-              "utcTime": "2013-01-13T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Genoa",
-              "id": "10233"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2012-08-26T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cagliari-vs-genoa/2wst60#1286969",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Genoa",
-              "id": "10233"
-            },
-            "status": {
-              "utcTime": "2012-08-26T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Cagliari",
-              "id": "8529"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2012-05-02T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cagliari-vs-genoa/2wst60#1083155",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Genoa",
-              "id": "10233"
-            },
-            "status": {
-              "utcTime": "2012-05-02T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Cagliari",
-              "id": "8529"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2012-01-08T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cagliari-vs-genoa/2wst60#1083286",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Cagliari",
-              "id": "8529"
-            },
-            "status": {
-              "utcTime": "2012-01-08T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Genoa",
-              "id": "10233"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2011-04-03T13:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cagliari-vs-genoa/2wst60#888467",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Genoa",
-              "id": "10233"
-            },
-            "status": {
-              "utcTime": "2011-04-03T13:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Cagliari",
-              "id": "8529"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2010-11-14T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cagliari-vs-genoa/2wst60#888275",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Cagliari",
-              "id": "8529"
-            },
-            "status": {
-              "utcTime": "2010-11-14T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Genoa",
-              "id": "10233"
-            }
-          }
-        ]
-      },
-      "table": {
-        "leagueId": "55",
-        "url": "https://data.fotmob.com/historic/55/season/36072/table.fot.gz",
-        "teams": [
-          8529,
-          10233
-        ],
-        "tournamentNameForUrl": "Serie A",
-        "parentLeagueId": 55,
-        "countryCode": "ITA"
-      },
-      "top_players": {
-        "homeTopPlayers": [],
-        "awayTopPlayers": []
-      },
-      "team_form": [
-        [
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10171.png",
-            "linkToMatch": "/matches/cagliari-vs-como/2w3x27#5749753",
-            "date": {
-              "utcTime": "2026-11-21T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/10171/overview/como",
-            "tooltipText": {
-              "utcTime": "2026-11-21T14:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Como",
-              "homeTeamId": 10171,
-              "homeScore": "2",
-              "awayTeam": "Cagliari",
-              "awayTeamId": 8529,
-              "awayScore": "0"
-            },
-            "score": "2 - 0",
-            "home": {
-              "id": "10171",
-              "name": "Como",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8529",
-              "name": "Cagliari",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8564.png",
-            "linkToMatch": "/matches/cagliari-vs-milan/2ezhcz#5749761",
-            "date": {
-              "utcTime": "2026-11-30T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8564/overview/milan",
-            "tooltipText": {
-              "utcTime": "2026-11-30T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Cagliari",
-              "homeTeamId": 8529,
-              "homeScore": "0",
-              "awayTeam": "Milan",
-              "awayTeamId": 8564,
-              "awayScore": "1"
-            },
-            "score": "0 - 1",
-            "home": {
-              "id": "8529",
-              "name": "Cagliari",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "8564",
-              "name": "Milan",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8535.png",
-            "linkToMatch": "/matches/cagliari-vs-fiorentina/2eov63#5749772",
-            "date": {
-              "utcTime": "2026-12-07T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8535/overview/fiorentina",
-            "tooltipText": {
-              "utcTime": "2026-12-07T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Fiorentina",
-              "homeTeamId": 8535,
-              "homeScore": "3",
-              "awayTeam": "Cagliari",
-              "awayTeamId": 8529,
-              "awayScore": "1"
-            },
-            "score": "3 - 1",
-            "home": {
-              "id": "8535",
-              "name": "Fiorentina",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8529",
-              "name": "Cagliari",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7881.png",
-            "linkToMatch": "/matches/venezia-vs-cagliari/2868xc#5749781",
-            "date": {
-              "utcTime": "2026-12-12T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/7881/overview/venezia",
-            "tooltipText": {
-              "utcTime": "2026-12-12T14:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Cagliari",
-              "homeTeamId": 8529,
-              "homeScore": "0",
-              "awayTeam": "Venezia",
-              "awayTeamId": 7881,
-              "awayScore": "0"
-            },
-            "score": "0 - 0",
-            "home": {
-              "id": "8529",
-              "name": "Cagliari",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "7881",
-              "name": "Venezia",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9804.png",
-            "linkToMatch": "/matches/cagliari-vs-torino/2s2af3#5749798",
-            "date": {
-              "utcTime": "2026-12-20T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/9804/overview/torino",
-            "tooltipText": {
-              "utcTime": "2026-12-20T14:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Torino",
-              "homeTeamId": 9804,
-              "homeScore": "1",
-              "awayTeam": "Cagliari",
-              "awayTeamId": 8529,
-              "awayScore": "0"
-            },
-            "score": "1 - 0",
-            "home": {
-              "id": "9804",
-              "name": "Torino",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8529",
-              "name": "Cagliari",
-              "isOurTeam": true
-            }
-          }
-        ],
-        [
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8636.png",
-            "linkToMatch": "/matches/inter-vs-genoa/2xzyqb#5749764",
-            "date": {
-              "utcTime": "2026-11-28T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8636/overview/inter",
-            "tooltipText": {
-              "utcTime": "2026-11-28T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Inter",
-              "homeTeamId": 8636,
-              "homeScore": "4",
-              "awayTeam": "Genoa",
-              "awayTeamId": 10233,
-              "awayScore": "0"
-            },
-            "score": "4 - 0",
-            "home": {
-              "id": "8636",
-              "name": "Inter",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "10233",
-              "name": "Genoa",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8636.png",
-            "linkToMatch": "/matches/inter-vs-genoa/2xzyqb#6003675",
-            "date": {
-              "utcTime": "2026-12-01T20:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8636/overview/inter",
-            "tooltipText": {
-              "utcTime": "2026-12-01T20:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Inter",
-              "homeTeamId": 8636,
-              "homeScore": "1",
-              "awayTeam": "Genoa",
-              "awayTeamId": 10233,
-              "awayScore": "0"
-            },
-            "score": "1 - 0",
-            "home": {
-              "id": "8636",
-              "name": "Inter",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "10233",
-              "name": "Genoa",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9804.png",
-            "linkToMatch": "/matches/torino-vs-genoa/3bizsr#5749774",
-            "date": {
-              "utcTime": "2026-12-06T11:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/9804/overview/torino",
-            "tooltipText": {
-              "utcTime": "2026-12-06T11:30:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Genoa",
-              "homeTeamId": 10233,
-              "homeScore": "2",
-              "awayTeam": "Torino",
-              "awayTeamId": 9804,
-              "awayScore": "2"
-            },
-            "score": "2 - 2",
-            "home": {
-              "id": "10233",
-              "name": "Genoa",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "9804",
-              "name": "Torino",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8524.png",
-            "linkToMatch": "/matches/atalanta-vs-genoa/2wqssb#5749780",
-            "date": {
-              "utcTime": "2026-12-14T17:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8524/overview/atalanta",
-            "tooltipText": {
-              "utcTime": "2026-12-14T17:30:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Atalanta",
-              "homeTeamId": 8524,
-              "homeScore": "3",
-              "awayTeam": "Genoa",
-              "awayTeamId": 10233,
-              "awayScore": "0"
-            },
-            "score": "3 - 0",
-            "home": {
-              "id": "8524",
-              "name": "Atalanta",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "10233",
-              "name": "Genoa",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8600.png",
-            "linkToMatch": "/matches/udinese-vs-genoa/2xlf1t#5749795",
-            "date": {
-              "utcTime": "2026-12-20T17:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8600/overview/udinese",
-            "tooltipText": {
-              "utcTime": "2026-12-20T17:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Genoa",
-              "homeTeamId": 10233,
-              "homeScore": "0",
-              "awayTeam": "Udinese",
-              "awayTeamId": 8600,
-              "awayScore": "2"
-            },
-            "score": "0 - 2",
-            "home": {
-              "id": "10233",
-              "name": "Genoa",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "8600",
-              "name": "Udinese",
-              "isOurTeam": false
-            }
-          }
-        ]
-      ],
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [
-          "Injuries"
-        ],
-        "penaltyShootoutEvents": null
-      }
-    },
     "scores365": null,
-    "espn": null
+    "espn": {
+      "espn_id": "401875057",
+      "league": "ita.1",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Cagliari",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "goalDifference",
+              "displayValue": "-11"
+            },
+            {
+              "name": "totalGoals",
+              "displayValue": "11"
+            },
+            {
+              "name": "goalAssists",
+              "displayValue": "8"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "22"
+            }
+          ]
+        },
+        {
+          "team": "Genoa",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "goalDifference",
+              "displayValue": "-12"
+            },
+            {
+              "name": "totalGoals",
+              "displayValue": "15"
+            },
+            {
+              "name": "goalAssists",
+              "displayValue": "12"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "27"
+            }
+          ]
+        }
+      ],
+      "h2h": [
+        {
+          "title": "Cagliari vs. Genoa",
+          "summary": "GEN leads series 2-0-3",
+          "events": [
+            {
+              "id": "736974",
+              "date": "2026-01-12T17:30:00Z",
+              "competitors": [
+                {
+                  "team": "Genoa",
+                  "homeAway": "home",
+                  "score": "3",
+                  "winner": true
+                },
+                {
+                  "team": "Cagliari",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "736903",
+              "date": "2025-11-22T14:00:00Z",
+              "competitors": [
+                {
+                  "team": "Cagliari",
+                  "homeAway": "home",
+                  "score": "3",
+                  "winner": false
+                },
+                {
+                  "team": "Genoa",
+                  "homeAway": "away",
+                  "score": "3",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "712391",
+              "date": "2025-03-07T19:45:00Z",
+              "competitors": [
+                {
+                  "team": "Cagliari",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": false
+                },
+                {
+                  "team": "Genoa",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "712237",
+              "date": "2024-11-24T11:30:00Z",
+              "competitors": [
+                {
+                  "team": "Genoa",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": false
+                },
+                {
+                  "team": "Cagliari",
+                  "homeAway": "away",
+                  "score": "2",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "679175",
+              "date": "2024-04-29T18:45:00Z",
+              "competitors": [
+                {
+                  "team": "Genoa",
+                  "homeAway": "home",
+                  "score": "3",
+                  "winner": true
+                },
+                {
+                  "team": "Cagliari",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "Italian Serie A Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Lazio",
+                "id": "112",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 0.0,
+                  "pointDifferential": 25.0,
+                  "points": 42.0,
+                  "ties": 3.0,
+                  "wins": 13.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Internazionale",
+                "id": "110",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 1.0,
+                  "pointDifferential": 23.0,
+                  "points": 37.0,
+                  "ties": 4.0,
+                  "wins": 11.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "AC Milan",
+                "id": "103",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 1.0,
+                  "pointDifferential": 16.0,
+                  "points": 35.0,
+                  "ties": 5.0,
+                  "wins": 10.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "AS Roma",
+                "id": "104",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 3.0,
+                  "pointDifferential": 24.0,
+                  "points": 33.0,
+                  "ties": 3.0,
+                  "wins": 10.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Como",
+                "id": "2572",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 3.0,
+                  "pointDifferential": 12.0,
+                  "points": 33.0,
+                  "ties": 3.0,
+                  "wins": 10.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Juventus",
+                "id": "111",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 5.0,
+                  "pointDifferential": 10.0,
+                  "points": 27.0,
+                  "ties": 3.0,
+                  "wins": 8.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Frosinone",
+                "id": "4057",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 5.0,
+                  "pointDifferential": 5.0,
+                  "points": 27.0,
+                  "ties": 3.0,
+                  "wins": 8.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Bologna",
+                "id": "107",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 5.0,
+                  "pointDifferential": 4.0,
+                  "points": 25.0,
+                  "ties": 4.0,
+                  "wins": 7.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Atalanta",
+                "id": "105",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 5.0,
+                  "pointDifferential": 1.0,
+                  "points": 23.0,
+                  "ties": 5.0,
+                  "wins": 6.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Napoli",
+                "id": "114",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 5.0,
+                  "pointDifferential": 4.0,
+                  "points": 21.0,
+                  "ties": 6.0,
+                  "wins": 5.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Torino",
+                "id": "239",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 7.0,
+                  "pointDifferential": -3.0,
+                  "points": 19.0,
+                  "ties": 4.0,
+                  "wins": 5.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Monza",
+                "id": "4007",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 9.0,
+                  "pointDifferential": -5.0,
+                  "points": 19.0,
+                  "ties": 1.0,
+                  "wins": 6.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Cagliari",
+                "id": "2925",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 9.0,
+                  "pointDifferential": -11.0,
+                  "points": 17.0,
+                  "ties": 2.0,
+                  "wins": 5.0,
+                  "rank": 13.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Genoa",
+                "id": "3263",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 9.0,
+                  "pointDifferential": -12.0,
+                  "points": 17.0,
+                  "ties": 2.0,
+                  "wins": 5.0,
+                  "rank": 14.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Sassuolo",
+                "id": "3997",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 9.0,
+                  "pointDifferential": -12.0,
+                  "points": 15.0,
+                  "ties": 3.0,
+                  "wins": 4.0,
+                  "rank": 15.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Lecce",
+                "id": "113",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 11.0,
+                  "pointDifferential": -18.0,
+                  "points": 13.0,
+                  "ties": 1.0,
+                  "wins": 4.0,
+                  "rank": 16.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Fiorentina",
+                "id": "109",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 10.0,
+                  "pointDifferential": -13.0,
+                  "points": 12.0,
+                  "ties": 3.0,
+                  "wins": 3.0,
+                  "rank": 17.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Udinese",
+                "id": "118",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 10.0,
+                  "pointDifferential": -15.0,
+                  "points": 12.0,
+                  "ties": 3.0,
+                  "wins": 3.0,
+                  "rank": 18.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Venezia",
+                "id": "17530",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 11.0,
+                  "pointDifferential": -17.0,
+                  "points": 11.0,
+                  "ties": 2.0,
+                  "wins": 3.0,
+                  "rank": 19.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Parma",
+                "id": "115",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 11.0,
+                  "pointDifferential": -18.0,
+                  "points": 11.0,
+                  "ties": 2.0,
+                  "wins": 3.0,
+                  "rank": 20.0,
+                  "overall": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Cagliari",
+          "events": [
+            {
+              "id": "401875056",
+              "date": "2026-11-21T14:00Z",
+              "opponent": "Como",
+              "score": "2-0",
+              "result": "L"
+            },
+            {
+              "id": "401875019",
+              "date": "2026-11-30T19:45Z",
+              "opponent": "AC Milan",
+              "score": "1-0",
+              "result": "L"
+            },
+            {
+              "id": "401875107",
+              "date": "2026-12-07T19:45Z",
+              "opponent": "Fiorentina",
+              "score": "3-1",
+              "result": "L"
+            },
+            {
+              "id": "401874820",
+              "date": "2026-12-12T14:00Z",
+              "opponent": "Venezia",
+              "score": "0-0",
+              "result": "D"
+            },
+            {
+              "id": "401874785",
+              "date": "2026-12-20T14:00Z",
+              "opponent": "Torino",
+              "score": "1-0",
+              "result": "L"
+            }
+          ]
+        },
+        {
+          "team": "Genoa",
+          "events": [
+            {
+              "id": "401874977",
+              "date": "2026-11-28T19:45Z",
+              "opponent": "Internazionale",
+              "score": "4-0",
+              "result": "L"
+            },
+            {
+              "id": "401912257",
+              "date": "2026-12-01T20:00Z",
+              "opponent": "Internazionale",
+              "score": "1-0",
+              "result": "L"
+            },
+            {
+              "id": "401875017",
+              "date": "2026-12-06T11:30Z",
+              "opponent": "Torino",
+              "score": "2-2",
+              "result": "D"
+            },
+            {
+              "id": "401875032",
+              "date": "2026-12-14T17:30Z",
+              "opponent": "Atalanta",
+              "score": "3-0",
+              "result": "L"
+            },
+            {
+              "id": "401875045",
+              "date": "2026-12-20T17:00Z",
+              "opponent": "Udinese",
+              "score": "2-0",
+              "result": "L"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:15:59.603151+00:00",
+    "missing_fields": [
+      "lineup",
+      "score",
+      "injuries"
+    ]
   }
 }

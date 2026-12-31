@@ -4,662 +4,510 @@
   "home": "Al Ettifaq",
   "away": "Al Fayha",
   "sources": {
-    "fotmob": {
-      "match_id": 1000021659,
-      "lineup": {
-        "matchId": 1000021659,
-        "lineupType": "standard",
-        "availableFilters": [
-          "match"
-        ],
-        "homeTeam": {
-          "id": 582749,
-          "name": "Al-Fayha",
-          "unavailable": []
-        },
-        "awayTeam": {
-          "id": 101915,
-          "name": "Al-Ettifaq",
-          "unavailable": [
+    "scores365": null,
+    "espn": {
+      "espn_id": "401900844",
+      "league": "ksa.1",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Al Ettifaq",
+          "homeAway": "home",
+          "statistics": [
             {
-              "id": 1635507,
-              "name": "Rayane Messi",
-              "unavailability": {
-                "injuryId": 87,
-                "lastUpdated": "2026-11-03T12:54:36Z",
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Rayane",
-              "lastName": "Messi"
+              "name": "goalDifference",
+              "displayValue": "-3"
+            },
+            {
+              "name": "totalGoals",
+              "displayValue": "22"
+            },
+            {
+              "name": "goalAssists",
+              "displayValue": "12"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "25"
+            }
+          ]
+        },
+        {
+          "team": "Al Fayha",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "goalDifference",
+              "displayValue": "-6"
+            },
+            {
+              "name": "totalGoals",
+              "displayValue": "22"
+            },
+            {
+              "name": "goalAssists",
+              "displayValue": "13"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "28"
             }
           ]
         }
-      },
-      "stats": null,
-      "h2h": {
-        "summary": [
-          3,
-          6,
-          7
-        ],
-        "matches": [
-          {
-            "time": {
-              "utcTime": "2026-12-31T13:10:00.000Z",
-              "timezone": "UTC"
+      ],
+      "h2h": [
+        {
+          "title": "Al Ettifaq vs. Al Fayha",
+          "summary": "FAY leads series 3-1-1",
+          "events": [
+            {
+              "id": "756137",
+              "date": "2026-03-13T19:00:00Z",
+              "competitors": [
+                {
+                  "team": "Al Fayha",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": true
+                },
+                {
+                  "team": "Al Ettifaq",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
             },
-            "matchUrl": "/matches/al-ettifaq-vs-al-fayha/2zo9s0c9#1000021505",
-            "league": {
-              "name": "Saudi Pro League",
-              "id": "536",
-              "pageUrl": "/leagues/536/overview/saudi-pro-league"
+            {
+              "id": "755982",
+              "date": "2025-11-22T14:25:00Z",
+              "competitors": [
+                {
+                  "team": "Al Ettifaq",
+                  "homeAway": "home",
+                  "score": "3",
+                  "winner": true
+                },
+                {
+                  "team": "Al Fayha",
+                  "homeAway": "away",
+                  "score": "2",
+                  "winner": false
+                }
+              ]
             },
-            "home": {
-              "name": "Al-Ettifaq",
-              "id": "101915"
+            {
+              "id": "716138",
+              "date": "2025-03-15T19:00:00Z",
+              "competitors": [
+                {
+                  "team": "Al Ettifaq",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "Al Fayha",
+                  "homeAway": "away",
+                  "score": "2",
+                  "winner": true
+                }
+              ]
             },
-            "status": {
-              "utcTime": "2026-12-31T13:10:00.000Z",
-              "timezone": "UTC",
-              "started": false,
-              "cancelled": false,
-              "finished": false
+            {
+              "id": "715985",
+              "date": "2024-10-26T15:00:00Z",
+              "competitors": [
+                {
+                  "team": "Al Fayha",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": false
+                },
+                {
+                  "team": "Al Ettifaq",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": false
+                }
+              ]
             },
-            "finished": false,
-            "away": {
-              "name": "Al-Fayha",
-              "id": "582749"
+            {
+              "id": "682337",
+              "date": "2024-05-03T18:00:00Z",
+              "competitors": [
+                {
+                  "team": "Al Ettifaq",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": false
+                },
+                {
+                  "team": "Al Fayha",
+                  "homeAway": "away",
+                  "score": "2",
+                  "winner": true
+                }
+              ]
             }
-          },
+          ]
+        }
+      ],
+      "table": {
+        "header": "Saudi Pro League Standings",
+        "groups": [
           {
-            "time": {
-              "utcTime": "2026-03-13T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/al-ettifaq-vs-al-fayha/2zo9s0c9#4927532",
-            "league": {
-              "name": "Saudi Pro League",
-              "id": "536",
-              "pageUrl": "/leagues/536/overview/saudi-pro-league"
-            },
-            "home": {
-              "name": "Al-Fayha",
-              "id": "582749"
-            },
-            "status": {
-              "utcTime": "2026-03-13T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
+            "name": null,
+            "entries": [
+              {
+                "team": "Al Hilal",
+                "id": "929",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 1.0,
+                  "pointDifferential": 33.0,
+                  "points": 43.0,
+                  "ties": 1.0,
+                  "wins": 14.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Nassr",
+                "id": "817",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 2.0,
+                  "pointDifferential": 20.0,
+                  "points": 40.0,
+                  "ties": 1.0,
+                  "wins": 13.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Qadsiah",
+                "id": "22022",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 3.0,
+                  "pointDifferential": 27.0,
+                  "points": 37.0,
+                  "ties": 1.0,
+                  "wins": 12.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Ahli",
+                "id": "8346",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 4.0,
+                  "pointDifferential": 16.0,
+                  "points": 34.0,
+                  "ties": 1.0,
+                  "wins": 11.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Ittihad",
+                "id": "2276",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 1.0,
+                  "pointDifferential": 13.0,
+                  "points": 33.0,
+                  "ties": 6.0,
+                  "wins": 9.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Shabab",
+                "id": "793",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 4.0,
+                  "pointDifferential": 8.0,
+                  "points": 24.0,
+                  "ties": 6.0,
+                  "wins": 6.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Neom SC",
+                "id": "130899",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 7.0,
+                  "pointDifferential": 3.0,
+                  "points": 23.0,
+                  "ties": 2.0,
+                  "wins": 7.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Kholood",
+                "id": "22028",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 5.0,
+                  "pointDifferential": -5.0,
+                  "points": 23.0,
+                  "ties": 5.0,
+                  "wins": 6.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Ettifaq",
+                "id": "8363",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 6.0,
+                  "pointDifferential": -3.0,
+                  "points": 22.0,
+                  "ties": 4.0,
+                  "wins": 6.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Diriyah",
+                "id": "131746",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 6.0,
+                  "pointDifferential": -2.0,
+                  "points": 20.0,
+                  "ties": 5.0,
+                  "wins": 5.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Khaleej",
+                "id": "21829",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 6.0,
+                  "pointDifferential": -12.0,
+                  "points": 16.0,
+                  "ties": 7.0,
+                  "wins": 3.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Fayha",
+                "id": "21827",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 7.0,
+                  "pointDifferential": -6.0,
+                  "points": 15.0,
+                  "ties": 6.0,
+                  "wins": 3.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Faisaly",
+                "id": "21446",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 8.0,
+                  "pointDifferential": -12.0,
+                  "points": 14.0,
+                  "ties": 5.0,
+                  "wins": 3.0,
+                  "rank": 13.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Hazem",
+                "id": "21964",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 9.0,
+                  "pointDifferential": -9.0,
+                  "points": 13.0,
+                  "ties": 4.0,
+                  "wins": 3.0,
+                  "rank": 14.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Riyadh",
+                "id": "21965",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 9.0,
+                  "pointDifferential": -25.0,
+                  "points": 13.0,
+                  "ties": 4.0,
+                  "wins": 3.0,
+                  "rank": 15.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Taawoun",
+                "id": "18459",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 8.0,
+                  "pointDifferential": -13.0,
+                  "points": 12.0,
+                  "ties": 6.0,
+                  "wins": 2.0,
+                  "rank": 16.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Fateh",
+                "id": "13033",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 11.0,
+                  "pointDifferential": -18.0,
+                  "points": 9.0,
+                  "ties": 3.0,
+                  "wins": 2.0,
+                  "rank": 17.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Abha",
+                "id": "21833",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 11.0,
+                  "pointDifferential": -15.0,
+                  "points": 5.0,
+                  "ties": 5.0,
+                  "wins": 0.0,
+                  "rank": 18.0,
+                  "overall": null
+                }
               }
-            },
-            "finished": false,
-            "away": {
-              "name": "Al-Ettifaq",
-              "id": "101915"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-11-22T14:25:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/al-ettifaq-vs-al-fayha/2zo9s0c9#4927379",
-            "league": {
-              "name": "Saudi Pro League",
-              "id": "536",
-              "pageUrl": "/leagues/536/overview/saudi-pro-league"
-            },
-            "home": {
-              "name": "Al-Ettifaq",
-              "id": "101915"
-            },
-            "status": {
-              "utcTime": "2025-11-22T14:25:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Al-Fayha",
-              "id": "582749"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-03-15T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/al-ettifaq-vs-al-fayha/2zo9s0c9#4564109",
-            "league": {
-              "name": "Saudi Pro League",
-              "id": "536",
-              "pageUrl": "/leagues/536/overview/saudi-pro-league"
-            },
-            "home": {
-              "name": "Al-Ettifaq",
-              "id": "101915"
-            },
-            "status": {
-              "utcTime": "2025-03-15T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Al-Fayha",
-              "id": "582749"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2024-10-26T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/al-ettifaq-vs-al-fayha/2zo9s0c9#4563939",
-            "league": {
-              "name": "Saudi Pro League",
-              "id": "536",
-              "pageUrl": "/leagues/536/overview/saudi-pro-league"
-            },
-            "home": {
-              "name": "Al-Fayha",
-              "id": "582749"
-            },
-            "status": {
-              "utcTime": "2024-10-26T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Al-Ettifaq",
-              "id": "101915"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2024-05-03T18:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/al-ettifaq-vs-al-fayha/2zo9s0c9#4256127",
-            "league": {
-              "name": "Saudi Pro League",
-              "id": "536",
-              "pageUrl": "/leagues/536/overview/saudi-pro-league"
-            },
-            "home": {
-              "name": "Al-Ettifaq",
-              "id": "101915"
-            },
-            "status": {
-              "utcTime": "2024-05-03T18:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Al-Fayha",
-              "id": "582749"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2023-11-11T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/al-ettifaq-vs-al-fayha/2zo9s0c9#4256282",
-            "league": {
-              "name": "Saudi Pro League",
-              "id": "536",
-              "pageUrl": "/leagues/536/overview/saudi-pro-league"
-            },
-            "home": {
-              "name": "Al-Fayha",
-              "id": "582749"
-            },
-            "status": {
-              "utcTime": "2023-11-11T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Al-Ettifaq",
-              "id": "101915"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2023-04-14T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/al-ettifaq-vs-al-fayha/2zo9s0c9#4063795",
-            "league": {
-              "name": "Saudi Professional League",
-              "id": "536",
-              "pageUrl": "/leagues/536/overview/saudi-professional-league"
-            },
-            "home": {
-              "name": "Al-Ettifaq",
-              "id": "101915"
-            },
-            "status": {
-              "utcTime": "2023-04-14T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Al-Fayha",
-              "id": "582749"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2022-10-11T17:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/al-ettifaq-vs-al-fayha/2zo9s0c9#3993294",
-            "league": {
-              "name": "Saudi Professional League",
-              "id": "536",
-              "pageUrl": "/leagues/536/overview/saudi-professional-league"
-            },
-            "home": {
-              "name": "Al-Fayha",
-              "id": "582749"
-            },
-            "status": {
-              "utcTime": "2022-10-11T17:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Al-Ettifaq",
-              "id": "101915"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2022-06-27T18:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/al-ettifaq-vs-al-fayha/2zo9s0c9#3849460",
-            "league": {
-              "name": "Saudi Professional League",
-              "id": "536",
-              "pageUrl": "/leagues/536/overview/saudi-professional-league"
-            },
-            "home": {
-              "name": "Al-Fayha",
-              "id": "582749"
-            },
-            "status": {
-              "utcTime": "2022-06-27T18:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Al-Ettifaq",
-              "id": "101915"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2021-12-31T14:35:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/al-ettifaq-vs-al-fayha/2zo9s0c9#3667529",
-            "league": {
-              "name": "Saudi Professional League",
-              "id": "536",
-              "pageUrl": "/leagues/536/overview/saudi-professional-league"
-            },
-            "home": {
-              "name": "Al-Ettifaq",
-              "id": "101915"
-            },
-            "status": {
-              "utcTime": "2021-12-31T14:35:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Al-Fayha",
-              "id": "582749"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2020-08-09T16:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/al-ettifaq-vs-al-fayha/2zo9s0c9#3248860",
-            "league": {
-              "name": "Saudi Professional League",
-              "id": "536",
-              "pageUrl": "/leagues/536/overview/saudi-professional-league"
-            },
-            "home": {
-              "name": "Al-Ettifaq",
-              "id": "101915"
-            },
-            "status": {
-              "utcTime": "2020-08-09T16:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Al-Fayha",
-              "id": "582749"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2019-10-31T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/al-ettifaq-vs-al-fayha/2zo9s0c9#3125088",
-            "league": {
-              "name": "Saudi Professional League",
-              "id": "536",
-              "pageUrl": "/leagues/536/overview/saudi-professional-league"
-            },
-            "home": {
-              "name": "Al-Fayha",
-              "id": "582749"
-            },
-            "status": {
-              "utcTime": "2019-10-31T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Al-Ettifaq",
-              "id": "101915"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2019-02-08T12:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/al-ettifaq-vs-al-fayha/2zo9s0c9#2781445",
-            "league": {
-              "name": "Saudi Professional League",
-              "id": "536",
-              "pageUrl": "/leagues/536/overview/saudi-professional-league"
-            },
-            "home": {
-              "name": "Al-Fayha",
-              "id": "582749"
-            },
-            "status": {
-              "utcTime": "2019-02-08T12:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Al-Ettifaq",
-              "id": "101915"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2018-09-21T15:15:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/al-ettifaq-vs-al-fayha/2zo9s0c9#2781298",
-            "league": {
-              "name": "Saudi Professional League",
-              "id": "536",
-              "pageUrl": "/leagues/536/overview/saudi-professional-league"
-            },
-            "home": {
-              "name": "Al-Ettifaq",
-              "id": "101915"
-            },
-            "status": {
-              "utcTime": "2018-09-21T15:15:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Al-Fayha",
-              "id": "582749"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2018-02-10T17:20:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/al-ettifaq-vs-al-fayha/2zo9s0c9#2689296",
-            "league": {
-              "name": "Saudi Professional League",
-              "id": "536",
-              "pageUrl": "/leagues/536/overview/saudi-professional-league"
-            },
-            "home": {
-              "name": "Al-Ettifaq",
-              "id": "101915"
-            },
-            "status": {
-              "utcTime": "2018-02-10T17:20:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Al-Fayha",
-              "id": "582749"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2017-10-25T15:05:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/al-ettifaq-vs-al-fayha/2zo9s0c9#2533854",
-            "league": {
-              "name": "Saudi Professional League",
-              "id": "536",
-              "pageUrl": "/leagues/536/overview/saudi-professional-league"
-            },
-            "home": {
-              "name": "Al-Fayha",
-              "id": "582749"
-            },
-            "status": {
-              "utcTime": "2017-10-25T15:05:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Al-Ettifaq",
-              "id": "101915"
-            }
+            ]
           }
         ]
       },
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [
-          "Injuries"
-        ],
-        "penaltyShootoutEvents": null
-      }
-    },
-    "scores365": null,
-    "espn": null
+      "form": [
+        {
+          "team": "Al Ettifaq",
+          "events": [
+            {
+              "id": "401900878",
+              "date": "2026-10-31T13:30Z",
+              "opponent": "Al Taawoun",
+              "score": "1-1",
+              "result": "D"
+            },
+            {
+              "id": "401900875",
+              "date": "2026-11-28T14:20Z",
+              "opponent": "Al Hilal",
+              "score": "3-1",
+              "result": "L"
+            },
+            {
+              "id": "401900440",
+              "date": "2026-12-03T14:40Z",
+              "opponent": "Al Shabab",
+              "score": "1-0",
+              "result": "L"
+            },
+            {
+              "id": "401900861",
+              "date": "2026-12-12T14:25Z",
+              "opponent": "Al Hazem",
+              "score": "2-1",
+              "result": "W"
+            },
+            {
+              "id": "401900854",
+              "date": "2026-12-15T17:00Z",
+              "opponent": "Al Ahli",
+              "score": "3-1",
+              "result": "L"
+            }
+          ]
+        },
+        {
+          "team": "Al Fayha",
+          "events": [
+            {
+              "id": "401900884",
+              "date": "2026-10-31T14:55Z",
+              "opponent": "Al Faisaly",
+              "score": "4-1",
+              "result": "W"
+            },
+            {
+              "id": "401900870",
+              "date": "2026-11-27T14:20Z",
+              "opponent": "Al Qadsiah",
+              "score": "2-0",
+              "result": "L"
+            },
+            {
+              "id": "401900868",
+              "date": "2026-12-05T12:15Z",
+              "opponent": "Al Fateh",
+              "score": "3-1",
+              "result": "W"
+            },
+            {
+              "id": "401900856",
+              "date": "2026-12-10T17:30Z",
+              "opponent": "Al Diriyah",
+              "score": "1-1",
+              "result": "D"
+            },
+            {
+              "id": "401900852",
+              "date": "2026-12-16T16:00Z",
+              "opponent": "Al Nassr",
+              "score": "4-2",
+              "result": "L"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:12:26.343454+00:00",
+    "missing_fields": [
+      "lineup",
+      "score",
+      "injuries"
+    ]
   }
 }

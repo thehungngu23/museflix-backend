@@ -4,65 +4,8 @@
   "home": "Bromley",
   "away": "Oxford United",
   "sources": {
-    "fotmob": {
-      "match_id": 5837772,
-      "lineup": null,
-      "stats": null,
-      "h2h": {
-        "summary": [
-          0,
-          0,
-          1
-        ],
-        "matches": [
-          {
-            "time": {
-              "utcTime": "2026-12-29T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/oxford-united-vs-bromley/ogegme#5837342",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Bromley",
-              "id": "45729"
-            },
-            "status": {
-              "utcTime": "2026-12-29T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Oxford United",
-              "id": "8653"
-            }
-          }
-        ]
-      },
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [],
-        "penaltyShootoutEvents": null
-      }
-    },
     "scores365": {
       "game_id": 4746616,
-      "sport": null,
       "competition": "England, League One",
       "status": "Ended",
       "scores": {
@@ -95,10 +38,578 @@
             "isEnded": true
           }
         ]
-      },
-      "statistics": [],
-      "lineups": {}
+      }
     },
-    "espn": null
+    "espn": {
+      "espn_id": "401880034",
+      "league": "eng.3",
+      "score": {
+        "home": "2",
+        "away": "1",
+        "status": "STATUS_FULL_TIME"
+      },
+      "lineups": [
+        {
+          "team": "Bromley",
+          "homeAway": "home",
+          "formation": "4-1-4-1",
+          "roster": [
+            {
+              "name": "Shamal George",
+              "jersey": "30",
+              "position": "G",
+              "starter": true,
+              "formationPlace": "1"
+            },
+            {
+              "name": "Deon Woodman",
+              "jersey": "15",
+              "position": "CD-L",
+              "starter": true,
+              "formationPlace": "6"
+            },
+            {
+              "name": "Omar Sowunmi",
+              "jersey": "5",
+              "position": "CD-R",
+              "starter": true,
+              "formationPlace": "5"
+            },
+            {
+              "name": "George Saville",
+              "jersey": "6",
+              "position": "DM",
+              "starter": true,
+              "formationPlace": "4"
+            },
+            {
+              "name": "Chanse Headman",
+              "jersey": "2",
+              "position": "LB",
+              "starter": true,
+              "formationPlace": "3"
+            },
+            {
+              "name": "Markus Ifill",
+              "jersey": "12",
+              "position": "RB",
+              "starter": true,
+              "formationPlace": "2"
+            },
+            {
+              "name": "Mitchell Pinnock",
+              "jersey": "11",
+              "position": "CM-L",
+              "starter": true,
+              "formationPlace": "10"
+            },
+            {
+              "name": "Jj Mckiernan",
+              "jersey": "28",
+              "position": "CM-R",
+              "starter": true,
+              "formationPlace": "8"
+            },
+            {
+              "name": "Ethon Archer",
+              "jersey": "7",
+              "position": "LM",
+              "starter": true,
+              "formationPlace": "11"
+            },
+            {
+              "name": "Mickel Miller",
+              "jersey": "19",
+              "position": "RM",
+              "starter": true,
+              "formationPlace": "7"
+            },
+            {
+              "name": "Victor Adeboyejo",
+              "jersey": "20",
+              "position": "F",
+              "starter": true,
+              "formationPlace": "9"
+            },
+            {
+              "name": "Nicke Kabamba",
+              "jersey": "14",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Michael Cheek",
+              "jersey": "9",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Jacob Mendy",
+              "jersey": "17",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Nathan Paul-Lavely",
+              "jersey": "33",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Kamil Conteh",
+              "jersey": "22",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Kamarl Grant",
+              "jersey": "21",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Owen Mason",
+              "jersey": "31",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            }
+          ]
+        },
+        {
+          "team": "Oxford United",
+          "homeAway": "away",
+          "formation": "4-2-3-1",
+          "roster": [
+            {
+              "name": "Jamie Cumming",
+              "jersey": "1",
+              "position": "G",
+              "starter": true,
+              "formationPlace": "1"
+            },
+            {
+              "name": "Ciaron Brown",
+              "jersey": "3",
+              "position": "CD-L",
+              "starter": true,
+              "formationPlace": "6"
+            },
+            {
+              "name": "Sam Long",
+              "jersey": "2",
+              "position": "CD-R",
+              "starter": true,
+              "formationPlace": "5"
+            },
+            {
+              "name": "Jack Currie",
+              "jersey": "26",
+              "position": "LB",
+              "starter": true,
+              "formationPlace": "3"
+            },
+            {
+              "name": "Brodie Spencer",
+              "jersey": "15",
+              "position": "RB",
+              "starter": true,
+              "formationPlace": "2"
+            },
+            {
+              "name": "Tyler Goodrham",
+              "jersey": "11",
+              "position": "AM",
+              "starter": true,
+              "formationPlace": "10"
+            },
+            {
+              "name": "Kai Andrews",
+              "jersey": "4",
+              "position": "LM",
+              "starter": true,
+              "formationPlace": "4"
+            },
+            {
+              "name": "Cameron Brannagan",
+              "jersey": "8",
+              "position": "RM",
+              "starter": true,
+              "formationPlace": "8"
+            },
+            {
+              "name": "Gatlin O'Donkor",
+              "jersey": "19",
+              "position": "F",
+              "starter": true,
+              "formationPlace": "9"
+            },
+            {
+              "name": "Mo Missanga",
+              "jersey": "57",
+              "position": "AM-L",
+              "starter": true,
+              "formationPlace": "11"
+            },
+            {
+              "name": "Luka Lynch",
+              "jersey": "20",
+              "position": "AM-R",
+              "starter": true,
+              "formationPlace": "7"
+            },
+            {
+              "name": "Aidomo Emakhu",
+              "jersey": "10",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Louie Sibley",
+              "jersey": "32",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Simon Eastwood",
+              "jersey": "13",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Greg Leigh",
+              "jersey": "22",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Aidan Elliott-Wheeler",
+              "jersey": "37",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Se-Jin Jeon",
+              "jersey": "7",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Mark Harris",
+              "jersey": "9",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            }
+          ]
+        }
+      ],
+      "statistics": [
+        {
+          "team": "Bromley",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "foulsCommitted",
+              "displayValue": "18"
+            },
+            {
+              "name": "yellowCards",
+              "displayValue": "3"
+            },
+            {
+              "name": "redCards",
+              "displayValue": "0"
+            },
+            {
+              "name": "offsides",
+              "displayValue": "2"
+            },
+            {
+              "name": "wonCorners",
+              "displayValue": "5"
+            },
+            {
+              "name": "saves",
+              "displayValue": "4"
+            },
+            {
+              "name": "possessionPct",
+              "displayValue": "37.6"
+            },
+            {
+              "name": "totalShots",
+              "displayValue": "17"
+            },
+            {
+              "name": "shotsOnTarget",
+              "displayValue": "5"
+            },
+            {
+              "name": "shotPct",
+              "displayValue": "0.3"
+            },
+            {
+              "name": "penaltyKickGoals",
+              "displayValue": "0"
+            },
+            {
+              "name": "penaltyKickShots",
+              "displayValue": "0"
+            },
+            {
+              "name": "accuratePasses",
+              "displayValue": "153"
+            },
+            {
+              "name": "totalPasses",
+              "displayValue": "241"
+            },
+            {
+              "name": "passPct",
+              "displayValue": "0.6"
+            },
+            {
+              "name": "crossPct",
+              "displayValue": "0.0"
+            },
+            {
+              "name": "longballPct",
+              "displayValue": "0.0"
+            },
+            {
+              "name": "blockedShots",
+              "displayValue": "7"
+            },
+            {
+              "name": "effectiveTackles",
+              "displayValue": "17"
+            },
+            {
+              "name": "totalTackles",
+              "displayValue": "22"
+            },
+            {
+              "name": "tacklePct",
+              "displayValue": "0.8"
+            },
+            {
+              "name": "effectiveClearance",
+              "displayValue": "0"
+            },
+            {
+              "name": "totalClearance",
+              "displayValue": "21"
+            }
+          ]
+        },
+        {
+          "team": "Oxford United",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "foulsCommitted",
+              "displayValue": "17"
+            },
+            {
+              "name": "yellowCards",
+              "displayValue": "0"
+            },
+            {
+              "name": "redCards",
+              "displayValue": "1"
+            },
+            {
+              "name": "offsides",
+              "displayValue": "0"
+            },
+            {
+              "name": "wonCorners",
+              "displayValue": "7"
+            },
+            {
+              "name": "saves",
+              "displayValue": "3"
+            },
+            {
+              "name": "possessionPct",
+              "displayValue": "62.4"
+            },
+            {
+              "name": "totalShots",
+              "displayValue": "12"
+            },
+            {
+              "name": "shotsOnTarget",
+              "displayValue": "5"
+            },
+            {
+              "name": "shotPct",
+              "displayValue": "0.4"
+            },
+            {
+              "name": "penaltyKickGoals",
+              "displayValue": "0"
+            },
+            {
+              "name": "penaltyKickShots",
+              "displayValue": "0"
+            },
+            {
+              "name": "accuratePasses",
+              "displayValue": "304"
+            },
+            {
+              "name": "totalPasses",
+              "displayValue": "414"
+            },
+            {
+              "name": "passPct",
+              "displayValue": "0.7"
+            },
+            {
+              "name": "crossPct",
+              "displayValue": "0.0"
+            },
+            {
+              "name": "longballPct",
+              "displayValue": "0.0"
+            },
+            {
+              "name": "blockedShots",
+              "displayValue": "3"
+            },
+            {
+              "name": "effectiveTackles",
+              "displayValue": "15"
+            },
+            {
+              "name": "totalTackles",
+              "displayValue": "23"
+            },
+            {
+              "name": "tacklePct",
+              "displayValue": "0.7"
+            },
+            {
+              "name": "effectiveClearance",
+              "displayValue": "0"
+            },
+            {
+              "name": "totalClearance",
+              "displayValue": "43"
+            }
+          ]
+        }
+      ],
+      "h2h": null,
+      "table": {
+        "header": null,
+        "groups": []
+      },
+      "form": [
+        {
+          "team": "Bromley",
+          "events": [
+            {
+              "id": "401880729",
+              "date": "2026-11-28T15:00Z",
+              "opponent": "Burton Albion",
+              "score": "3-0",
+              "result": "L"
+            },
+            {
+              "id": "401880708",
+              "date": "2026-12-01T19:45Z",
+              "opponent": "Plymouth Argyle",
+              "score": "2-2",
+              "result": "D"
+            },
+            {
+              "id": "401880704",
+              "date": "2026-12-12T15:00Z",
+              "opponent": "Doncaster Rovers",
+              "score": "1-1",
+              "result": "D"
+            },
+            {
+              "id": "401880058",
+              "date": "2026-12-19T15:00Z",
+              "opponent": "Bradford City",
+              "score": "1-0",
+              "result": "L"
+            },
+            {
+              "id": "401880044",
+              "date": "2026-12-26T15:00Z",
+              "opponent": "Luton Town",
+              "score": "5-0",
+              "result": "L"
+            }
+          ]
+        },
+        {
+          "team": "Oxford United",
+          "events": [
+            {
+              "id": "401936554",
+              "date": "2026-12-08T19:00Z",
+              "opponent": "Brentford U21",
+              "score": "5-1",
+              "result": "W"
+            },
+            {
+              "id": "401880064",
+              "date": "2026-12-12T15:00Z",
+              "opponent": "Blackpool",
+              "score": "3-1",
+              "result": "W"
+            },
+            {
+              "id": "401880836",
+              "date": "2026-12-15T19:45Z",
+              "opponent": "Doncaster Rovers",
+              "score": "1-0",
+              "result": "L"
+            },
+            {
+              "id": "401880061",
+              "date": "2026-12-19T15:00Z",
+              "opponent": "AFC Wimbledon",
+              "score": "1-0",
+              "result": "W"
+            },
+            {
+              "id": "401880040",
+              "date": "2026-12-26T15:00Z",
+              "opponent": "Plymouth Argyle",
+              "score": "2-0",
+              "result": "L"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:10:18.937798+00:00",
+    "missing_fields": [
+      "h2h",
+      "injuries"
+    ]
   }
 }

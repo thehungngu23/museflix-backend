@@ -4,898 +4,594 @@
   "home": "Accrington Stanley",
   "away": "Shrewsbury Town",
   "sources": {
-    "fotmob": {
-      "match_id": 5838387,
-      "lineup": {
-        "matchId": 5838387,
-        "lineupType": "standard",
-        "availableFilters": [
-          "match"
-        ],
-        "homeTeam": {
-          "id": 8671,
-          "name": "Accrington Stanley",
-          "unavailable": []
+    "scores365": null,
+    "espn": {
+      "espn_id": "401880676",
+      "league": "eng.4",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Accrington Stanley",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "goalDifference",
+              "displayValue": "3"
+            },
+            {
+              "name": "totalGoals",
+              "displayValue": "35"
+            },
+            {
+              "name": "goalAssists",
+              "displayValue": "19"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "32"
+            }
+          ]
         },
-        "awayTeam": {
-          "id": 45723,
-          "name": "Fleetwood Town",
-          "unavailable": [
+        {
+          "team": "Shrewsbury Town",
+          "homeAway": "away",
+          "statistics": [
             {
-              "id": 1441821,
-              "name": "Finley Potter",
-              "unavailability": {
-                "injuryId": 6,
-                "lastUpdated": "2026-12-15T23:01:28Z",
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Finley",
-              "lastName": "Potter"
+              "name": "goalDifference",
+              "displayValue": "-13"
             },
             {
-              "id": 1288868,
-              "name": "Kane Thompson-Sommers",
-              "unavailability": {
-                "injuryId": 6,
-                "lastUpdated": "2026-12-16T08:16:27Z",
-                "type": "injury",
-                "expectedReturn": "Back in training"
-              },
-              "firstName": "Kane",
-              "lastName": "Thompson-Sommers"
+              "name": "totalGoals",
+              "displayValue": "26"
             },
             {
-              "id": 1447053,
-              "name": "Will Johnson",
-              "unavailability": {
-                "injuryId": 87,
-                "lastUpdated": "2026-10-23T11:44:13Z",
-                "type": "injury",
-                "expectedReturn": "Unknown"
-              },
-              "firstName": "Will",
-              "lastName": "Johnson"
+              "name": "goalAssists",
+              "displayValue": "12"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "39"
             }
           ]
         }
-      },
-      "stats": null,
-      "h2h": {
-        "summary": [
-          7,
-          6,
-          9
-        ],
-        "matches": [
-          {
-            "time": {
-              "utcTime": "2026-11-28T15:00:00.000Z",
-              "timezone": "UTC"
+      ],
+      "h2h": [
+        {
+          "title": "Accrington Stanley vs. Shrewsbury Town",
+          "summary": "ACC leads series 2-1-2",
+          "events": [
+            {
+              "id": "746106",
+              "date": "2026-02-21T15:00:00Z",
+              "competitors": [
+                {
+                  "team": "Accrington Stanley",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "Shrewsbury Town",
+                  "homeAway": "away",
+                  "score": "2",
+                  "winner": true
+                }
+              ]
             },
-            "matchUrl": "/matches/accrington-stanley-vs-fleetwood-town/ogsg8e#5838055",
-            "league": {
-              "name": "League Two",
-              "id": "109",
-              "pageUrl": "/leagues/109/overview/league-two"
+            {
+              "id": "745766",
+              "date": "2025-08-30T14:00:00Z",
+              "competitors": [
+                {
+                  "team": "Shrewsbury Town",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "Accrington Stanley",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
             },
-            "home": {
-              "name": "Fleetwood Town",
-              "id": "45723"
+            {
+              "id": "643022",
+              "date": "2023-02-18T15:00:00Z",
+              "competitors": [
+                {
+                  "team": "Accrington Stanley",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": true
+                },
+                {
+                  "team": "Shrewsbury Town",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
             },
-            "status": {
-              "utcTime": "2026-11-28T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
+            {
+              "id": "642653",
+              "date": "2022-08-06T14:00:00Z",
+              "competitors": [
+                {
+                  "team": "Shrewsbury Town",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "Accrington Stanley",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": true
+                }
+              ]
             },
-            "finished": false,
-            "away": {
-              "name": "Accrington Stanley",
-              "id": "8671"
+            {
+              "id": "607469",
+              "date": "2021-12-29T19:45:00Z",
+              "competitors": [
+                {
+                  "team": "Shrewsbury Town",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "Accrington Stanley",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
             }
-          },
+          ]
+        }
+      ],
+      "table": {
+        "header": "English League Two Standings",
+        "groups": [
           {
-            "time": {
-              "utcTime": "2026-04-11T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/accrington-stanley-vs-fleetwood-town/ogsg8e#4826649",
-            "league": {
-              "name": "League Two",
-              "id": "109",
-              "pageUrl": "/leagues/109/overview/league-two"
-            },
-            "home": {
-              "name": "Accrington Stanley",
-              "id": "8671"
-            },
-            "status": {
-              "utcTime": "2026-04-11T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
+            "name": null,
+            "entries": [
+              {
+                "team": "Barnet",
+                "id": "280",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 3.0,
+                  "pointDifferential": 14.0,
+                  "points": 40.0,
+                  "ties": 7.0,
+                  "wins": 11.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Salford City",
+                "id": "4703",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 5.0,
+                  "pointDifferential": 9.0,
+                  "points": 39.0,
+                  "ties": 6.0,
+                  "wins": 11.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Chesterfield",
+                "id": "343",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 7.0,
+                  "pointDifferential": 12.0,
+                  "points": 37.0,
+                  "ties": 4.0,
+                  "wins": 11.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Walsall",
+                "id": "401",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 3.0,
+                  "pointDifferential": 13.0,
+                  "points": 36.0,
+                  "ties": 9.0,
+                  "wins": 9.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Grimsby Town",
+                "id": "386",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 5.0,
+                  "pointDifferential": 11.0,
+                  "points": 35.0,
+                  "ties": 8.0,
+                  "wins": 9.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Tranmere Rovers",
+                "id": "345",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 5.0,
+                  "pointDifferential": 9.0,
+                  "points": 35.0,
+                  "ties": 8.0,
+                  "wins": 9.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Port Vale",
+                "id": "348",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 7.0,
+                  "pointDifferential": 4.0,
+                  "points": 35.0,
+                  "ties": 5.0,
+                  "wins": 10.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Gillingham",
+                "id": "389",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 6.0,
+                  "pointDifferential": 2.0,
+                  "points": 34.0,
+                  "ties": 7.0,
+                  "wins": 9.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Fleetwood Town",
+                "id": "3891",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 6.0,
+                  "pointDifferential": 4.0,
+                  "points": 32.0,
+                  "ties": 8.0,
+                  "wins": 8.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Crewe Alexandra",
+                "id": "396",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 4.0,
+                  "pointDifferential": 0.0,
+                  "points": 32.0,
+                  "ties": 11.0,
+                  "wins": 7.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "York City",
+                "id": "315",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 7.0,
+                  "pointDifferential": 3.0,
+                  "points": 31.0,
+                  "ties": 7.0,
+                  "wins": 8.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Exeter City",
+                "id": "324",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 7.0,
+                  "pointDifferential": 2.0,
+                  "points": 31.0,
+                  "ties": 7.0,
+                  "wins": 8.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Newport County",
+                "id": "635",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 5.0,
+                  "pointDifferential": 6.0,
+                  "points": 29.0,
+                  "ties": 11.0,
+                  "wins": 6.0,
+                  "rank": 13.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Accrington Stanley",
+                "id": "2731",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 6.0,
+                  "pointDifferential": 3.0,
+                  "points": 28.0,
+                  "ties": 10.0,
+                  "wins": 6.0,
+                  "rank": 14.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Cheltenham Town",
+                "id": "320",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 10.0,
+                  "pointDifferential": -5.0,
+                  "points": 28.0,
+                  "ties": 4.0,
+                  "wins": 8.0,
+                  "rank": 15.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Rochdale",
+                "id": "303",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 10.0,
+                  "pointDifferential": -8.0,
+                  "points": 28.0,
+                  "ties": 4.0,
+                  "wins": 8.0,
+                  "rank": 16.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Shrewsbury Town",
+                "id": "302",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 11.0,
+                  "pointDifferential": -13.0,
+                  "points": 25.0,
+                  "ties": 4.0,
+                  "wins": 7.0,
+                  "rank": 17.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Oldham Athletic",
+                "id": "332",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 10.0,
+                  "pointDifferential": -5.0,
+                  "points": 24.0,
+                  "ties": 6.0,
+                  "wins": 6.0,
+                  "rank": 18.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Colchester United",
+                "id": "339",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 10.0,
+                  "pointDifferential": -6.0,
+                  "points": 24.0,
+                  "ties": 6.0,
+                  "wins": 6.0,
+                  "rank": 19.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Northampton Town",
+                "id": "353",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 9.0,
+                  "pointDifferential": -7.0,
+                  "points": 23.0,
+                  "ties": 8.0,
+                  "wins": 5.0,
+                  "rank": 20.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Swindon Town",
+                "id": "341",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 11.0,
+                  "pointDifferential": -12.0,
+                  "points": 23.0,
+                  "ties": 5.0,
+                  "wins": 6.0,
+                  "rank": 21.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Bristol Rovers",
+                "id": "308",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 14.0,
+                  "pointDifferential": -12.0,
+                  "points": 20.0,
+                  "ties": 2.0,
+                  "wins": 6.0,
+                  "rank": 22.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Crawley Town",
+                "id": "2594",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 10.0,
+                  "pointDifferential": -14.0,
+                  "points": 19.0,
+                  "ties": 7.0,
+                  "wins": 4.0,
+                  "rank": 23.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Rotherham United",
+                "id": "402",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 10.0,
+                  "pointDifferential": -10.0,
+                  "points": 17.0,
+                  "ties": 8.0,
+                  "wins": 3.0,
+                  "rank": 24.0,
+                  "overall": null
+                }
               }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-10-25T11:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/accrington-stanley-vs-fleetwood-town/ogsg8e#4826306",
-            "league": {
-              "name": "League Two",
-              "id": "109",
-              "pageUrl": "/leagues/109/overview/league-two"
-            },
-            "home": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            },
-            "status": {
-              "utcTime": "2025-10-25T11:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Accrington Stanley",
-              "id": "8671"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-09-02T18:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/accrington-stanley-vs-fleetwood-town/ogsg8e#4915064",
-            "league": {
-              "name": "EFL Trophy Northern Grp. G",
-              "id": "142",
-              "pageUrl": "/leagues/142/overview/efl-trophy-northern-grp-g"
-            },
-            "home": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            },
-            "status": {
-              "utcTime": "2025-09-02T18:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 2",
-              "reason": {
-                "short": "Pen",
-                "shortKey": "penalties_short",
-                "long": "Pen 5 - 4",
-                "longKey": "afterpenalties",
-                "penalties": [
-                  "5",
-                  "4"
-                ]
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Accrington Stanley",
-              "id": "8671"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-04-01T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/accrington-stanley-vs-fleetwood-town/ogsg8e#4521394",
-            "league": {
-              "name": "League Two",
-              "id": "109",
-              "pageUrl": "/leagues/109/overview/league-two"
-            },
-            "home": {
-              "name": "Accrington Stanley",
-              "id": "8671"
-            },
-            "status": {
-              "utcTime": "2025-04-01T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 4",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2024-12-16T20:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/accrington-stanley-vs-fleetwood-town/ogsg8e#4521190",
-            "league": {
-              "name": "League Two",
-              "id": "109",
-              "pageUrl": "/leagues/109/overview/league-two"
-            },
-            "home": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            },
-            "status": {
-              "utcTime": "2024-12-16T20:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Accrington Stanley",
-              "id": "8671"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2023-04-15T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/accrington-stanley-vs-fleetwood-town/ogsg8e#3916304",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Accrington Stanley",
-              "id": "8671"
-            },
-            "status": {
-              "utcTime": "2023-04-15T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 5",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2022-10-29T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/accrington-stanley-vs-fleetwood-town/ogsg8e#3916009",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            },
-            "status": {
-              "utcTime": "2022-10-29T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Accrington Stanley",
-              "id": "8671"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2022-04-09T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/accrington-stanley-vs-fleetwood-town/ogsg8e#3620334",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            },
-            "status": {
-              "utcTime": "2022-04-09T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Accrington Stanley",
-              "id": "8671"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2021-12-04T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/accrington-stanley-vs-fleetwood-town/ogsg8e#3619968",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Accrington Stanley",
-              "id": "8671"
-            },
-            "status": {
-              "utcTime": "2021-12-04T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "5 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2021-11-09T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/accrington-stanley-vs-fleetwood-town/ogsg8e#3664433",
-            "league": {
-              "name": "EFL Trophy Northern Grp. G",
-              "id": "142",
-              "pageUrl": "/leagues/142/overview/efl-trophy-northern-grp-g"
-            },
-            "home": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            },
-            "status": {
-              "utcTime": "2021-11-09T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 4",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Accrington Stanley",
-              "id": "8671"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2021-02-27T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/accrington-stanley-vs-fleetwood-town/ogsg8e#3413337",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            },
-            "status": {
-              "utcTime": "2021-02-27T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Accrington Stanley",
-              "id": "8671"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2020-10-20T18:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/accrington-stanley-vs-fleetwood-town/ogsg8e#3412961",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Accrington Stanley",
-              "id": "8671"
-            },
-            "status": {
-              "utcTime": "2020-10-20T18:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2020-01-07T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/accrington-stanley-vs-fleetwood-town/ogsg8e#3232336",
-            "league": {
-              "name": "EFL Trophy",
-              "id": "142",
-              "pageUrl": "/leagues/142/overview/efl-trophy"
-            },
-            "home": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            },
-            "status": {
-              "utcTime": "2020-01-07T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 2",
-              "reason": {
-                "short": "Pen",
-                "shortKey": "penalties_short",
-                "long": "Pen 3 - 5",
-                "longKey": "afterpenalties",
-                "penalties": [
-                  "3",
-                  "5"
-                ]
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Accrington Stanley",
-              "id": "8671"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2019-09-03T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/accrington-stanley-vs-fleetwood-town/ogsg8e#3134275",
-            "league": {
-              "name": "EFL Trophy Northern Grp. B",
-              "id": "142",
-              "pageUrl": "/leagues/142/overview/efl-trophy-northern-grp-b"
-            },
-            "home": {
-              "name": "Accrington Stanley",
-              "id": "8671"
-            },
-            "status": {
-              "utcTime": "2019-09-03T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2019-08-24T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/accrington-stanley-vs-fleetwood-town/ogsg8e#3066447",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            },
-            "status": {
-              "utcTime": "2019-08-24T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Accrington Stanley",
-              "id": "8671"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2019-03-30T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/accrington-stanley-vs-fleetwood-town/ogsg8e#2792896",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Accrington Stanley",
-              "id": "8671"
-            },
-            "status": {
-              "utcTime": "2019-03-30T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2018-09-15T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/accrington-stanley-vs-fleetwood-town/ogsg8e#2792516",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            },
-            "status": {
-              "utcTime": "2018-09-15T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Accrington Stanley",
-              "id": "8671"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2014-01-01T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/accrington-stanley-vs-fleetwood-town/ogsg8e#1476001",
-            "league": {
-              "name": "League Two",
-              "id": "109",
-              "pageUrl": "/leagues/109/overview/league-two"
-            },
-            "home": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            },
-            "status": {
-              "utcTime": "2014-01-01T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Accrington Stanley",
-              "id": "8671"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2013-11-26T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/accrington-stanley-vs-fleetwood-town/ogsg8e#1475926",
-            "league": {
-              "name": "League Two",
-              "id": "109",
-              "pageUrl": "/leagues/109/overview/league-two"
-            },
-            "home": {
-              "name": "Accrington Stanley",
-              "id": "8671"
-            },
-            "status": {
-              "utcTime": "2013-11-26T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2013-03-12T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/accrington-stanley-vs-fleetwood-town/ogsg8e#1231025",
-            "league": {
-              "name": "League Two",
-              "id": "109",
-              "pageUrl": "/leagues/109/overview/league-two"
-            },
-            "home": {
-              "name": "Accrington Stanley",
-              "id": "8671"
-            },
-            "status": {
-              "utcTime": "2013-03-12T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2012-11-20T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/accrington-stanley-vs-fleetwood-town/ogsg8e#1230783",
-            "league": {
-              "name": "League Two",
-              "id": "109",
-              "pageUrl": "/leagues/109/overview/league-two"
-            },
-            "home": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            },
-            "status": {
-              "utcTime": "2012-11-20T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Accrington Stanley",
-              "id": "8671"
-            }
+            ]
           }
         ]
       },
-      "table": {
-        "leagueId": "109",
-        "url": "https://data.fotmob.com/historic/109/season/1000000505/table.fot.gz",
-        "teams": [
-          8671,
-          45723
-        ],
-        "tournamentNameForUrl": "League Two",
-        "parentLeagueId": 109,
-        "countryCode": "ENG"
-      },
-      "top_players": {
-        "homeTopPlayers": [],
-        "awayTopPlayers": []
-      },
-      "team_form": null,
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [
-          "Injuries"
-        ],
-        "penaltyShootoutEvents": null
-      }
-    },
-    "scores365": null,
-    "espn": null
+      "form": [
+        {
+          "team": "Accrington Stanley",
+          "events": [
+            {
+              "id": "401936559",
+              "date": "2026-12-08T19:00Z",
+              "opponent": "Tranmere Rovers",
+              "score": "3-0",
+              "result": "L"
+            },
+            {
+              "id": "401881227",
+              "date": "2026-12-12T15:00Z",
+              "opponent": "Bristol Rovers",
+              "score": "2-0",
+              "result": "W"
+            },
+            {
+              "id": "401881216",
+              "date": "2026-12-19T15:00Z",
+              "opponent": "Chesterfield",
+              "score": "3-1",
+              "result": "W"
+            },
+            {
+              "id": "401880689",
+              "date": "2026-12-26T15:00Z",
+              "opponent": "Tranmere Rovers",
+              "score": "3-0",
+              "result": "L"
+            },
+            {
+              "id": "401880688",
+              "date": "2026-12-29T19:45Z",
+              "opponent": "Rotherham United",
+              "score": "3-3",
+              "result": "D"
+            }
+          ]
+        },
+        {
+          "team": "Shrewsbury Town",
+          "events": [
+            {
+              "id": "401933796",
+              "date": "2026-12-05T15:00Z",
+              "opponent": "Burton Albion",
+              "score": "3-2",
+              "result": "W"
+            },
+            {
+              "id": "401881218",
+              "date": "2026-12-12T15:00Z",
+              "opponent": "Port Vale",
+              "score": "3-2",
+              "result": "L"
+            },
+            {
+              "id": "401881206",
+              "date": "2026-12-19T15:00Z",
+              "opponent": "Walsall",
+              "score": "2-1",
+              "result": "W"
+            },
+            {
+              "id": "401880690",
+              "date": "2026-12-26T15:00Z",
+              "opponent": "Swindon Town",
+              "score": "1-0",
+              "result": "L"
+            },
+            {
+              "id": "401880683",
+              "date": "2026-12-29T19:45Z",
+              "opponent": "Newport County",
+              "score": "0-0",
+              "result": "D"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:14:17.605394+00:00",
+    "missing_fields": [
+      "lineup",
+      "score",
+      "injuries"
+    ]
   }
 }

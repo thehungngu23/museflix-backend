@@ -4,991 +4,538 @@
   "home": "Monza",
   "away": "AC Milan",
   "sources": {
-    "fotmob": {
-      "match_id": 5749806,
-      "lineup": {
-        "matchId": 5749806,
-        "lineupType": "unavailable",
-        "source": "enetpulse",
-        "availableFilters": [],
-        "homeTeam": {
-          "id": 6504,
-          "name": "Monza",
-          "formation": "",
-          "starters": [],
-          "unavailable": [
+    "scores365": null,
+    "espn": {
+      "espn_id": "401874986",
+      "league": "ita.1",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Monza",
+          "homeAway": "home",
+          "statistics": [
             {
-              "id": 799497,
-              "age": 27,
-              "name": "Samuele Birindelli",
-              "countryName": "Italy",
-              "countryCode": "ITA",
-              "marketValue": 1815946,
-              "unavailability": {
-                "injuryId": 8,
-                "type": "injury",
-                "expectedReturn": "Early March 2027"
-              },
-              "firstName": "Samuele",
-              "lastName": "Birindelli",
-              "nationalTeamId": 8204
+              "name": "goalDifference",
+              "displayValue": "-5"
             },
             {
-              "id": 994403,
-              "age": 26,
-              "name": "Cyril Ngonge",
-              "countryName": "Belgium",
-              "countryCode": "BEL",
-              "marketValue": 6372997,
-              "unavailability": {
-                "injuryId": 121,
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Cyril",
-              "lastName": "Ngonge",
-              "nationalTeamId": 8263
+              "name": "totalGoals",
+              "displayValue": "26"
+            },
+            {
+              "name": "goalAssists",
+              "displayValue": "16"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "31"
             }
           ]
         },
-        "awayTeam": {
-          "id": 8564,
-          "name": "Milan",
-          "formation": "",
-          "starters": [],
-          "unavailable": [
+        {
+          "team": "AC Milan",
+          "homeAway": "away",
+          "statistics": [
             {
-              "id": 1106074,
-              "age": 26,
-              "name": "Mario Gila",
-              "countryName": "Spain",
-              "countryCode": "ESP",
-              "marketValue": 32883741,
-              "unavailability": {
-                "injuryId": 140,
-                "type": "injury",
-                "expectedReturn": "Out for season"
-              },
-              "firstName": "Mario",
-              "lastName": "Gila",
-              "nationalTeamId": 6720
+              "name": "goalDifference",
+              "displayValue": "16"
             },
             {
-              "id": 688278,
-              "age": 28,
-              "name": "Pervis Estupiñán",
-              "countryName": "Ecuador",
-              "countryCode": "ECU",
-              "marketValue": 13014893,
-              "unavailability": {
-                "injuryId": 14,
-                "type": "injury",
-                "expectedReturn": "Mid January 2027"
-              },
-              "firstName": "Pervis",
-              "lastName": "Estupiñán",
-              "nationalTeamId": 6707
+              "name": "totalGoals",
+              "displayValue": "32"
             },
             {
-              "id": 352879,
-              "age": 31,
-              "name": "Adrien Rabiot",
-              "countryName": "France",
-              "countryCode": "FRA",
-              "marketValue": 11425060,
-              "unavailability": {
-                "injuryId": 42,
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Adrien",
-              "lastName": "Rabiot",
-              "nationalTeamId": 6723
+              "name": "goalAssists",
+              "displayValue": "21"
             },
             {
-              "id": 281762,
-              "age": 36,
-              "name": "Pietro Terracciano",
-              "countryName": "Italy",
-              "countryCode": "ITA",
-              "marketValue": 578308,
-              "unavailability": {
-                "injuryId": 32,
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Pietro",
-              "lastName": "Terracciano",
-              "nationalTeamId": 8204
-            },
-            {
-              "id": 688300,
-              "age": 27,
-              "name": "Samuel Chukwueze",
-              "countryName": "Nigeria",
-              "countryCode": "NGA",
-              "marketValue": 17857459,
-              "unavailability": {
-                "injuryId": 69,
-                "type": "injury",
-                "expectedReturn": "Mid January 2027"
-              },
-              "firstName": "Samuel",
-              "lastName": "Chukwueze",
-              "nationalTeamId": 6346
-            },
-            {
-              "id": 844996,
-              "age": 27,
-              "name": "Matteo Gabbia",
-              "countryName": "Italy",
-              "countryCode": "ITA",
-              "marketValue": 16648271,
-              "unavailability": {
-                "injuryId": 89,
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Matteo",
-              "lastName": "Gabbia",
-              "nationalTeamId": 8204
-            },
-            {
-              "id": 921341,
-              "age": 27,
-              "name": "Alexis Saelemaekers",
-              "countryName": "Belgium",
-              "countryCode": "BEL",
-              "marketValue": 19728867,
-              "unavailability": {
-                "injuryId": 30,
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Alexis",
-              "lastName": "Saelemaekers",
-              "nationalTeamId": 8263
+              "name": "goalsConceded",
+              "displayValue": "16"
             }
           ]
         }
-      },
-      "stats": null,
-      "h2h": {
-        "summary": [
-          1,
-          1,
-          9
-        ],
-        "matches": [
-          {
-            "time": {
-              "utcTime": "2027-04-04T16:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/monza-vs-milan/1vlisq#5749930",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Milan",
-              "id": "8564"
-            },
-            "status": {
-              "utcTime": "2027-04-04T16:30:00.000Z",
-              "timezone": "UTC",
-              "started": false,
-              "cancelled": false,
-              "finished": false
-            },
-            "finished": false,
-            "away": {
-              "name": "Monza",
-              "id": "6504"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2027-01-13T20:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/monza-vs-milan/1vlisq#6003677",
-            "league": {
-              "name": "Coppa Italia",
-              "id": "141",
-              "pageUrl": "/leagues/141/overview/coppa-italia"
-            },
-            "home": {
-              "name": "Milan",
-              "id": "8564"
-            },
-            "status": {
-              "utcTime": "2027-01-13T20:00:00.000Z",
-              "timezone": "UTC",
-              "started": false,
-              "cancelled": false,
-              "finished": false
-            },
-            "finished": false,
-            "away": {
-              "name": "Monza",
-              "id": "6504"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-05-24T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/monza-vs-milan/1vlisq#4535607",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Milan",
-              "id": "8564"
-            },
-            "status": {
-              "utcTime": "2025-05-24T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Monza",
-              "id": "6504"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2024-11-02T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/monza-vs-milan/1vlisq#4535375",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Monza",
-              "id": "6504"
-            },
-            "status": {
-              "utcTime": "2024-11-02T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Milan",
-              "id": "8564"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2024-08-13T19:05:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/monza-vs-milan/1vlisq#4594273",
-            "league": {
-              "name": "Club Friendlies",
-              "id": "489",
-              "pageUrl": "/leagues/489/overview/club-friendlies"
-            },
-            "home": {
-              "name": "Milan",
-              "id": "8564"
-            },
-            "status": {
-              "utcTime": "2024-08-13T19:05:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Monza",
-              "id": "6504"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2024-02-18T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/monza-vs-milan/1vlisq#4230783",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Monza",
-              "id": "6504"
-            },
-            "status": {
-              "utcTime": "2024-02-18T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "4 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Milan",
-              "id": "8564"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2023-12-17T11:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/monza-vs-milan/1vlisq#4230688",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Milan",
-              "id": "8564"
-            },
-            "status": {
-              "utcTime": "2023-12-17T11:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Monza",
-              "id": "6504"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2023-08-08T19:05:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/monza-vs-milan/1vlisq#4287971",
-            "league": {
-              "name": "Club Friendlies",
-              "id": "489",
-              "pageUrl": "/leagues/489/overview/club-friendlies"
-            },
-            "home": {
-              "name": "Monza",
-              "id": "6504"
-            },
-            "status": {
-              "utcTime": "2023-08-08T19:05:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "Pen",
-                "shortKey": "penalties_short",
-                "long": "Pen 5 - 6",
-                "longKey": "afterpenalties",
-                "penalties": [
-                  "5",
-                  "6"
-                ]
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Milan",
-              "id": "8564"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2023-02-18T17:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/monza-vs-milan/1vlisq#3919262",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Monza",
-              "id": "6504"
-            },
-            "status": {
-              "utcTime": "2023-02-18T17:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Milan",
-              "id": "8564"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2022-10-22T16:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/monza-vs-milan/1vlisq#3919134",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Milan",
-              "id": "8564"
-            },
-            "status": {
-              "utcTime": "2022-10-22T16:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "4 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Monza",
-              "id": "6504"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2020-09-05T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/monza-vs-milan/1vlisq#3423370",
-            "league": {
-              "name": "Club Friendlies",
-              "id": "489",
-              "pageUrl": "/leagues/489/overview/club-friendlies"
-            },
-            "home": {
-              "name": "Milan",
-              "id": "8564"
-            },
-            "status": {
-              "utcTime": "2020-09-05T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "4 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Monza",
-              "id": "6504"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2015-10-08T16:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/monza-vs-milan/1vlisq#2117542",
-            "league": {
-              "name": "Club Friendlies",
-              "id": "489",
-              "pageUrl": "/leagues/489/overview/club-friendlies"
-            },
-            "home": {
-              "name": "Monza",
-              "id": "6504"
-            },
-            "status": {
-              "utcTime": "2015-10-08T16:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Milan",
-              "id": "8564"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2014-07-20T16:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/monza-vs-milan/1vlisq#1763374",
-            "league": {
-              "name": "Club Friendlies",
-              "id": "489",
-              "pageUrl": "/leagues/489/overview/club-friendlies"
-            },
-            "home": {
-              "name": "Monza",
-              "id": "6504"
-            },
-            "status": {
-              "utcTime": "2014-07-20T16:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Milan",
-              "id": "8564"
-            }
-          }
-        ]
-      },
-      "table": {
-        "leagueId": "55",
-        "url": "https://data.fotmob.com/historic/55/season/36072/table.fot.gz",
-        "teams": [
-          6504,
-          8564
-        ],
-        "tournamentNameForUrl": "Serie A",
-        "parentLeagueId": 55,
-        "countryCode": "ITA"
-      },
-      "top_players": {
-        "homeTopPlayers": [],
-        "awayTopPlayers": []
-      },
-      "team_form": [
-        [
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8535.png",
-            "linkToMatch": "/matches/monza-vs-fiorentina/1vc5x3#5749756",
-            "date": {
-              "utcTime": "2026-11-23T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8535/overview/fiorentina",
-            "tooltipText": {
-              "utcTime": "2026-11-23T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Monza",
-              "homeTeamId": 6504,
-              "homeScore": "3",
-              "awayTeam": "Fiorentina",
-              "awayTeamId": 8535,
-              "awayScore": "0"
-            },
-            "score": "3 - 0",
-            "home": {
-              "id": "6504",
-              "name": "Monza",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "8535",
-              "name": "Fiorentina",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8686.png",
-            "linkToMatch": "/matches/monza-vs-roma/1wp34b#5749760",
-            "date": {
-              "utcTime": "2026-11-29T17:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8686/overview/roma",
-            "tooltipText": {
-              "utcTime": "2026-11-29T17:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Roma",
-              "homeTeamId": 8686,
-              "homeScore": "4",
-              "awayTeam": "Monza",
-              "awayTeamId": 6504,
-              "awayScore": "0"
-            },
-            "score": "4 - 0",
-            "home": {
-              "id": "8686",
-              "name": "Roma",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "6504",
-              "name": "Monza",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10171.png",
-            "linkToMatch": "/matches/monza-vs-como/2as5zy#5749777",
-            "date": {
-              "utcTime": "2026-12-05T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/10171/overview/como",
-            "tooltipText": {
-              "utcTime": "2026-12-05T14:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Monza",
-              "homeTeamId": 6504,
-              "homeScore": "2",
-              "awayTeam": "Como",
-              "awayTeamId": 10171,
-              "awayScore": "0"
-            },
-            "score": "2 - 0",
-            "home": {
-              "id": "6504",
-              "name": "Monza",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "10171",
-              "name": "Como",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9885.png",
-            "linkToMatch": "/matches/monza-vs-juventus/27yw8c#5749784",
-            "date": {
-              "utcTime": "2026-12-14T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/9885/overview/juventus",
-            "tooltipText": {
-              "utcTime": "2026-12-14T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Juventus",
-              "homeTeamId": 9885,
-              "homeScore": "1",
-              "awayTeam": "Monza",
-              "awayTeamId": 6504,
-              "awayScore": "2"
-            },
-            "score": "1 - 2",
-            "home": {
-              "id": "9885",
-              "name": "Juventus",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "6504",
-              "name": "Monza",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7881.png",
-            "linkToMatch": "/matches/monza-vs-venezia/1plx1u#5749799",
-            "date": {
-              "utcTime": "2026-12-20T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/7881/overview/venezia",
-            "tooltipText": {
-              "utcTime": "2026-12-20T14:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Venezia",
-              "homeTeamId": 7881,
-              "homeScore": "1",
-              "awayTeam": "Monza",
-              "awayTeamId": 6504,
-              "awayScore": "2"
-            },
-            "score": "1 - 2",
-            "home": {
-              "id": "7881",
-              "name": "Venezia",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "6504",
-              "name": "Monza",
-              "isOurTeam": true
-            }
-          }
-        ],
-        [
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8529.png",
-            "linkToMatch": "/matches/cagliari-vs-milan/2ezhcz#5749761",
-            "date": {
-              "utcTime": "2026-11-30T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8529/overview/cagliari",
-            "tooltipText": {
-              "utcTime": "2026-11-30T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Cagliari",
-              "homeTeamId": 8529,
-              "homeScore": "0",
-              "awayTeam": "Milan",
-              "awayTeamId": 8564,
-              "awayScore": "1"
-            },
-            "score": "0 - 1",
-            "home": {
-              "id": "8529",
-              "name": "Cagliari",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8564",
-              "name": "Milan",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10167.png",
-            "linkToMatch": "/matches/milan-vs-parma/2wgcrq#5749770",
-            "date": {
-              "utcTime": "2026-12-06T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/10167/overview/parma",
-            "tooltipText": {
-              "utcTime": "2026-12-06T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Milan",
-              "homeTeamId": 8564,
-              "homeScore": "1",
-              "awayTeam": "Parma",
-              "awayTeamId": 10167,
-              "awayScore": "0"
-            },
-            "score": "1 - 0",
-            "home": {
-              "id": "8564",
-              "name": "Milan",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "10167",
-              "name": "Parma",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8472.png",
-            "linkToMatch": "/matches/sunderland-vs-milan/2eemte#6112256",
-            "date": {
-              "utcTime": "2026-12-10T20:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8472/overview/sunderland",
-            "tooltipText": {
-              "utcTime": "2026-12-10T20:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Milan",
-              "homeTeamId": 8564,
-              "homeScore": "3",
-              "awayTeam": "Sunderland",
-              "awayTeamId": 8472,
-              "awayScore": "0"
-            },
-            "score": "3 - 0",
-            "home": {
-              "id": "8564",
-              "name": "Milan",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "8472",
-              "name": "Sunderland",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9875.png",
-            "linkToMatch": "/matches/milan-vs-napoli/2t82b3#5749787",
-            "date": {
-              "utcTime": "2026-12-13T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/9875/overview/napoli",
-            "tooltipText": {
-              "utcTime": "2026-12-13T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Napoli",
-              "homeTeamId": 9875,
-              "homeScore": "1",
-              "awayTeam": "Milan",
-              "awayTeamId": 8564,
-              "awayScore": "1"
-            },
-            "score": "1 - 1",
-            "home": {
-              "id": "9875",
-              "name": "Napoli",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8564",
-              "name": "Milan",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10171.png",
-            "linkToMatch": "/matches/milan-vs-como/2whyl8#5749790",
-            "date": {
-              "utcTime": "2026-12-19T17:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/10171/overview/como",
-            "tooltipText": {
-              "utcTime": "2026-12-19T17:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Milan",
-              "homeTeamId": 8564,
-              "homeScore": "1",
-              "awayTeam": "Como",
-              "awayTeamId": 10171,
-              "awayScore": "1"
-            },
-            "score": "1 - 1",
-            "home": {
-              "id": "8564",
-              "name": "Milan",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "10171",
-              "name": "Como",
-              "isOurTeam": false
-            }
-          }
-        ]
       ],
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [
-          "Injuries"
-        ],
-        "penaltyShootoutEvents": null
-      }
-    },
-    "scores365": null,
-    "espn": null
+      "h2h": [
+        {
+          "title": "Monza vs. AC Milan",
+          "summary": "MIL leads series 4-1",
+          "events": [
+            {
+              "id": "712492",
+              "date": "2025-05-24T18:45:00Z",
+              "competitors": [
+                {
+                  "team": "AC Milan",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": true
+                },
+                {
+                  "team": "Monza",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "712218",
+              "date": "2024-11-02T19:45:00Z",
+              "competitors": [
+                {
+                  "team": "Monza",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "AC Milan",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "679465",
+              "date": "2024-02-18T19:45:00Z",
+              "competitors": [
+                {
+                  "team": "Monza",
+                  "homeAway": "home",
+                  "score": "4",
+                  "winner": true
+                },
+                {
+                  "team": "AC Milan",
+                  "homeAway": "away",
+                  "score": "2",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "679378",
+              "date": "2023-12-17T11:30:00Z",
+              "competitors": [
+                {
+                  "team": "AC Milan",
+                  "homeAway": "home",
+                  "score": "3",
+                  "winner": true
+                },
+                {
+                  "team": "Monza",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "644845",
+              "date": "2023-02-18T17:00:00Z",
+              "competitors": [
+                {
+                  "team": "Monza",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "AC Milan",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "Italian Serie A Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Lazio",
+                "id": "112",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 0.0,
+                  "pointDifferential": 25.0,
+                  "points": 42.0,
+                  "ties": 3.0,
+                  "wins": 13.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Internazionale",
+                "id": "110",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 1.0,
+                  "pointDifferential": 23.0,
+                  "points": 37.0,
+                  "ties": 4.0,
+                  "wins": 11.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "AC Milan",
+                "id": "103",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 1.0,
+                  "pointDifferential": 16.0,
+                  "points": 35.0,
+                  "ties": 5.0,
+                  "wins": 10.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "AS Roma",
+                "id": "104",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 3.0,
+                  "pointDifferential": 24.0,
+                  "points": 33.0,
+                  "ties": 3.0,
+                  "wins": 10.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Como",
+                "id": "2572",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 3.0,
+                  "pointDifferential": 12.0,
+                  "points": 33.0,
+                  "ties": 3.0,
+                  "wins": 10.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Juventus",
+                "id": "111",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 5.0,
+                  "pointDifferential": 10.0,
+                  "points": 27.0,
+                  "ties": 3.0,
+                  "wins": 8.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Frosinone",
+                "id": "4057",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 5.0,
+                  "pointDifferential": 5.0,
+                  "points": 27.0,
+                  "ties": 3.0,
+                  "wins": 8.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Bologna",
+                "id": "107",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 5.0,
+                  "pointDifferential": 4.0,
+                  "points": 25.0,
+                  "ties": 4.0,
+                  "wins": 7.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Atalanta",
+                "id": "105",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 5.0,
+                  "pointDifferential": 1.0,
+                  "points": 23.0,
+                  "ties": 5.0,
+                  "wins": 6.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Napoli",
+                "id": "114",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 5.0,
+                  "pointDifferential": 4.0,
+                  "points": 21.0,
+                  "ties": 6.0,
+                  "wins": 5.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Torino",
+                "id": "239",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 7.0,
+                  "pointDifferential": -3.0,
+                  "points": 19.0,
+                  "ties": 4.0,
+                  "wins": 5.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Monza",
+                "id": "4007",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 9.0,
+                  "pointDifferential": -5.0,
+                  "points": 19.0,
+                  "ties": 1.0,
+                  "wins": 6.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Cagliari",
+                "id": "2925",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 9.0,
+                  "pointDifferential": -11.0,
+                  "points": 17.0,
+                  "ties": 2.0,
+                  "wins": 5.0,
+                  "rank": 13.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Genoa",
+                "id": "3263",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 9.0,
+                  "pointDifferential": -12.0,
+                  "points": 17.0,
+                  "ties": 2.0,
+                  "wins": 5.0,
+                  "rank": 14.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Sassuolo",
+                "id": "3997",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 9.0,
+                  "pointDifferential": -12.0,
+                  "points": 15.0,
+                  "ties": 3.0,
+                  "wins": 4.0,
+                  "rank": 15.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Lecce",
+                "id": "113",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 11.0,
+                  "pointDifferential": -18.0,
+                  "points": 13.0,
+                  "ties": 1.0,
+                  "wins": 4.0,
+                  "rank": 16.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Fiorentina",
+                "id": "109",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 10.0,
+                  "pointDifferential": -13.0,
+                  "points": 12.0,
+                  "ties": 3.0,
+                  "wins": 3.0,
+                  "rank": 17.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Udinese",
+                "id": "118",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 10.0,
+                  "pointDifferential": -15.0,
+                  "points": 12.0,
+                  "ties": 3.0,
+                  "wins": 3.0,
+                  "rank": 18.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Venezia",
+                "id": "17530",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 11.0,
+                  "pointDifferential": -17.0,
+                  "points": 11.0,
+                  "ties": 2.0,
+                  "wins": 3.0,
+                  "rank": 19.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Parma",
+                "id": "115",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 11.0,
+                  "pointDifferential": -18.0,
+                  "points": 11.0,
+                  "ties": 2.0,
+                  "wins": 3.0,
+                  "rank": 20.0,
+                  "overall": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Monza",
+          "events": [
+            {
+              "id": "401875009",
+              "date": "2026-11-23T19:45Z",
+              "opponent": "Fiorentina",
+              "score": "3-0",
+              "result": "W"
+            },
+            {
+              "id": "401874769",
+              "date": "2026-11-29T17:00Z",
+              "opponent": "AS Roma",
+              "score": "4-0",
+              "result": "L"
+            },
+            {
+              "id": "401874975",
+              "date": "2026-12-05T14:00Z",
+              "opponent": "Como",
+              "score": "2-0",
+              "result": "W"
+            },
+            {
+              "id": "401874783",
+              "date": "2026-12-14T19:45Z",
+              "opponent": "Juventus",
+              "score": "2-1",
+              "result": "W"
+            },
+            {
+              "id": "401875118",
+              "date": "2026-12-20T14:00Z",
+              "opponent": "Venezia",
+              "score": "2-1",
+              "result": "W"
+            }
+          ]
+        },
+        {
+          "team": "AC Milan",
+          "events": [
+            {
+              "id": "401875019",
+              "date": "2026-11-30T19:45Z",
+              "opponent": "Cagliari",
+              "score": "1-0",
+              "result": "W"
+            },
+            {
+              "id": "401874995",
+              "date": "2026-12-06T19:45Z",
+              "opponent": "Parma",
+              "score": "1-0",
+              "result": "W"
+            },
+            {
+              "id": "401915493",
+              "date": "2026-12-10T20:00Z",
+              "opponent": "Sunderland",
+              "score": "3-0",
+              "result": "W"
+            },
+            {
+              "id": "401875028",
+              "date": "2026-12-13T19:45Z",
+              "opponent": "Napoli",
+              "score": "1-1",
+              "result": "D"
+            },
+            {
+              "id": "401875044",
+              "date": "2026-12-19T17:00Z",
+              "opponent": "Como",
+              "score": "1-1",
+              "result": "D"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:15:53.323369+00:00",
+    "missing_fields": [
+      "lineup",
+      "score",
+      "injuries"
+    ]
   }
 }

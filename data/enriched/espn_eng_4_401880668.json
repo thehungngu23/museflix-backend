@@ -4,1990 +4,594 @@
   "home": "Rochdale",
   "away": "Chesterfield",
   "sources": {
-    "fotmob": {
-      "match_id": 5838131,
-      "lineup": {
-        "matchId": 5838131,
-        "lineupType": "lastStarting11",
-        "source": "lastStartingLineups",
-        "availableFilters": [
-          "marketValue",
-          "age",
-          "country"
-        ],
-        "homeTeam": {
-          "id": 8493,
-          "name": "Rochdale",
-          "formation": "3-4-2-1",
-          "starters": [
-            {
-              "id": 1338966,
-              "age": 23,
-              "optaId": "514229",
-              "name": "Sam Waller",
-              "positionId": 11,
-              "usualPlayingPositionId": 0,
-              "shirtNumber": "20",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.1,
-                "y": 0.5,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.5,
-                "y": 0.1,
-                "height": 0.192,
-                "width": 1
-              },
-              "marketValue": 150779,
-              "firstName": "Sam",
-              "lastName": "Waller",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 1457968,
-              "age": 21,
-              "optaId": "550610",
-              "name": "Kaiden Wilson",
-              "positionId": 33,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "3",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.292,
-                "y": 0.79,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.21,
-                "y": 0.292,
-                "height": 0.192,
-                "width": 0.29
-              },
-              "marketValue": 446782,
-              "firstName": "Kaiden",
-              "lastName": "Wilson",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 240347,
-              "age": 34,
-              "optaId": "92178",
-              "name": "Ethan Ebanks-Landell",
-              "positionId": 35,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "6",
-              "isCaptain": true,
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.292,
-                "y": 0.5,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.5,
-                "y": 0.292,
-                "height": 0.192,
-                "width": 0.29
-              },
-              "marketValue": 74068,
-              "firstName": "Ethan",
-              "lastName": "Ebanks-Landell",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 1304779,
-              "age": 25,
-              "optaId": "565999",
-              "name": "Bryant Bilongo",
-              "positionId": 37,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "27",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.292,
-                "y": 0.21,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.79,
-                "y": 0.292,
-                "height": 0.192,
-                "width": 0.29
-              },
-              "marketValue": 76950,
-              "firstName": "Bryant",
-              "lastName": "Bilongo",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 793691,
-              "age": 33,
-              "optaId": "231826",
-              "name": "Luke Hannant",
-              "positionId": 62,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "19",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.485,
-                "y": 0.875,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.125,
-                "y": 0.485,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 85998,
-              "firstName": "Luke",
-              "lastName": "Hannant",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 872957,
-              "age": 27,
-              "optaId": "174685",
-              "name": "Edward Francis",
-              "positionId": 64,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "14",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.485,
-                "y": 0.625,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.375,
-                "y": 0.485,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 198548,
-              "firstName": "Edward",
-              "lastName": "Francis",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 807932,
-              "age": 28,
-              "optaId": "225987",
-              "name": "Harvey Gilmour",
-              "positionId": 66,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "8",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.485,
-                "y": 0.375,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.625,
-                "y": 0.485,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 220000,
-              "firstName": "Harvey",
-              "lastName": "Gilmour",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 1313053,
-              "age": 21,
-              "optaId": "494362",
-              "name": "Kane Taylor",
-              "positionId": 68,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "21",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.485,
-                "y": 0.125,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.875,
-                "y": 0.485,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 271500,
-              "firstName": "Kane",
-              "lastName": "Taylor",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 789516,
-              "age": 28,
-              "optaId": "209412",
-              "name": "Ryan East",
-              "positionId": 84,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "4",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.678,
-                "y": 0.7,
-                "height": 0.25,
-                "width": 0.193
-              },
-              "verticalLayout": {
-                "x": 0.3,
-                "y": 0.678,
-                "height": 0.192,
-                "width": 0.4
-              },
-              "marketValue": 92533,
-              "firstName": "Ryan",
-              "lastName": "East",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 426180,
-              "age": 31,
-              "optaId": "153347",
-              "name": "Jamie Allen",
-              "positionId": 86,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "24",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.678,
-                "y": 0.3,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.7,
-                "y": 0.678,
-                "height": 0.192,
-                "width": 0.4
-              },
-              "marketValue": 111826,
-              "firstName": "Jamie",
-              "lastName": "Allen",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 1332788,
-              "age": 21,
-              "optaId": "519684",
-              "name": "Dajaune Brown",
-              "positionId": 105,
-              "usualPlayingPositionId": 3,
-              "shirtNumber": "39",
-              "countryName": "Jamaica",
-              "countryCode": "JAM",
-              "horizontalLayout": {
-                "x": 0.87,
-                "y": 0.5,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.5,
-                "y": 0.87,
-                "height": 0.192,
-                "width": 1
-              },
-              "marketValue": 418079,
-              "firstName": "Dajaune",
-              "lastName": "Brown",
-              "nationalTeamId": 5806,
-              "rankings": null
-            }
-          ],
-          "coach": {
-            "id": 23142,
-            "age": 41,
-            "optaId": "11",
-            "name": "Ian Henderson",
-            "countryName": "England",
-            "countryCode": "ENG",
-            "marketValue": 50000,
-            "firstName": "Ian",
-            "lastName": "Henderson",
-            "nationalTeamId": 8491,
-            "primaryTeamId": 8493,
-            "primaryTeamName": "Rochdale",
-            "usualPlayingPositionId": null,
-            "isCoach": true
-          },
-          "subs": [
-            {
-              "id": 578431,
-              "age": 29,
-              "optaId": "184196",
-              "name": "Laurence Maguire",
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "5",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "marketValue": 165373,
-              "firstName": "Laurence",
-              "lastName": "Maguire",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 243856,
-              "age": 37,
-              "optaId": "58347",
-              "name": "Aden Flint",
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "44",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "marketValue": 76514,
-              "firstName": "Aden",
-              "lastName": "Flint",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 789600,
-              "age": 27,
-              "optaId": "200655",
-              "name": "Glenn Middleton",
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "45",
-              "countryName": "Scotland",
-              "countryCode": "SCO",
-              "marketValue": 175858,
-              "firstName": "Glenn",
-              "lastName": "Middleton",
-              "nationalTeamId": 8498,
-              "rankings": null
-            },
-            {
-              "id": 1298713,
-              "age": 23,
-              "optaId": "501895",
-              "name": "Babajide Adeeko",
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "17",
-              "countryName": "Republic of Ireland",
-              "countryCode": "IRL",
-              "marketValue": 155542,
-              "firstName": "Babajide",
-              "lastName": "Adeeko",
-              "nationalTeamId": 5791,
-              "rankings": null
-            },
-            {
-              "id": 210825,
-              "age": 35,
-              "optaId": "85123",
-              "name": "Jamie Paterson",
-              "usualPlayingPositionId": 3,
-              "shirtNumber": "35",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "marketValue": 78300,
-              "firstName": "Jamie",
-              "lastName": "Paterson",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 1290411,
-              "age": 21,
-              "optaId": "530121",
-              "name": "Zain Silcott-Duberry",
-              "usualPlayingPositionId": 3,
-              "shirtNumber": "11",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "marketValue": 261967,
-              "firstName": "Zain",
-              "lastName": "Silcott-Duberry",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 1111678,
-              "age": 23,
-              "optaId": "497731",
-              "name": "Cian Hayes",
-              "usualPlayingPositionId": 3,
-              "shirtNumber": "7",
-              "countryName": "Republic of Ireland",
-              "countryCode": "IRL",
-              "marketValue": 262991,
-              "firstName": "Cian",
-              "lastName": "Hayes",
-              "nationalTeamId": 5791,
-              "rankings": null
-            }
-          ],
-          "averageStarterAge": 26.9,
-          "totalStarterMarketValue": 2147063,
-          "lastMatch": {
-            "matchId": 5838119,
-            "homeTeamId": 8493,
-            "awayTeamId": 282326,
-            "homeTeamName": "Rochdale",
-            "awayTeamName": "Salford City",
-            "homeScore": 0,
-            "awayScore": 0,
-            "matchDate": "2026-12-29T20:45:00"
-          }
-        },
-        "awayTeam": {
-          "id": 9786,
-          "name": "Chesterfield",
-          "formation": "4-2-3-1",
-          "starters": [
-            {
-              "id": 789639,
-              "age": 26,
-              "optaId": "232946",
-              "name": "Zachary Hemming",
-              "positionId": 11,
-              "usualPlayingPositionId": 0,
-              "shirtNumber": "1",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.1,
-                "y": 0.5,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.5,
-                "y": 0.1,
-                "height": 0.192,
-                "width": 1
-              },
-              "marketValue": 247896,
-              "firstName": "Zachary",
-              "lastName": "Hemming",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 1076698,
-              "age": 28,
-              "optaId": "248677",
-              "name": "Remeao Hutton",
-              "positionId": 32,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "33",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.292,
-                "y": 0.875,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.125,
-                "y": 0.292,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 130465,
-              "firstName": "Remeao",
-              "lastName": "Hutton",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 213066,
-              "age": 39,
-              "optaId": "20460",
-              "name": "Kyle McFadzean",
-              "positionId": 34,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "5",
-              "isCaptain": true,
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.292,
-                "y": 0.625,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.375,
-                "y": 0.292,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 85054,
-              "firstName": "Kyle",
-              "lastName": "McFadzean",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 722756,
-              "age": 30,
-              "optaId": "222434",
-              "name": "Jack Simpson",
-              "positionId": 36,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "6",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.292,
-                "y": 0.375,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.625,
-                "y": 0.292,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 195758,
-              "firstName": "Jack",
-              "lastName": "Simpson",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 628878,
-              "age": 29,
-              "optaId": "176808",
-              "name": "Liam Mandeville",
-              "positionId": 38,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "7",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.292,
-                "y": 0.125,
-                "height": 0.25,
-                "width": 0.385
-              },
-              "verticalLayout": {
-                "x": 0.875,
-                "y": 0.292,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 188780,
-              "firstName": "Liam",
-              "lastName": "Mandeville",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 1077898,
-              "age": 26,
-              "optaId": "227255",
-              "name": "Ryan Stirk",
-              "positionId": 64,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "8",
-              "countryName": "Wales",
-              "countryCode": "WAL",
-              "horizontalLayout": {
-                "x": 0.485,
-                "y": 0.7,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.3,
-                "y": 0.485,
-                "height": 0.192,
-                "width": 0.4
-              },
-              "marketValue": 182750,
-              "firstName": "Ryan",
-              "lastName": "Stirk",
-              "nationalTeamId": 5790,
-              "rankings": null
-            },
-            {
-              "id": 801707,
-              "age": 26,
-              "optaId": "215459",
-              "name": "George McEachran",
-              "positionId": 66,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "20",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.485,
-                "y": 0.3,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.7,
-                "y": 0.485,
-                "height": 0.192,
-                "width": 0.4
-              },
-              "marketValue": 264563,
-              "firstName": "George",
-              "lastName": "McEachran",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 982598,
-              "age": 25,
-              "optaId": "232456",
-              "name": "Dilan Markanday",
-              "positionId": 83,
-              "usualPlayingPositionId": 3,
-              "shirtNumber": "24",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.678,
-                "y": 0.837,
-                "height": 0.25,
-                "width": 0.193
-              },
-              "verticalLayout": {
-                "x": 0.162,
-                "y": 0.678,
-                "height": 0.192,
-                "width": 0.325
-              },
-              "marketValue": 298538,
-              "firstName": "Dilan",
-              "lastName": "Markanday",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 1430852,
-              "age": 22,
-              "optaId": "532377",
-              "name": "Louie Marsh",
-              "positionId": 85,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "18",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.678,
-                "y": 0.5,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.5,
-                "y": 0.678,
-                "height": 0.192,
-                "width": 0.337
-              },
-              "marketValue": 280629,
-              "firstName": "Louie",
-              "lastName": "Marsh",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 736188,
-              "age": 28,
-              "optaId": "225257",
-              "name": "Josh Koroma",
-              "positionId": 87,
-              "usualPlayingPositionId": 3,
-              "shirtNumber": "37",
-              "countryName": "Sierra Leone",
-              "countryCode": "SLE",
-              "horizontalLayout": {
-                "x": 0.678,
-                "y": 0.163,
-                "height": 0.25,
-                "width": 0.385
-              },
-              "verticalLayout": {
-                "x": 0.837,
-                "y": 0.678,
-                "height": 0.192,
-                "width": 0.325
-              },
-              "marketValue": 467574,
-              "firstName": "Josh",
-              "lastName": "Koroma",
-              "nationalTeamId": 5803,
-              "rankings": null
-            },
-            {
-              "id": 1197653,
-              "age": 27,
-              "optaId": "501325",
-              "name": "Lee Bonis",
-              "positionId": 115,
-              "usualPlayingPositionId": 3,
-              "shirtNumber": "10",
-              "countryName": "Northern Ireland",
-              "countryCode": "NIR",
-              "horizontalLayout": {
-                "x": 0.87,
-                "y": 0.5,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.5,
-                "y": 0.87,
-                "height": 0.192,
-                "width": 1
-              },
-              "marketValue": 197338,
-              "firstName": "Lee",
-              "lastName": "Bonis",
-              "nationalTeamId": 10259,
-              "rankings": null
-            }
-          ],
-          "coach": {
-            "id": 25245,
-            "age": 59,
-            "optaId": "27",
-            "name": "Paul Cook",
-            "countryName": "England",
-            "countryCode": "ENG",
-            "firstName": "Paul",
-            "lastName": "Cook",
-            "nationalTeamId": 8491,
-            "primaryTeamId": 9786,
-            "primaryTeamName": "Chesterfield",
-            "usualPlayingPositionId": null,
-            "isCoach": true
-          },
-          "subs": [
-            {
-              "id": 430436,
-              "age": 32,
-              "optaId": "154510",
-              "name": "Ryan Boot",
-              "usualPlayingPositionId": 0,
-              "shirtNumber": "23",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "marketValue": 101940,
-              "firstName": "Ryan",
-              "lastName": "Boot",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 1284082,
-              "age": 22,
-              "optaId": "517179",
-              "name": "Alfie Pond",
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "15",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "marketValue": 278231,
-              "firstName": "Alfie",
-              "lastName": "Pond",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 903584,
-              "age": 27,
-              "optaId": "441199",
-              "name": "Joel Randall",
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "31",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "marketValue": 263696,
-              "firstName": "Joel",
-              "lastName": "Randall",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 1360238,
-              "age": 20,
-              "optaId": "559963",
-              "name": "Kiano Dyer",
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "27",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "marketValue": 592406,
-              "firstName": "Kiano",
-              "lastName": "Dyer",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 170400,
-              "age": 35,
-              "optaId": "60753",
-              "name": "Tom Naylor",
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "4",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "marketValue": 187681,
-              "firstName": "Tom",
-              "lastName": "Naylor",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 890363,
-              "age": 26,
-              "optaId": "439493",
-              "name": "Ruel Sotiriou",
-              "usualPlayingPositionId": 3,
-              "shirtNumber": "17",
-              "countryName": "Cyprus",
-              "countryCode": "CYP",
-              "marketValue": 144297,
-              "firstName": "Ruel",
-              "lastName": "Sotiriou",
-              "nationalTeamId": 5793,
-              "rankings": null
-            },
-            {
-              "id": 1327304,
-              "age": 22,
-              "optaId": "565435",
-              "name": "Fraser Bryden",
-              "usualPlayingPositionId": 3,
-              "shirtNumber": "9",
-              "countryName": "Scotland",
-              "countryCode": "SCO",
-              "marketValue": 241641,
-              "firstName": "Fraser",
-              "lastName": "Bryden",
-              "nationalTeamId": 8498,
-              "rankings": null
-            }
-          ],
-          "averageStarterAge": 28.3,
-          "totalStarterMarketValue": 2539345,
-          "lastMatch": {
-            "matchId": 5838121,
-            "homeTeamId": 10006,
-            "awayTeamId": 9786,
-            "homeTeamName": "Walsall",
-            "awayTeamName": "Chesterfield",
-            "homeScore": 2,
-            "awayScore": 1,
-            "matchDate": "2026-12-29T20:45:00"
-          }
-        }
-      },
-      "stats": null,
-      "h2h": {
-        "summary": [
-          6,
-          7,
-          6
-        ],
-        "matches": [
-          {
-            "time": {
-              "utcTime": "2027-03-26T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/rochdale-vs-chesterfield/2rh3mu#5838294",
-            "league": {
-              "name": "League Two",
-              "id": "109",
-              "pageUrl": "/leagues/109/overview/league-two"
-            },
-            "home": {
-              "name": "Chesterfield",
-              "id": "9786"
-            },
-            "status": {
-              "utcTime": "2027-03-26T15:00:00.000Z",
-              "timezone": "UTC",
-              "started": false,
-              "cancelled": false,
-              "finished": false
-            },
-            "finished": false,
-            "away": {
-              "name": "Rochdale",
-              "id": "8493"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2024-02-24T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/rochdale-vs-chesterfield/2rh3mu#4232240",
-            "league": {
-              "name": "National League",
-              "id": "117",
-              "pageUrl": "/leagues/117/overview/national-league"
-            },
-            "home": {
-              "name": "Chesterfield",
-              "id": "9786"
-            },
-            "status": {
-              "utcTime": "2024-02-24T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Rochdale",
-              "id": "8493"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2023-09-26T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/rochdale-vs-chesterfield/2rh3mu#4231895",
-            "league": {
-              "name": "National League",
-              "id": "117",
-              "pageUrl": "/leagues/117/overview/national-league"
-            },
-            "home": {
-              "name": "Rochdale",
-              "id": "8493"
-            },
-            "status": {
-              "utcTime": "2023-09-26T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Chesterfield",
-              "id": "9786"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2017-03-25T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/rochdale-vs-chesterfield/2rh3mu#2260307",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Chesterfield",
-              "id": "9786"
-            },
-            "status": {
-              "utcTime": "2017-03-25T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Rochdale",
-              "id": "8493"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2016-12-26T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/rochdale-vs-chesterfield/2rh3mu#2260109",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Rochdale",
-              "id": "8493"
-            },
-            "status": {
-              "utcTime": "2016-12-26T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Chesterfield",
-              "id": "9786"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2016-12-06T19:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/rochdale-vs-chesterfield/2rh3mu#2407298",
-            "league": {
-              "name": "EFL Trophy",
-              "id": "142",
-              "pageUrl": "/leagues/142/overview/efl-trophy"
-            },
-            "home": {
-              "name": "Rochdale",
-              "id": "8493"
-            },
-            "status": {
-              "utcTime": "2016-12-06T19:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Chesterfield",
-              "id": "9786"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2016-08-09T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/rochdale-vs-chesterfield/2rh3mu#2261011",
-            "league": {
-              "name": "EFL Cup",
-              "id": "133",
-              "pageUrl": "/leagues/133/overview/efl-cup"
-            },
-            "home": {
-              "name": "Rochdale",
-              "id": "8493"
-            },
-            "status": {
-              "utcTime": "2016-08-09T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Chesterfield",
-              "id": "9786"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2016-01-09T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/rochdale-vs-chesterfield/2rh3mu#1987396",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Rochdale",
-              "id": "8493"
-            },
-            "status": {
-              "utcTime": "2016-01-09T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Chesterfield",
-              "id": "9786"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2015-10-06T18:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/rochdale-vs-chesterfield/2rh3mu#2098978",
-            "league": {
-              "name": "Johnstones Paint Trophy",
-              "id": "142",
-              "pageUrl": "/leagues/142/overview/johnstones-paint-trophy"
-            },
-            "home": {
-              "name": "Rochdale",
-              "id": "8493"
-            },
-            "status": {
-              "utcTime": "2015-10-06T18:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Chesterfield",
-              "id": "9786"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2015-08-22T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/rochdale-vs-chesterfield/2rh3mu#1987126",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Chesterfield",
-              "id": "9786"
-            },
-            "status": {
-              "utcTime": "2015-08-22T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Rochdale",
-              "id": "8493"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2015-02-21T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/rochdale-vs-chesterfield/2rh3mu#1725295",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Rochdale",
-              "id": "8493"
-            },
-            "status": {
-              "utcTime": "2015-02-21T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Chesterfield",
-              "id": "9786"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2014-08-16T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/rochdale-vs-chesterfield/2rh3mu#1724927",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Chesterfield",
-              "id": "9786"
-            },
-            "status": {
-              "utcTime": "2014-08-16T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Rochdale",
-              "id": "8493"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2014-01-21T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/rochdale-vs-chesterfield/2rh3mu#1476039",
-            "league": {
-              "name": "League Two",
-              "id": "109",
-              "pageUrl": "/leagues/109/overview/league-two"
-            },
-            "home": {
-              "name": "Chesterfield",
-              "id": "9786"
-            },
-            "status": {
-              "utcTime": "2014-01-21T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Rochdale",
-              "id": "8493"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2013-11-12T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/rochdale-vs-chesterfield/2rh3mu#1597771",
-            "league": {
-              "name": "Johnstones Paint Trophy",
-              "id": "142",
-              "pageUrl": "/leagues/142/overview/johnstones-paint-trophy"
-            },
-            "home": {
-              "name": "Chesterfield",
-              "id": "9786"
-            },
-            "status": {
-              "utcTime": "2013-11-12T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Rochdale",
-              "id": "8493"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2013-08-17T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/rochdale-vs-chesterfield/2rh3mu#1474617",
-            "league": {
-              "name": "League Two",
-              "id": "109",
-              "pageUrl": "/leagues/109/overview/league-two"
-            },
-            "home": {
-              "name": "Rochdale",
-              "id": "8493"
-            },
-            "status": {
-              "utcTime": "2013-08-17T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Chesterfield",
-              "id": "9786"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2013-02-02T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/rochdale-vs-chesterfield/2rh3mu#1230941",
-            "league": {
-              "name": "League Two",
-              "id": "109",
-              "pageUrl": "/leagues/109/overview/league-two"
-            },
-            "home": {
-              "name": "Rochdale",
-              "id": "8493"
-            },
-            "status": {
-              "utcTime": "2013-02-02T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Chesterfield",
-              "id": "9786"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2012-08-21T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/rochdale-vs-chesterfield/2rh3mu#1230560",
-            "league": {
-              "name": "League Two",
-              "id": "109",
-              "pageUrl": "/leagues/109/overview/league-two"
-            },
-            "home": {
-              "name": "Chesterfield",
-              "id": "9786"
-            },
-            "status": {
-              "utcTime": "2012-08-21T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Rochdale",
-              "id": "8493"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2012-04-21T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/rochdale-vs-chesterfield/2rh3mu#1026390",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Chesterfield",
-              "id": "9786"
-            },
-            "status": {
-              "utcTime": "2012-04-21T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Rochdale",
-              "id": "8493"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2011-10-25T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/rochdale-vs-chesterfield/2rh3mu#1025037",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Rochdale",
-              "id": "8493"
-            },
-            "status": {
-              "utcTime": "2011-10-25T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Chesterfield",
-              "id": "9786"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2011-08-09T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/rochdale-vs-chesterfield/2rh3mu#1023815",
-            "league": {
-              "name": "League Cup",
-              "id": "133",
-              "pageUrl": "/leagues/133/overview/league-cup"
-            },
-            "home": {
-              "name": "Rochdale",
-              "id": "8493"
-            },
-            "status": {
-              "utcTime": "2011-08-09T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 2",
-              "reason": {
-                "short": "AET",
-                "shortKey": "afterextratime_short",
-                "long": "After extra time",
-                "longKey": "afterextra"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Chesterfield",
-              "id": "9786"
-            }
-          }
-        ]
-      },
-      "table": {
-        "leagueId": "109",
-        "url": "https://data.fotmob.com/historic/109/season/1000000505/table.fot.gz",
-        "teams": [
-          8493,
-          9786
-        ],
-        "tournamentNameForUrl": "League Two",
-        "parentLeagueId": 109,
-        "countryCode": "ENG"
-      },
-      "top_players": {
-        "homeTopPlayers": [],
-        "awayTopPlayers": []
-      },
-      "team_form": [
-        [
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10262.png",
-            "linkToMatch": "/matches/rochdale-vs-newport-county/2wpztf#6615126",
-            "date": {
-              "utcTime": "2026-12-05T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/10262/overview/newport-county",
-            "tooltipText": {
-              "utcTime": "2026-12-05T15:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Rochdale",
-              "homeTeamId": 8493,
-              "homeScore": "2",
-              "awayTeam": "Newport County",
-              "awayTeamId": 10262,
-              "awayScore": "3"
-            },
-            "score": "2 - 3",
-            "home": {
-              "id": "8493",
-              "name": "Rochdale",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "10262",
-              "name": "Newport County",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9833.png",
-            "linkToMatch": "/matches/rochdale-vs-exeter-city/2rzjfq#5838080",
-            "date": {
-              "utcTime": "2026-12-12T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/9833/overview/exeter-city",
-            "tooltipText": {
-              "utcTime": "2026-12-12T15:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Exeter City",
-              "homeTeamId": 9833,
-              "homeScore": "3",
-              "awayTeam": "Rochdale",
-              "awayTeamId": 8493,
-              "awayScore": "2"
-            },
-            "score": "3 - 2",
-            "home": {
-              "id": "9833",
-              "name": "Exeter City",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8493",
-              "name": "Rochdale",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10104.png",
-            "linkToMatch": "/matches/rochdale-vs-bristol-rovers/2uyqwc#5838095",
-            "date": {
-              "utcTime": "2026-12-19T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/10104/overview/bristol-rovers",
-            "tooltipText": {
-              "utcTime": "2026-12-19T15:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Rochdale",
-              "homeTeamId": 8493,
-              "homeScore": "1",
-              "awayTeam": "Bristol Rovers",
-              "awayTeamId": 10104,
-              "awayScore": "0"
-            },
-            "score": "1 - 0",
-            "home": {
-              "id": "8493",
-              "name": "Rochdale",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "10104",
-              "name": "Bristol Rovers",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8119.png",
-            "linkToMatch": "/matches/rotherham-united-vs-rochdale/2a5qg7#5838107",
-            "date": {
-              "utcTime": "2026-12-26T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8119/overview/rotherham-united",
-            "tooltipText": {
-              "utcTime": "2026-12-26T15:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Rotherham United",
-              "homeTeamId": 8119,
-              "homeScore": "2",
-              "awayTeam": "Rochdale",
-              "awayTeamId": 8493,
-              "awayScore": "3"
-            },
-            "score": "2 - 3",
-            "home": {
-              "id": "8119",
-              "name": "Rotherham United",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8493",
-              "name": "Rochdale",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/282326.png",
-            "linkToMatch": "/matches/rochdale-vs-salford-city/jfd6l2r#5838119",
-            "date": {
-              "utcTime": "2026-12-29T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/282326/overview/salford-city",
-            "tooltipText": {
-              "utcTime": "2026-12-29T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Rochdale",
-              "homeTeamId": 8493,
-              "homeScore": "0",
-              "awayTeam": "Salford City",
-              "awayTeamId": 282326,
-              "awayScore": "0"
-            },
-            "score": "0 - 0",
-            "home": {
-              "id": "8493",
-              "name": "Rochdale",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "282326",
-              "name": "Salford City",
-              "isOurTeam": false
-            }
-          }
-        ],
-        [
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9785.png",
-            "linkToMatch": "/matches/oldham-athletic-vs-chesterfield/3616q0#1000024701",
-            "date": {
-              "utcTime": "2026-12-08T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/9785/overview/oldham-athletic",
-            "tooltipText": {
-              "utcTime": "2026-12-08T19:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Chesterfield",
-              "homeTeamId": 9786,
-              "homeScore": "0",
-              "awayTeam": "Oldham Athletic",
-              "awayTeamId": 9785,
-              "awayScore": "1"
-            },
-            "score": "0 - 1",
-            "home": {
-              "id": "9786",
-              "name": "Chesterfield",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "9785",
-              "name": "Oldham Athletic",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10005.png",
-            "linkToMatch": "/matches/chesterfield-vs-grimsby-town/38lzpu#5838078",
-            "date": {
-              "utcTime": "2026-12-12T12:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/10005/overview/grimsby-town",
-            "tooltipText": {
-              "utcTime": "2026-12-12T12:30:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Chesterfield",
-              "homeTeamId": 9786,
-              "homeScore": "1",
-              "awayTeam": "Grimsby Town",
-              "awayTeamId": 10005,
-              "awayScore": "0"
-            },
-            "score": "1 - 0",
-            "home": {
-              "id": "9786",
-              "name": "Chesterfield",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "10005",
-              "name": "Grimsby Town",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8671.png",
-            "linkToMatch": "/matches/accrington-stanley-vs-chesterfield/2tf6gv#5838087",
-            "date": {
-              "utcTime": "2026-12-19T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8671/overview/accrington-stanley",
-            "tooltipText": {
-              "utcTime": "2026-12-19T15:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Accrington Stanley",
-              "homeTeamId": 8671,
-              "homeScore": "3",
-              "awayTeam": "Chesterfield",
-              "awayTeamId": 9786,
-              "awayScore": "1"
-            },
-            "score": "3 - 1",
-            "home": {
-              "id": "8671",
-              "name": "Accrington Stanley",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "9786",
-              "name": "Chesterfield",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8651.png",
-            "linkToMatch": "/matches/northampton-town-vs-chesterfield/2t79s9#5838102",
-            "date": {
-              "utcTime": "2026-12-26T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8651/overview/northampton-town",
-            "tooltipText": {
-              "utcTime": "2026-12-26T15:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Chesterfield",
-              "homeTeamId": 9786,
-              "homeScore": "3",
-              "awayTeam": "Northampton Town",
-              "awayTeamId": 8651,
-              "awayScore": "0"
-            },
-            "score": "3 - 0",
-            "home": {
-              "id": "9786",
-              "name": "Chesterfield",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "8651",
-              "name": "Northampton Town",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10006.png",
-            "linkToMatch": "/matches/chesterfield-vs-walsall/38mezm#5838121",
-            "date": {
-              "utcTime": "2026-12-29T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/10006/overview/walsall",
-            "tooltipText": {
-              "utcTime": "2026-12-29T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Walsall",
-              "homeTeamId": 10006,
-              "homeScore": "2",
-              "awayTeam": "Chesterfield",
-              "awayTeamId": 9786,
-              "awayScore": "1"
-            },
-            "score": "2 - 1",
-            "home": {
-              "id": "10006",
-              "name": "Walsall",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "9786",
-              "name": "Chesterfield",
-              "isOurTeam": true
-            }
-          }
-        ]
-      ],
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [],
-        "penaltyShootoutEvents": null
-      }
-    },
     "scores365": null,
-    "espn": null
+    "espn": {
+      "espn_id": "401880668",
+      "league": "eng.4",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Rochdale",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "goalDifference",
+              "displayValue": "-8"
+            },
+            {
+              "name": "totalGoals",
+              "displayValue": "29"
+            },
+            {
+              "name": "goalAssists",
+              "displayValue": "23"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "37"
+            }
+          ]
+        },
+        {
+          "team": "Chesterfield",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "goalDifference",
+              "displayValue": "12"
+            },
+            {
+              "name": "totalGoals",
+              "displayValue": "39"
+            },
+            {
+              "name": "goalAssists",
+              "displayValue": "28"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "27"
+            }
+          ]
+        }
+      ],
+      "h2h": [
+        {
+          "title": "Rochdale vs. Chesterfield",
+          "summary": "Series tied 2-2-1",
+          "events": [
+            {
+              "id": "679920",
+              "date": "2024-02-24T15:00:00Z",
+              "competitors": [
+                {
+                  "team": "Chesterfield",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": false
+                },
+                {
+                  "team": "Rochdale",
+                  "homeAway": "away",
+                  "score": "2",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "679636",
+              "date": "2023-09-26T19:00:00Z",
+              "competitors": [
+                {
+                  "team": "Rochdale",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": false
+                },
+                {
+                  "team": "Chesterfield",
+                  "homeAway": "away",
+                  "score": "2",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "453296",
+              "date": "2017-03-25T15:00:00Z",
+              "competitors": [
+                {
+                  "team": "Chesterfield",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": false
+                },
+                {
+                  "team": "Rochdale",
+                  "homeAway": "away",
+                  "score": "3",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "453494",
+              "date": "2016-12-26T15:00:00Z",
+              "competitors": [
+                {
+                  "team": "Rochdale",
+                  "homeAway": "home",
+                  "score": "3",
+                  "winner": true
+                },
+                {
+                  "team": "Chesterfield",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "468285",
+              "date": "2016-12-06T19:30:00Z",
+              "competitors": [
+                {
+                  "team": "Rochdale",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "Chesterfield",
+                  "homeAway": "away",
+                  "score": "2",
+                  "winner": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "English League Two Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Barnet",
+                "id": "280",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 3.0,
+                  "pointDifferential": 14.0,
+                  "points": 40.0,
+                  "ties": 7.0,
+                  "wins": 11.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Salford City",
+                "id": "4703",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 5.0,
+                  "pointDifferential": 9.0,
+                  "points": 39.0,
+                  "ties": 6.0,
+                  "wins": 11.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Chesterfield",
+                "id": "343",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 7.0,
+                  "pointDifferential": 12.0,
+                  "points": 37.0,
+                  "ties": 4.0,
+                  "wins": 11.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Walsall",
+                "id": "401",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 3.0,
+                  "pointDifferential": 13.0,
+                  "points": 36.0,
+                  "ties": 9.0,
+                  "wins": 9.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Grimsby Town",
+                "id": "386",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 5.0,
+                  "pointDifferential": 11.0,
+                  "points": 35.0,
+                  "ties": 8.0,
+                  "wins": 9.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Tranmere Rovers",
+                "id": "345",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 5.0,
+                  "pointDifferential": 9.0,
+                  "points": 35.0,
+                  "ties": 8.0,
+                  "wins": 9.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Port Vale",
+                "id": "348",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 7.0,
+                  "pointDifferential": 4.0,
+                  "points": 35.0,
+                  "ties": 5.0,
+                  "wins": 10.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Gillingham",
+                "id": "389",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 6.0,
+                  "pointDifferential": 2.0,
+                  "points": 34.0,
+                  "ties": 7.0,
+                  "wins": 9.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Fleetwood Town",
+                "id": "3891",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 6.0,
+                  "pointDifferential": 4.0,
+                  "points": 32.0,
+                  "ties": 8.0,
+                  "wins": 8.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Crewe Alexandra",
+                "id": "396",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 4.0,
+                  "pointDifferential": 0.0,
+                  "points": 32.0,
+                  "ties": 11.0,
+                  "wins": 7.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "York City",
+                "id": "315",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 7.0,
+                  "pointDifferential": 3.0,
+                  "points": 31.0,
+                  "ties": 7.0,
+                  "wins": 8.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Exeter City",
+                "id": "324",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 7.0,
+                  "pointDifferential": 2.0,
+                  "points": 31.0,
+                  "ties": 7.0,
+                  "wins": 8.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Newport County",
+                "id": "635",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 5.0,
+                  "pointDifferential": 6.0,
+                  "points": 29.0,
+                  "ties": 11.0,
+                  "wins": 6.0,
+                  "rank": 13.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Accrington Stanley",
+                "id": "2731",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 6.0,
+                  "pointDifferential": 3.0,
+                  "points": 28.0,
+                  "ties": 10.0,
+                  "wins": 6.0,
+                  "rank": 14.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Cheltenham Town",
+                "id": "320",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 10.0,
+                  "pointDifferential": -5.0,
+                  "points": 28.0,
+                  "ties": 4.0,
+                  "wins": 8.0,
+                  "rank": 15.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Rochdale",
+                "id": "303",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 10.0,
+                  "pointDifferential": -8.0,
+                  "points": 28.0,
+                  "ties": 4.0,
+                  "wins": 8.0,
+                  "rank": 16.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Shrewsbury Town",
+                "id": "302",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 11.0,
+                  "pointDifferential": -13.0,
+                  "points": 25.0,
+                  "ties": 4.0,
+                  "wins": 7.0,
+                  "rank": 17.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Oldham Athletic",
+                "id": "332",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 10.0,
+                  "pointDifferential": -5.0,
+                  "points": 24.0,
+                  "ties": 6.0,
+                  "wins": 6.0,
+                  "rank": 18.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Colchester United",
+                "id": "339",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 10.0,
+                  "pointDifferential": -6.0,
+                  "points": 24.0,
+                  "ties": 6.0,
+                  "wins": 6.0,
+                  "rank": 19.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Northampton Town",
+                "id": "353",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 9.0,
+                  "pointDifferential": -7.0,
+                  "points": 23.0,
+                  "ties": 8.0,
+                  "wins": 5.0,
+                  "rank": 20.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Swindon Town",
+                "id": "341",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 11.0,
+                  "pointDifferential": -12.0,
+                  "points": 23.0,
+                  "ties": 5.0,
+                  "wins": 6.0,
+                  "rank": 21.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Bristol Rovers",
+                "id": "308",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 14.0,
+                  "pointDifferential": -12.0,
+                  "points": 20.0,
+                  "ties": 2.0,
+                  "wins": 6.0,
+                  "rank": 22.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Crawley Town",
+                "id": "2594",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 10.0,
+                  "pointDifferential": -14.0,
+                  "points": 19.0,
+                  "ties": 7.0,
+                  "wins": 4.0,
+                  "rank": 23.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Rotherham United",
+                "id": "402",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 10.0,
+                  "pointDifferential": -10.0,
+                  "points": 17.0,
+                  "ties": 8.0,
+                  "wins": 3.0,
+                  "rank": 24.0,
+                  "overall": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Rochdale",
+          "events": [
+            {
+              "id": "401933798",
+              "date": "2026-12-05T15:00Z",
+              "opponent": "Newport County",
+              "score": "3-2",
+              "result": "L"
+            },
+            {
+              "id": "401881223",
+              "date": "2026-12-12T15:00Z",
+              "opponent": "Exeter City",
+              "score": "3-2",
+              "result": "L"
+            },
+            {
+              "id": "401881208",
+              "date": "2026-12-19T15:00Z",
+              "opponent": "Bristol Rovers",
+              "score": "1-0",
+              "result": "W"
+            },
+            {
+              "id": "401880692",
+              "date": "2026-12-26T15:00Z",
+              "opponent": "Rotherham United",
+              "score": "3-2",
+              "result": "W"
+            },
+            {
+              "id": "401880680",
+              "date": "2026-12-29T19:45Z",
+              "opponent": "Salford City",
+              "score": "0-0",
+              "result": "D"
+            }
+          ]
+        },
+        {
+          "team": "Chesterfield",
+          "events": [
+            {
+              "id": "401936577",
+              "date": "2026-12-08T19:00Z",
+              "opponent": "Oldham Athletic",
+              "score": "1-0",
+              "result": "L"
+            },
+            {
+              "id": "401881225",
+              "date": "2026-12-12T12:30Z",
+              "opponent": "Grimsby Town",
+              "score": "1-0",
+              "result": "W"
+            },
+            {
+              "id": "401881216",
+              "date": "2026-12-19T15:00Z",
+              "opponent": "Accrington Stanley",
+              "score": "3-1",
+              "result": "L"
+            },
+            {
+              "id": "401880697",
+              "date": "2026-12-26T15:00Z",
+              "opponent": "Northampton Town",
+              "score": "3-0",
+              "result": "W"
+            },
+            {
+              "id": "401880678",
+              "date": "2026-12-29T19:45Z",
+              "opponent": "Walsall",
+              "score": "2-1",
+              "result": "L"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:14:07.409031+00:00",
+    "missing_fields": [
+      "lineup",
+      "score",
+      "injuries"
+    ]
   }
 }

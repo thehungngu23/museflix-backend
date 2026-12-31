@@ -4,1004 +4,510 @@
   "home": "Lorient",
   "away": "AJ Auxerre",
   "sources": {
-    "fotmob": {
-      "match_id": 5803030,
-      "lineup": {
-        "matchId": 5803030,
-        "lineupType": "standard",
-        "availableFilters": [
-          "match"
-        ],
-        "homeTeam": {
-          "id": 8689,
-          "name": "Lorient",
-          "unavailable": [
+    "scores365": null,
+    "espn": {
+      "espn_id": "401876364",
+      "league": "fra.1",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Lorient",
+          "homeAway": "home",
+          "statistics": [
             {
-              "id": 1184013,
-              "name": "Bandiougou Fadiga",
-              "unavailability": {
-                "injuryId": 42,
-                "lastUpdated": "2026-12-11T00:21:20Z",
-                "type": "injury",
-                "expectedReturn": "Late December 2026"
-              },
-              "firstName": "Bandiougou",
-              "lastName": "Fadiga"
+              "name": "goalDifference",
+              "displayValue": "3"
             },
             {
-              "id": 1202239,
-              "name": "Mohamed Bamba",
-              "unavailability": {
-                "injuryId": 121,
-                "lastUpdated": "2026-12-18T14:38:34Z",
-                "type": "injury",
-                "expectedReturn": "Early January 2027"
-              },
-              "firstName": "Mohamed",
-              "lastName": "Bamba"
+              "name": "totalGoals",
+              "displayValue": "14"
+            },
+            {
+              "name": "goalAssists",
+              "displayValue": "10"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "11"
             }
           ]
         },
-        "awayTeam": {
-          "id": 8583,
-          "name": "Auxerre",
-          "unavailable": [
+        {
+          "team": "AJ Auxerre",
+          "homeAway": "away",
+          "statistics": [
             {
-              "id": 1305543,
-              "name": "Kévin Danois",
-              "unavailability": {
-                "injuryId": 104,
-                "lastUpdated": "2026-12-03T15:58:13Z",
-                "type": "injury",
-                "expectedReturn": "A few weeks"
-              },
-              "firstName": "Kévin",
-              "lastName": "Danois"
+              "name": "goalDifference",
+              "displayValue": "-13"
             },
             {
-              "id": 904021,
-              "name": "Romain Faivre",
-              "unavailability": {
-                "injuryId": 42,
-                "lastUpdated": "2026-12-19T11:10:23Z",
-                "type": "injury",
-                "expectedReturn": "Early January 2027"
-              },
-              "firstName": "Romain",
-              "lastName": "Faivre"
+              "name": "totalGoals",
+              "displayValue": "16"
             },
             {
-              "id": 1334805,
-              "name": "Lamine Sy",
-              "unavailability": {
-                "injuryId": 70,
-                "lastUpdated": "2026-11-27T16:04:52Z",
-                "type": "injury",
-                "expectedReturn": "Mid January 2027"
-              },
-              "firstName": "Lamine",
-              "lastName": "Sy"
+              "name": "goalAssists",
+              "displayValue": "10"
             },
             {
-              "id": 612212,
-              "name": "Assane Dioussé",
-              "unavailability": {
-                "injuryId": 76,
-                "lastUpdated": "2026-08-20T14:09:36Z",
-                "type": "injury",
-                "expectedReturn": "Early May 2027"
-              },
-              "firstName": "Assane",
-              "lastName": "Dioussé"
-            },
-            {
-              "id": 1273881,
-              "name": "Sékou Fofana",
-              "unavailability": {
-                "injuryId": 47,
-                "lastUpdated": "2026-12-19T11:10:00Z",
-                "type": "injury",
-                "expectedReturn": "Early January 2027"
-              },
-              "firstName": "Sékou",
-              "lastName": "Fofana"
+              "name": "goalsConceded",
+              "displayValue": "29"
             }
           ]
         }
-      },
-      "stats": null,
-      "h2h": {
-        "summary": [
-          3,
-          6,
-          5
-        ],
-        "matches": [
-          {
-            "time": {
-              "utcTime": "2027-04-17T00:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/auxerre-vs-lorient/2gteq5#5803145",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Auxerre",
-              "id": "8583"
-            },
-            "status": {
-              "utcTime": "2027-04-17T00:00:00.000Z",
-              "timezone": "UTC",
-              "started": false,
-              "cancelled": false,
-              "finished": false
-            },
-            "finished": false,
-            "away": {
-              "name": "Lorient",
-              "id": "8689"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2026-03-01T16:15:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/auxerre-vs-lorient/2gteq5#4830667",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Lorient",
-              "id": "8689"
-            },
-            "status": {
-              "utcTime": "2026-03-01T16:15:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Auxerre",
-              "id": "8583"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-08-17T15:15:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/auxerre-vs-lorient/2gteq5#4830459",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Auxerre",
-              "id": "8583"
-            },
-            "status": {
-              "utcTime": "2025-08-17T15:15:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Lorient",
-              "id": "8689"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2023-02-26T12:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/auxerre-vs-lorient/2gteq5#3904525",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Lorient",
-              "id": "8689"
-            },
-            "status": {
-              "utcTime": "2023-02-26T12:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Auxerre",
-              "id": "8583"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2022-09-16T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/auxerre-vs-lorient/2gteq5#3904510",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Auxerre",
-              "id": "8583"
-            },
-            "status": {
-              "utcTime": "2022-09-16T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Lorient",
-              "id": "8689"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2019-12-13T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/auxerre-vs-lorient/2gteq5#3057988",
-            "league": {
-              "name": "Ligue 2",
-              "id": "110",
-              "pageUrl": "/leagues/110/overview/ligue-2"
-            },
-            "home": {
-              "name": "Lorient",
-              "id": "8689"
-            },
-            "status": {
-              "utcTime": "2019-12-13T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Auxerre",
-              "id": "8583"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2019-04-29T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/auxerre-vs-lorient/2gteq5#2774542",
-            "league": {
-              "name": "Ligue 2",
-              "id": "110",
-              "pageUrl": "/leagues/110/overview/ligue-2"
-            },
-            "home": {
-              "name": "Lorient",
-              "id": "8689"
-            },
-            "status": {
-              "utcTime": "2019-04-29T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Auxerre",
-              "id": "8583"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2018-12-03T20:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/auxerre-vs-lorient/2gteq5#2774410",
-            "league": {
-              "name": "Ligue 2",
-              "id": "110",
-              "pageUrl": "/leagues/110/overview/ligue-2"
-            },
-            "home": {
-              "name": "Auxerre",
-              "id": "8583"
-            },
-            "status": {
-              "utcTime": "2018-12-03T20:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Lorient",
-              "id": "8689"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2018-02-17T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/auxerre-vs-lorient/2gteq5#2525682",
-            "league": {
-              "name": "Ligue 2",
-              "id": "110",
-              "pageUrl": "/leagues/110/overview/ligue-2"
-            },
-            "home": {
-              "name": "Lorient",
-              "id": "8689"
-            },
-            "status": {
-              "utcTime": "2018-02-17T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Auxerre",
-              "id": "8583"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2017-09-19T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/auxerre-vs-lorient/2gteq5#2525535",
-            "league": {
-              "name": "Ligue 2",
-              "id": "110",
-              "pageUrl": "/leagues/110/overview/ligue-2"
-            },
-            "home": {
-              "name": "Auxerre",
-              "id": "8583"
-            },
-            "status": {
-              "utcTime": "2017-09-19T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Lorient",
-              "id": "8689"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2012-02-11T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/auxerre-vs-lorient/2gteq5#1019861",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Auxerre",
-              "id": "8583"
-            },
-            "status": {
-              "utcTime": "2012-02-11T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Lorient",
-              "id": "8689"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2011-09-21T17:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/auxerre-vs-lorient/2gteq5#1019447",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Lorient",
-              "id": "8689"
-            },
-            "status": {
-              "utcTime": "2011-09-21T17:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Auxerre",
-              "id": "8583"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2011-07-30T17:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/auxerre-vs-lorient/2gteq5#1064751",
-            "league": {
-              "name": "Club Friendlies",
-              "id": "489",
-              "pageUrl": "/leagues/489/overview/club-friendlies"
-            },
-            "home": {
-              "name": "Lorient",
-              "id": "8689"
-            },
-            "status": {
-              "utcTime": "2011-07-30T17:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Auxerre",
-              "id": "8583"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2011-05-29T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/auxerre-vs-lorient/2gteq5#830544",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Lorient",
-              "id": "8689"
-            },
-            "status": {
-              "utcTime": "2011-05-29T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Auxerre",
-              "id": "8583"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2010-08-07T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/auxerre-vs-lorient/2gteq5#829867",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Auxerre",
-              "id": "8583"
-            },
-            "status": {
-              "utcTime": "2010-08-07T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Lorient",
-              "id": "8689"
-            }
-          }
-        ]
-      },
-      "table": {
-        "leagueId": "53",
-        "url": "https://data.fotmob.com/historic/53/season/1000001834/table.fot.gz",
-        "teams": [
-          8689,
-          8583
-        ],
-        "tournamentNameForUrl": "Ligue 1",
-        "parentLeagueId": 53,
-        "countryCode": "FRA"
-      },
-      "top_players": {
-        "homeTopPlayers": [],
-        "awayTopPlayers": []
-      },
-      "team_form": [
-        [
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9851.png",
-            "linkToMatch": "/matches/lorient-vs-rennes/2uc395#5802993",
-            "date": {
-              "utcTime": "2026-11-22T16:15:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/9851/overview/rennes",
-            "tooltipText": {
-              "utcTime": "2026-11-22T16:15:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Lorient",
-              "homeTeamId": 8689,
-              "homeScore": "1",
-              "awayTeam": "Rennes",
-              "awayTeamId": 9851,
-              "awayScore": "1"
-            },
-            "score": "1 - 1",
-            "home": {
-              "id": "8689",
-              "name": "Lorient",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "9851",
-              "name": "Rennes",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9847.png",
-            "linkToMatch": "/matches/lorient-vs-paris-saint-germain/2uai17#5803007",
-            "date": {
-              "utcTime": "2026-11-28T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/9847/overview/paris-saint-germain",
-            "tooltipText": {
-              "utcTime": "2026-11-28T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Paris Saint-Germain",
-              "homeTeamId": 9847,
-              "homeScore": "2",
-              "awayTeam": "Lorient",
-              "awayTeamId": 8689,
-              "awayScore": "0"
-            },
-            "score": "2 - 0",
-            "home": {
-              "id": "9847",
-              "name": "Paris Saint-Germain",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8689",
-              "name": "Lorient",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9848.png",
-            "linkToMatch": "/matches/lorient-vs-strasbourg/2uawc5#5803015",
-            "date": {
-              "utcTime": "2026-12-05T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/9848/overview/strasbourg",
-            "tooltipText": {
-              "utcTime": "2026-12-05T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Strasbourg",
-              "homeTeamId": 9848,
-              "homeScore": "0",
-              "awayTeam": "Lorient",
-              "awayTeamId": 8689,
-              "awayScore": "2"
-            },
-            "score": "0 - 2",
-            "home": {
-              "id": "9848",
-              "name": "Strasbourg",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8689",
-              "name": "Lorient",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8639.png",
-            "linkToMatch": "/matches/lille-vs-lorient/2he6a1#5803022",
-            "date": {
-              "utcTime": "2026-12-13T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8639/overview/lille",
-            "tooltipText": {
-              "utcTime": "2026-12-13T14:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Lorient",
-              "homeTeamId": 8689,
-              "homeScore": "2",
-              "awayTeam": "Lille",
-              "awayTeamId": 8639,
-              "awayScore": "0"
-            },
-            "score": "2 - 0",
-            "home": {
-              "id": "8689",
-              "name": "Lorient",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "8639",
-              "name": "Lille",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/238901.png",
-            "linkToMatch": "/matches/lorient-vs-stade-bordelais/e2wjdcm#6839092",
-            "date": {
-              "utcTime": "2026-12-18T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/238901/overview/stade-bordelais",
-            "tooltipText": {
-              "utcTime": "2026-12-18T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Stade Bordelais",
-              "homeTeamId": 238901,
-              "homeScore": "1",
-              "awayTeam": "Lorient",
-              "awayTeamId": 8689,
-              "awayScore": "5"
-            },
-            "score": "1 - 5",
-            "home": {
-              "id": "238901",
-              "name": "Stade Bordelais",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8689",
-              "name": "Lorient",
-              "isOurTeam": true
-            }
-          }
-        ],
-        [
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9829.png",
-            "linkToMatch": "/matches/auxerre-vs-monaco/2sxeeb#5802995",
-            "date": {
-              "utcTime": "2026-11-21T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/9829/overview/monaco",
-            "tooltipText": {
-              "utcTime": "2026-11-21T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Monaco",
-              "homeTeamId": 9829,
-              "homeScore": "1",
-              "awayTeam": "Auxerre",
-              "awayTeamId": 8583,
-              "awayScore": "1"
-            },
-            "score": "1 - 1",
-            "home": {
-              "id": "9829",
-              "name": "Monaco",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8583",
-              "name": "Auxerre",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8592.png",
-            "linkToMatch": "/matches/auxerre-vs-marseille/2ftlic#5803001",
-            "date": {
-              "utcTime": "2026-11-29T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8592/overview/marseille",
-            "tooltipText": {
-              "utcTime": "2026-11-29T14:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Auxerre",
-              "homeTeamId": 8583,
-              "homeScore": "0",
-              "awayTeam": "Marseille",
-              "awayTeamId": 8592,
-              "awayScore": "2"
-            },
-            "score": "0 - 2",
-            "home": {
-              "id": "8583",
-              "name": "Auxerre",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "8592",
-              "name": "Marseille",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8639.png",
-            "linkToMatch": "/matches/auxerre-vs-lille/2gax9w#5803010",
-            "date": {
-              "utcTime": "2026-12-05T16:15:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8639/overview/lille",
-            "tooltipText": {
-              "utcTime": "2026-12-05T16:15:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Lille",
-              "homeTeamId": 8639,
-              "homeScore": "1",
-              "awayTeam": "Auxerre",
-              "awayTeamId": 8583,
-              "awayScore": "1"
-            },
-            "score": "1 - 1",
-            "home": {
-              "id": "8639",
-              "name": "Lille",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8583",
-              "name": "Auxerre",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9941.png",
-            "linkToMatch": "/matches/auxerre-vs-toulouse/2u5qiz#5803019",
-            "date": {
-              "utcTime": "2026-12-11T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/9941/overview/toulouse",
-            "tooltipText": {
-              "utcTime": "2026-12-11T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Auxerre",
-              "homeTeamId": 8583,
-              "homeScore": "1",
-              "awayTeam": "Toulouse",
-              "awayTeamId": 9941,
-              "awayScore": "1"
-            },
-            "score": "1 - 1",
-            "home": {
-              "id": "8583",
-              "name": "Auxerre",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "9941",
-              "name": "Toulouse",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1198323.png",
-            "linkToMatch": "/matches/auxerre-vs-cosne-ucs-football/9akxyg9i#6839082",
-            "date": {
-              "utcTime": "2026-12-19T17:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/1198323/overview/cosne-ucs-football",
-            "tooltipText": {
-              "utcTime": "2026-12-19T17:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Cosne UCS Football",
-              "homeTeamId": 1198323,
-              "homeScore": "0",
-              "awayTeam": "Auxerre",
-              "awayTeamId": 8583,
-              "awayScore": "0"
-            },
-            "score": "0 - 0",
-            "home": {
-              "id": "1198323",
-              "name": "Cosne UCS Football",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8583",
-              "name": "Auxerre",
-              "isOurTeam": true
-            }
-          }
-        ]
       ],
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [
-          "Injuries"
-        ],
-        "penaltyShootoutEvents": null
-      }
-    },
-    "scores365": null,
-    "espn": null
+      "h2h": [
+        {
+          "title": "Lorient vs. AJ Auxerre",
+          "summary": "Series tied 2-2-1",
+          "events": [
+            {
+              "id": "746621",
+              "date": "2026-03-01T16:15:00Z",
+              "competitors": [
+                {
+                  "team": "Lorient",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": false
+                },
+                {
+                  "team": "AJ Auxerre",
+                  "homeAway": "away",
+                  "score": "2",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "746413",
+              "date": "2025-08-17T15:15:00Z",
+              "competitors": [
+                {
+                  "team": "AJ Auxerre",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": true
+                },
+                {
+                  "team": "Lorient",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "639854",
+              "date": "2023-02-26T12:00:00Z",
+              "competitors": [
+                {
+                  "team": "Lorient",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "AJ Auxerre",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "639680",
+              "date": "2022-09-16T19:00:00Z",
+              "competitors": [
+                {
+                  "team": "AJ Auxerre",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": false
+                },
+                {
+                  "team": "Lorient",
+                  "homeAway": "away",
+                  "score": "3",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "542416",
+              "date": "2019-12-13T19:00:00Z",
+              "competitors": [
+                {
+                  "team": "Lorient",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": true
+                },
+                {
+                  "team": "AJ Auxerre",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "French Ligue 1 Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Paris Saint-Germain",
+                "id": "160",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 1.0,
+                  "pointDifferential": 19.0,
+                  "points": 35.0,
+                  "ties": 2.0,
+                  "wins": 11.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Marseille",
+                "id": "176",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 5.0,
+                  "pointDifferential": 11.0,
+                  "points": 27.0,
+                  "ties": 0.0,
+                  "wins": 9.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Paris FC",
+                "id": "6851",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 4.0,
+                  "pointDifferential": 8.0,
+                  "points": 24.0,
+                  "ties": 3.0,
+                  "wins": 7.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Lyon",
+                "id": "167",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 5.0,
+                  "pointDifferential": 5.0,
+                  "points": 23.0,
+                  "ties": 2.0,
+                  "wins": 7.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "AS Monaco",
+                "id": "174",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 3.0,
+                  "pointDifferential": 3.0,
+                  "points": 23.0,
+                  "ties": 5.0,
+                  "wins": 6.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Stade Rennais",
+                "id": "169",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 5.0,
+                  "pointDifferential": 2.0,
+                  "points": 23.0,
+                  "ties": 2.0,
+                  "wins": 7.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Lille",
+                "id": "166",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 4.0,
+                  "pointDifferential": 3.0,
+                  "points": 22.0,
+                  "ties": 4.0,
+                  "wins": 6.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Lorient",
+                "id": "273",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 4.0,
+                  "pointDifferential": 3.0,
+                  "points": 22.0,
+                  "ties": 4.0,
+                  "wins": 6.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Brest",
+                "id": "6997",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 5.0,
+                  "pointDifferential": 6.0,
+                  "points": 21.0,
+                  "ties": 3.0,
+                  "wins": 6.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Lens",
+                "id": "175",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 6.0,
+                  "pointDifferential": 5.0,
+                  "points": 20.0,
+                  "ties": 2.0,
+                  "wins": 6.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Nice",
+                "id": "2502",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 6.0,
+                  "pointDifferential": 3.0,
+                  "points": 20.0,
+                  "ties": 2.0,
+                  "wins": 6.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Toulouse",
+                "id": "179",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 4.0,
+                  "pointDifferential": 0.0,
+                  "points": 18.0,
+                  "ties": 6.0,
+                  "wins": 4.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Le Mans",
+                "id": "2697",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 5.0,
+                  "pointDifferential": -7.0,
+                  "points": 15.0,
+                  "ties": 6.0,
+                  "wins": 3.0,
+                  "rank": 13.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Troyes",
+                "id": "170",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 8.0,
+                  "pointDifferential": -11.0,
+                  "points": 14.0,
+                  "ties": 2.0,
+                  "wins": 4.0,
+                  "rank": 14.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Strasbourg",
+                "id": "180",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 9.0,
+                  "pointDifferential": -6.0,
+                  "points": 13.0,
+                  "ties": 1.0,
+                  "wins": 4.0,
+                  "rank": 15.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "AJ Auxerre",
+                "id": "172",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 7.0,
+                  "pointDifferential": -13.0,
+                  "points": 13.0,
+                  "ties": 4.0,
+                  "wins": 3.0,
+                  "rank": 16.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Angers",
+                "id": "7868",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 9.0,
+                  "pointDifferential": -17.0,
+                  "points": 11.0,
+                  "ties": 2.0,
+                  "wins": 3.0,
+                  "rank": 17.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Le Havre AC",
+                "id": "3236",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 10.0,
+                  "pointDifferential": -14.0,
+                  "points": 8.0,
+                  "ties": 2.0,
+                  "wins": 2.0,
+                  "rank": 18.0,
+                  "overall": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Lorient",
+          "events": [
+            {
+              "id": "401876401",
+              "date": "2026-11-22T16:15Z",
+              "opponent": "Stade Rennais",
+              "score": "1-1",
+              "result": "D"
+            },
+            {
+              "id": "401876387",
+              "date": "2026-11-28T19:45Z",
+              "opponent": "Paris Saint-Germain",
+              "score": "2-0",
+              "result": "L"
+            },
+            {
+              "id": "401876379",
+              "date": "2026-12-05T19:45Z",
+              "opponent": "Strasbourg",
+              "score": "2-0",
+              "result": "W"
+            },
+            {
+              "id": "401876372",
+              "date": "2026-12-13T14:00Z",
+              "opponent": "Lille",
+              "score": "2-0",
+              "result": "W"
+            },
+            {
+              "id": "401937579",
+              "date": "2026-12-18T19:45Z",
+              "opponent": "Stade Bordelais",
+              "score": "5-1",
+              "result": "W"
+            }
+          ]
+        },
+        {
+          "team": "AJ Auxerre",
+          "events": [
+            {
+              "id": "401876399",
+              "date": "2026-11-21T19:45Z",
+              "opponent": "AS Monaco",
+              "score": "1-1",
+              "result": "D"
+            },
+            {
+              "id": "401876393",
+              "date": "2026-11-29T14:00Z",
+              "opponent": "Marseille",
+              "score": "2-0",
+              "result": "L"
+            },
+            {
+              "id": "401876384",
+              "date": "2026-12-05T16:15Z",
+              "opponent": "Lille",
+              "score": "1-1",
+              "result": "D"
+            },
+            {
+              "id": "401876375",
+              "date": "2026-12-11T19:45Z",
+              "opponent": "Toulouse",
+              "score": "1-1",
+              "result": "D"
+            },
+            {
+              "id": "401937564",
+              "date": "2026-12-19T17:00Z",
+              "opponent": "Union Cosnoise",
+              "score": "0-0",
+              "result": "W"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:15:36.709221+00:00",
+    "missing_fields": [
+      "lineup",
+      "score",
+      "injuries"
+    ]
   }
 }

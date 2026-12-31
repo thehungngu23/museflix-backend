@@ -4,1372 +4,594 @@
   "home": "Colchester United",
   "away": "Rotherham United",
   "sources": {
-    "fotmob": {
-      "match_id": 5838124,
-      "lineup": {
-        "matchId": 5838124,
-        "lineupType": "lastStarting11",
-        "source": "lastStartingLineups",
-        "availableFilters": [
-          "marketValue",
-          "age",
-          "country"
-        ],
-        "homeTeam": {
-          "id": 8416,
-          "name": "Colchester United",
-          "formation": "4-2-3-1",
-          "starters": [
-            {
-              "id": 1409928,
-              "age": 23,
-              "optaId": "444307",
-              "name": "Thimothée Lo-Tutala",
-              "positionId": 11,
-              "usualPlayingPositionId": 0,
-              "shirtNumber": "22",
-              "countryName": "France",
-              "countryCode": "FRA",
-              "horizontalLayout": {
-                "x": 0.1,
-                "y": 0.5,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.5,
-                "y": 0.1,
-                "height": 0.192,
-                "width": 1
-              },
-              "marketValue": 253419,
-              "firstName": "Thimothée",
-              "lastName": "Lo-Tutala",
-              "nationalTeamId": 6723,
-              "rankings": null
-            },
-            {
-              "id": 607142,
-              "age": 30,
-              "optaId": "168759",
-              "name": "Kane Vincent-Young",
-              "positionId": 32,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "30",
-              "countryName": "Grenada",
-              "countryCode": "GRN",
-              "horizontalLayout": {
-                "x": 0.292,
-                "y": 0.875,
-                "height": 0.25,
-                "width": 0.385
-              },
-              "verticalLayout": {
-                "x": 0.125,
-                "y": 0.292,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 85998,
-              "firstName": "Kane",
-              "lastName": "Vincent-Young",
-              "nationalTeamId": 6548,
-              "rankings": null
-            },
-            {
-              "id": 886088,
-              "age": 27,
-              "optaId": "438820",
-              "name": "Jack Tucker",
-              "positionId": 34,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "5",
-              "isCaptain": true,
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.292,
-                "y": 0.625,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.375,
-                "y": 0.292,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 133826,
-              "firstName": "Jack",
-              "lastName": "Tucker",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 564724,
-              "age": 32,
-              "optaId": "91915",
-              "name": "Sean Raggett",
-              "positionId": 36,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "20",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.292,
-                "y": 0.375,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.625,
-                "y": 0.292,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 85998,
-              "firstName": "Sean",
-              "lastName": "Raggett",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 716860,
-              "age": 31,
-              "optaId": "167810",
-              "name": "Rob Hunt",
-              "positionId": 38,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "2",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.292,
-                "y": 0.125,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.875,
-                "y": 0.292,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 90855,
-              "firstName": "Rob",
-              "lastName": "Hunt",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 1439541,
-              "age": 22,
-              "optaId": "536686",
-              "name": "Ben Perry",
-              "positionId": 64,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "4",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.485,
-                "y": 0.7,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.3,
-                "y": 0.485,
-                "height": 0.192,
-                "width": 0.4
-              },
-              "marketValue": 259877,
-              "firstName": "Ben",
-              "lastName": "Perry",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 1680008,
-              "age": 19,
-              "optaId": "605384",
-              "name": "Moses Sesay",
-              "positionId": 66,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "12",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.485,
-                "y": 0.3,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.7,
-                "y": 0.485,
-                "height": 0.192,
-                "width": 0.4
-              },
-              "marketValue": 395189,
-              "firstName": "Moses",
-              "lastName": "Sesay",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 1113676,
-              "age": 23,
-              "optaId": "482315",
-              "name": "Adrian Akande",
-              "positionId": 83,
-              "usualPlayingPositionId": 3,
-              "shirtNumber": "23",
-              "countryName": "Nigeria",
-              "countryCode": "NGA",
-              "horizontalLayout": {
-                "x": 0.678,
-                "y": 0.837,
-                "height": 0.25,
-                "width": 0.385
-              },
-              "verticalLayout": {
-                "x": 0.162,
-                "y": 0.678,
-                "height": 0.192,
-                "width": 0.325
-              },
-              "marketValue": 150304,
-              "firstName": "Adrian",
-              "lastName": "Akande",
-              "nationalTeamId": 6346,
-              "rankings": null
-            },
-            {
-              "id": 469382,
-              "age": 32,
-              "optaId": "167541",
-              "name": "Jack Payne",
-              "positionId": 85,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "10",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.678,
-                "y": 0.5,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.5,
-                "y": 0.678,
-                "height": 0.192,
-                "width": 0.337
-              },
-              "marketValue": 86380,
-              "firstName": "Jack",
-              "lastName": "Payne",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 571708,
-              "age": 29,
-              "optaId": "195139",
-              "name": "Harry Anderson",
-              "positionId": 87,
-              "usualPlayingPositionId": 3,
-              "shirtNumber": "7",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.678,
-                "y": 0.163,
-                "height": 0.25,
-                "width": 0.193
-              },
-              "verticalLayout": {
-                "x": 0.837,
-                "y": 0.678,
-                "height": 0.192,
-                "width": 0.325
-              },
-              "marketValue": 117440,
-              "firstName": "Harry",
-              "lastName": "Anderson",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 1736496,
-              "age": 21,
-              "optaId": "667895",
-              "name": "Kien Connolly",
-              "positionId": 115,
-              "usualPlayingPositionId": 3,
-              "shirtNumber": "39",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.87,
-                "y": 0.5,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.5,
-                "y": 0.87,
-                "height": 0.192,
-                "width": 1
-              },
-              "firstName": "Kien",
-              "lastName": "Connolly",
-              "nationalTeamId": 8491,
-              "rankings": null
-            }
-          ],
-          "coach": {
-            "id": 662587,
-            "age": 48,
-            "optaId": "34",
-            "name": "Danny Cowley",
-            "countryName": "England",
-            "countryCode": "ENG",
-            "firstName": "Danny",
-            "lastName": "Cowley",
-            "nationalTeamId": 8491,
-            "primaryTeamId": 8416,
-            "primaryTeamName": "Colchester United",
-            "usualPlayingPositionId": null,
-            "isCoach": true
-          },
-          "subs": [
-            {
-              "id": 1187284,
-              "age": 24,
-              "optaId": "248852",
-              "name": "Tom Smith",
-              "usualPlayingPositionId": 0,
-              "shirtNumber": "1",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "marketValue": 147064,
-              "firstName": "Tom",
-              "lastName": "Smith",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 1320637,
-              "age": 22,
-              "optaId": "536412",
-              "name": "Frankie Terry",
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "24",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "marketValue": 179140,
-              "firstName": "Frankie",
-              "lastName": "Terry",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 1666249,
-              "age": 20,
-              "optaId": "599163",
-              "name": "Milton Oni",
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "42",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "firstName": "Milton",
-              "lastName": "Oni",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 1702715,
-              "age": 21,
-              "optaId": "564365",
-              "name": "Max Jolliffe",
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "41",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "firstName": "Max",
-              "lastName": "Jolliffe",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 291278,
-              "age": 31,
-              "optaId": "106980",
-              "name": "Paul Digby",
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "6",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "marketValue": 85998,
-              "firstName": "Paul",
-              "lastName": "Digby",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 1288331,
-              "age": 22,
-              "optaId": "547664",
-              "name": "Jaden Williams",
-              "usualPlayingPositionId": 3,
-              "shirtNumber": "17",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "marketValue": 167581,
-              "firstName": "Jaden",
-              "lastName": "Williams",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 933798,
-              "age": 28,
-              "optaId": "220330",
-              "name": "Beryly Lubala",
-              "usualPlayingPositionId": 3,
-              "shirtNumber": "15",
-              "countryName": "Congo DR",
-              "countryCode": "COD",
-              "marketValue": 111994,
-              "firstName": "Beryly",
-              "lastName": "Lubala",
-              "nationalTeamId": 6321,
-              "rankings": null
-            }
-          ],
-          "averageStarterAge": 26.8,
-          "totalStarterMarketValue": 1659286,
-          "lastMatch": {
-            "matchId": 5838112,
-            "homeTeamId": 8416,
-            "awayTeamId": 8647,
-            "homeTeamName": "Colchester United",
-            "awayTeamName": "Crawley Town",
-            "homeScore": 3,
-            "awayScore": 0,
-            "matchDate": "2026-12-29T20:45:00"
-          }
-        },
-        "awayTeam": {
-          "id": 8119,
-          "name": "Rotherham United",
-          "formation": "4-2-3-1",
-          "starters": [
-            {
-              "id": 1125972,
-              "age": 26,
-              "optaId": "232901",
-              "name": "Ted Cann",
-              "positionId": 11,
-              "usualPlayingPositionId": 0,
-              "shirtNumber": "1",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.1,
-                "y": 0.5,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.5,
-                "y": 0.1,
-                "height": 0.192,
-                "width": 1
-              },
-              "marketValue": 172743,
-              "firstName": "Ted",
-              "lastName": "Cann",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 1081906,
-              "age": 25,
-              "optaId": "486472",
-              "name": "Denzel Hall",
-              "positionId": 32,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "12",
-              "countryName": "Jamaica",
-              "countryCode": "JAM",
-              "horizontalLayout": {
-                "x": 0.292,
-                "y": 0.875,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.125,
-                "y": 0.292,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 363862,
-              "firstName": "Denzel",
-              "lastName": "Hall",
-              "nationalTeamId": 5806,
-              "rankings": null
-            },
-            {
-              "id": 1330846,
-              "age": 22,
-              "optaId": "547675",
-              "name": "Sonny Aljofree",
-              "positionId": 34,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "14",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.292,
-                "y": 0.625,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.375,
-                "y": 0.292,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 502088,
-              "firstName": "Sonny",
-              "lastName": "Aljofree",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 528214,
-              "age": 31,
-              "optaId": "109633",
-              "name": "Dominic Iorfa",
-              "positionId": 36,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "27",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.292,
-                "y": 0.375,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.625,
-                "y": 0.292,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 91954,
-              "firstName": "Dominic",
-              "lastName": "Iorfa",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 1197007,
-              "age": 24,
-              "optaId": "518052",
-              "name": "Kieran Ngwenya",
-              "positionId": 38,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "5",
-              "countryName": "Trinidad and Tobago",
-              "countryCode": "TRI",
-              "horizontalLayout": {
-                "x": 0.292,
-                "y": 0.125,
-                "height": 0.25,
-                "width": 0.385
-              },
-              "verticalLayout": {
-                "x": 0.875,
-                "y": 0.292,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 266569,
-              "firstName": "Kieran",
-              "lastName": "Ngwenya",
-              "nationalTeamId": 7724,
-              "rankings": null
-            },
-            {
-              "id": 906084,
-              "age": 26,
-              "optaId": "441533",
-              "name": "Ossama Ashley",
-              "positionId": 64,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "6",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.485,
-                "y": 0.7,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.3,
-                "y": 0.485,
-                "height": 0.192,
-                "width": 0.4
-              },
-              "marketValue": 140384,
-              "firstName": "Ossama",
-              "lastName": "Ashley",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 1203656,
-              "age": 23,
-              "optaId": "514281",
-              "name": "Brandon Cover",
-              "positionId": 66,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "28",
-              "countryName": "Jamaica",
-              "countryCode": "JAM",
-              "horizontalLayout": {
-                "x": 0.485,
-                "y": 0.3,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.7,
-                "y": 0.485,
-                "height": 0.192,
-                "width": 0.4
-              },
-              "marketValue": 155542,
-              "firstName": "Brandon",
-              "lastName": "Cover",
-              "nationalTeamId": 5806,
-              "rankings": null
-            },
-            {
-              "id": 1432927,
-              "age": 19,
-              "optaId": "556639",
-              "name": "Jayce Fitzgerald",
-              "positionId": 83,
-              "usualPlayingPositionId": 3,
-              "shirtNumber": "15",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.678,
-                "y": 0.837,
-                "height": 0.25,
-                "width": 0.193
-              },
-              "verticalLayout": {
-                "x": 0.162,
-                "y": 0.678,
-                "height": 0.192,
-                "width": 0.325
-              },
-              "marketValue": 520356,
-              "firstName": "Jayce",
-              "lastName": "Fitzgerald",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 1117827,
-              "age": 25,
-              "optaId": "461490",
-              "name": "Josh Austerfield",
-              "positionId": 85,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "4",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.678,
-                "y": 0.5,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.5,
-                "y": 0.678,
-                "height": 0.192,
-                "width": 0.337
-              },
-              "marketValue": 268770,
-              "firstName": "Josh",
-              "lastName": "Austerfield",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 1302716,
-              "age": 23,
-              "optaId": "601496",
-              "name": "Jili Buyabu",
-              "positionId": 87,
-              "usualPlayingPositionId": 3,
-              "shirtNumber": "24",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.678,
-                "y": 0.163,
-                "height": 0.25,
-                "width": 0.385
-              },
-              "verticalLayout": {
-                "x": 0.837,
-                "y": 0.678,
-                "height": 0.192,
-                "width": 0.325
-              },
-              "firstName": "Jili",
-              "lastName": "Buyabu",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 480790,
-              "age": 32,
-              "optaId": "167447",
-              "name": "Paul Mullin",
-              "positionId": 115,
-              "usualPlayingPositionId": 3,
-              "shirtNumber": "10",
-              "isCaptain": true,
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.87,
-                "y": 0.5,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.5,
-                "y": 0.87,
-                "height": 0.192,
-                "width": 1
-              },
-              "marketValue": 209926,
-              "firstName": "Paul",
-              "lastName": "Mullin",
-              "nationalTeamId": 8491,
-              "rankings": null
-            }
-          ],
-          "coach": {
-            "id": 78698,
-            "age": 65,
-            "optaId": "2",
-            "name": "Steve McClaren",
-            "countryName": "England",
-            "countryCode": "ENG",
-            "firstName": "Steve",
-            "lastName": "McClaren",
-            "nationalTeamId": 8491,
-            "primaryTeamId": 8119,
-            "primaryTeamName": "Rotherham United",
-            "usualPlayingPositionId": null,
-            "isCoach": true
-          },
-          "subs": [
-            {
-              "id": 1712233,
-              "age": 20,
-              "optaId": "535017",
-              "name": "Julian Eyestone",
-              "usualPlayingPositionId": 0,
-              "shirtNumber": "13",
-              "countryName": "USA",
-              "countryCode": "USA",
-              "marketValue": 210000,
-              "firstName": "Julian",
-              "lastName": "Eyestone",
-              "nationalTeamId": 6713,
-              "rankings": null
-            },
-            {
-              "id": 1706477,
-              "age": 21,
-              "optaId": "589111",
-              "name": "Lenny Agbaire",
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "18",
-              "countryName": "Scotland",
-              "countryCode": "SCO",
-              "marketValue": 313496,
-              "firstName": "Lenny",
-              "lastName": "Agbaire",
-              "nationalTeamId": 8498,
-              "rankings": null
-            },
-            {
-              "id": 1406433,
-              "age": 22,
-              "optaId": "502263",
-              "name": "Marvin Kaleta",
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "17",
-              "countryName": "Congo DR",
-              "countryCode": "COD",
-              "marketValue": 163769,
-              "firstName": "Marvin",
-              "lastName": "Kaleta",
-              "nationalTeamId": 6321,
-              "rankings": null
-            },
-            {
-              "id": 1077907,
-              "age": 26,
-              "optaId": "232937",
-              "name": "Brandon Williams",
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "33",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "marketValue": 267050,
-              "firstName": "Brandon",
-              "lastName": "Williams",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 938451,
-              "age": 26,
-              "optaId": "442245",
-              "name": "Klaidi Lolos",
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "20",
-              "countryName": "Greece",
-              "countryCode": "GRE",
-              "marketValue": 252536,
-              "firstName": "Klaidi",
-              "lastName": "Lolos",
-              "nationalTeamId": 6383,
-              "rankings": null
-            },
-            {
-              "id": 1713013,
-              "age": 18,
-              "optaId": "685903",
-              "name": "Dean Gardner",
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "39",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "firstName": "Dean",
-              "lastName": "Gardner",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 760753,
-              "age": 29,
-              "optaId": "133072",
-              "name": "Aaron Nemane",
-              "usualPlayingPositionId": 3,
-              "shirtNumber": "23",
-              "countryName": "France",
-              "countryCode": "FRA",
-              "marketValue": 183178,
-              "firstName": "Aaron",
-              "lastName": "Nemane",
-              "nationalTeamId": 6723,
-              "rankings": null
-            }
-          ],
-          "averageStarterAge": 25.5,
-          "totalStarterMarketValue": 2692194,
-          "lastMatch": {
-            "matchId": 5838111,
-            "homeTeamId": 8671,
-            "awayTeamId": 8119,
-            "homeTeamName": "Accrington Stanley",
-            "awayTeamName": "Rotherham United",
-            "homeScore": 3,
-            "awayScore": 3,
-            "matchDate": "2026-12-29T20:45:00"
-          }
-        }
-      },
-      "stats": null,
-      "h2h": {
-        "summary": [
-          0,
-          2,
-          0
-        ],
-        "matches": [
-          {
-            "time": {
-              "utcTime": "2027-03-26T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/rotherham-united-vs-colchester-united/29edo4#5838299",
-            "league": {
-              "name": "League Two",
-              "id": "109",
-              "pageUrl": "/leagues/109/overview/league-two"
-            },
-            "home": {
-              "name": "Rotherham United",
-              "id": "8119"
-            },
-            "status": {
-              "utcTime": "2027-03-26T15:00:00.000Z",
-              "timezone": "UTC",
-              "started": false,
-              "cancelled": false,
-              "finished": false
-            },
-            "finished": false,
-            "away": {
-              "name": "Colchester United",
-              "id": "8416"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2014-03-04T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/rotherham-united-vs-colchester-united/29edo4#1476511",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Colchester United",
-              "id": "8416"
-            },
-            "status": {
-              "utcTime": "2014-03-04T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Rotherham United",
-              "id": "8119"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2013-11-02T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/rotherham-united-vs-colchester-united/29edo4#1476330",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Rotherham United",
-              "id": "8119"
-            },
-            "status": {
-              "utcTime": "2013-11-02T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Colchester United",
-              "id": "8416"
-            }
-          }
-        ]
-      },
-      "table": {
-        "leagueId": "109",
-        "url": "https://data.fotmob.com/historic/109/season/1000000505/table.fot.gz",
-        "teams": [
-          8416,
-          8119
-        ],
-        "tournamentNameForUrl": "League Two",
-        "parentLeagueId": 109,
-        "countryCode": "ENG"
-      },
-      "top_players": {
-        "homeTopPlayers": [],
-        "awayTopPlayers": []
-      },
-      "team_form": [
-        [
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/282326.png",
-            "linkToMatch": "/matches/colchester-united-vs-salford-city/jezuood#5838084",
-            "date": {
-              "utcTime": "2026-12-12T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/282326/overview/salford-city",
-            "tooltipText": {
-              "utcTime": "2026-12-12T15:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Salford City",
-              "homeTeamId": 282326,
-              "homeScore": "1",
-              "awayTeam": "Colchester United",
-              "awayTeamId": 8416,
-              "awayScore": "0"
-            },
-            "score": "1 - 0",
-            "home": {
-              "id": "282326",
-              "name": "Salford City",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8416",
-              "name": "Colchester United",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9799.png",
-            "linkToMatch": "/matches/colchester-united-vs-port-vale/2qs2j7#5837958",
-            "date": {
-              "utcTime": "2026-12-15T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/9799/overview/port-vale",
-            "tooltipText": {
-              "utcTime": "2026-12-15T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Colchester United",
-              "homeTeamId": 8416,
-              "homeScore": "2",
-              "awayTeam": "Port Vale",
-              "awayTeamId": 9799,
-              "awayScore": "1"
-            },
-            "score": "2 - 1",
-            "home": {
-              "id": "8416",
-              "name": "Colchester United",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "9799",
-              "name": "Port Vale",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/45723.png",
-            "linkToMatch": "/matches/colchester-united-vs-fleetwood-town/o8jui2#5838088",
-            "date": {
-              "utcTime": "2026-12-20T13:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/45723/overview/fleetwood-town",
-            "tooltipText": {
-              "utcTime": "2026-12-20T13:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Colchester United",
-              "homeTeamId": 8416,
-              "homeScore": "0",
-              "awayTeam": "Fleetwood Town",
-              "awayTeamId": 45723,
-              "awayScore": "1"
-            },
-            "score": "0 - 1",
-            "home": {
-              "id": "8416",
-              "name": "Colchester United",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "45723",
-              "name": "Fleetwood Town",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8175.png",
-            "linkToMatch": "/matches/barnet-vs-colchester-united/29y9dk#5838099",
-            "date": {
-              "utcTime": "2026-12-26T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8175/overview/barnet",
-            "tooltipText": {
-              "utcTime": "2026-12-26T15:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Barnet",
-              "homeTeamId": 8175,
-              "homeScore": "2",
-              "awayTeam": "Colchester United",
-              "awayTeamId": 8416,
-              "awayScore": "0"
-            },
-            "score": "2 - 0",
-            "home": {
-              "id": "8175",
-              "name": "Barnet",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8416",
-              "name": "Colchester United",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8647.png",
-            "linkToMatch": "/matches/colchester-united-vs-crawley-town/2eoi37#5838112",
-            "date": {
-              "utcTime": "2026-12-29T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8647/overview/crawley-town",
-            "tooltipText": {
-              "utcTime": "2026-12-29T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Colchester United",
-              "homeTeamId": 8416,
-              "homeScore": "3",
-              "awayTeam": "Crawley Town",
-              "awayTeamId": 8647,
-              "awayScore": "0"
-            },
-            "score": "3 - 0",
-            "home": {
-              "id": "8416",
-              "name": "Colchester United",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "8647",
-              "name": "Crawley Town",
-              "isOurTeam": false
-            }
-          }
-        ],
-        [
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10104.png",
-            "linkToMatch": "/matches/rotherham-united-vs-bristol-rovers/2qv5pb#6615133",
-            "date": {
-              "utcTime": "2026-12-05T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/10104/overview/bristol-rovers",
-            "tooltipText": {
-              "utcTime": "2026-12-05T15:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Rotherham United",
-              "homeTeamId": 8119,
-              "homeScore": "3",
-              "awayTeam": "Bristol Rovers",
-              "awayTeamId": 10104,
-              "awayScore": "0"
-            },
-            "score": "3 - 0",
-            "home": {
-              "id": "8119",
-              "name": "Rotherham United",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "10104",
-              "name": "Bristol Rovers",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10006.png",
-            "linkToMatch": "/matches/rotherham-united-vs-walsall/2pszea#5838083",
-            "date": {
-              "utcTime": "2026-12-12T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/10006/overview/walsall",
-            "tooltipText": {
-              "utcTime": "2026-12-12T15:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Rotherham United",
-              "homeTeamId": 8119,
-              "homeScore": "0",
-              "awayTeam": "Walsall",
-              "awayTeamId": 10006,
-              "awayScore": "2"
-            },
-            "score": "0 - 2",
-            "home": {
-              "id": "8119",
-              "name": "Rotherham United",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "10006",
-              "name": "Walsall",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9799.png",
-            "linkToMatch": "/matches/rotherham-united-vs-port-vale/2nl26g#5838094",
-            "date": {
-              "utcTime": "2026-12-19T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/9799/overview/port-vale",
-            "tooltipText": {
-              "utcTime": "2026-12-19T15:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Port Vale",
-              "homeTeamId": 9799,
-              "homeScore": "3",
-              "awayTeam": "Rotherham United",
-              "awayTeamId": 8119,
-              "awayScore": "1"
-            },
-            "score": "3 - 1",
-            "home": {
-              "id": "9799",
-              "name": "Port Vale",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8119",
-              "name": "Rotherham United",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8493.png",
-            "linkToMatch": "/matches/rotherham-united-vs-rochdale/2a5qg7#5838107",
-            "date": {
-              "utcTime": "2026-12-26T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8493/overview/rochdale",
-            "tooltipText": {
-              "utcTime": "2026-12-26T15:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Rotherham United",
-              "homeTeamId": 8119,
-              "homeScore": "2",
-              "awayTeam": "Rochdale",
-              "awayTeamId": 8493,
-              "awayScore": "3"
-            },
-            "score": "2 - 3",
-            "home": {
-              "id": "8119",
-              "name": "Rotherham United",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "8493",
-              "name": "Rochdale",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8671.png",
-            "linkToMatch": "/matches/rotherham-united-vs-accrington-stanley/2bxggs#5838111",
-            "date": {
-              "utcTime": "2026-12-29T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8671/overview/accrington-stanley",
-            "tooltipText": {
-              "utcTime": "2026-12-29T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Accrington Stanley",
-              "homeTeamId": 8671,
-              "homeScore": "3",
-              "awayTeam": "Rotherham United",
-              "awayTeamId": 8119,
-              "awayScore": "3"
-            },
-            "score": "3 - 3",
-            "home": {
-              "id": "8671",
-              "name": "Accrington Stanley",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8119",
-              "name": "Rotherham United",
-              "isOurTeam": true
-            }
-          }
-        ]
-      ],
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [],
-        "penaltyShootoutEvents": null
-      }
-    },
     "scores365": null,
-    "espn": null
+    "espn": {
+      "espn_id": "401880675",
+      "league": "eng.4",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Colchester United",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "goalDifference",
+              "displayValue": "-6"
+            },
+            {
+              "name": "totalGoals",
+              "displayValue": "23"
+            },
+            {
+              "name": "goalAssists",
+              "displayValue": "16"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "29"
+            }
+          ]
+        },
+        {
+          "team": "Rotherham United",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "goalDifference",
+              "displayValue": "-10"
+            },
+            {
+              "name": "totalGoals",
+              "displayValue": "29"
+            },
+            {
+              "name": "goalAssists",
+              "displayValue": "19"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "39"
+            }
+          ]
+        }
+      ],
+      "h2h": [
+        {
+          "title": "Colchester United vs. Rotherham United",
+          "summary": "COL leads series 2-1-2",
+          "events": [
+            {
+              "id": "388064",
+              "date": "2014-03-04T19:45:00Z",
+              "competitors": [
+                {
+                  "team": "Colchester United",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "Rotherham United",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "368235",
+              "date": "2013-11-02T15:00:00Z",
+              "competitors": [
+                {
+                  "team": "Rotherham United",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": false
+                },
+                {
+                  "team": "Colchester United",
+                  "homeAway": "away",
+                  "score": "2",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "186078",
+              "date": "2006-04-29T14:00:00Z",
+              "competitors": [
+                {
+                  "team": "Colchester United",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": true
+                },
+                {
+                  "team": "Rotherham United",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "184836",
+              "date": "2005-11-12T14:00:00Z",
+              "competitors": [
+                {
+                  "team": "Rotherham United",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": false
+                },
+                {
+                  "team": "Colchester United",
+                  "homeAway": "away",
+                  "score": "2",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "123583",
+              "date": "2003-09-23T18:45:00Z",
+              "competitors": [
+                {
+                  "team": "Rotherham United",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": true
+                },
+                {
+                  "team": "Colchester United",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "English League Two Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Barnet",
+                "id": "280",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 3.0,
+                  "pointDifferential": 14.0,
+                  "points": 40.0,
+                  "ties": 7.0,
+                  "wins": 11.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Salford City",
+                "id": "4703",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 5.0,
+                  "pointDifferential": 9.0,
+                  "points": 39.0,
+                  "ties": 6.0,
+                  "wins": 11.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Chesterfield",
+                "id": "343",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 7.0,
+                  "pointDifferential": 12.0,
+                  "points": 37.0,
+                  "ties": 4.0,
+                  "wins": 11.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Walsall",
+                "id": "401",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 3.0,
+                  "pointDifferential": 13.0,
+                  "points": 36.0,
+                  "ties": 9.0,
+                  "wins": 9.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Grimsby Town",
+                "id": "386",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 5.0,
+                  "pointDifferential": 11.0,
+                  "points": 35.0,
+                  "ties": 8.0,
+                  "wins": 9.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Tranmere Rovers",
+                "id": "345",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 5.0,
+                  "pointDifferential": 9.0,
+                  "points": 35.0,
+                  "ties": 8.0,
+                  "wins": 9.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Port Vale",
+                "id": "348",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 7.0,
+                  "pointDifferential": 4.0,
+                  "points": 35.0,
+                  "ties": 5.0,
+                  "wins": 10.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Gillingham",
+                "id": "389",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 6.0,
+                  "pointDifferential": 2.0,
+                  "points": 34.0,
+                  "ties": 7.0,
+                  "wins": 9.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Fleetwood Town",
+                "id": "3891",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 6.0,
+                  "pointDifferential": 4.0,
+                  "points": 32.0,
+                  "ties": 8.0,
+                  "wins": 8.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Crewe Alexandra",
+                "id": "396",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 4.0,
+                  "pointDifferential": 0.0,
+                  "points": 32.0,
+                  "ties": 11.0,
+                  "wins": 7.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "York City",
+                "id": "315",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 7.0,
+                  "pointDifferential": 3.0,
+                  "points": 31.0,
+                  "ties": 7.0,
+                  "wins": 8.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Exeter City",
+                "id": "324",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 7.0,
+                  "pointDifferential": 2.0,
+                  "points": 31.0,
+                  "ties": 7.0,
+                  "wins": 8.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Newport County",
+                "id": "635",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 5.0,
+                  "pointDifferential": 6.0,
+                  "points": 29.0,
+                  "ties": 11.0,
+                  "wins": 6.0,
+                  "rank": 13.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Accrington Stanley",
+                "id": "2731",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 6.0,
+                  "pointDifferential": 3.0,
+                  "points": 28.0,
+                  "ties": 10.0,
+                  "wins": 6.0,
+                  "rank": 14.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Cheltenham Town",
+                "id": "320",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 10.0,
+                  "pointDifferential": -5.0,
+                  "points": 28.0,
+                  "ties": 4.0,
+                  "wins": 8.0,
+                  "rank": 15.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Rochdale",
+                "id": "303",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 10.0,
+                  "pointDifferential": -8.0,
+                  "points": 28.0,
+                  "ties": 4.0,
+                  "wins": 8.0,
+                  "rank": 16.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Shrewsbury Town",
+                "id": "302",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 11.0,
+                  "pointDifferential": -13.0,
+                  "points": 25.0,
+                  "ties": 4.0,
+                  "wins": 7.0,
+                  "rank": 17.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Oldham Athletic",
+                "id": "332",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 10.0,
+                  "pointDifferential": -5.0,
+                  "points": 24.0,
+                  "ties": 6.0,
+                  "wins": 6.0,
+                  "rank": 18.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Colchester United",
+                "id": "339",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 10.0,
+                  "pointDifferential": -6.0,
+                  "points": 24.0,
+                  "ties": 6.0,
+                  "wins": 6.0,
+                  "rank": 19.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Northampton Town",
+                "id": "353",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 9.0,
+                  "pointDifferential": -7.0,
+                  "points": 23.0,
+                  "ties": 8.0,
+                  "wins": 5.0,
+                  "rank": 20.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Swindon Town",
+                "id": "341",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 11.0,
+                  "pointDifferential": -12.0,
+                  "points": 23.0,
+                  "ties": 5.0,
+                  "wins": 6.0,
+                  "rank": 21.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Bristol Rovers",
+                "id": "308",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 14.0,
+                  "pointDifferential": -12.0,
+                  "points": 20.0,
+                  "ties": 2.0,
+                  "wins": 6.0,
+                  "rank": 22.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Crawley Town",
+                "id": "2594",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 10.0,
+                  "pointDifferential": -14.0,
+                  "points": 19.0,
+                  "ties": 7.0,
+                  "wins": 4.0,
+                  "rank": 23.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Rotherham United",
+                "id": "402",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 10.0,
+                  "pointDifferential": -10.0,
+                  "points": 17.0,
+                  "ties": 8.0,
+                  "wins": 3.0,
+                  "rank": 24.0,
+                  "overall": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Colchester United",
+          "events": [
+            {
+              "id": "401881219",
+              "date": "2026-12-12T15:00Z",
+              "opponent": "Salford City",
+              "score": "1-0",
+              "result": "L"
+            },
+            {
+              "id": "401881345",
+              "date": "2026-12-15T19:45Z",
+              "opponent": "Port Vale",
+              "score": "2-1",
+              "result": "W"
+            },
+            {
+              "id": "401881215",
+              "date": "2026-12-20T13:00Z",
+              "opponent": "Fleetwood Town",
+              "score": "1-0",
+              "result": "L"
+            },
+            {
+              "id": "401880700",
+              "date": "2026-12-26T15:00Z",
+              "opponent": "Barnet",
+              "score": "2-0",
+              "result": "L"
+            },
+            {
+              "id": "401880687",
+              "date": "2026-12-29T19:45Z",
+              "opponent": "Crawley Town",
+              "score": "3-0",
+              "result": "W"
+            }
+          ]
+        },
+        {
+          "team": "Rotherham United",
+          "events": [
+            {
+              "id": "401933802",
+              "date": "2026-12-05T15:00Z",
+              "opponent": "Bristol Rovers",
+              "score": "3-0",
+              "result": "W"
+            },
+            {
+              "id": "401881220",
+              "date": "2026-12-12T15:00Z",
+              "opponent": "Walsall",
+              "score": "2-0",
+              "result": "L"
+            },
+            {
+              "id": "401881209",
+              "date": "2026-12-19T15:00Z",
+              "opponent": "Port Vale",
+              "score": "3-1",
+              "result": "L"
+            },
+            {
+              "id": "401880692",
+              "date": "2026-12-26T15:00Z",
+              "opponent": "Rochdale",
+              "score": "3-2",
+              "result": "L"
+            },
+            {
+              "id": "401880688",
+              "date": "2026-12-29T19:45Z",
+              "opponent": "Accrington Stanley",
+              "score": "3-3",
+              "result": "D"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:14:15.992130+00:00",
+    "missing_fields": [
+      "lineup",
+      "score",
+      "injuries"
+    ]
   }
 }

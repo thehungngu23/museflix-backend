@@ -4,451 +4,414 @@
   "home": "Al Diriyah",
   "away": "Al Shabab",
   "sources": {
-    "fotmob": {
-      "match_id": 1000021511,
-      "lineup": {
-        "matchId": 1000021511,
-        "lineupType": "standard",
-        "availableFilters": [
-          "match"
-        ],
-        "homeTeam": {
-          "id": 1787233,
-          "name": "Al Diriyah",
-          "unavailable": []
+    "scores365": null,
+    "espn": {
+      "espn_id": "401900438",
+      "league": "ksa.1",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Al Diriyah",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "goalDifference",
+              "displayValue": "-2"
+            },
+            {
+              "name": "totalGoals",
+              "displayValue": "18"
+            },
+            {
+              "name": "goalAssists",
+              "displayValue": "5"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "20"
+            }
+          ]
         },
-        "awayTeam": {
-          "id": 101916,
-          "name": "Al Shabab",
-          "unavailable": [
+        {
+          "team": "Al Shabab",
+          "homeAway": "away",
+          "statistics": [
             {
-              "id": 824687,
-              "name": "Abdulrahman Al Obud",
-              "unavailability": {
-                "injuryId": 15,
-                "lastUpdated": "2026-12-12T05:04:06Z",
-                "type": "injury",
-                "expectedReturn": "Mid January 2027"
-              },
-              "firstName": "Abdulrahman",
-              "lastName": "Al Obud"
+              "name": "goalDifference",
+              "displayValue": "8"
             },
             {
-              "id": 1840326,
-              "name": "Adel Qasem",
-              "unavailability": {
-                "injuryId": 74,
-                "lastUpdated": "2026-12-12T04:59:20Z",
-                "type": "injury",
-                "expectedReturn": "A few weeks"
-              },
-              "firstName": "Adel",
-              "lastName": "Qasem"
+              "name": "totalGoals",
+              "displayValue": "31"
             },
             {
-              "id": 1435697,
-              "name": "Mohammed Essa Hurbush",
-              "unavailability": {
-                "injuryId": 76,
-                "lastUpdated": "2026-10-05T07:34:44Z",
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Mohammed Essa",
-              "lastName": "Hurbush"
+              "name": "goalAssists",
+              "displayValue": "14"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "23"
             }
           ]
         }
-      },
-      "stats": null,
-      "h2h": {
-        "summary": [
-          0,
-          0,
-          0
-        ],
-        "matches": [
-          {
-            "time": {
-              "utcTime": "2027-05-28T00:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/al-shabab-vs-al-diriyah/mrrgaxlw#1000021664",
-            "league": {
-              "name": "Saudi Pro League",
-              "id": "536",
-              "pageUrl": "/leagues/536/overview/saudi-pro-league"
-            },
-            "home": {
-              "name": "Al Shabab",
-              "id": "101916"
-            },
-            "status": {
-              "utcTime": "2027-05-28T00:00:00.000Z",
-              "timezone": "UTC",
-              "started": false,
-              "cancelled": false,
-              "finished": false
-            },
-            "finished": false,
-            "away": {
-              "name": "Al Diriyah",
-              "id": "1787233"
-            }
-          }
-        ]
-      },
-      "table": {
-        "leagueId": "536",
-        "url": "https://data.fotmob.com/historic/536/season/1000000494/table.fot.gz",
-        "teams": [
-          1787233,
-          101916
-        ],
-        "tournamentNameForUrl": "Saudi Pro League",
-        "parentLeagueId": 536,
-        "countryCode": "KSA"
-      },
-      "top_players": {
-        "homeTopPlayers": [],
-        "awayTopPlayers": []
-      },
-      "team_form": [
-        [
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1699505.png",
-            "linkToMatch": "/matches/neom-sc-vs-al-diriyah/25ki5tzws#5970184",
-            "date": {
-              "utcTime": "2026-10-30T14:50:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/1699505/overview/neom-sc",
-            "tooltipText": {
-              "utcTime": "2026-10-30T14:50:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Al Diriyah",
-              "homeTeamId": 1787233,
-              "homeScore": "1",
-              "awayTeam": "Neom SC",
-              "awayTeamId": 1699505,
-              "awayScore": "2"
-            },
-            "score": "1 - 2",
-            "home": {
-              "id": "1787233",
-              "name": "Al Diriyah",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "1699505",
-              "name": "Neom SC",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/205687.png",
-            "linkToMatch": "/matches/al-faisaly-vs-al-diriyah/pcali137#1000021475",
-            "date": {
-              "utcTime": "2026-11-26T17:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/205687/overview/al-faisaly",
-            "tooltipText": {
-              "utcTime": "2026-11-26T17:30:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Al-Faisaly",
-              "homeTeamId": 205687,
-              "homeScore": "2",
-              "awayTeam": "Al Diriyah",
-              "awayTeamId": 1787233,
-              "awayScore": "2"
-            },
-            "score": "2 - 2",
-            "home": {
-              "id": "205687",
-              "name": "Al-Faisaly",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "1787233",
-              "name": "Al Diriyah",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/2529.png",
-            "linkToMatch": "/matches/al-hilal-vs-al-diriyah/kfry46is#1000021479",
-            "date": {
-              "utcTime": "2026-12-03T17:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/2529/overview/al-hilal",
-            "tooltipText": {
-              "utcTime": "2026-12-03T17:30:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Al Hilal",
-              "homeTeamId": 2529,
-              "homeScore": "3",
-              "awayTeam": "Al Diriyah",
-              "awayTeamId": 1787233,
-              "awayScore": "0"
-            },
-            "score": "3 - 0",
-            "home": {
-              "id": "2529",
-              "name": "Al Hilal",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "1787233",
-              "name": "Al Diriyah",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/582749.png",
-            "linkToMatch": "/matches/al-fayha-vs-al-diriyah/zu5y9sce#1000021493",
-            "date": {
-              "utcTime": "2026-12-10T17:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/582749/overview/al-fayha",
-            "tooltipText": {
-              "utcTime": "2026-12-10T17:30:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Al Diriyah",
-              "homeTeamId": 1787233,
-              "homeScore": "1",
-              "awayTeam": "Al-Fayha",
-              "awayTeamId": 582749,
-              "awayScore": "1"
-            },
-            "score": "1 - 1",
-            "home": {
-              "id": "1787233",
-              "name": "Al Diriyah",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "582749",
-              "name": "Al-Fayha",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/550433.png",
-            "linkToMatch": "/matches/al-khaleej-vs-al-diriyah/yv7yellw#1000021500",
-            "date": {
-              "utcTime": "2026-12-18T13:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/550433/overview/al-khaleej",
-            "tooltipText": {
-              "utcTime": "2026-12-18T13:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Al Khaleej",
-              "homeTeamId": 550433,
-              "homeScore": "1",
-              "awayTeam": "Al Diriyah",
-              "awayTeamId": 1787233,
-              "awayScore": "5"
-            },
-            "score": "1 - 5",
-            "home": {
-              "id": "550433",
-              "name": "Al Khaleej",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "1787233",
-              "name": "Al Diriyah",
-              "isOurTeam": true
-            }
-          }
-        ],
-        [
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/150414.png",
-            "linkToMatch": "/matches/al-shabab-vs-abha/emi1239#1000021469",
-            "date": {
-              "utcTime": "2026-11-26T15:05:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/150414/overview/abha",
-            "tooltipText": {
-              "utcTime": "2026-11-26T15:05:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Abha",
-              "homeTeamId": 150414,
-              "homeScore": "0",
-              "awayTeam": "Al Shabab",
-              "awayTeamId": 101916,
-              "awayScore": "1"
-            },
-            "score": "0 - 1",
-            "home": {
-              "id": "150414",
-              "name": "Abha",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "101916",
-              "name": "Al Shabab",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/101915.png",
-            "linkToMatch": "/matches/al-ettifaq-vs-al-shabab/9jk5e00#1000021483",
-            "date": {
-              "utcTime": "2026-12-03T14:40:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/101915/overview/al-ettifaq",
-            "tooltipText": {
-              "utcTime": "2026-12-03T14:40:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Al Shabab",
-              "homeTeamId": 101916,
-              "homeScore": "1",
-              "awayTeam": "Al-Ettifaq",
-              "awayTeamId": 101915,
-              "awayScore": "0"
-            },
-            "score": "1 - 0",
-            "home": {
-              "id": "101916",
-              "name": "Al Shabab",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "101915",
-              "name": "Al-Ettifaq",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/101918.png",
-            "linkToMatch": "/matches/al-shabab-vs-al-nassr-fc/9jkihu5#1000021491",
-            "date": {
-              "utcTime": "2026-12-12T16:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/101918/overview/al-nassr-fc",
-            "tooltipText": {
-              "utcTime": "2026-12-12T16:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Al Nassr FC",
-              "homeTeamId": 101918,
-              "homeScore": "2",
-              "awayTeam": "Al Shabab",
-              "awayTeamId": 101916,
-              "awayScore": "1"
-            },
-            "score": "2 - 1",
-            "home": {
-              "id": "101918",
-              "name": "Al Nassr FC",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "101916",
-              "name": "Al Shabab",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1699505.png",
-            "linkToMatch": "/matches/al-shabab-vs-neom-sc/kpe764h8#1000021502",
-            "date": {
-              "utcTime": "2026-12-16T14:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/1699505/overview/neom-sc",
-            "tooltipText": {
-              "utcTime": "2026-12-16T14:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Al Shabab",
-              "homeTeamId": 101916,
-              "homeScore": "4",
-              "awayTeam": "Neom SC",
-              "awayTeamId": 1699505,
-              "awayScore": "2"
-            },
-            "score": "4 - 2",
-            "home": {
-              "id": "101916",
-              "name": "Al Shabab",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "1699505",
-              "name": "Neom SC",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8577.png",
-            "linkToMatch": "/matches/al-ittihad-vs-al-shabab/2syet10#5970157",
-            "date": {
-              "utcTime": "2026-12-21T17:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8577/overview/al-ittihad",
-            "tooltipText": {
-              "utcTime": "2026-12-21T17:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Al Ittihad",
-              "homeTeamId": 8577,
-              "homeScore": "4",
-              "awayTeam": "Al Shabab",
-              "awayTeamId": 101916,
-              "awayScore": "4"
-            },
-            "score": "4 - 4",
-            "home": {
-              "id": "8577",
-              "name": "Al Ittihad",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "101916",
-              "name": "Al Shabab",
-              "isOurTeam": true
-            }
-          }
-        ]
       ],
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [
-          "Injuries"
-        ],
-        "penaltyShootoutEvents": null
-      }
-    },
-    "scores365": null,
-    "espn": null
+      "h2h": null,
+      "table": {
+        "header": "Saudi Pro League Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Al Hilal",
+                "id": "929",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 1.0,
+                  "pointDifferential": 33.0,
+                  "points": 43.0,
+                  "ties": 1.0,
+                  "wins": 14.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Nassr",
+                "id": "817",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 2.0,
+                  "pointDifferential": 20.0,
+                  "points": 40.0,
+                  "ties": 1.0,
+                  "wins": 13.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Qadsiah",
+                "id": "22022",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 3.0,
+                  "pointDifferential": 27.0,
+                  "points": 37.0,
+                  "ties": 1.0,
+                  "wins": 12.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Ahli",
+                "id": "8346",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 4.0,
+                  "pointDifferential": 16.0,
+                  "points": 34.0,
+                  "ties": 1.0,
+                  "wins": 11.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Ittihad",
+                "id": "2276",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 1.0,
+                  "pointDifferential": 13.0,
+                  "points": 33.0,
+                  "ties": 6.0,
+                  "wins": 9.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Shabab",
+                "id": "793",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 4.0,
+                  "pointDifferential": 8.0,
+                  "points": 24.0,
+                  "ties": 6.0,
+                  "wins": 6.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Neom SC",
+                "id": "130899",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 7.0,
+                  "pointDifferential": 3.0,
+                  "points": 23.0,
+                  "ties": 2.0,
+                  "wins": 7.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Kholood",
+                "id": "22028",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 5.0,
+                  "pointDifferential": -5.0,
+                  "points": 23.0,
+                  "ties": 5.0,
+                  "wins": 6.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Ettifaq",
+                "id": "8363",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 6.0,
+                  "pointDifferential": -3.0,
+                  "points": 22.0,
+                  "ties": 4.0,
+                  "wins": 6.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Diriyah",
+                "id": "131746",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 6.0,
+                  "pointDifferential": -2.0,
+                  "points": 20.0,
+                  "ties": 5.0,
+                  "wins": 5.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Khaleej",
+                "id": "21829",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 6.0,
+                  "pointDifferential": -12.0,
+                  "points": 16.0,
+                  "ties": 7.0,
+                  "wins": 3.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Fayha",
+                "id": "21827",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 7.0,
+                  "pointDifferential": -6.0,
+                  "points": 15.0,
+                  "ties": 6.0,
+                  "wins": 3.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Faisaly",
+                "id": "21446",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 8.0,
+                  "pointDifferential": -12.0,
+                  "points": 14.0,
+                  "ties": 5.0,
+                  "wins": 3.0,
+                  "rank": 13.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Hazem",
+                "id": "21964",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 9.0,
+                  "pointDifferential": -9.0,
+                  "points": 13.0,
+                  "ties": 4.0,
+                  "wins": 3.0,
+                  "rank": 14.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Riyadh",
+                "id": "21965",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 9.0,
+                  "pointDifferential": -25.0,
+                  "points": 13.0,
+                  "ties": 4.0,
+                  "wins": 3.0,
+                  "rank": 15.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Taawoun",
+                "id": "18459",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 8.0,
+                  "pointDifferential": -13.0,
+                  "points": 12.0,
+                  "ties": 6.0,
+                  "wins": 2.0,
+                  "rank": 16.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Al Fateh",
+                "id": "13033",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 11.0,
+                  "pointDifferential": -18.0,
+                  "points": 9.0,
+                  "ties": 3.0,
+                  "wins": 2.0,
+                  "rank": 17.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Abha",
+                "id": "21833",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 11.0,
+                  "pointDifferential": -15.0,
+                  "points": 5.0,
+                  "ties": 5.0,
+                  "wins": 0.0,
+                  "rank": 18.0,
+                  "overall": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Al Diriyah",
+          "events": [
+            {
+              "id": "401900877",
+              "date": "2026-10-30T14:50Z",
+              "opponent": "Neom SC",
+              "score": "2-1",
+              "result": "L"
+            },
+            {
+              "id": "401900871",
+              "date": "2026-11-26T17:30Z",
+              "opponent": "Al Faisaly",
+              "score": "2-2",
+              "result": "D"
+            },
+            {
+              "id": "401900867",
+              "date": "2026-12-03T17:30Z",
+              "opponent": "Al Hilal",
+              "score": "3-0",
+              "result": "L"
+            },
+            {
+              "id": "401900856",
+              "date": "2026-12-10T17:30Z",
+              "opponent": "Al Fayha",
+              "score": "1-1",
+              "result": "D"
+            },
+            {
+              "id": "401900849",
+              "date": "2026-12-18T13:00Z",
+              "opponent": "Al Khaleej",
+              "score": "5-1",
+              "result": "W"
+            }
+          ]
+        },
+        {
+          "team": "Al Shabab",
+          "events": [
+            {
+              "id": "401900443",
+              "date": "2026-11-26T15:05Z",
+              "opponent": "Abha",
+              "score": "1-0",
+              "result": "W"
+            },
+            {
+              "id": "401900440",
+              "date": "2026-12-03T14:40Z",
+              "opponent": "Al Ettifaq",
+              "score": "1-0",
+              "result": "W"
+            },
+            {
+              "id": "401900858",
+              "date": "2026-12-12T16:00Z",
+              "opponent": "Al Nassr",
+              "score": "2-1",
+              "result": "L"
+            },
+            {
+              "id": "401900847",
+              "date": "2026-12-16T14:45Z",
+              "opponent": "Neom SC",
+              "score": "4-2",
+              "result": "W"
+            },
+            {
+              "id": "401900903",
+              "date": "2026-12-21T17:00Z",
+              "opponent": "Al Ittihad",
+              "score": "4-4",
+              "result": "D"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:16:03.437877+00:00",
+    "missing_fields": [
+      "lineup",
+      "score",
+      "h2h",
+      "injuries"
+    ]
   }
 }

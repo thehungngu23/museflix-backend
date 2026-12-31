@@ -4,566 +4,594 @@
   "home": "Swindon Town",
   "away": "Crawley Town",
   "sources": {
-    "fotmob": {
-      "match_id": 5838403,
-      "lineup": {
-        "matchId": 5838403,
-        "lineupType": "standard",
-        "availableFilters": [
-          "match"
-        ],
-        "homeTeam": {
-          "id": 45723,
-          "name": "Fleetwood Town",
-          "unavailable": [
+    "scores365": null,
+    "espn": {
+      "espn_id": "401880667",
+      "league": "eng.4",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Swindon Town",
+          "homeAway": "home",
+          "statistics": [
             {
-              "id": 1441821,
-              "name": "Finley Potter",
-              "unavailability": {
-                "injuryId": 6,
-                "lastUpdated": "2026-12-15T23:01:28Z",
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Finley",
-              "lastName": "Potter"
+              "name": "goalDifference",
+              "displayValue": "-12"
             },
             {
-              "id": 1288868,
-              "name": "Kane Thompson-Sommers",
-              "unavailability": {
-                "injuryId": 6,
-                "lastUpdated": "2026-12-16T08:16:27Z",
-                "type": "injury",
-                "expectedReturn": "Back in training"
-              },
-              "firstName": "Kane",
-              "lastName": "Thompson-Sommers"
+              "name": "totalGoals",
+              "displayValue": "18"
             },
             {
-              "id": 1447053,
-              "name": "Will Johnson",
-              "unavailability": {
-                "injuryId": 87,
-                "lastUpdated": "2026-10-23T11:44:13Z",
-                "type": "injury",
-                "expectedReturn": "Unknown"
-              },
-              "firstName": "Will",
-              "lastName": "Johnson"
+              "name": "goalAssists",
+              "displayValue": "10"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "30"
             }
           ]
         },
-        "awayTeam": {
-          "id": 8651,
-          "name": "Northampton Town",
-          "unavailable": []
+        {
+          "team": "Crawley Town",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "goalDifference",
+              "displayValue": "-14"
+            },
+            {
+              "name": "totalGoals",
+              "displayValue": "22"
+            },
+            {
+              "name": "goalAssists",
+              "displayValue": "11"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "36"
+            }
+          ]
         }
-      },
-      "stats": null,
-      "h2h": {
-        "summary": [
-          7,
-          2,
-          4
-        ],
-        "matches": [
-          {
-            "time": {
-              "utcTime": "2026-12-01T19:45:00.000Z",
-              "timezone": "UTC"
+      ],
+      "h2h": [
+        {
+          "title": "Swindon Town vs. Crawley Town",
+          "summary": "Series tied 2-2-1",
+          "events": [
+            {
+              "id": "746128",
+              "date": "2026-03-07T15:00:00Z",
+              "competitors": [
+                {
+                  "team": "Crawley Town",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": false
+                },
+                {
+                  "team": "Swindon Town",
+                  "homeAway": "away",
+                  "score": "2",
+                  "winner": false
+                }
+              ]
             },
-            "matchUrl": "/matches/northampton-town-vs-fleetwood-town/og54y8#5838071",
-            "league": {
-              "name": "League Two",
-              "id": "109",
-              "pageUrl": "/leagues/109/overview/league-two"
+            {
+              "id": "745955",
+              "date": "2025-12-20T15:00:00Z",
+              "competitors": [
+                {
+                  "team": "Swindon Town",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": true
+                },
+                {
+                  "team": "Crawley Town",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
             },
-            "home": {
-              "name": "Northampton Town",
-              "id": "8651"
+            {
+              "id": "710324",
+              "date": "2024-08-13T18:45:00Z",
+              "competitors": [
+                {
+                  "team": "Crawley Town",
+                  "homeAway": "home",
+                  "score": "4",
+                  "winner": true
+                },
+                {
+                  "team": "Swindon Town",
+                  "homeAway": "away",
+                  "score": "2",
+                  "winner": false
+                }
+              ]
             },
-            "status": {
-              "utcTime": "2026-12-01T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
+            {
+              "id": "672657",
+              "date": "2024-01-01T15:00:00Z",
+              "competitors": [
+                {
+                  "team": "Crawley Town",
+                  "homeAway": "home",
+                  "score": "3",
+                  "winner": true
+                },
+                {
+                  "team": "Swindon Town",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": false
+                }
+              ]
             },
-            "finished": false,
-            "away": {
-              "name": "Fleetwood Town",
-              "id": "45723"
+            {
+              "id": "672405",
+              "date": "2023-08-26T14:00:00Z",
+              "competitors": [
+                {
+                  "team": "Swindon Town",
+                  "homeAway": "home",
+                  "score": "6",
+                  "winner": true
+                },
+                {
+                  "team": "Crawley Town",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
             }
-          },
+          ]
+        }
+      ],
+      "table": {
+        "header": "English League Two Standings",
+        "groups": [
           {
-            "time": {
-              "utcTime": "2024-04-13T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/northampton-town-vs-fleetwood-town/og54y8#4203159",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            },
-            "status": {
-              "utcTime": "2024-04-13T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
+            "name": null,
+            "entries": [
+              {
+                "team": "Barnet",
+                "id": "280",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 3.0,
+                  "pointDifferential": 14.0,
+                  "points": 40.0,
+                  "ties": 7.0,
+                  "wins": 11.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Salford City",
+                "id": "4703",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 5.0,
+                  "pointDifferential": 9.0,
+                  "points": 39.0,
+                  "ties": 6.0,
+                  "wins": 11.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Chesterfield",
+                "id": "343",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 7.0,
+                  "pointDifferential": 12.0,
+                  "points": 37.0,
+                  "ties": 4.0,
+                  "wins": 11.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Walsall",
+                "id": "401",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 3.0,
+                  "pointDifferential": 13.0,
+                  "points": 36.0,
+                  "ties": 9.0,
+                  "wins": 9.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Grimsby Town",
+                "id": "386",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 5.0,
+                  "pointDifferential": 11.0,
+                  "points": 35.0,
+                  "ties": 8.0,
+                  "wins": 9.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Tranmere Rovers",
+                "id": "345",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 5.0,
+                  "pointDifferential": 9.0,
+                  "points": 35.0,
+                  "ties": 8.0,
+                  "wins": 9.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Port Vale",
+                "id": "348",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 7.0,
+                  "pointDifferential": 4.0,
+                  "points": 35.0,
+                  "ties": 5.0,
+                  "wins": 10.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Gillingham",
+                "id": "389",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 6.0,
+                  "pointDifferential": 2.0,
+                  "points": 34.0,
+                  "ties": 7.0,
+                  "wins": 9.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Fleetwood Town",
+                "id": "3891",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 6.0,
+                  "pointDifferential": 4.0,
+                  "points": 32.0,
+                  "ties": 8.0,
+                  "wins": 8.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Crewe Alexandra",
+                "id": "396",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 4.0,
+                  "pointDifferential": 0.0,
+                  "points": 32.0,
+                  "ties": 11.0,
+                  "wins": 7.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "York City",
+                "id": "315",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 7.0,
+                  "pointDifferential": 3.0,
+                  "points": 31.0,
+                  "ties": 7.0,
+                  "wins": 8.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Exeter City",
+                "id": "324",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 7.0,
+                  "pointDifferential": 2.0,
+                  "points": 31.0,
+                  "ties": 7.0,
+                  "wins": 8.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Newport County",
+                "id": "635",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 5.0,
+                  "pointDifferential": 6.0,
+                  "points": 29.0,
+                  "ties": 11.0,
+                  "wins": 6.0,
+                  "rank": 13.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Accrington Stanley",
+                "id": "2731",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 6.0,
+                  "pointDifferential": 3.0,
+                  "points": 28.0,
+                  "ties": 10.0,
+                  "wins": 6.0,
+                  "rank": 14.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Cheltenham Town",
+                "id": "320",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 10.0,
+                  "pointDifferential": -5.0,
+                  "points": 28.0,
+                  "ties": 4.0,
+                  "wins": 8.0,
+                  "rank": 15.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Rochdale",
+                "id": "303",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 10.0,
+                  "pointDifferential": -8.0,
+                  "points": 28.0,
+                  "ties": 4.0,
+                  "wins": 8.0,
+                  "rank": 16.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Shrewsbury Town",
+                "id": "302",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 11.0,
+                  "pointDifferential": -13.0,
+                  "points": 25.0,
+                  "ties": 4.0,
+                  "wins": 7.0,
+                  "rank": 17.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Oldham Athletic",
+                "id": "332",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 10.0,
+                  "pointDifferential": -5.0,
+                  "points": 24.0,
+                  "ties": 6.0,
+                  "wins": 6.0,
+                  "rank": 18.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Colchester United",
+                "id": "339",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 10.0,
+                  "pointDifferential": -6.0,
+                  "points": 24.0,
+                  "ties": 6.0,
+                  "wins": 6.0,
+                  "rank": 19.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Northampton Town",
+                "id": "353",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 9.0,
+                  "pointDifferential": -7.0,
+                  "points": 23.0,
+                  "ties": 8.0,
+                  "wins": 5.0,
+                  "rank": 20.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Swindon Town",
+                "id": "341",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 11.0,
+                  "pointDifferential": -12.0,
+                  "points": 23.0,
+                  "ties": 5.0,
+                  "wins": 6.0,
+                  "rank": 21.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Bristol Rovers",
+                "id": "308",
+                "stats": {
+                  "gamesPlayed": 22.0,
+                  "losses": 14.0,
+                  "pointDifferential": -12.0,
+                  "points": 20.0,
+                  "ties": 2.0,
+                  "wins": 6.0,
+                  "rank": 22.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Crawley Town",
+                "id": "2594",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 10.0,
+                  "pointDifferential": -14.0,
+                  "points": 19.0,
+                  "ties": 7.0,
+                  "wins": 4.0,
+                  "rank": 23.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Rotherham United",
+                "id": "402",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 10.0,
+                  "pointDifferential": -10.0,
+                  "points": 17.0,
+                  "ties": 8.0,
+                  "wins": 3.0,
+                  "rank": 24.0,
+                  "overall": null
+                }
               }
-            },
-            "finished": false,
-            "away": {
-              "name": "Northampton Town",
-              "id": "8651"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2023-12-09T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/northampton-town-vs-fleetwood-town/og54y8#4203038",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Northampton Town",
-              "id": "8651"
-            },
-            "status": {
-              "utcTime": "2023-12-09T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2021-01-26T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/northampton-town-vs-fleetwood-town/og54y8#3413241",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            },
-            "status": {
-              "utcTime": "2021-01-26T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Northampton Town",
-              "id": "8651"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2020-12-01T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/northampton-town-vs-fleetwood-town/og54y8#3413130",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Northampton Town",
-              "id": "8651"
-            },
-            "status": {
-              "utcTime": "2020-12-01T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2018-03-24T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/northampton-town-vs-fleetwood-town/og54y8#2530197",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            },
-            "status": {
-              "utcTime": "2018-03-24T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Northampton Town",
-              "id": "8651"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2017-08-12T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/northampton-town-vs-fleetwood-town/og54y8#2529755",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Northampton Town",
-              "id": "8651"
-            },
-            "status": {
-              "utcTime": "2017-08-12T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2017-02-25T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/northampton-town-vs-fleetwood-town/og54y8#2260237",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            },
-            "status": {
-              "utcTime": "2017-02-25T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Northampton Town",
-              "id": "8651"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2016-08-06T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/northampton-town-vs-fleetwood-town/og54y8#2259840",
-            "league": {
-              "name": "League One",
-              "id": "108",
-              "pageUrl": "/leagues/108/overview/league-one"
-            },
-            "home": {
-              "name": "Northampton Town",
-              "id": "8651"
-            },
-            "status": {
-              "utcTime": "2016-08-06T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2014-02-15T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/northampton-town-vs-fleetwood-town/og54y8#1476089",
-            "league": {
-              "name": "League Two",
-              "id": "109",
-              "pageUrl": "/leagues/109/overview/league-two"
-            },
-            "home": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            },
-            "status": {
-              "utcTime": "2014-02-15T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Northampton Town",
-              "id": "8651"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2013-11-16T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/northampton-town-vs-fleetwood-town/og54y8#1475894",
-            "league": {
-              "name": "League Two",
-              "id": "109",
-              "pageUrl": "/leagues/109/overview/league-two"
-            },
-            "home": {
-              "name": "Northampton Town",
-              "id": "8651"
-            },
-            "status": {
-              "utcTime": "2013-11-16T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2013-01-05T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/northampton-town-vs-fleetwood-town/og54y8#1230886",
-            "league": {
-              "name": "League Two",
-              "id": "109",
-              "pageUrl": "/leagues/109/overview/league-two"
-            },
-            "home": {
-              "name": "Northampton Town",
-              "id": "8651"
-            },
-            "status": {
-              "utcTime": "2013-01-05T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2012-09-15T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/northampton-town-vs-fleetwood-town/og54y8#1230617",
-            "league": {
-              "name": "League Two",
-              "id": "109",
-              "pageUrl": "/leagues/109/overview/league-two"
-            },
-            "home": {
-              "name": "Fleetwood Town",
-              "id": "45723"
-            },
-            "status": {
-              "utcTime": "2012-09-15T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Northampton Town",
-              "id": "8651"
-            }
+            ]
           }
         ]
       },
-      "table": {
-        "leagueId": "109",
-        "url": "https://data.fotmob.com/historic/109/season/1000000505/table.fot.gz",
-        "teams": [
-          45723,
-          8651
-        ],
-        "tournamentNameForUrl": "League Two",
-        "parentLeagueId": 109,
-        "countryCode": "ENG"
-      },
-      "top_players": {
-        "homeTopPlayers": [],
-        "awayTopPlayers": []
-      },
-      "team_form": null,
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [
-          "Injuries"
-        ],
-        "penaltyShootoutEvents": null
-      }
-    },
-    "scores365": null,
-    "espn": null
+      "form": [
+        {
+          "team": "Swindon Town",
+          "events": [
+            {
+              "id": "401881235",
+              "date": "2026-12-01T19:45Z",
+              "opponent": "Gillingham",
+              "score": "1-0",
+              "result": "L"
+            },
+            {
+              "id": "401881222",
+              "date": "2026-12-12T15:00Z",
+              "opponent": "Fleetwood Town",
+              "score": "2-0",
+              "result": "L"
+            },
+            {
+              "id": "401881207",
+              "date": "2026-12-19T15:00Z",
+              "opponent": "Tranmere Rovers",
+              "score": "1-1",
+              "result": "D"
+            },
+            {
+              "id": "401880690",
+              "date": "2026-12-26T15:00Z",
+              "opponent": "Shrewsbury Town",
+              "score": "1-0",
+              "result": "W"
+            },
+            {
+              "id": "401880679",
+              "date": "2026-12-29T19:45Z",
+              "opponent": "Exeter City",
+              "score": "1-0",
+              "result": "L"
+            }
+          ]
+        },
+        {
+          "team": "Crawley Town",
+          "events": [
+            {
+              "id": "401881337",
+              "date": "2026-12-05T15:00Z",
+              "opponent": "Walsall",
+              "score": "2-0",
+              "result": "W"
+            },
+            {
+              "id": "401881224",
+              "date": "2026-12-12T15:00Z",
+              "opponent": "Newport County",
+              "score": "2-2",
+              "result": "D"
+            },
+            {
+              "id": "401880701",
+              "date": "2026-12-19T15:00Z",
+              "opponent": "York City",
+              "score": "4-1",
+              "result": "L"
+            },
+            {
+              "id": "401880696",
+              "date": "2026-12-26T15:00Z",
+              "opponent": "Gillingham",
+              "score": "2-2",
+              "result": "D"
+            },
+            {
+              "id": "401880687",
+              "date": "2026-12-29T19:45Z",
+              "opponent": "Colchester United",
+              "score": "3-0",
+              "result": "L"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:14:04.271147+00:00",
+    "missing_fields": [
+      "lineup",
+      "score",
+      "injuries"
+    ]
   }
 }

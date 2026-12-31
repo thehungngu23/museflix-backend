@@ -4,936 +4,510 @@
   "home": "Montpellier",
   "away": "Guingamp",
   "sources": {
-    "fotmob": {
-      "match_id": 5803350,
-      "lineup": null,
-      "stats": null,
-      "h2h": {
-        "summary": [
-          7,
-          7,
-          1
-        ],
-        "matches": [
-          {
-            "time": {
-              "utcTime": "2027-04-09T18:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/guingamp-vs-montpellier/3b1ei1#5803456",
-            "league": {
-              "name": "Ligue 2",
-              "id": "110",
-              "pageUrl": "/leagues/110/overview/ligue-2"
-            },
-            "home": {
-              "name": "Guingamp",
-              "id": "9747"
-            },
-            "status": {
-              "utcTime": "2027-04-09T18:00:00.000Z",
-              "timezone": "UTC",
-              "started": false,
-              "cancelled": false,
-              "finished": false
-            },
-            "finished": false,
-            "away": {
-              "name": "Montpellier",
-              "id": "10249"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2026-01-30T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/guingamp-vs-montpellier/3b1ei1#4832052",
-            "league": {
-              "name": "Ligue 2",
-              "id": "110",
-              "pageUrl": "/leagues/110/overview/ligue-2"
-            },
-            "home": {
-              "name": "Montpellier",
-              "id": "10249"
-            },
-            "status": {
-              "utcTime": "2026-01-30T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Guingamp",
-              "id": "9747"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-09-15T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/guingamp-vs-montpellier/3b1ei1#4831908",
-            "league": {
-              "name": "Ligue 2",
-              "id": "110",
-              "pageUrl": "/leagues/110/overview/ligue-2"
-            },
-            "home": {
-              "name": "Guingamp",
-              "id": "9747"
-            },
-            "status": {
-              "utcTime": "2025-09-15T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Montpellier",
-              "id": "10249"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2019-04-03T17:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/guingamp-vs-montpellier/3b1ei1#2774193",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Montpellier",
-              "id": "10249"
-            },
-            "status": {
-              "utcTime": "2019-04-03T17:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Guingamp",
-              "id": "9747"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2018-10-06T18:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/guingamp-vs-montpellier/3b1ei1#2773982",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Guingamp",
-              "id": "9747"
-            },
-            "status": {
-              "utcTime": "2018-10-06T18:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Montpellier",
-              "id": "10249"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2018-02-17T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/guingamp-vs-montpellier/3b1ei1#2525345",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Montpellier",
-              "id": "10249"
-            },
-            "status": {
-              "utcTime": "2018-02-17T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Guingamp",
-              "id": "9747"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2017-11-29T18:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/guingamp-vs-montpellier/3b1ei1#2525231",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Guingamp",
-              "id": "9747"
-            },
-            "status": {
-              "utcTime": "2017-11-29T18:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Montpellier",
-              "id": "10249"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2017-10-24T19:05:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/guingamp-vs-montpellier/3b1ei1#2637218",
-            "league": {
-              "name": "League Cup",
-              "id": "150",
-              "pageUrl": "/leagues/150/overview/league-cup"
-            },
-            "home": {
-              "name": "Guingamp",
-              "id": "9747"
-            },
-            "status": {
-              "utcTime": "2017-10-24T19:05:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Montpellier",
-              "id": "10249"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2017-03-04T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/guingamp-vs-montpellier/3b1ei1#2241599",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Montpellier",
-              "id": "10249"
-            },
-            "status": {
-              "utcTime": "2017-03-04T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Guingamp",
-              "id": "9747"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2016-09-10T18:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/guingamp-vs-montpellier/3b1ei1#2241365",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Guingamp",
-              "id": "9747"
-            },
-            "status": {
-              "utcTime": "2016-09-10T18:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Montpellier",
-              "id": "10249"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2016-04-02T18:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/guingamp-vs-montpellier/3b1ei1#1990041",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Guingamp",
-              "id": "9747"
-            },
-            "status": {
-              "utcTime": "2016-04-02T18:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Montpellier",
-              "id": "10249"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2015-12-12T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/guingamp-vs-montpellier/3b1ei1#1989952",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Montpellier",
-              "id": "10249"
-            },
-            "status": {
-              "utcTime": "2015-12-12T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Guingamp",
-              "id": "9747"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2015-02-22T13:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/guingamp-vs-montpellier/3b1ei1#1709950",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Guingamp",
-              "id": "9747"
-            },
-            "status": {
-              "utcTime": "2015-02-22T13:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Montpellier",
-              "id": "10249"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2014-09-27T18:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/guingamp-vs-montpellier/3b1ei1#1709774",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Montpellier",
-              "id": "10249"
-            },
-            "status": {
-              "utcTime": "2014-09-27T18:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Guingamp",
-              "id": "9747"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2014-04-05T18:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/guingamp-vs-montpellier/3b1ei1#1468517",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Guingamp",
-              "id": "9747"
-            },
-            "status": {
-              "utcTime": "2014-04-05T18:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Montpellier",
-              "id": "10249"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2013-11-23T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/guingamp-vs-montpellier/3b1ei1#1468293",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Montpellier",
-              "id": "10249"
-            },
-            "status": {
-              "utcTime": "2013-11-23T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Guingamp",
-              "id": "9747"
-            }
-          }
-        ]
-      },
-      "table": {
-        "leagueId": "110",
-        "url": "https://data.fotmob.com/historic/110/season/37299/table.fot.gz",
-        "teams": [
-          10249,
-          9747
-        ],
-        "tournamentNameForUrl": "Ligue 2",
-        "parentLeagueId": 110,
-        "countryCode": "FRA"
-      },
-      "top_players": {
-        "homeTopPlayers": [],
-        "awayTopPlayers": []
-      },
-      "team_form": [
-        [
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7853.png",
-            "linkToMatch": "/matches/laval-vs-montpellier/2pk1q2#5803319",
-            "date": {
-              "utcTime": "2026-11-21T13:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/7853/overview/laval",
-            "tooltipText": {
-              "utcTime": "2026-11-21T13:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Laval",
-              "homeTeamId": 7853,
-              "homeScore": "1",
-              "awayTeam": "Montpellier",
-              "awayTeamId": 10249,
-              "awayScore": "0"
-            },
-            "score": "1 - 0",
-            "home": {
-              "id": "7853",
-              "name": "Laval",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "10249",
-              "name": "Montpellier",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/402231.png",
-            "linkToMatch": "/matches/montpellier-vs-avenir-foot-lozere/132wrpav#6667602",
-            "date": {
-              "utcTime": "2026-11-28T17:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/402231/overview/avenir-foot-lozere",
-            "tooltipText": {
-              "utcTime": "2026-11-28T17:30:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Avenir Foot Lozère",
-              "homeTeamId": 402231,
-              "homeScore": "1",
-              "awayTeam": "Montpellier",
-              "awayTeamId": 10249,
-              "awayScore": "2"
-            },
-            "score": "1 - 2",
-            "home": {
-              "id": "402231",
-              "name": "Avenir Foot Lozère",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "10249",
-              "name": "Montpellier",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9830.png",
-            "linkToMatch": "/matches/nantes-vs-montpellier/3c11v2#5803332",
-            "date": {
-              "utcTime": "2026-12-04T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/9830/overview/nantes",
-            "tooltipText": {
-              "utcTime": "2026-12-04T19:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Montpellier",
-              "homeTeamId": 10249,
-              "homeScore": "1",
-              "awayTeam": "Nantes",
-              "awayTeamId": 9830,
-              "awayScore": "1"
-            },
-            "score": "1 - 1",
-            "home": {
-              "id": "10249",
-              "name": "Montpellier",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "9830",
-              "name": "Nantes",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9874.png",
-            "linkToMatch": "/matches/sochaux-vs-montpellier/3ck0cs#5803343",
-            "date": {
-              "utcTime": "2026-12-14T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/9874/overview/sochaux",
-            "tooltipText": {
-              "utcTime": "2026-12-14T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Sochaux",
-              "homeTeamId": 9874,
-              "homeScore": "0",
-              "awayTeam": "Montpellier",
-              "awayTeamId": 10249,
-              "awayScore": "0"
-            },
-            "score": "0 - 0",
-            "home": {
-              "id": "9874",
-              "name": "Sochaux",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "10249",
-              "name": "Montpellier",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/297586.png",
-            "linkToMatch": "/matches/montpellier-vs-stade-tamponnaise/lrlt3cs#6839077",
-            "date": {
-              "utcTime": "2026-12-19T14:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/297586/overview/stade-tamponnaise",
-            "tooltipText": {
-              "utcTime": "2026-12-19T14:30:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Montpellier",
-              "homeTeamId": 10249,
-              "homeScore": "4",
-              "awayTeam": "Stade Tamponnaise",
-              "awayTeamId": 297586,
-              "awayScore": "2"
-            },
-            "score": "4 - 2",
-            "home": {
-              "id": "10249",
-              "name": "Montpellier",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "297586",
-              "name": "Stade Tamponnaise",
-              "isOurTeam": false
-            }
-          }
-        ],
-        [
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/47214.png",
-            "linkToMatch": "/matches/guingamp-vs-dunkerque/qtvv10#5803311",
-            "date": {
-              "utcTime": "2026-11-06T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/47214/overview/dunkerque",
-            "tooltipText": {
-              "utcTime": "2026-11-06T19:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Dunkerque",
-              "homeTeamId": 47214,
-              "homeScore": "3",
-              "awayTeam": "Guingamp",
-              "awayTeamId": 9747,
-              "awayScore": "0"
-            },
-            "score": "3 - 0",
-            "home": {
-              "id": "47214",
-              "name": "Dunkerque",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "9747",
-              "name": "Guingamp",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/238930.png",
-            "linkToMatch": "/matches/guingamp-vs-lannion/e7d4gqa#6531177",
-            "date": {
-              "utcTime": "2026-11-14T18:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/238930/overview/lannion",
-            "tooltipText": {
-              "utcTime": "2026-11-14T18:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Lannion",
-              "homeTeamId": 238930,
-              "homeScore": "0",
-              "awayTeam": "Guingamp",
-              "awayTeamId": 9747,
-              "awayScore": "0"
-            },
-            "score": "0 - 0",
-            "home": {
-              "id": "238930",
-              "name": "Lannion",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "9747",
-              "name": "Guingamp",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/4120.png",
-            "linkToMatch": "/matches/rodez-vs-guingamp/1l9491#5803318",
-            "date": {
-              "utcTime": "2026-11-20T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/4120/overview/rodez",
-            "tooltipText": {
-              "utcTime": "2026-11-20T19:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Guingamp",
-              "homeTeamId": 9747,
-              "homeScore": "1",
-              "awayTeam": "Rodez",
-              "awayTeamId": 4120,
-              "awayScore": "3"
-            },
-            "score": "1 - 3",
-            "home": {
-              "id": "9747",
-              "name": "Guingamp",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "4120",
-              "name": "Rodez",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9855.png",
-            "linkToMatch": "/matches/guingamp-vs-grenoble/36e7ai#5803331",
-            "date": {
-              "utcTime": "2026-12-04T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/9855/overview/grenoble",
-            "tooltipText": {
-              "utcTime": "2026-12-04T19:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Grenoble",
-              "homeTeamId": 9855,
-              "homeScore": "1",
-              "awayTeam": "Guingamp",
-              "awayTeamId": 9747,
-              "awayScore": "2"
-            },
-            "score": "1 - 2",
-            "home": {
-              "id": "9855",
-              "name": "Grenoble",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "9747",
-              "name": "Guingamp",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9836.png",
-            "linkToMatch": "/matches/guingamp-vs-dijon/366818#5803336",
-            "date": {
-              "utcTime": "2026-12-11T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/9836/overview/dijon",
-            "tooltipText": {
-              "utcTime": "2026-12-11T19:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Guingamp",
-              "homeTeamId": 9747,
-              "homeScore": "0",
-              "awayTeam": "Dijon",
-              "awayTeamId": 9836,
-              "awayScore": "1"
-            },
-            "score": "0 - 1",
-            "home": {
-              "id": "9747",
-              "name": "Guingamp",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "9836",
-              "name": "Dijon",
-              "isOurTeam": false
-            }
-          }
-        ]
-      ],
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [],
-        "penaltyShootoutEvents": null
-      }
-    },
     "scores365": null,
-    "espn": null
+    "espn": {
+      "espn_id": "401876658",
+      "league": "fra.2",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Montpellier",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "goalDifference",
+              "displayValue": "8"
+            },
+            {
+              "name": "totalGoals",
+              "displayValue": "19"
+            },
+            {
+              "name": "goalAssists",
+              "displayValue": "13"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "11"
+            }
+          ]
+        },
+        {
+          "team": "Guingamp",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "goalDifference",
+              "displayValue": "-4"
+            },
+            {
+              "name": "totalGoals",
+              "displayValue": "19"
+            },
+            {
+              "name": "goalAssists",
+              "displayValue": "15"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "23"
+            }
+          ]
+        }
+      ],
+      "h2h": [
+        {
+          "title": "Montpellier vs. Guingamp",
+          "summary": "MON leads series 2-1-2",
+          "events": [
+            {
+              "id": "747644",
+              "date": "2026-01-30T19:00:00Z",
+              "competitors": [
+                {
+                  "team": "Montpellier",
+                  "homeAway": "home",
+                  "score": "3",
+                  "winner": true
+                },
+                {
+                  "team": "Guingamp",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "747502",
+              "date": "2025-09-15T18:45:00Z",
+              "competitors": [
+                {
+                  "team": "Guingamp",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": true
+                },
+                {
+                  "team": "Montpellier",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "512094",
+              "date": "2019-04-03T17:00:00Z",
+              "competitors": [
+                {
+                  "team": "Montpellier",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": true
+                },
+                {
+                  "team": "Guingamp",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "512294",
+              "date": "2018-10-06T18:00:00Z",
+              "competitors": [
+                {
+                  "team": "Guingamp",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": false
+                },
+                {
+                  "team": "Montpellier",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "482156",
+              "date": "2018-02-17T19:00:00Z",
+              "competitors": [
+                {
+                  "team": "Montpellier",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": false
+                },
+                {
+                  "team": "Guingamp",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "French Ligue 2 Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Saint-Étienne",
+                "id": "178",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 2.0,
+                  "pointDifferential": 15.0,
+                  "points": 33.0,
+                  "ties": 3.0,
+                  "wins": 10.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "AS Nancy Lorraine",
+                "id": "3267",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 3.0,
+                  "pointDifferential": 9.0,
+                  "points": 30.0,
+                  "ties": 3.0,
+                  "wins": 9.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Stade de Reims",
+                "id": "3243",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 2.0,
+                  "pointDifferential": 10.0,
+                  "points": 27.0,
+                  "ties": 6.0,
+                  "wins": 7.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Montpellier",
+                "id": "274",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 3.0,
+                  "pointDifferential": 8.0,
+                  "points": 26.0,
+                  "ties": 5.0,
+                  "wins": 7.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Dunkerque",
+                "id": "7732",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 5.0,
+                  "pointDifferential": 4.0,
+                  "points": 24.0,
+                  "ties": 3.0,
+                  "wins": 7.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Metz",
+                "id": "177",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 4.0,
+                  "pointDifferential": 4.0,
+                  "points": 23.0,
+                  "ties": 5.0,
+                  "wins": 6.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Red Star FC 93",
+                "id": "11884",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 6.0,
+                  "pointDifferential": -2.0,
+                  "points": 23.0,
+                  "ties": 2.0,
+                  "wins": 7.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Dijon FCO",
+                "id": "3170",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 5.0,
+                  "pointDifferential": 2.0,
+                  "points": 22.0,
+                  "ties": 4.0,
+                  "wins": 6.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Pau",
+                "id": "10678",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 6.0,
+                  "pointDifferential": 1.0,
+                  "points": 21.0,
+                  "ties": 3.0,
+                  "wins": 6.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Annecy",
+                "id": "18066",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 6.0,
+                  "pointDifferential": -2.0,
+                  "points": 21.0,
+                  "ties": 3.0,
+                  "wins": 6.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Boulogne",
+                "id": "7869",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 4.0,
+                  "pointDifferential": 3.0,
+                  "points": 19.0,
+                  "ties": 7.0,
+                  "wins": 4.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Nantes",
+                "id": "165",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 6.0,
+                  "pointDifferential": -3.0,
+                  "points": 17.0,
+                  "ties": 5.0,
+                  "wins": 4.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Guingamp",
+                "id": "171",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 8.0,
+                  "pointDifferential": -4.0,
+                  "points": 17.0,
+                  "ties": 2.0,
+                  "wins": 5.0,
+                  "rank": 13.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Rodez Aveyron",
+                "id": "7719",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 9.0,
+                  "pointDifferential": -6.0,
+                  "points": 16.0,
+                  "ties": 1.0,
+                  "wins": 5.0,
+                  "rank": 14.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Sochaux",
+                "id": "272",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 6.0,
+                  "pointDifferential": -8.0,
+                  "points": 13.0,
+                  "ties": 7.0,
+                  "wins": 2.0,
+                  "rank": 15.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Stade Laval",
+                "id": "3266",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 8.0,
+                  "pointDifferential": -10.0,
+                  "points": 13.0,
+                  "ties": 4.0,
+                  "wins": 3.0,
+                  "rank": 16.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Clermont Foot",
+                "id": "3171",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 5.0,
+                  "pointDifferential": -9.0,
+                  "points": 12.0,
+                  "ties": 9.0,
+                  "wins": 1.0,
+                  "rank": 17.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Grenoble",
+                "id": "6994",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 10.0,
+                  "pointDifferential": -12.0,
+                  "points": 11.0,
+                  "ties": 2.0,
+                  "wins": 3.0,
+                  "rank": 18.0,
+                  "overall": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Montpellier",
+          "events": [
+            {
+              "id": "401876689",
+              "date": "2026-11-21T13:00Z",
+              "opponent": "Stade Laval",
+              "score": "1-0",
+              "result": "L"
+            },
+            {
+              "id": "401934490",
+              "date": "2026-11-28T17:30Z",
+              "opponent": "Avenir Foot Lozere",
+              "score": "2-1",
+              "result": "W"
+            },
+            {
+              "id": "401876676",
+              "date": "2026-12-04T19:00Z",
+              "opponent": "Nantes",
+              "score": "1-1",
+              "result": "D"
+            },
+            {
+              "id": "401876665",
+              "date": "2026-12-14T19:45Z",
+              "opponent": "Sochaux",
+              "score": "0-0",
+              "result": "D"
+            },
+            {
+              "id": "401937561",
+              "date": "2026-12-19T14:30Z",
+              "opponent": "La Tamponnaise",
+              "score": "4-2",
+              "result": "W"
+            }
+          ]
+        },
+        {
+          "team": "Guingamp",
+          "events": [
+            {
+              "id": "401932828",
+              "date": "2026-11-14T18:00Z",
+              "opponent": "Lannion",
+              "score": "0-0",
+              "result": "L"
+            },
+            {
+              "id": "401876690",
+              "date": "2026-11-20T19:00Z",
+              "opponent": "Rodez Aveyron",
+              "score": "3-1",
+              "result": "L"
+            },
+            {
+              "id": "401876677",
+              "date": "2026-12-04T19:00Z",
+              "opponent": "Grenoble",
+              "score": "2-1",
+              "result": "W"
+            },
+            {
+              "id": "401876672",
+              "date": "2026-12-11T19:00Z",
+              "opponent": "Dijon FCO",
+              "score": "1-0",
+              "result": "L"
+            },
+            {
+              "id": "401945252",
+              "date": "2026-12-18T16:00Z",
+              "opponent": "Caen",
+              "score": "1-1",
+              "result": "D"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:15:42.793352+00:00",
+    "missing_fields": [
+      "lineup",
+      "score",
+      "injuries"
+    ]
   }
 }

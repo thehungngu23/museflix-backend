@@ -4,8 +4,510 @@
   "home": "Dijon FCO",
   "away": "Nantes",
   "sources": {
-    "fotmob": null,
     "scores365": null,
-    "espn": null
+    "espn": {
+      "espn_id": "401876662",
+      "league": "fra.2",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Dijon FCO",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "goalDifference",
+              "displayValue": "2"
+            },
+            {
+              "name": "totalGoals",
+              "displayValue": "22"
+            },
+            {
+              "name": "goalAssists",
+              "displayValue": "15"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "20"
+            }
+          ]
+        },
+        {
+          "team": "Nantes",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "goalDifference",
+              "displayValue": "-3"
+            },
+            {
+              "name": "totalGoals",
+              "displayValue": "18"
+            },
+            {
+              "name": "goalAssists",
+              "displayValue": "11"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "21"
+            }
+          ]
+        }
+      ],
+      "h2h": [
+        {
+          "title": "Dijon FCO vs. Nantes",
+          "summary": "NAN leads series 3-0-2",
+          "events": [
+            {
+              "id": "572908",
+              "date": "2021-05-16T19:00:00Z",
+              "competitors": [
+                {
+                  "team": "Dijon FCO",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "Nantes",
+                  "homeAway": "away",
+                  "score": "4",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "573136",
+              "date": "2020-12-13T14:00:00Z",
+              "competitors": [
+                {
+                  "team": "Nantes",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": false
+                },
+                {
+                  "team": "Dijon FCO",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "542000",
+              "date": "2020-02-08T19:00:00Z",
+              "competitors": [
+                {
+                  "team": "Dijon FCO",
+                  "homeAway": "home",
+                  "score": "3",
+                  "winner": false
+                },
+                {
+                  "team": "Nantes",
+                  "homeAway": "away",
+                  "score": "3",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "542068",
+              "date": "2019-12-08T16:00:00Z",
+              "competitors": [
+                {
+                  "team": "Nantes",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": true
+                },
+                {
+                  "team": "Dijon FCO",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "512043",
+              "date": "2019-05-05T13:00:00Z",
+              "competitors": [
+                {
+                  "team": "Nantes",
+                  "homeAway": "home",
+                  "score": "3",
+                  "winner": true
+                },
+                {
+                  "team": "Dijon FCO",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "French Ligue 2 Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Saint-Étienne",
+                "id": "178",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 2.0,
+                  "pointDifferential": 15.0,
+                  "points": 33.0,
+                  "ties": 3.0,
+                  "wins": 10.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "AS Nancy Lorraine",
+                "id": "3267",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 3.0,
+                  "pointDifferential": 9.0,
+                  "points": 30.0,
+                  "ties": 3.0,
+                  "wins": 9.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Stade de Reims",
+                "id": "3243",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 2.0,
+                  "pointDifferential": 10.0,
+                  "points": 27.0,
+                  "ties": 6.0,
+                  "wins": 7.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Montpellier",
+                "id": "274",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 3.0,
+                  "pointDifferential": 8.0,
+                  "points": 26.0,
+                  "ties": 5.0,
+                  "wins": 7.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Dunkerque",
+                "id": "7732",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 5.0,
+                  "pointDifferential": 4.0,
+                  "points": 24.0,
+                  "ties": 3.0,
+                  "wins": 7.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Metz",
+                "id": "177",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 4.0,
+                  "pointDifferential": 4.0,
+                  "points": 23.0,
+                  "ties": 5.0,
+                  "wins": 6.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Red Star FC 93",
+                "id": "11884",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 6.0,
+                  "pointDifferential": -2.0,
+                  "points": 23.0,
+                  "ties": 2.0,
+                  "wins": 7.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Dijon FCO",
+                "id": "3170",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 5.0,
+                  "pointDifferential": 2.0,
+                  "points": 22.0,
+                  "ties": 4.0,
+                  "wins": 6.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Pau",
+                "id": "10678",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 6.0,
+                  "pointDifferential": 1.0,
+                  "points": 21.0,
+                  "ties": 3.0,
+                  "wins": 6.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Annecy",
+                "id": "18066",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 6.0,
+                  "pointDifferential": -2.0,
+                  "points": 21.0,
+                  "ties": 3.0,
+                  "wins": 6.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Boulogne",
+                "id": "7869",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 4.0,
+                  "pointDifferential": 3.0,
+                  "points": 19.0,
+                  "ties": 7.0,
+                  "wins": 4.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Nantes",
+                "id": "165",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 6.0,
+                  "pointDifferential": -3.0,
+                  "points": 17.0,
+                  "ties": 5.0,
+                  "wins": 4.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Guingamp",
+                "id": "171",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 8.0,
+                  "pointDifferential": -4.0,
+                  "points": 17.0,
+                  "ties": 2.0,
+                  "wins": 5.0,
+                  "rank": 13.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Rodez Aveyron",
+                "id": "7719",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 9.0,
+                  "pointDifferential": -6.0,
+                  "points": 16.0,
+                  "ties": 1.0,
+                  "wins": 5.0,
+                  "rank": 14.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Sochaux",
+                "id": "272",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 6.0,
+                  "pointDifferential": -8.0,
+                  "points": 13.0,
+                  "ties": 7.0,
+                  "wins": 2.0,
+                  "rank": 15.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Stade Laval",
+                "id": "3266",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 8.0,
+                  "pointDifferential": -10.0,
+                  "points": 13.0,
+                  "ties": 4.0,
+                  "wins": 3.0,
+                  "rank": 16.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Clermont Foot",
+                "id": "3171",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 5.0,
+                  "pointDifferential": -9.0,
+                  "points": 12.0,
+                  "ties": 9.0,
+                  "wins": 1.0,
+                  "rank": 17.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Grenoble",
+                "id": "6994",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 10.0,
+                  "pointDifferential": -12.0,
+                  "points": 11.0,
+                  "ties": 2.0,
+                  "wins": 3.0,
+                  "rank": 18.0,
+                  "overall": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Dijon FCO",
+          "events": [
+            {
+              "id": "401876698",
+              "date": "2026-11-06T19:00Z",
+              "opponent": "Red Star FC 93",
+              "score": "1-0",
+              "result": "W"
+            },
+            {
+              "id": "401932838",
+              "date": "2026-11-13T19:00Z",
+              "opponent": "Orléans",
+              "score": "2-1",
+              "result": "L"
+            },
+            {
+              "id": "401876687",
+              "date": "2026-11-20T19:00Z",
+              "opponent": "AS Nancy Lorraine",
+              "score": "1-0",
+              "result": "L"
+            },
+            {
+              "id": "401876679",
+              "date": "2026-12-04T19:00Z",
+              "opponent": "Sochaux",
+              "score": "0-0",
+              "result": "D"
+            },
+            {
+              "id": "401876672",
+              "date": "2026-12-11T19:00Z",
+              "opponent": "Guingamp",
+              "score": "1-0",
+              "result": "W"
+            }
+          ]
+        },
+        {
+          "team": "Nantes",
+          "events": [
+            {
+              "id": "401876686",
+              "date": "2026-11-23T19:45Z",
+              "opponent": "Grenoble",
+              "score": "1-0",
+              "result": "W"
+            },
+            {
+              "id": "401934486",
+              "date": "2026-11-29T15:00Z",
+              "opponent": "Nueillaubiers",
+              "score": "3-1",
+              "result": "W"
+            },
+            {
+              "id": "401876676",
+              "date": "2026-12-04T19:00Z",
+              "opponent": "Montpellier",
+              "score": "1-1",
+              "result": "D"
+            },
+            {
+              "id": "401876668",
+              "date": "2026-12-11T19:00Z",
+              "opponent": "Annecy",
+              "score": "2-2",
+              "result": "D"
+            },
+            {
+              "id": "401937593",
+              "date": "2026-12-18T19:45Z",
+              "opponent": "Versailles 78",
+              "score": "3-0",
+              "result": "L"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:15:48.613821+00:00",
+    "missing_fields": [
+      "lineup",
+      "score",
+      "injuries"
+    ]
   }
 }
