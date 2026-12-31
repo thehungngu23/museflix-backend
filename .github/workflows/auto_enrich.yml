@@ -1,24 +1,16 @@
 name: Auto Enrich Match Data
 
 on:
-  # Chay ngay khi danh sach tran / script thay doi tren main
-  # (commit bot bang GITHUB_TOKEN khong tu kich hoat lai workflow nay)
   push:
     paths:
       - 'active_matches.json'
-      - 'fetch_railway_matches.py'
-      - 'tri_source_enricher.py'
-      - '.github/workflows/auto_enrich.yml'
-  # Vong lap 24/7: moi 30 phut hut tran moi tu Railway roi keo du lieu sau
   schedule:
     - cron: '*/30 * * * *'
   workflow_dispatch:
 
-# Khong huy luot dang chay giua chung (mat cong enrich chua kip push);
-# luot sau xep hang cho luot truoc xong
 concurrency:
   group: enrich-data-group
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 permissions:
   contents: write
@@ -35,20 +27,21 @@ jobs:
         run: |
           sudo apt-get update && sudo apt-get install -y google-chrome-stable
           pip install --upgrade pip
-          pip install LanusStats requests
-      - name: Hút 100% trận đấu từ Railway
-        run: python fetch_railway_matches.py
-      - name: Chạy hợp nhất dữ liệu trận đấu
-        run: python tri_source_enricher.py
-      - name: Đẩy dữ liệu lên GitHub
-        run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add active_matches.json data/enriched/
-          if ! git diff --staged --quiet; then
-            git commit -m "chore: cap nhat du lieu tran dau tu dong"
-            git pull origin main --rebase --autostash
-            git push origin main
-          else
-            echo "Khong co du lieu moi, bo qua commit."
-          fi
+pip install LanusStats requests httpx
+- name: Hút danh sách trận mới nhất (Railway + 365Scores)
+run: |
+python fetch_railway_matches.py || true
+python fetch_365_supplement.py || true
+- name: Chạy hợp nhất dữ liệu 3 nguồn
+run: python tri_source_enricher.py
+- name: Đẩy dữ liệu lên GitHub
+run: |
+git config --global user.name "Enrich-Bot"
+EMAIL="bot$(printf '@')github.com"
+git config --global user.email "${EMAIL}"
+git add active_matches.json data/enriched/
+if ! git diff --staged --quiet; then
+git commit -m "chore: cap nhat du lieu da nguon tu dong"
+git pull origin main --rebase --autostash
+git push origin main
+fi
