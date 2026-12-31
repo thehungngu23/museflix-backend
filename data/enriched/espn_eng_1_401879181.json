@@ -4,1233 +4,442 @@
   "home": "Liverpool",
   "away": "Coventry City",
   "sources": {
-    "fotmob": {
-      "match_id": 5795601,
-      "lineup": {
-        "matchId": 5795601,
-        "lineupType": "predicted",
-        "source": "enetpulse",
-        "availableFilters": [
-          "marketValue",
-          "age",
-          "country"
-        ],
-        "homeTeam": {
-          "id": 8650,
-          "name": "Liverpool",
-          "formation": "4-2-3-1",
-          "starters": [
-            {
-              "id": 319784,
-              "age": 34,
-              "name": "Alisson Becker",
-              "positionId": 11,
-              "usualPlayingPositionId": 0,
-              "shirtNumber": "1",
-              "countryName": "Brazil",
-              "countryCode": "BRA",
-              "horizontalLayout": {
-                "x": 0.1,
-                "y": 0.5,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.5,
-                "y": 0.1,
-                "height": 0.192,
-                "width": 1
-              },
-              "marketValue": 12885512,
-              "firstName": "Alisson",
-              "lastName": "Becker",
-              "nationalTeamId": 8256,
-              "rankings": null
-            },
-            {
-              "id": 966018,
-              "age": 26,
-              "name": "Jeremie Frimpong",
-              "positionId": 32,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "30",
-              "countryName": "Netherlands",
-              "countryCode": "NED",
-              "horizontalLayout": {
-                "x": 0.292,
-                "y": 0.875,
-                "height": 0.25,
-                "width": 0.385
-              },
-              "verticalLayout": {
-                "x": 0.125,
-                "y": 0.292,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 37945607,
-              "firstName": "Jeremie",
-              "lastName": "Frimpong",
-              "nationalTeamId": 6708,
-              "rankings": null
-            },
-            {
-              "id": 568571,
-              "age": 29,
-              "name": "Joseph Gomez",
-              "positionId": 34,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "2",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.292,
-                "y": 0.625,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.375,
-                "y": 0.292,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 6658647,
-              "firstName": "Joseph",
-              "lastName": "Gomez",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 1473534,
-              "age": 21,
-              "name": "Jérémy Jacquet",
-              "positionId": 36,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "5",
-              "countryName": "France",
-              "countryCode": "FRA",
-              "horizontalLayout": {
-                "x": 0.292,
-                "y": 0.375,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.625,
-                "y": 0.292,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 85165952,
-              "firstName": "Jérémy",
-              "lastName": "Jacquet",
-              "nationalTeamId": 6723,
-              "rankings": null
-            },
-            {
-              "id": 1195281,
-              "age": 23,
-              "name": "Miloš Kerkez",
-              "positionId": 38,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "6",
-              "countryName": "Hungary",
-              "countryCode": "HUN",
-              "horizontalLayout": {
-                "x": 0.292,
-                "y": 0.125,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.875,
-                "y": 0.292,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 48271580,
-              "firstName": "Miloš",
-              "lastName": "Kerkez",
-              "nationalTeamId": 8565,
-              "rankings": null
-            },
-            {
-              "id": 1436258,
-              "age": 19,
-              "name": "Trey Nyoni",
-              "positionId": 64,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "42",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.485,
-                "y": 0.7,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.3,
-                "y": 0.485,
-                "height": 0.192,
-                "width": 0.4
-              },
-              "marketValue": 26595522,
-              "firstName": "Trey",
-              "lastName": "Nyoni",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 831489,
-              "age": 28,
-              "name": "Alexis Mac Allister",
-              "positionId": 66,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "10",
-              "countryName": "Argentina",
-              "countryCode": "ARG",
-              "horizontalLayout": {
-                "x": 0.485,
-                "y": 0.3,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.7,
-                "y": 0.485,
-                "height": 0.192,
-                "width": 0.4
-              },
-              "marketValue": 61191159,
-              "firstName": "Alexis",
-              "lastName": "Mac Allister",
-              "nationalTeamId": 6706,
-              "rankings": null
-            },
-            {
-              "id": 1597668,
-              "age": 18,
-              "name": "Rio Ngumoha",
-              "positionId": 83,
-              "usualPlayingPositionId": 3,
-              "shirtNumber": "73",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.678,
-                "y": 0.837,
-                "height": 0.25,
-                "width": 0.385
-              },
-              "verticalLayout": {
-                "x": 0.162,
-                "y": 0.678,
-                "height": 0.192,
-                "width": 0.325
-              },
-              "marketValue": 71257391,
-              "firstName": "Rio",
-              "lastName": "Ngumoha",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 846005,
-              "age": 26,
-              "name": "Dominik Szoboszlai",
-              "positionId": 85,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "8",
-              "countryName": "Hungary",
-              "countryCode": "HUN",
-              "horizontalLayout": {
-                "x": 0.678,
-                "y": 0.5,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.5,
-                "y": 0.678,
-                "height": 0.192,
-                "width": 0.337
-              },
-              "marketValue": 101849353,
-              "firstName": "Dominik",
-              "lastName": "Szoboszlai",
-              "nationalTeamId": 8565,
-              "rankings": null
-            },
-            {
-              "id": 1553105,
-              "age": 23,
-              "name": "Víctor Muñoz",
-              "positionId": 87,
-              "usualPlayingPositionId": 3,
-              "shirtNumber": "23",
-              "countryName": "Spain",
-              "countryCode": "ESP",
-              "horizontalLayout": {
-                "x": 0.678,
-                "y": 0.163,
-                "height": 0.25,
-                "width": 0.193
-              },
-              "verticalLayout": {
-                "x": 0.837,
-                "y": 0.678,
-                "height": 0.192,
-                "width": 0.325
-              },
-              "marketValue": 50304031,
-              "firstName": "Víctor",
-              "lastName": "Muñoz",
-              "nationalTeamId": 6720,
-              "rankings": null
-            },
-            {
-              "id": 690107,
-              "age": 27,
-              "name": "Alexander Isak",
-              "positionId": 115,
-              "usualPlayingPositionId": 3,
-              "shirtNumber": "9",
-              "countryName": "Sweden",
-              "countryCode": "SWE",
-              "horizontalLayout": {
-                "x": 0.87,
-                "y": 0.5,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.5,
-                "y": 0.87,
-                "height": 0.192,
-                "width": 1
-              },
-              "marketValue": 101924551,
-              "firstName": "Alexander",
-              "lastName": "Isak",
-              "nationalTeamId": 8520,
-              "rankings": null
-            }
-          ],
-          "coach": {
-            "id": 33025,
-            "age": 44,
-            "name": "Andoni Iraola",
-            "countryName": "Spain",
-            "countryCode": "ESP",
-            "firstName": "Andoni",
-            "lastName": "Iraola",
-            "nationalTeamId": 6720,
-            "primaryTeamId": 8650,
-            "primaryTeamName": "Liverpool",
-            "usualPlayingPositionId": null,
-            "isCoach": true
-          },
-          "unavailable": [
-            {
-              "id": 806552,
-              "age": 27,
-              "name": "Cody Gakpo",
-              "countryName": "Netherlands",
-              "countryCode": "NED",
-              "marketValue": 73070734,
-              "unavailability": {
-                "injuryId": 92,
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Cody",
-              "lastName": "Gakpo",
-              "nationalTeamId": 6708
-            },
-            {
-              "id": 1297165,
-              "age": 24,
-              "name": "Bradley Barcola",
-              "countryName": "France",
-              "countryCode": "FRA",
-              "marketValue": 97274299,
-              "unavailability": {
-                "injuryId": 121,
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Bradley",
-              "lastName": "Barcola",
-              "nationalTeamId": 6723
-            },
-            {
-              "id": 209405,
-              "age": 35,
-              "name": "Virgil van Dijk",
-              "countryName": "Netherlands",
-              "countryCode": "NED",
-              "marketValue": 13040863,
-              "unavailability": {
-                "injuryId": 14,
-                "type": "injury",
-                "expectedReturn": "Late December 2026"
-              },
-              "firstName": "Virgil",
-              "lastName": "van Dijk",
-              "nationalTeamId": 6708
-            },
-            {
-              "id": 956683,
-              "age": 24,
-              "name": "Ryan Gravenberch",
-              "countryName": "Netherlands",
-              "countryCode": "NED",
-              "marketValue": 72370263,
-              "unavailability": {
-                "injuryId": 116,
-                "type": "injury",
-                "expectedReturn": "Late December 2026"
-              },
-              "firstName": "Ryan",
-              "lastName": "Gravenberch",
-              "nationalTeamId": 6708
-            },
-            {
-              "id": 1113690,
-              "age": 23,
-              "name": "Conor Bradley",
-              "positionId": 1000,
-              "countryName": "Northern Ireland",
-              "countryCode": "NIR",
-              "marketValue": 26385643,
-              "unavailability": {
-                "injuryId": 14,
-                "type": "injury",
-                "expectedReturn": "Back in training"
-              },
-              "firstName": "Conor",
-              "lastName": "Bradley",
-              "nationalTeamId": 10259
-            },
-            {
-              "id": 202643,
-              "age": 33,
-              "name": "Wataru Endo",
-              "positionId": 1000,
-              "countryName": "Japan",
-              "countryCode": "JPN",
-              "marketValue": 1833854,
-              "unavailability": {
-                "injuryId": 87,
-                "type": "injury",
-                "expectedReturn": "Early January 2027"
-              },
-              "firstName": "Wataru",
-              "lastName": "Endo",
-              "nationalTeamId": 6715
-            },
-            {
-              "id": 1197030,
-              "age": 24,
-              "name": "Hugo Ekitiké",
-              "positionId": 1000,
-              "countryName": "France",
-              "countryCode": "FRA",
-              "marketValue": 70875948,
-              "unavailability": {
-                "injuryId": 73,
-                "type": "injury",
-                "expectedReturn": "Mid February 2027"
-              },
-              "firstName": "Hugo",
-              "lastName": "Ekitiké",
-              "nationalTeamId": 6723
-            }
-          ],
-          "averageStarterAge": 25.2,
-          "totalStarterMarketValue": 604049305
-        },
-        "awayTeam": {
-          "id": 8669,
-          "name": "Coventry City",
-          "formation": "3-4-2-1",
-          "starters": [
-            {
-              "id": 1187236,
-              "age": 25,
-              "name": "Carl Rushworth",
-              "positionId": 11,
-              "usualPlayingPositionId": 0,
-              "shirtNumber": "19",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.1,
-                "y": 0.5,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.5,
-                "y": 0.1,
-                "height": 0.192,
-                "width": 1
-              },
-              "marketValue": 19159141,
-              "firstName": "Carl",
-              "lastName": "Rushworth",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 1257648,
-              "age": 23,
-              "name": "Aurèle Amenda",
-              "positionId": 33,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "24",
-              "countryName": "Switzerland",
-              "countryCode": "SUI",
-              "horizontalLayout": {
-                "x": 0.292,
-                "y": 0.79,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.21,
-                "y": 0.292,
-                "height": 0.192,
-                "width": 0.29
-              },
-              "marketValue": 19964725,
-              "firstName": "Aurèle",
-              "lastName": "Amenda",
-              "nationalTeamId": 6717,
-              "rankings": null
-            },
-            {
-              "id": 1161885,
-              "age": 25,
-              "name": "Bobby Thomas",
-              "positionId": 35,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "4",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.292,
-                "y": 0.5,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.5,
-                "y": 0.292,
-                "height": 0.192,
-                "width": 0.29
-              },
-              "marketValue": 24848787,
-              "firstName": "Bobby",
-              "lastName": "Thomas",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 711357,
-              "age": 33,
-              "name": "Ethan Pinnock",
-              "positionId": 37,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "2",
-              "countryName": "Jamaica",
-              "countryCode": "JAM",
-              "horizontalLayout": {
-                "x": 0.292,
-                "y": 0.21,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.79,
-                "y": 0.292,
-                "height": 0.192,
-                "width": 0.29
-              },
-              "marketValue": 1972119,
-              "firstName": "Ethan",
-              "lastName": "Pinnock",
-              "nationalTeamId": 5806,
-              "rankings": null
-            },
-            {
-              "id": 1074750,
-              "age": 26,
-              "name": "Milan van Ewijk",
-              "positionId": 62,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "27",
-              "countryName": "Netherlands",
-              "countryCode": "NED",
-              "horizontalLayout": {
-                "x": 0.485,
-                "y": 0.875,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.125,
-                "y": 0.485,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 18568729,
-              "firstName": "Milan",
-              "lastName": "van Ewijk",
-              "nationalTeamId": 6708,
-              "rankings": null
-            },
-            {
-              "id": 845985,
-              "age": 27,
-              "name": "Victor Torp",
-              "positionId": 64,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "29",
-              "countryName": "Denmark",
-              "countryCode": "DEN",
-              "horizontalLayout": {
-                "x": 0.485,
-                "y": 0.625,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.375,
-                "y": 0.485,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 14311258,
-              "firstName": "Victor",
-              "lastName": "Torp",
-              "nationalTeamId": 8238,
-              "rankings": null
-            },
-            {
-              "id": 775355,
-              "age": 29,
-              "name": "Gustavo Hamer",
-              "positionId": 66,
-              "usualPlayingPositionId": 3,
-              "shirtNumber": "38",
-              "countryName": "Netherlands",
-              "countryCode": "NED",
-              "horizontalLayout": {
-                "x": 0.485,
-                "y": 0.375,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.625,
-                "y": 0.485,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 6681048,
-              "firstName": "Gustavo",
-              "lastName": "Hamer",
-              "nationalTeamId": 6708,
-              "rankings": null
-            },
-            {
-              "id": 1613300,
-              "age": 18,
-              "name": "Stephen Mfuni",
-              "positionId": 68,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "12",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.485,
-                "y": 0.125,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.875,
-                "y": 0.485,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 7488525,
-              "firstName": "Stephen",
-              "lastName": "Mfuni",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 1025603,
-              "age": 30,
-              "name": "Tatsuhiro Sakamoto",
-              "positionId": 84,
-              "usualPlayingPositionId": 3,
-              "shirtNumber": "7",
-              "countryName": "Japan",
-              "countryCode": "JPN",
-              "horizontalLayout": {
-                "x": 0.678,
-                "y": 0.7,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.3,
-                "y": 0.678,
-                "height": 0.192,
-                "width": 0.4
-              },
-              "marketValue": 2411478,
-              "firstName": "Tatsuhiro",
-              "lastName": "Sakamoto",
-              "nationalTeamId": 6715,
-              "rankings": null
-            },
-            {
-              "id": 955411,
-              "age": 25,
-              "name": "Yann Gboho",
-              "positionId": 86,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "34",
-              "countryName": "Ivory Coast",
-              "countryCode": "CIV",
-              "horizontalLayout": {
-                "x": 0.678,
-                "y": 0.3,
-                "height": 0.25,
-                "width": 0.193
-              },
-              "verticalLayout": {
-                "x": 0.7,
-                "y": 0.678,
-                "height": 0.192,
-                "width": 0.4
-              },
-              "marketValue": 15455401,
-              "firstName": "Yann",
-              "lastName": "Gboho",
-              "nationalTeamId": 6709,
-              "rankings": null
-            },
-            {
-              "id": 1524069,
-              "age": 20,
-              "name": "Sidiki Cherif",
-              "positionId": 105,
-              "usualPlayingPositionId": 3,
-              "shirtNumber": "49",
-              "countryName": "France",
-              "countryCode": "FRA",
-              "horizontalLayout": {
-                "x": 0.87,
-                "y": 0.5,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.5,
-                "y": 0.87,
-                "height": 0.192,
-                "width": 1
-              },
-              "marketValue": 21898571,
-              "firstName": "Sidiki",
-              "lastName": "Cherif",
-              "nationalTeamId": 6723,
-              "rankings": null
-            }
-          ],
-          "coach": {
-            "id": 30631,
-            "age": 48,
-            "name": "Frank Lampard",
-            "countryName": "England",
-            "countryCode": "ENG",
-            "firstName": "Frank",
-            "lastName": "Lampard",
-            "nationalTeamId": 8491,
-            "primaryTeamId": 8669,
-            "primaryTeamName": "Coventry City",
-            "usualPlayingPositionId": null,
-            "isCoach": true
-          },
-          "unavailable": [
-            {
-              "id": 1030830,
-              "age": 25,
-              "name": "Jack Rudoni",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "marketValue": 21604810,
-              "unavailability": {
-                "injuryId": 32,
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Jack",
-              "lastName": "Rudoni",
-              "nationalTeamId": 8491
-            },
-            {
-              "id": 962000,
-              "age": 26,
-              "name": "Josh Eccles",
-              "positionId": 1000,
-              "countryName": "England",
-              "countryCode": "ENG",
-              "marketValue": 11532787,
-              "unavailability": {
-                "injuryId": 130,
-                "type": "injury",
-                "expectedReturn": "Late December 2026"
-              },
-              "firstName": "Josh",
-              "lastName": "Eccles",
-              "nationalTeamId": 8491
-            },
-            {
-              "id": 848268,
-              "age": 28,
-              "name": "Haji Wright",
-              "positionId": 1000,
-              "countryName": "USA",
-              "countryCode": "USA",
-              "marketValue": 11958088,
-              "unavailability": {
-                "injuryId": 87,
-                "type": "injury",
-                "expectedReturn": "Early January 2027"
-              },
-              "firstName": "Haji",
-              "lastName": "Wright",
-              "nationalTeamId": 6713
-            },
-            {
-              "id": 643717,
-              "age": 29,
-              "name": "Taiwo Awoniyi",
-              "positionId": 1000,
-              "countryName": "Nigeria",
-              "countryCode": "NGA",
-              "marketValue": 6350702,
-              "unavailability": {
-                "injuryId": 30,
-                "type": "injury",
-                "expectedReturn": "Late December 2026"
-              },
-              "firstName": "Taiwo",
-              "lastName": "Awoniyi",
-              "nationalTeamId": 6346
-            }
-          ],
-          "averageStarterAge": 26.1,
-          "totalStarterMarketValue": 152759782
-        }
-      },
-      "stats": null,
-      "h2h": {
-        "summary": [
-          0,
-          0,
-          0
-        ],
-        "matches": [
-          {
-            "time": {
-              "utcTime": "2027-02-10T19:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/liverpool-vs-coventry-city/2hatyh#5795656",
-            "league": {
-              "name": "Premier League",
-              "id": "47",
-              "pageUrl": "/leagues/47/overview/premier-league"
-            },
-            "home": {
-              "name": "Coventry City",
-              "id": "8669"
-            },
-            "status": {
-              "utcTime": "2027-02-10T19:30:00.000Z",
-              "timezone": "UTC",
-              "started": false,
-              "cancelled": false,
-              "finished": false
-            },
-            "finished": false,
-            "away": {
-              "name": "Liverpool",
-              "id": "8650"
-            }
-          }
-        ]
-      },
-      "table": {
-        "leagueId": "47",
-        "url": "https://data.fotmob.com/historic/47/season/36781/table.fot.gz",
-        "teams": [
-          8650,
-          8669
-        ],
-        "tournamentNameForUrl": "Premier League",
-        "parentLeagueId": 47,
-        "countryCode": "ENG"
-      },
-      "top_players": {
-        "homeTopPlayers": [],
-        "awayTopPlayers": []
-      },
-      "team_form": [
-        [
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9773.png",
-            "linkToMatch": "/matches/liverpool-vs-fc-porto/2t1qoh#6106247",
-            "date": {
-              "utcTime": "2026-12-09T20:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/9773/overview/fc-porto",
-            "tooltipText": {
-              "utcTime": "2026-12-09T20:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Liverpool",
-              "homeTeamId": 8650,
-              "homeScore": "1",
-              "awayTeam": "FC Porto",
-              "awayTeamId": 9773,
-              "awayScore": "2"
-            },
-            "score": "1 - 2",
-            "home": {
-              "id": "8650",
-              "name": "Liverpool",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "9773",
-              "name": "FC Porto",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8463.png",
-            "linkToMatch": "/matches/leeds-united-vs-liverpool/2f6tdb#5795562",
-            "date": {
-              "utcTime": "2026-12-12T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8463/overview/leeds-united",
-            "tooltipText": {
-              "utcTime": "2026-12-12T15:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Liverpool",
-              "homeTeamId": 8650,
-              "homeScore": "0",
-              "awayTeam": "Leeds United",
-              "awayTeamId": 8463,
-              "awayScore": "0"
-            },
-            "score": "0 - 0",
-            "home": {
-              "id": "8650",
-              "name": "Liverpool",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "8463",
-              "name": "Leeds United",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8678.png",
-            "linkToMatch": "/matches/liverpool-vs-afc-bournemouth/2he69q#6532340",
-            "date": {
-              "utcTime": "2026-12-16T20:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8678/overview/afc-bournemouth",
-            "tooltipText": {
-              "utcTime": "2026-12-16T20:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Liverpool",
-              "homeTeamId": 8650,
-              "homeScore": "4",
-              "awayTeam": "AFC Bournemouth",
-              "awayTeamId": 8678,
-              "awayScore": "2"
-            },
-            "score": "4 - 2",
-            "home": {
-              "id": "8650",
-              "name": "Liverpool",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "8678",
-              "name": "AFC Bournemouth",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8586.png",
-            "linkToMatch": "/matches/tottenham-hotspur-vs-liverpool/2gg3ek#5795571",
-            "date": {
-              "utcTime": "2026-12-19T17:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8586/overview/tottenham-hotspur",
-            "tooltipText": {
-              "utcTime": "2026-12-19T17:30:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Liverpool",
-              "homeTeamId": 8650,
-              "homeScore": "2",
-              "awayTeam": "Tottenham Hotspur",
-              "awayTeamId": 8586,
-              "awayScore": "1"
-            },
-            "score": "2 - 1",
-            "home": {
-              "id": "8650",
-              "name": "Liverpool",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "8586",
-              "name": "Tottenham Hotspur",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8667.png",
-            "linkToMatch": "/matches/liverpool-vs-hull-city/2ha38a#5795580",
-            "date": {
-              "utcTime": "2026-12-26T17:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8667/overview/hull-city",
-            "tooltipText": {
-              "utcTime": "2026-12-26T17:30:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Hull City",
-              "homeTeamId": 8667,
-              "homeScore": "1",
-              "awayTeam": "Liverpool",
-              "awayTeamId": 8650,
-              "awayScore": "1"
-            },
-            "score": "1 - 1",
-            "home": {
-              "id": "8667",
-              "name": "Hull City",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8650",
-              "name": "Liverpool",
-              "isOurTeam": true
-            }
-          }
-        ],
-        [
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9902.png",
-            "linkToMatch": "/matches/coventry-city-vs-ipswich-town/2uof5c#5795539",
-            "date": {
-              "utcTime": "2026-12-01T20:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/9902/overview/ipswich-town",
-            "tooltipText": {
-              "utcTime": "2026-12-01T20:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Coventry City",
-              "homeTeamId": 8669,
-              "homeScore": "2",
-              "awayTeam": "Ipswich Town",
-              "awayTeamId": 9902,
-              "awayScore": "0"
-            },
-            "score": "2 - 0",
-            "home": {
-              "id": "8669",
-              "name": "Coventry City",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "9902",
-              "name": "Ipswich Town",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10260.png",
-            "linkToMatch": "/matches/coventry-city-vs-manchester-united/2yo9qe#5795551",
-            "date": {
-              "utcTime": "2026-12-05T16:35:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/10260/overview/manchester-united",
-            "tooltipText": {
-              "utcTime": "2026-12-05T16:35:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Manchester United",
-              "homeTeamId": 10260,
-              "homeScore": "3",
-              "awayTeam": "Coventry City",
-              "awayTeamId": 8669,
-              "awayScore": "1"
-            },
-            "score": "3 - 1",
-            "home": {
-              "id": "10260",
-              "name": "Manchester United",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8669",
-              "name": "Coventry City",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10252.png",
-            "linkToMatch": "/matches/coventry-city-vs-aston-villa/2yl0wq#5795557",
-            "date": {
-              "utcTime": "2026-12-13T16:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/10252/overview/aston-villa",
-            "tooltipText": {
-              "utcTime": "2026-12-13T16:30:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Coventry City",
-              "homeTeamId": 8669,
-              "homeScore": "0",
-              "awayTeam": "Aston Villa",
-              "awayTeamId": 10252,
-              "awayScore": "6"
-            },
-            "score": "0 - 6",
-            "home": {
-              "id": "8669",
-              "name": "Coventry City",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "10252",
-              "name": "Aston Villa",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8678.png",
-            "linkToMatch": "/matches/coventry-city-vs-afc-bournemouth/2hl8gc#5795565",
-            "date": {
-              "utcTime": "2026-12-19T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8678/overview/afc-bournemouth",
-            "tooltipText": {
-              "utcTime": "2026-12-19T15:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "AFC Bournemouth",
-              "homeTeamId": 8678,
-              "homeScore": "1",
-              "awayTeam": "Coventry City",
-              "awayTeamId": 8669,
-              "awayScore": "1"
-            },
-            "score": "1 - 1",
-            "home": {
-              "id": "8678",
-              "name": "AFC Bournemouth",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8669",
-              "name": "Coventry City",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8455.png",
-            "linkToMatch": "/matches/chelsea-vs-coventry-city/2fauon#5795576",
-            "date": {
-              "utcTime": "2026-12-27T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8455/overview/chelsea",
-            "tooltipText": {
-              "utcTime": "2026-12-27T14:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Coventry City",
-              "homeTeamId": 8669,
-              "homeScore": "1",
-              "awayTeam": "Chelsea",
-              "awayTeamId": 8455,
-              "awayScore": "3"
-            },
-            "score": "1 - 3",
-            "home": {
-              "id": "8669",
-              "name": "Coventry City",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "8455",
-              "name": "Chelsea",
-              "isOurTeam": false
-            }
-          }
-        ]
-      ],
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [
-          "Injuries"
-        ],
-        "penaltyShootoutEvents": null
-      }
-    },
     "scores365": null,
-    "espn": null
+    "espn": {
+      "espn_id": "401879181",
+      "league": "eng.1",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Liverpool",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "goalDifference",
+              "displayValue": "7"
+            },
+            {
+              "name": "totalGoals",
+              "displayValue": "24"
+            },
+            {
+              "name": "goalAssists",
+              "displayValue": "19"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "17"
+            }
+          ]
+        },
+        {
+          "team": "Coventry City",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "goalDifference",
+              "displayValue": "-19"
+            },
+            {
+              "name": "totalGoals",
+              "displayValue": "18"
+            },
+            {
+              "name": "goalAssists",
+              "displayValue": "10"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "37"
+            }
+          ]
+        }
+      ],
+      "h2h": null,
+      "table": {
+        "header": "English Premier League Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Arsenal",
+                "id": "359",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 1.0,
+                  "pointDifferential": 15.0,
+                  "points": 41.0,
+                  "ties": 5.0,
+                  "wins": 12.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Manchester City",
+                "id": "382",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 3.0,
+                  "pointDifferential": 12.0,
+                  "points": 35.0,
+                  "ties": 5.0,
+                  "wins": 10.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Brighton & Hove Albion",
+                "id": "331",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 4.0,
+                  "pointDifferential": 25.0,
+                  "points": 34.0,
+                  "ties": 4.0,
+                  "wins": 10.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Liverpool",
+                "id": "364",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 3.0,
+                  "pointDifferential": 10.0,
+                  "points": 33.0,
+                  "ties": 6.0,
+                  "wins": 9.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Leeds United",
+                "id": "357",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 4.0,
+                  "pointDifferential": 13.0,
+                  "points": 30.0,
+                  "ties": 6.0,
+                  "wins": 8.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Brentford",
+                "id": "337",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 3.0,
+                  "pointDifferential": 14.0,
+                  "points": 29.0,
+                  "ties": 8.0,
+                  "wins": 7.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Chelsea",
+                "id": "363",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 7.0,
+                  "pointDifferential": 7.0,
+                  "points": 29.0,
+                  "ties": 2.0,
+                  "wins": 9.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Aston Villa",
+                "id": "362",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 4.0,
+                  "pointDifferential": 5.0,
+                  "points": 28.0,
+                  "ties": 7.0,
+                  "wins": 7.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Newcastle United",
+                "id": "361",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 6.0,
+                  "pointDifferential": 3.0,
+                  "points": 26.0,
+                  "ties": 5.0,
+                  "wins": 7.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "AFC Bournemouth",
+                "id": "349",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 6.0,
+                  "pointDifferential": 1.0,
+                  "points": 26.0,
+                  "ties": 5.0,
+                  "wins": 7.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Hull City",
+                "id": "306",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 5.0,
+                  "pointDifferential": 1.0,
+                  "points": 25.0,
+                  "ties": 7.0,
+                  "wins": 6.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Tottenham Hotspur",
+                "id": "367",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 6.0,
+                  "pointDifferential": 1.0,
+                  "points": 24.0,
+                  "ties": 6.0,
+                  "wins": 6.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Nottingham Forest",
+                "id": "393",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 7.0,
+                  "pointDifferential": -6.0,
+                  "points": 19.0,
+                  "ties": 7.0,
+                  "wins": 4.0,
+                  "rank": 13.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Everton",
+                "id": "368",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 7.0,
+                  "pointDifferential": -7.0,
+                  "points": 19.0,
+                  "ties": 7.0,
+                  "wins": 4.0,
+                  "rank": 14.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Manchester United",
+                "id": "360",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 9.0,
+                  "pointDifferential": -10.0,
+                  "points": 17.0,
+                  "ties": 5.0,
+                  "wins": 4.0,
+                  "rank": 15.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Sunderland",
+                "id": "366",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 9.0,
+                  "pointDifferential": -11.0,
+                  "points": 17.0,
+                  "ties": 5.0,
+                  "wins": 4.0,
+                  "rank": 16.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Coventry City",
+                "id": "388",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 12.0,
+                  "pointDifferential": -21.0,
+                  "points": 16.0,
+                  "ties": 1.0,
+                  "wins": 5.0,
+                  "rank": 17.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Fulham",
+                "id": "370",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 9.0,
+                  "pointDifferential": -13.0,
+                  "points": 13.0,
+                  "ties": 7.0,
+                  "wins": 2.0,
+                  "rank": 18.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Crystal Palace",
+                "id": "384",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 11.0,
+                  "pointDifferential": -18.0,
+                  "points": 13.0,
+                  "ties": 4.0,
+                  "wins": 3.0,
+                  "rank": 19.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Ipswich Town",
+                "id": "373",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 11.0,
+                  "pointDifferential": -21.0,
+                  "points": 13.0,
+                  "ties": 4.0,
+                  "wins": 3.0,
+                  "rank": 20.0,
+                  "overall": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Liverpool",
+          "events": [
+            {
+              "id": "401878743",
+              "date": "2026-12-12T15:00Z",
+              "opponent": "Leeds United",
+              "score": "0-0",
+              "result": "D"
+            },
+            {
+              "id": "401932187",
+              "date": "2026-12-16T20:00Z",
+              "opponent": "AFC Bournemouth",
+              "score": "4-2",
+              "result": "W"
+            },
+            {
+              "id": "401879200",
+              "date": "2026-12-19T17:30Z",
+              "opponent": "Tottenham Hotspur",
+              "score": "2-1",
+              "result": "W"
+            },
+            {
+              "id": "401878733",
+              "date": "2026-12-26T17:30Z",
+              "opponent": "Hull City",
+              "score": "1-1",
+              "result": "D"
+            },
+            {
+              "id": "401879194",
+              "date": "2026-12-30T20:15Z",
+              "opponent": "Aston Villa",
+              "score": "5-2",
+              "result": "W"
+            }
+          ]
+        },
+        {
+          "team": "Coventry City",
+          "events": [
+            {
+              "id": "401879210",
+              "date": "2026-12-05T16:35Z",
+              "opponent": "Manchester United",
+              "score": "3-1",
+              "result": "L"
+            },
+            {
+              "id": "401879208",
+              "date": "2026-12-13T16:30Z",
+              "opponent": "Aston Villa",
+              "score": "6-0",
+              "result": "L"
+            },
+            {
+              "id": "401878740",
+              "date": "2026-12-19T15:00Z",
+              "opponent": "AFC Bournemouth",
+              "score": "1-1",
+              "result": "D"
+            },
+            {
+              "id": "401878736",
+              "date": "2026-12-27T14:00Z",
+              "opponent": "Chelsea",
+              "score": "3-1",
+              "result": "L"
+            },
+            {
+              "id": "401878730",
+              "date": "2026-12-30T19:30Z",
+              "opponent": "Brentford",
+              "score": "3-1",
+              "result": "L"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:15:02.209580+00:00",
+    "missing_fields": [
+      "lineup",
+      "score",
+      "h2h",
+      "injuries"
+    ]
   }
 }

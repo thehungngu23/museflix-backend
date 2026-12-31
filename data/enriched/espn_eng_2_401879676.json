@@ -4,253 +4,8 @@
   "home": "Bristol City",
   "away": "Stoke City",
   "sources": {
-    "fotmob": {
-      "match_id": 5837639,
-      "lineup": {
-        "matchId": 5837639,
-        "lineupType": "standard",
-        "availableFilters": [
-          "match"
-        ],
-        "homeTeam": {
-          "id": 9841,
-          "name": "Wrexham",
-          "unavailable": [
-            {
-              "id": 761834,
-              "name": "Oliver Rathbone",
-              "unavailability": {
-                "injuryId": 74,
-                "lastUpdated": "2026-12-27T19:16:35Z",
-                "type": "injury",
-                "expectedReturn": "Mid January 2027"
-              },
-              "firstName": "Oliver",
-              "lastName": "Rathbone"
-            },
-            {
-              "id": 759801,
-              "name": "Callum O'Hare",
-              "unavailability": {
-                "injuryId": 30,
-                "lastUpdated": "2026-12-27T19:16:24Z",
-                "type": "injury",
-                "expectedReturn": "Mid February 2027"
-              },
-              "firstName": "Callum",
-              "lastName": "O'Hare"
-            },
-            {
-              "id": 791416,
-              "name": "Sam Smith",
-              "unavailability": {
-                "injuryId": 76,
-                "lastUpdated": "2026-12-27T19:16:11Z",
-                "type": "injury",
-                "expectedReturn": "Out for season"
-              },
-              "firstName": "Sam",
-              "lastName": "Smith"
-            },
-            {
-              "id": 465909,
-              "name": "Josh Windass",
-              "unavailability": {
-                "injuryId": 30,
-                "lastUpdated": "2026-12-29T15:55:47Z",
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Josh",
-              "lastName": "Windass"
-            },
-            {
-              "id": 1185783,
-              "name": "Sebastian Revan",
-              "unavailability": {
-                "injuryId": 42,
-                "lastUpdated": "2026-12-27T19:16:46Z",
-                "type": "injury",
-                "expectedReturn": "Unknown"
-              },
-              "firstName": "Sebastian",
-              "lastName": "Revan"
-            }
-          ]
-        },
-        "awayTeam": {
-          "id": 8427,
-          "name": "Bristol City",
-          "unavailable": [
-            {
-              "id": 890346,
-              "name": "Cameron Pring",
-              "unavailability": {
-                "injuryId": 87,
-                "lastUpdated": "2026-12-29T15:52:09Z",
-                "type": "injury",
-                "expectedReturn": "Mid January 2027"
-              },
-              "firstName": "Cameron",
-              "lastName": "Pring"
-            },
-            {
-              "id": 746406,
-              "name": "Scott Twine",
-              "unavailability": {
-                "injuryId": 42,
-                "lastUpdated": "2026-12-27T19:29:07Z",
-                "type": "injury",
-                "expectedReturn": "Late January 2027"
-              },
-              "firstName": "Scott",
-              "lastName": "Twine"
-            },
-            {
-              "id": 1113899,
-              "name": "Lorent Tolaj",
-              "unavailability": {
-                "injuryId": 87,
-                "lastUpdated": "2026-12-29T15:51:42Z",
-                "type": "injury",
-                "expectedReturn": "Mid January 2027"
-              },
-              "firstName": "Lorent",
-              "lastName": "Tolaj"
-            }
-          ]
-        }
-      },
-      "stats": null,
-      "h2h": {
-        "summary": [
-          1,
-          2,
-          0
-        ],
-        "matches": [
-          {
-            "time": {
-              "utcTime": "2026-11-24T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bristol-city-vs-wrexham/2rcskn#5836946",
-            "league": {
-              "name": "Championship",
-              "id": "48",
-              "pageUrl": "/leagues/48/overview/championship"
-            },
-            "home": {
-              "name": "Bristol City",
-              "id": "8427"
-            },
-            "status": {
-              "utcTime": "2026-11-24T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Wrexham",
-              "id": "9841"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2026-02-17T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bristol-city-vs-wrexham/2rcskn#4825407",
-            "league": {
-              "name": "Championship",
-              "id": "48",
-              "pageUrl": "/leagues/48/overview/championship"
-            },
-            "home": {
-              "name": "Bristol City",
-              "id": "8427"
-            },
-            "status": {
-              "utcTime": "2026-02-17T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Wrexham",
-              "id": "9841"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-11-26T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bristol-city-vs-wrexham/2rcskn#4825236",
-            "league": {
-              "name": "Championship",
-              "id": "48",
-              "pageUrl": "/leagues/48/overview/championship"
-            },
-            "home": {
-              "name": "Wrexham",
-              "id": "9841"
-            },
-            "status": {
-              "utcTime": "2025-11-26T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Bristol City",
-              "id": "8427"
-            }
-          }
-        ]
-      },
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [
-          "Injuries"
-        ],
-        "penaltyShootoutEvents": null
-      }
-    },
     "scores365": {
       "game_id": 4745943,
-      "sport": null,
       "competition": "England, Championship",
       "status": "Ended",
       "scores": {
@@ -283,10 +38,1084 @@
             "isEnded": true
           }
         ]
-      },
-      "statistics": [],
-      "lineups": {}
+      }
     },
-    "espn": null
+    "espn": {
+      "espn_id": "401879676",
+      "league": "eng.2",
+      "score": {
+        "home": "0",
+        "away": "3",
+        "status": "STATUS_FULL_TIME"
+      },
+      "lineups": [
+        {
+          "team": "Bristol City",
+          "homeAway": "home",
+          "formation": "4-4-2",
+          "roster": [
+            {
+              "name": "Bradley Collins",
+              "jersey": "40",
+              "position": "G",
+              "starter": true,
+              "formationPlace": "1"
+            },
+            {
+              "name": "Robert Atkinson",
+              "jersey": "5",
+              "position": "CD-L",
+              "starter": true,
+              "formationPlace": "6"
+            },
+            {
+              "name": "Noah Eile",
+              "jersey": "38",
+              "position": "CD-R",
+              "starter": true,
+              "formationPlace": "5"
+            },
+            {
+              "name": "Lisav Eissat",
+              "jersey": "2",
+              "position": "LB",
+              "starter": true,
+              "formationPlace": "3"
+            },
+            {
+              "name": "George Tanner",
+              "jersey": "19",
+              "position": "RB",
+              "starter": true,
+              "formationPlace": "2"
+            },
+            {
+              "name": "Joe Williams",
+              "jersey": "8",
+              "position": "CM-L",
+              "starter": true,
+              "formationPlace": "8"
+            },
+            {
+              "name": "Gibson Yah",
+              "jersey": "27",
+              "position": "CM-R",
+              "starter": true,
+              "formationPlace": "4"
+            },
+            {
+              "name": "Jed Wallace",
+              "jersey": "17",
+              "position": "LM",
+              "starter": true,
+              "formationPlace": "11"
+            },
+            {
+              "name": "Tomi Horvat",
+              "jersey": "14",
+              "position": "RM",
+              "starter": true,
+              "formationPlace": "7"
+            },
+            {
+              "name": "Jason Knight",
+              "jersey": "12",
+              "position": "CF-L",
+              "starter": true,
+              "formationPlace": "9"
+            },
+            {
+              "name": "Dominic Ballard",
+              "jersey": "23",
+              "position": "CF-R",
+              "starter": true,
+              "formationPlace": "10"
+            },
+            {
+              "name": "Brian De Keersmaecker",
+              "jersey": "6",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Adam Randell",
+              "jersey": "4",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Yu Hirakawa",
+              "jersey": "7",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Sam Greenwood",
+              "jersey": "20",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Rio Cardines",
+              "jersey": "21",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Sam Bell",
+              "jersey": "11",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Elijah Adebayo",
+              "jersey": "45",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Robert Dickie",
+              "jersey": "16",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Sam Tickle",
+              "jersey": "1",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            }
+          ]
+        },
+        {
+          "team": "Stoke City",
+          "homeAway": "away",
+          "formation": "3-4-3",
+          "roster": [
+            {
+              "name": "Viktor Johansson",
+              "jersey": "1",
+              "position": "G",
+              "starter": true,
+              "formationPlace": "1"
+            },
+            {
+              "name": "Ben Wilmot",
+              "jersey": "16",
+              "position": "CD",
+              "starter": true,
+              "formationPlace": "5"
+            },
+            {
+              "name": "Luke Graham",
+              "jersey": "5",
+              "position": "CD-L",
+              "starter": true,
+              "formationPlace": "4"
+            },
+            {
+              "name": "Ben Johnson",
+              "jersey": "2",
+              "position": "CD-R",
+              "starter": true,
+              "formationPlace": "6"
+            },
+            {
+              "name": "Ethan Galbraith",
+              "jersey": "8",
+              "position": "CM-L",
+              "starter": true,
+              "formationPlace": "8"
+            },
+            {
+              "name": "Bosun Lawal",
+              "jersey": "18",
+              "position": "CM-R",
+              "starter": true,
+              "formationPlace": "7"
+            },
+            {
+              "name": "Justin Devenny",
+              "jersey": "13",
+              "position": "LM",
+              "starter": true,
+              "formationPlace": "3"
+            },
+            {
+              "name": "Junior Tchamadeu",
+              "jersey": "22",
+              "position": "RM",
+              "starter": true,
+              "formationPlace": "2"
+            },
+            {
+              "name": "Sam Gallagher",
+              "jersey": "20",
+              "position": "F",
+              "starter": true,
+              "formationPlace": "9"
+            },
+            {
+              "name": "Bae Jun-Ho",
+              "jersey": "10",
+              "position": "CF-L",
+              "starter": true,
+              "formationPlace": "11"
+            },
+            {
+              "name": "Jack McGlynn",
+              "jersey": "7",
+              "position": "CF-R",
+              "starter": true,
+              "formationPlace": "10"
+            },
+            {
+              "name": "Aaron Cresswell",
+              "jersey": "3",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Luca Bombino",
+              "jersey": "21",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Maksym Taloverov",
+              "jersey": "40",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Ben Pearson",
+              "jersey": "4",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Tomás Rigo",
+              "jersey": "19",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Million Manhoef",
+              "jersey": "42",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "George Hirst",
+              "jersey": "15",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Joshua Griffiths",
+              "jersey": "24",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Róbert Bozeník",
+              "jersey": "9",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            }
+          ]
+        }
+      ],
+      "statistics": [
+        {
+          "team": "Bristol City",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "foulsCommitted",
+              "displayValue": "5"
+            },
+            {
+              "name": "yellowCards",
+              "displayValue": "1"
+            },
+            {
+              "name": "redCards",
+              "displayValue": "0"
+            },
+            {
+              "name": "offsides",
+              "displayValue": "0"
+            },
+            {
+              "name": "wonCorners",
+              "displayValue": "6"
+            },
+            {
+              "name": "saves",
+              "displayValue": "4"
+            },
+            {
+              "name": "possessionPct",
+              "displayValue": "49.6"
+            },
+            {
+              "name": "totalShots",
+              "displayValue": "12"
+            },
+            {
+              "name": "shotsOnTarget",
+              "displayValue": "0"
+            },
+            {
+              "name": "shotPct",
+              "displayValue": "0.0"
+            },
+            {
+              "name": "penaltyKickGoals",
+              "displayValue": "0"
+            },
+            {
+              "name": "penaltyKickShots",
+              "displayValue": "0"
+            },
+            {
+              "name": "accuratePasses",
+              "displayValue": "354"
+            },
+            {
+              "name": "totalPasses",
+              "displayValue": "436"
+            },
+            {
+              "name": "passPct",
+              "displayValue": "0.8"
+            },
+            {
+              "name": "accurateCrosses",
+              "displayValue": "2"
+            },
+            {
+              "name": "totalCrosses",
+              "displayValue": "22"
+            },
+            {
+              "name": "crossPct",
+              "displayValue": "0.1"
+            },
+            {
+              "name": "totalLongBalls",
+              "displayValue": "58"
+            },
+            {
+              "name": "accurateLongBalls",
+              "displayValue": "19"
+            },
+            {
+              "name": "longballPct",
+              "displayValue": "0.3"
+            },
+            {
+              "name": "blockedShots",
+              "displayValue": "4"
+            },
+            {
+              "name": "effectiveTackles",
+              "displayValue": "7"
+            },
+            {
+              "name": "totalTackles",
+              "displayValue": "14"
+            },
+            {
+              "name": "tacklePct",
+              "displayValue": "0.5"
+            },
+            {
+              "name": "interceptions",
+              "displayValue": "5"
+            },
+            {
+              "name": "effectiveClearance",
+              "displayValue": "28"
+            },
+            {
+              "name": "totalClearance",
+              "displayValue": "28"
+            }
+          ]
+        },
+        {
+          "team": "Stoke City",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "foulsCommitted",
+              "displayValue": "16"
+            },
+            {
+              "name": "yellowCards",
+              "displayValue": "5"
+            },
+            {
+              "name": "redCards",
+              "displayValue": "0"
+            },
+            {
+              "name": "offsides",
+              "displayValue": "1"
+            },
+            {
+              "name": "wonCorners",
+              "displayValue": "4"
+            },
+            {
+              "name": "saves",
+              "displayValue": "0"
+            },
+            {
+              "name": "possessionPct",
+              "displayValue": "50.4"
+            },
+            {
+              "name": "totalShots",
+              "displayValue": "13"
+            },
+            {
+              "name": "shotsOnTarget",
+              "displayValue": "7"
+            },
+            {
+              "name": "shotPct",
+              "displayValue": "0.5"
+            },
+            {
+              "name": "penaltyKickGoals",
+              "displayValue": "0"
+            },
+            {
+              "name": "penaltyKickShots",
+              "displayValue": "0"
+            },
+            {
+              "name": "accuratePasses",
+              "displayValue": "370"
+            },
+            {
+              "name": "totalPasses",
+              "displayValue": "454"
+            },
+            {
+              "name": "passPct",
+              "displayValue": "0.8"
+            },
+            {
+              "name": "accurateCrosses",
+              "displayValue": "4"
+            },
+            {
+              "name": "totalCrosses",
+              "displayValue": "10"
+            },
+            {
+              "name": "crossPct",
+              "displayValue": "0.4"
+            },
+            {
+              "name": "totalLongBalls",
+              "displayValue": "58"
+            },
+            {
+              "name": "accurateLongBalls",
+              "displayValue": "29"
+            },
+            {
+              "name": "longballPct",
+              "displayValue": "0.5"
+            },
+            {
+              "name": "blockedShots",
+              "displayValue": "2"
+            },
+            {
+              "name": "effectiveTackles",
+              "displayValue": "7"
+            },
+            {
+              "name": "totalTackles",
+              "displayValue": "11"
+            },
+            {
+              "name": "tacklePct",
+              "displayValue": "0.6"
+            },
+            {
+              "name": "interceptions",
+              "displayValue": "7"
+            },
+            {
+              "name": "effectiveClearance",
+              "displayValue": "21"
+            },
+            {
+              "name": "totalClearance",
+              "displayValue": "21"
+            }
+          ]
+        }
+      ],
+      "h2h": [
+        {
+          "title": "Bristol City vs. Stoke City",
+          "summary": "BRC leads series 2-1-2",
+          "events": [
+            {
+              "id": "401880199",
+              "date": "2026-10-24T14:00:00Z",
+              "competitors": [
+                {
+                  "team": "Stoke City",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "Bristol City",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "745149",
+              "date": "2026-05-02T11:30:00Z",
+              "competitors": [
+                {
+                  "team": "Bristol City",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": true
+                },
+                {
+                  "team": "Stoke City",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "744749",
+              "date": "2025-11-01T15:00:00Z",
+              "competitors": [
+                {
+                  "team": "Stoke City",
+                  "homeAway": "home",
+                  "score": "5",
+                  "winner": true
+                },
+                {
+                  "team": "Bristol City",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "708000",
+              "date": "2025-02-12T19:45:00Z",
+              "competitors": [
+                {
+                  "team": "Bristol City",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": true
+                },
+                {
+                  "team": "Stoke City",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "707750",
+              "date": "2024-10-22T18:45:00Z",
+              "competitors": [
+                {
+                  "team": "Stoke City",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": false
+                },
+                {
+                  "team": "Bristol City",
+                  "homeAway": "away",
+                  "score": "2",
+                  "winner": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "English League Championship Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Middlesbrough",
+                "id": "369",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 4.0,
+                  "pointDifferential": 17.0,
+                  "points": 48.0,
+                  "ties": 6.0,
+                  "wins": 14.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Stoke City",
+                "id": "336",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 7.0,
+                  "pointDifferential": 9.0,
+                  "points": 45.0,
+                  "ties": 3.0,
+                  "wins": 14.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Wolverhampton Wanderers",
+                "id": "380",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 4.0,
+                  "pointDifferential": 14.0,
+                  "points": 44.0,
+                  "ties": 8.0,
+                  "wins": 12.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "West Bromwich Albion",
+                "id": "383",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 5.0,
+                  "pointDifferential": 8.0,
+                  "points": 43.0,
+                  "ties": 7.0,
+                  "wins": 12.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Birmingham City",
+                "id": "392",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 7.0,
+                  "pointDifferential": 12.0,
+                  "points": 39.0,
+                  "ties": 6.0,
+                  "wins": 11.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "West Ham United",
+                "id": "371",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 6.0,
+                  "pointDifferential": 19.0,
+                  "points": 38.0,
+                  "ties": 8.0,
+                  "wins": 10.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Swansea City",
+                "id": "318",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 7.0,
+                  "pointDifferential": 7.0,
+                  "points": 37.0,
+                  "ties": 7.0,
+                  "wins": 10.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Norwich City",
+                "id": "381",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 8.0,
+                  "pointDifferential": 12.0,
+                  "points": 36.0,
+                  "ties": 6.0,
+                  "wins": 10.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Sheffield United",
+                "id": "398",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 6.0,
+                  "pointDifferential": 8.0,
+                  "points": 36.0,
+                  "ties": 9.0,
+                  "wins": 9.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Southampton",
+                "id": "376",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 7.0,
+                  "pointDifferential": 9.0,
+                  "points": 35.0,
+                  "ties": 6.0,
+                  "wins": 11.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Wrexham",
+                "id": "352",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 7.0,
+                  "pointDifferential": 2.0,
+                  "points": 35.0,
+                  "ties": 8.0,
+                  "wins": 9.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Queens Park Rangers",
+                "id": "334",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 6.0,
+                  "pointDifferential": 5.0,
+                  "points": 34.0,
+                  "ties": 10.0,
+                  "wins": 8.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Bolton Wanderers",
+                "id": "358",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 11.0,
+                  "pointDifferential": -6.0,
+                  "points": 33.0,
+                  "ties": 3.0,
+                  "wins": 10.0,
+                  "rank": 13.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Blackburn Rovers",
+                "id": "365",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 10.0,
+                  "pointDifferential": -4.0,
+                  "points": 32.0,
+                  "ties": 5.0,
+                  "wins": 9.0,
+                  "rank": 14.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Cardiff City",
+                "id": "347",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 9.0,
+                  "pointDifferential": -1.0,
+                  "points": 31.0,
+                  "ties": 7.0,
+                  "wins": 8.0,
+                  "rank": 15.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Millwall",
+                "id": "391",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 10.0,
+                  "pointDifferential": -3.0,
+                  "points": 30.0,
+                  "ties": 6.0,
+                  "wins": 8.0,
+                  "rank": 16.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Portsmouth",
+                "id": "385",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 10.0,
+                  "pointDifferential": -3.0,
+                  "points": 30.0,
+                  "ties": 6.0,
+                  "wins": 8.0,
+                  "rank": 17.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Charlton Athletic",
+                "id": "372",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 10.0,
+                  "pointDifferential": -9.0,
+                  "points": 28.0,
+                  "ties": 7.0,
+                  "wins": 7.0,
+                  "rank": 18.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Watford",
+                "id": "395",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 12.0,
+                  "pointDifferential": -16.0,
+                  "points": 22.0,
+                  "ties": 7.0,
+                  "wins": 5.0,
+                  "rank": 19.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Lincoln City",
+                "id": "314",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 12.0,
+                  "pointDifferential": -16.0,
+                  "points": 22.0,
+                  "ties": 7.0,
+                  "wins": 5.0,
+                  "rank": 20.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Derby County",
+                "id": "374",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 11.0,
+                  "pointDifferential": -17.0,
+                  "points": 21.0,
+                  "ties": 9.0,
+                  "wins": 4.0,
+                  "rank": 21.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Burnley",
+                "id": "379",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 10.0,
+                  "pointDifferential": -13.0,
+                  "points": 20.0,
+                  "ties": 11.0,
+                  "wins": 3.0,
+                  "rank": 22.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Bristol City",
+                "id": "333",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 14.0,
+                  "pointDifferential": -24.0,
+                  "points": 20.0,
+                  "ties": 5.0,
+                  "wins": 5.0,
+                  "rank": 23.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Preston North End",
+                "id": "394",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 13.0,
+                  "pointDifferential": -10.0,
+                  "points": 19.0,
+                  "ties": 7.0,
+                  "wins": 4.0,
+                  "rank": 24.0,
+                  "overall": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Bristol City",
+          "events": [
+            {
+              "id": "401880123",
+              "date": "2026-12-05T12:30Z",
+              "opponent": "Swansea City",
+              "score": "4-2",
+              "result": "L"
+            },
+            {
+              "id": "401880104",
+              "date": "2026-12-09T19:45Z",
+              "opponent": "Derby County",
+              "score": "3-0",
+              "result": "L"
+            },
+            {
+              "id": "401880090",
+              "date": "2026-12-12T15:00Z",
+              "opponent": "West Ham United",
+              "score": "2-0",
+              "result": "L"
+            },
+            {
+              "id": "401880087",
+              "date": "2026-12-19T12:30Z",
+              "opponent": "Cardiff City",
+              "score": "4-1",
+              "result": "L"
+            },
+            {
+              "id": "401880069",
+              "date": "2026-12-26T15:00Z",
+              "opponent": "Queens Park Rangers",
+              "score": "1-1",
+              "result": "D"
+            }
+          ]
+        },
+        {
+          "team": "Stoke City",
+          "events": [
+            {
+              "id": "401880115",
+              "date": "2026-12-05T15:00Z",
+              "opponent": "Queens Park Rangers",
+              "score": "1-0",
+              "result": "W"
+            },
+            {
+              "id": "401880103",
+              "date": "2026-12-09T19:45Z",
+              "opponent": "Lincoln City",
+              "score": "2-0",
+              "result": "L"
+            },
+            {
+              "id": "401880091",
+              "date": "2026-12-12T12:30Z",
+              "opponent": "West Bromwich Albion",
+              "score": "1-0",
+              "result": "W"
+            },
+            {
+              "id": "401880086",
+              "date": "2026-12-19T15:00Z",
+              "opponent": "Burnley",
+              "score": "3-3",
+              "result": "D"
+            },
+            {
+              "id": "401879680",
+              "date": "2026-12-26T15:00Z",
+              "opponent": "Wrexham",
+              "score": "2-1",
+              "result": "L"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:09:58.557742+00:00",
+    "missing_fields": [
+      "injuries"
+    ]
   }
 }

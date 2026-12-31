@@ -4,340 +4,8 @@
   "home": "Auckland FC",
   "away": "Adelaide United FC",
   "sources": {
-    "fotmob": {
-      "match_id": 1000017704,
-      "lineup": {
-        "matchId": 1000017704,
-        "lineupType": "standard",
-        "availableFilters": [
-          "match"
-        ],
-        "homeTeam": {
-          "id": 8008,
-          "name": "Adelaide United",
-          "unavailable": []
-        },
-        "awayTeam": {
-          "id": 1642068,
-          "name": "Auckland FC",
-          "unavailable": [
-            {
-              "id": 1053731,
-              "name": "Nando Pijnaker",
-              "unavailability": {
-                "injuryId": 6,
-                "lastUpdated": "2026-12-13T10:06:05Z",
-                "type": "injury",
-                "expectedReturn": "Unknown"
-              },
-              "firstName": "Nando",
-              "lastName": "Pijnaker"
-            },
-            {
-              "id": 760713,
-              "name": "Jake Brimmer",
-              "unavailability": {
-                "injuryId": 6,
-                "lastUpdated": "2026-11-13T07:52:10Z",
-                "type": "injury",
-                "expectedReturn": "A few weeks"
-              },
-              "firstName": "Jake",
-              "lastName": "Brimmer"
-            },
-            {
-              "id": 419514,
-              "name": "Aaron Calver",
-              "unavailability": {
-                "injuryId": 30,
-                "lastUpdated": "2026-12-01T07:54:58Z",
-                "type": "injury",
-                "expectedReturn": "A few weeks"
-              },
-              "firstName": "Aaron",
-              "lastName": "Calver"
-            },
-            {
-              "id": 512614,
-              "name": "Oliver Sail",
-              "unavailability": {
-                "injuryId": 14,
-                "lastUpdated": "2026-11-13T07:36:39Z",
-                "type": "injury",
-                "expectedReturn": "Mid February 2027"
-              },
-              "firstName": "Oliver",
-              "lastName": "Sail"
-            }
-          ]
-        }
-      },
-      "stats": null,
-      "h2h": {
-        "summary": [
-          0,
-          4,
-          2
-        ],
-        "matches": [
-          {
-            "time": {
-              "utcTime": "2027-01-01T04:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/adelaide-united-vs-auckland-fc/hdeo9ehq#1000017610",
-            "league": {
-              "name": "A-League",
-              "id": "113",
-              "pageUrl": "/leagues/113/overview/league"
-            },
-            "home": {
-              "name": "Auckland FC",
-              "id": "1642068"
-            },
-            "status": {
-              "utcTime": "2027-01-01T04:00:00.000Z",
-              "timezone": "UTC",
-              "started": false,
-              "cancelled": false,
-              "finished": false
-            },
-            "finished": false,
-            "away": {
-              "name": "Adelaide United",
-              "id": "8008"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2026-05-15T09:35:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/adelaide-united-vs-auckland-fc/hdeo9ehq#5428198",
-            "league": {
-              "name": "A-League Men Playoff",
-              "id": "113",
-              "pageUrl": "/leagues/113/overview/league-men-playoff"
-            },
-            "home": {
-              "name": "Adelaide United",
-              "id": "8008"
-            },
-            "status": {
-              "utcTime": "2026-05-15T09:35:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Auckland FC",
-              "id": "1642068"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2026-05-09T06:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/adelaide-united-vs-auckland-fc/hdeo9ehq#5428196",
-            "league": {
-              "name": "A-League Men Playoff",
-              "id": "113",
-              "pageUrl": "/leagues/113/overview/league-men-playoff"
-            },
-            "home": {
-              "name": "Auckland FC",
-              "id": "1642068"
-            },
-            "status": {
-              "utcTime": "2026-05-09T06:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Adelaide United",
-              "id": "8008"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2026-04-03T08:35:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/adelaide-united-vs-auckland-fc/hdeo9ehq#4965740",
-            "league": {
-              "name": "A-League Men",
-              "id": "113",
-              "pageUrl": "/leagues/113/overview/league-men"
-            },
-            "home": {
-              "name": "Adelaide United",
-              "id": "8008"
-            },
-            "status": {
-              "utcTime": "2026-04-03T08:35:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Auckland FC",
-              "id": "1642068"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-11-01T04:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/adelaide-united-vs-auckland-fc/hdeo9ehq#4965621",
-            "league": {
-              "name": "A-League Men",
-              "id": "113",
-              "pageUrl": "/leagues/113/overview/league-men"
-            },
-            "home": {
-              "name": "Auckland FC",
-              "id": "1642068"
-            },
-            "status": {
-              "utcTime": "2025-11-01T04:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Adelaide United",
-              "id": "8008"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-03-01T04:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/adelaide-united-vs-auckland-fc/hdeo9ehq#4587761",
-            "league": {
-              "name": "A-League Men",
-              "id": "113",
-              "pageUrl": "/leagues/113/overview/league-men"
-            },
-            "home": {
-              "name": "Auckland FC",
-              "id": "1642068"
-            },
-            "status": {
-              "utcTime": "2025-03-01T04:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "4 - 4",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Adelaide United",
-              "id": "8008"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-01-22T08:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/adelaide-united-vs-auckland-fc/hdeo9ehq#4587749",
-            "league": {
-              "name": "A-League Men",
-              "id": "113",
-              "pageUrl": "/leagues/113/overview/league-men"
-            },
-            "home": {
-              "name": "Adelaide United",
-              "id": "8008"
-            },
-            "status": {
-              "utcTime": "2025-01-22T08:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Auckland FC",
-              "id": "1642068"
-            }
-          }
-        ]
-      },
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [
-          "Injuries"
-        ],
-        "penaltyShootoutEvents": null
-      }
-    },
     "scores365": {
       "game_id": 4860799,
-      "sport": null,
       "competition": "New Zealand, National League",
       "status": "Ended",
       "scores": {
@@ -370,10 +38,426 @@
             "isEnded": true
           }
         ]
-      },
-      "statistics": [],
-      "lineups": {}
+      }
     },
-    "espn": null
+    "espn": {
+      "espn_id": "401892109",
+      "league": "aus.1",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Auckland FC",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "goalDifference",
+              "displayValue": "-2"
+            },
+            {
+              "name": "totalGoals",
+              "displayValue": "13"
+            },
+            {
+              "name": "goalAssists",
+              "displayValue": "8"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "15"
+            }
+          ]
+        },
+        {
+          "team": "Adelaide United FC",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "goalDifference",
+              "displayValue": "-7"
+            },
+            {
+              "name": "totalGoals",
+              "displayValue": "10"
+            },
+            {
+              "name": "goalAssists",
+              "displayValue": "7"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "17"
+            }
+          ]
+        }
+      ],
+      "h2h": [
+        {
+          "title": "Auckland FC vs. Adelaide United FC",
+          "summary": "AUC leads series 2-0-3",
+          "events": [
+            {
+              "id": "401870492",
+              "date": "2026-05-15T09:35:00Z",
+              "competitors": [
+                {
+                  "team": "Adelaide United FC",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "Auckland FC",
+                  "homeAway": "away",
+                  "score": "3",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "401870491",
+              "date": "2026-05-09T06:00:00Z",
+              "competitors": [
+                {
+                  "team": "Auckland FC",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": false
+                },
+                {
+                  "team": "Adelaide United FC",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "758548",
+              "date": "2026-04-03T08:35:00Z",
+              "competitors": [
+                {
+                  "team": "Adelaide United FC",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": false
+                },
+                {
+                  "team": "Auckland FC",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "758429",
+              "date": "2025-11-01T04:00:00Z",
+              "competitors": [
+                {
+                  "team": "Auckland FC",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": true
+                },
+                {
+                  "team": "Adelaide United FC",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "718034",
+              "date": "2025-03-01T04:00:00Z",
+              "competitors": [
+                {
+                  "team": "Auckland FC",
+                  "homeAway": "home",
+                  "score": "4",
+                  "winner": false
+                },
+                {
+                  "team": "Adelaide United FC",
+                  "homeAway": "away",
+                  "score": "4",
+                  "winner": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "Australian A-League Men Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Wellington Phoenix",
+                "id": "8352",
+                "stats": {
+                  "gamesPlayed": 9.0,
+                  "losses": 2.0,
+                  "pointDifferential": 10.0,
+                  "points": 19.0,
+                  "ties": 1.0,
+                  "wins": 6.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Western Sydney Wanderers FC",
+                "id": "13696",
+                "stats": {
+                  "gamesPlayed": 9.0,
+                  "losses": 2.0,
+                  "pointDifferential": 5.0,
+                  "points": 17.0,
+                  "ties": 2.0,
+                  "wins": 5.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Sydney FC",
+                "id": "5327",
+                "stats": {
+                  "gamesPlayed": 9.0,
+                  "losses": 1.0,
+                  "pointDifferential": 5.0,
+                  "points": 16.0,
+                  "ties": 4.0,
+                  "wins": 4.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Macarthur FC",
+                "id": "19340",
+                "stats": {
+                  "gamesPlayed": 9.0,
+                  "losses": 2.0,
+                  "pointDifferential": 3.0,
+                  "points": 15.0,
+                  "ties": 3.0,
+                  "wins": 4.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Melbourne City FC",
+                "id": "11143",
+                "stats": {
+                  "gamesPlayed": 8.0,
+                  "losses": 2.0,
+                  "pointDifferential": 2.0,
+                  "points": 14.0,
+                  "ties": 2.0,
+                  "wins": 4.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Brisbane Roar FC",
+                "id": "5326",
+                "stats": {
+                  "gamesPlayed": 8.0,
+                  "losses": 2.0,
+                  "pointDifferential": -1.0,
+                  "points": 14.0,
+                  "ties": 2.0,
+                  "wins": 4.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Auckland FC",
+                "id": "22344",
+                "stats": {
+                  "gamesPlayed": 9.0,
+                  "losses": 3.0,
+                  "pointDifferential": -2.0,
+                  "points": 12.0,
+                  "ties": 3.0,
+                  "wins": 3.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Perth Glory FC",
+                "id": "5322",
+                "stats": {
+                  "gamesPlayed": 9.0,
+                  "losses": 5.0,
+                  "pointDifferential": 2.0,
+                  "points": 10.0,
+                  "ties": 1.0,
+                  "wins": 3.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Melbourne Victory",
+                "id": "5328",
+                "stats": {
+                  "gamesPlayed": 9.0,
+                  "losses": 2.0,
+                  "pointDifferential": -1.0,
+                  "points": 9.0,
+                  "ties": 6.0,
+                  "wins": 1.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Central Coast Mariners FC",
+                "id": "5325",
+                "stats": {
+                  "gamesPlayed": 9.0,
+                  "losses": 5.0,
+                  "pointDifferential": -9.0,
+                  "points": 6.0,
+                  "ties": 3.0,
+                  "wins": 1.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Adelaide United FC",
+                "id": "5321",
+                "stats": {
+                  "gamesPlayed": 9.0,
+                  "losses": 6.0,
+                  "pointDifferential": -7.0,
+                  "points": 5.0,
+                  "ties": 2.0,
+                  "wins": 1.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Newcastle Jets",
+                "id": "5323",
+                "stats": {
+                  "gamesPlayed": 7.0,
+                  "losses": 4.0,
+                  "pointDifferential": -7.0,
+                  "points": 3.0,
+                  "ties": 3.0,
+                  "wins": 0.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Auckland FC",
+          "events": [
+            {
+              "id": "401892137",
+              "date": "2026-11-21T04:00Z",
+              "opponent": "Melbourne Victory",
+              "score": "1-1",
+              "result": "D"
+            },
+            {
+              "id": "401892132",
+              "date": "2026-11-28T08:40Z",
+              "opponent": "Central Coast Mariners FC",
+              "score": "3-2",
+              "result": "W"
+            },
+            {
+              "id": "401892126",
+              "date": "2026-12-12T04:00Z",
+              "opponent": "Sydney FC",
+              "score": "1-0",
+              "result": "L"
+            },
+            {
+              "id": "401892121",
+              "date": "2026-12-19T04:00Z",
+              "opponent": "Wellington Phoenix",
+              "score": "3-1",
+              "result": "W"
+            },
+            {
+              "id": "401892115",
+              "date": "2026-12-27T07:00Z",
+              "opponent": "Melbourne City FC",
+              "score": "3-0",
+              "result": "L"
+            }
+          ]
+        },
+        {
+          "team": "Adelaide United FC",
+          "events": [
+            {
+              "id": "401892131",
+              "date": "2026-12-06T02:00Z",
+              "opponent": "Wellington Phoenix",
+              "score": "2-1",
+              "result": "L"
+            },
+            {
+              "id": "401892128",
+              "date": "2026-12-11T08:40Z",
+              "opponent": "Macarthur FC",
+              "score": "1-0",
+              "result": "L"
+            },
+            {
+              "id": "401892157",
+              "date": "2026-12-15T08:30Z",
+              "opponent": "Brisbane Roar FC",
+              "score": "1-0",
+              "result": "L"
+            },
+            {
+              "id": "401892118",
+              "date": "2026-12-20T08:00Z",
+              "opponent": "Newcastle Jets",
+              "score": "1-1",
+              "result": "D"
+            },
+            {
+              "id": "401892114",
+              "date": "2026-12-27T09:00Z",
+              "opponent": "Central Coast Mariners FC",
+              "score": "3-0",
+              "result": "W"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:13:13.396343+00:00",
+    "missing_fields": [
+      "lineup",
+      "injuries"
+    ]
   }
 }

@@ -4,493 +4,8 @@
   "home": "Middlesbrough",
   "away": "Bolton Wanderers",
   "sources": {
-    "fotmob": {
-      "match_id": 5837494,
-      "lineup": {
-        "matchId": 5837494,
-        "lineupType": "standard",
-        "availableFilters": [
-          "match"
-        ],
-        "homeTeam": {
-          "id": 8602,
-          "name": "Wolverhampton Wanderers",
-          "unavailable": [
-            {
-              "id": 798029,
-              "name": "Ladislav Krejcí",
-              "unavailability": {
-                "injuryId": 87,
-                "lastUpdated": "2026-12-29T15:46:58Z",
-                "type": "injury",
-                "expectedReturn": "Mid January 2027"
-              },
-              "firstName": "Ladislav",
-              "lastName": "Krejcí"
-            },
-            {
-              "id": 1273707,
-              "name": "Nasser Djiga",
-              "unavailability": {
-                "injuryId": 87,
-                "lastUpdated": "2026-12-29T15:46:03Z",
-                "type": "injury",
-                "expectedReturn": "Mid January 2027"
-              },
-              "firstName": "Nasser",
-              "lastName": "Djiga"
-            },
-            {
-              "id": 292313,
-              "name": "Raúl Jiménez",
-              "unavailability": {
-                "injuryId": 14,
-                "lastUpdated": "2026-12-29T15:46:44Z",
-                "type": "injury",
-                "expectedReturn": "Mid January 2027"
-              },
-              "firstName": "Raúl",
-              "lastName": "Jiménez"
-            }
-          ]
-        },
-        "awayTeam": {
-          "id": 8549,
-          "name": "Middlesbrough",
-          "unavailable": [
-            {
-              "id": 1068643,
-              "name": "Connor Barron",
-              "unavailability": {
-                "injuryId": 87,
-                "lastUpdated": "2026-12-29T15:57:09Z",
-                "type": "injury",
-                "expectedReturn": "Mid January 2027"
-              },
-              "firstName": "Connor",
-              "lastName": "Barron"
-            },
-            {
-              "id": 1417094,
-              "name": "Will Lankshear",
-              "unavailability": {
-                "injuryId": 42,
-                "lastUpdated": "2026-12-29T15:53:39Z",
-                "type": "injury",
-                "expectedReturn": "Mid January 2027"
-              },
-              "firstName": "Will",
-              "lastName": "Lankshear"
-            },
-            {
-              "id": 1113813,
-              "name": "Myles Peart-Harris",
-              "unavailability": {
-                "injuryId": 87,
-                "lastUpdated": "2026-12-29T15:53:28Z",
-                "type": "injury",
-                "expectedReturn": "Mid January 2027"
-              },
-              "firstName": "Myles",
-              "lastName": "Peart-Harris"
-            },
-            {
-              "id": 1377897,
-              "name": "Rokas Pukštas",
-              "unavailability": {
-                "injuryId": 42,
-                "lastUpdated": "2026-12-27T19:24:26Z",
-                "type": "injury",
-                "expectedReturn": "Unknown"
-              },
-              "firstName": "Rokas",
-              "lastName": "Pukštas"
-            }
-          ]
-        }
-      },
-      "stats": null,
-      "h2h": {
-        "summary": [
-          4,
-          0,
-          6
-        ],
-        "matches": [
-          {
-            "time": {
-              "utcTime": "2026-10-10T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/middlesbrough-vs-wolverhampton-wanderers/2fkroa#5836854",
-            "league": {
-              "name": "Championship",
-              "id": "48",
-              "pageUrl": "/leagues/48/overview/championship"
-            },
-            "home": {
-              "name": "Middlesbrough",
-              "id": "8549"
-            },
-            "status": {
-              "utcTime": "2026-10-10T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Wolverhampton Wanderers",
-              "id": "8602"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2018-03-30T16:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/middlesbrough-vs-wolverhampton-wanderers/2fkroa#2529649",
-            "league": {
-              "name": "Championship",
-              "id": "48",
-              "pageUrl": "/leagues/48/overview/championship"
-            },
-            "home": {
-              "name": "Middlesbrough",
-              "id": "8549"
-            },
-            "status": {
-              "utcTime": "2018-03-30T16:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Wolverhampton Wanderers",
-              "id": "8602"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2017-08-05T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/middlesbrough-vs-wolverhampton-wanderers/2fkroa#2529194",
-            "league": {
-              "name": "Championship",
-              "id": "48",
-              "pageUrl": "/leagues/48/overview/championship"
-            },
-            "home": {
-              "name": "Wolverhampton Wanderers",
-              "id": "8602"
-            },
-            "status": {
-              "utcTime": "2017-08-05T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Middlesbrough",
-              "id": "8549"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2016-03-04T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/middlesbrough-vs-wolverhampton-wanderers/2fkroa#1988041",
-            "league": {
-              "name": "Championship",
-              "id": "48",
-              "pageUrl": "/leagues/48/overview/championship"
-            },
-            "home": {
-              "name": "Middlesbrough",
-              "id": "8549"
-            },
-            "status": {
-              "utcTime": "2016-03-04T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Wolverhampton Wanderers",
-              "id": "8602"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2015-10-24T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/middlesbrough-vs-wolverhampton-wanderers/2fkroa#1987781",
-            "league": {
-              "name": "Championship",
-              "id": "48",
-              "pageUrl": "/leagues/48/overview/championship"
-            },
-            "home": {
-              "name": "Wolverhampton Wanderers",
-              "id": "8602"
-            },
-            "status": {
-              "utcTime": "2015-10-24T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Middlesbrough",
-              "id": "8549"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2015-09-22T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/middlesbrough-vs-wolverhampton-wanderers/2fkroa#2086660",
-            "league": {
-              "name": "League Cup",
-              "id": "133",
-              "pageUrl": "/leagues/133/overview/league-cup"
-            },
-            "home": {
-              "name": "Middlesbrough",
-              "id": "8549"
-            },
-            "status": {
-              "utcTime": "2015-09-22T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Wolverhampton Wanderers",
-              "id": "8602"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2015-04-14T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/middlesbrough-vs-wolverhampton-wanderers/2fkroa#1724868",
-            "league": {
-              "name": "Championship",
-              "id": "48",
-              "pageUrl": "/leagues/48/overview/championship"
-            },
-            "home": {
-              "name": "Middlesbrough",
-              "id": "8549"
-            },
-            "status": {
-              "utcTime": "2015-04-14T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Wolverhampton Wanderers",
-              "id": "8602"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2014-10-21T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/middlesbrough-vs-wolverhampton-wanderers/2fkroa#1724510",
-            "league": {
-              "name": "Championship",
-              "id": "48",
-              "pageUrl": "/leagues/48/overview/championship"
-            },
-            "home": {
-              "name": "Wolverhampton Wanderers",
-              "id": "8602"
-            },
-            "status": {
-              "utcTime": "2014-10-21T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Middlesbrough",
-              "id": "8549"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2013-03-30T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/middlesbrough-vs-wolverhampton-wanderers/2fkroa#1230081",
-            "league": {
-              "name": "Championship",
-              "id": "48",
-              "pageUrl": "/leagues/48/overview/championship"
-            },
-            "home": {
-              "name": "Wolverhampton Wanderers",
-              "id": "8602"
-            },
-            "status": {
-              "utcTime": "2013-03-30T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Middlesbrough",
-              "id": "8549"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2012-12-15T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/middlesbrough-vs-wolverhampton-wanderers/2fkroa#1229851",
-            "league": {
-              "name": "Championship",
-              "id": "48",
-              "pageUrl": "/leagues/48/overview/championship"
-            },
-            "home": {
-              "name": "Middlesbrough",
-              "id": "8549"
-            },
-            "status": {
-              "utcTime": "2012-12-15T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Wolverhampton Wanderers",
-              "id": "8602"
-            }
-          }
-        ]
-      },
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [
-          "Injuries"
-        ],
-        "penaltyShootoutEvents": null
-      }
-    },
     "scores365": {
       "game_id": 4745940,
-      "sport": null,
       "competition": "England, Championship",
       "status": "Ended",
       "scores": {
@@ -523,10 +38,1084 @@
             "isEnded": true
           }
         ]
-      },
-      "statistics": [],
-      "lineups": {}
+      }
     },
-    "espn": null
+    "espn": {
+      "espn_id": "401879673",
+      "league": "eng.2",
+      "score": {
+        "home": "3",
+        "away": "2",
+        "status": "STATUS_FULL_TIME"
+      },
+      "lineups": [
+        {
+          "team": "Middlesbrough",
+          "homeAway": "home",
+          "formation": "4-2-3-1",
+          "roster": [
+            {
+              "name": "Radek Vítek",
+              "jersey": "1",
+              "position": "G",
+              "starter": true,
+              "formationPlace": "1"
+            },
+            {
+              "name": "Adilson Malanda",
+              "jersey": "29",
+              "position": "CD-L",
+              "starter": true,
+              "formationPlace": "6"
+            },
+            {
+              "name": "Ashley Phillips",
+              "jersey": "4",
+              "position": "CD-R",
+              "starter": true,
+              "formationPlace": "5"
+            },
+            {
+              "name": "Neto Borges",
+              "jersey": "30",
+              "position": "LB",
+              "starter": true,
+              "formationPlace": "3"
+            },
+            {
+              "name": "Callum Brittain",
+              "jersey": "2",
+              "position": "RB",
+              "starter": true,
+              "formationPlace": "2"
+            },
+            {
+              "name": "Tommy Conway",
+              "jersey": "9",
+              "position": "AM",
+              "starter": true,
+              "formationPlace": "10"
+            },
+            {
+              "name": "Aidan Morris",
+              "jersey": "10",
+              "position": "LM",
+              "starter": true,
+              "formationPlace": "4"
+            },
+            {
+              "name": "Sebastian Berhalter",
+              "jersey": "6",
+              "position": "RM",
+              "starter": true,
+              "formationPlace": "8"
+            },
+            {
+              "name": "Kyle Joseph",
+              "jersey": "22",
+              "position": "F",
+              "starter": true,
+              "formationPlace": "9"
+            },
+            {
+              "name": "Max Arfsten",
+              "jersey": "17",
+              "position": "AM-L",
+              "starter": true,
+              "formationPlace": "11"
+            },
+            {
+              "name": "Amario Cozier-Duberry",
+              "jersey": "11",
+              "position": "AM-R",
+              "starter": true,
+              "formationPlace": "7"
+            },
+            {
+              "name": "Cruz Ibeh",
+              "jersey": "44",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Sam Byram",
+              "jersey": "3",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Luke Ayling",
+              "jersey": "12",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Leo Castledine",
+              "jersey": "19",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Riley McGree",
+              "jersey": "8",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Isaac Greenup",
+              "jersey": "48",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Jeremy Sarmiento",
+              "jersey": "16",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Alfie Jones",
+              "jersey": "5",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Solomon Brynn",
+              "jersey": "31",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            }
+          ]
+        },
+        {
+          "team": "Bolton Wanderers",
+          "homeAway": "away",
+          "formation": "5-3-2",
+          "roster": [
+            {
+              "name": "Jack Bonham",
+              "jersey": "1",
+              "position": "G",
+              "starter": true,
+              "formationPlace": "1"
+            },
+            {
+              "name": "Christian Forino Joseph",
+              "jersey": "3",
+              "position": "CD",
+              "starter": true,
+              "formationPlace": "5"
+            },
+            {
+              "name": "Lewis Brunt",
+              "jersey": "5",
+              "position": "CD-L",
+              "starter": true,
+              "formationPlace": "4"
+            },
+            {
+              "name": "Eoin Toal",
+              "jersey": "18",
+              "position": "CD-R",
+              "starter": true,
+              "formationPlace": "6"
+            },
+            {
+              "name": "Max Conway",
+              "jersey": "25",
+              "position": "LB",
+              "starter": true,
+              "formationPlace": "3"
+            },
+            {
+              "name": "Luca Stephenson",
+              "jersey": "27",
+              "position": "RB",
+              "starter": true,
+              "formationPlace": "2"
+            },
+            {
+              "name": "Josh Sheehan",
+              "jersey": "8",
+              "position": "CM",
+              "starter": true,
+              "formationPlace": "8"
+            },
+            {
+              "name": "Ethan Erhahon",
+              "jersey": "21",
+              "position": "CM-L",
+              "starter": true,
+              "formationPlace": "11"
+            },
+            {
+              "name": "Atsuki Ito",
+              "jersey": "17",
+              "position": "CM-R",
+              "starter": true,
+              "formationPlace": "7"
+            },
+            {
+              "name": "Ryan Hardie",
+              "jersey": "39",
+              "position": "CF-L",
+              "starter": true,
+              "formationPlace": "9"
+            },
+            {
+              "name": "Sam Dalby",
+              "jersey": "10",
+              "position": "CF-R",
+              "starter": true,
+              "formationPlace": "10"
+            },
+            {
+              "name": "Samuel Iling-Junior",
+              "jersey": "16",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Nathan Broome",
+              "jersey": "13",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Ruben Rodrigues",
+              "jersey": "20",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Ben Davies",
+              "jersey": "6",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Max Lott",
+              "jersey": "35",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Jayden Nelson",
+              "jersey": "26",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Xavier Simons",
+              "jersey": "4",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Thelonius Bair",
+              "jersey": "9",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Gaizka Larrazabal",
+              "jersey": "22",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            }
+          ]
+        }
+      ],
+      "statistics": [
+        {
+          "team": "Middlesbrough",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "foulsCommitted",
+              "displayValue": "5"
+            },
+            {
+              "name": "yellowCards",
+              "displayValue": "2"
+            },
+            {
+              "name": "redCards",
+              "displayValue": "0"
+            },
+            {
+              "name": "offsides",
+              "displayValue": "6"
+            },
+            {
+              "name": "wonCorners",
+              "displayValue": "5"
+            },
+            {
+              "name": "saves",
+              "displayValue": "2"
+            },
+            {
+              "name": "possessionPct",
+              "displayValue": "70.2"
+            },
+            {
+              "name": "totalShots",
+              "displayValue": "21"
+            },
+            {
+              "name": "shotsOnTarget",
+              "displayValue": "8"
+            },
+            {
+              "name": "shotPct",
+              "displayValue": "0.4"
+            },
+            {
+              "name": "penaltyKickGoals",
+              "displayValue": "0"
+            },
+            {
+              "name": "penaltyKickShots",
+              "displayValue": "0"
+            },
+            {
+              "name": "accuratePasses",
+              "displayValue": "495"
+            },
+            {
+              "name": "totalPasses",
+              "displayValue": "596"
+            },
+            {
+              "name": "passPct",
+              "displayValue": "0.8"
+            },
+            {
+              "name": "accurateCrosses",
+              "displayValue": "7"
+            },
+            {
+              "name": "totalCrosses",
+              "displayValue": "17"
+            },
+            {
+              "name": "crossPct",
+              "displayValue": "0.4"
+            },
+            {
+              "name": "totalLongBalls",
+              "displayValue": "57"
+            },
+            {
+              "name": "accurateLongBalls",
+              "displayValue": "24"
+            },
+            {
+              "name": "longballPct",
+              "displayValue": "0.4"
+            },
+            {
+              "name": "blockedShots",
+              "displayValue": "5"
+            },
+            {
+              "name": "effectiveTackles",
+              "displayValue": "11"
+            },
+            {
+              "name": "totalTackles",
+              "displayValue": "17"
+            },
+            {
+              "name": "tacklePct",
+              "displayValue": "0.6"
+            },
+            {
+              "name": "interceptions",
+              "displayValue": "2"
+            },
+            {
+              "name": "effectiveClearance",
+              "displayValue": "16"
+            },
+            {
+              "name": "totalClearance",
+              "displayValue": "16"
+            }
+          ]
+        },
+        {
+          "team": "Bolton Wanderers",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "foulsCommitted",
+              "displayValue": "10"
+            },
+            {
+              "name": "yellowCards",
+              "displayValue": "1"
+            },
+            {
+              "name": "redCards",
+              "displayValue": "0"
+            },
+            {
+              "name": "offsides",
+              "displayValue": "4"
+            },
+            {
+              "name": "wonCorners",
+              "displayValue": "6"
+            },
+            {
+              "name": "saves",
+              "displayValue": "5"
+            },
+            {
+              "name": "possessionPct",
+              "displayValue": "29.8"
+            },
+            {
+              "name": "totalShots",
+              "displayValue": "14"
+            },
+            {
+              "name": "shotsOnTarget",
+              "displayValue": "4"
+            },
+            {
+              "name": "shotPct",
+              "displayValue": "0.3"
+            },
+            {
+              "name": "penaltyKickGoals",
+              "displayValue": "0"
+            },
+            {
+              "name": "penaltyKickShots",
+              "displayValue": "0"
+            },
+            {
+              "name": "accuratePasses",
+              "displayValue": "153"
+            },
+            {
+              "name": "totalPasses",
+              "displayValue": "247"
+            },
+            {
+              "name": "passPct",
+              "displayValue": "0.6"
+            },
+            {
+              "name": "accurateCrosses",
+              "displayValue": "8"
+            },
+            {
+              "name": "totalCrosses",
+              "displayValue": "14"
+            },
+            {
+              "name": "crossPct",
+              "displayValue": "0.6"
+            },
+            {
+              "name": "totalLongBalls",
+              "displayValue": "72"
+            },
+            {
+              "name": "accurateLongBalls",
+              "displayValue": "24"
+            },
+            {
+              "name": "longballPct",
+              "displayValue": "0.3"
+            },
+            {
+              "name": "blockedShots",
+              "displayValue": "5"
+            },
+            {
+              "name": "effectiveTackles",
+              "displayValue": "13"
+            },
+            {
+              "name": "totalTackles",
+              "displayValue": "21"
+            },
+            {
+              "name": "tacklePct",
+              "displayValue": "0.6"
+            },
+            {
+              "name": "interceptions",
+              "displayValue": "10"
+            },
+            {
+              "name": "effectiveClearance",
+              "displayValue": "28"
+            },
+            {
+              "name": "totalClearance",
+              "displayValue": "28"
+            }
+          ]
+        }
+      ],
+      "h2h": [
+        {
+          "title": "Middlesbrough vs. Bolton Wanderers",
+          "summary": "MID leads series 5-0",
+          "events": [
+            {
+              "id": "401880207",
+              "date": "2026-10-23T19:00:00Z",
+              "competitors": [
+                {
+                  "team": "Bolton Wanderers",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": false
+                },
+                {
+                  "team": "Middlesbrough",
+                  "homeAway": "away",
+                  "score": "5",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "685737",
+              "date": "2023-08-29T18:45:00Z",
+              "competitors": [
+                {
+                  "team": "Bolton Wanderers",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": false
+                },
+                {
+                  "team": "Middlesbrough",
+                  "homeAway": "away",
+                  "score": "3",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "515195",
+              "date": "2019-04-09T19:00:00Z",
+              "competitors": [
+                {
+                  "team": "Bolton Wanderers",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "Middlesbrough",
+                  "homeAway": "away",
+                  "score": "2",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "515588",
+              "date": "2018-09-19T18:45:00Z",
+              "competitors": [
+                {
+                  "team": "Middlesbrough",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": true
+                },
+                {
+                  "team": "Bolton Wanderers",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "483413",
+              "date": "2017-12-26T15:00:00Z",
+              "competitors": [
+                {
+                  "team": "Middlesbrough",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": true
+                },
+                {
+                  "team": "Bolton Wanderers",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "English League Championship Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Middlesbrough",
+                "id": "369",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 4.0,
+                  "pointDifferential": 17.0,
+                  "points": 48.0,
+                  "ties": 6.0,
+                  "wins": 14.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Stoke City",
+                "id": "336",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 7.0,
+                  "pointDifferential": 9.0,
+                  "points": 45.0,
+                  "ties": 3.0,
+                  "wins": 14.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Wolverhampton Wanderers",
+                "id": "380",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 4.0,
+                  "pointDifferential": 14.0,
+                  "points": 44.0,
+                  "ties": 8.0,
+                  "wins": 12.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "West Bromwich Albion",
+                "id": "383",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 5.0,
+                  "pointDifferential": 8.0,
+                  "points": 43.0,
+                  "ties": 7.0,
+                  "wins": 12.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Birmingham City",
+                "id": "392",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 7.0,
+                  "pointDifferential": 12.0,
+                  "points": 39.0,
+                  "ties": 6.0,
+                  "wins": 11.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "West Ham United",
+                "id": "371",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 6.0,
+                  "pointDifferential": 19.0,
+                  "points": 38.0,
+                  "ties": 8.0,
+                  "wins": 10.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Swansea City",
+                "id": "318",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 7.0,
+                  "pointDifferential": 7.0,
+                  "points": 37.0,
+                  "ties": 7.0,
+                  "wins": 10.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Norwich City",
+                "id": "381",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 8.0,
+                  "pointDifferential": 12.0,
+                  "points": 36.0,
+                  "ties": 6.0,
+                  "wins": 10.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Sheffield United",
+                "id": "398",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 6.0,
+                  "pointDifferential": 8.0,
+                  "points": 36.0,
+                  "ties": 9.0,
+                  "wins": 9.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Southampton",
+                "id": "376",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 7.0,
+                  "pointDifferential": 9.0,
+                  "points": 35.0,
+                  "ties": 6.0,
+                  "wins": 11.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Wrexham",
+                "id": "352",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 7.0,
+                  "pointDifferential": 2.0,
+                  "points": 35.0,
+                  "ties": 8.0,
+                  "wins": 9.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Queens Park Rangers",
+                "id": "334",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 6.0,
+                  "pointDifferential": 5.0,
+                  "points": 34.0,
+                  "ties": 10.0,
+                  "wins": 8.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Bolton Wanderers",
+                "id": "358",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 11.0,
+                  "pointDifferential": -6.0,
+                  "points": 33.0,
+                  "ties": 3.0,
+                  "wins": 10.0,
+                  "rank": 13.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Blackburn Rovers",
+                "id": "365",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 10.0,
+                  "pointDifferential": -4.0,
+                  "points": 32.0,
+                  "ties": 5.0,
+                  "wins": 9.0,
+                  "rank": 14.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Cardiff City",
+                "id": "347",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 9.0,
+                  "pointDifferential": -1.0,
+                  "points": 31.0,
+                  "ties": 7.0,
+                  "wins": 8.0,
+                  "rank": 15.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Millwall",
+                "id": "391",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 10.0,
+                  "pointDifferential": -3.0,
+                  "points": 30.0,
+                  "ties": 6.0,
+                  "wins": 8.0,
+                  "rank": 16.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Portsmouth",
+                "id": "385",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 10.0,
+                  "pointDifferential": -3.0,
+                  "points": 30.0,
+                  "ties": 6.0,
+                  "wins": 8.0,
+                  "rank": 17.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Charlton Athletic",
+                "id": "372",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 10.0,
+                  "pointDifferential": -9.0,
+                  "points": 28.0,
+                  "ties": 7.0,
+                  "wins": 7.0,
+                  "rank": 18.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Watford",
+                "id": "395",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 12.0,
+                  "pointDifferential": -16.0,
+                  "points": 22.0,
+                  "ties": 7.0,
+                  "wins": 5.0,
+                  "rank": 19.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Lincoln City",
+                "id": "314",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 12.0,
+                  "pointDifferential": -16.0,
+                  "points": 22.0,
+                  "ties": 7.0,
+                  "wins": 5.0,
+                  "rank": 20.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Derby County",
+                "id": "374",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 11.0,
+                  "pointDifferential": -17.0,
+                  "points": 21.0,
+                  "ties": 9.0,
+                  "wins": 4.0,
+                  "rank": 21.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Burnley",
+                "id": "379",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 10.0,
+                  "pointDifferential": -13.0,
+                  "points": 20.0,
+                  "ties": 11.0,
+                  "wins": 3.0,
+                  "rank": 22.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Bristol City",
+                "id": "333",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 14.0,
+                  "pointDifferential": -24.0,
+                  "points": 20.0,
+                  "ties": 5.0,
+                  "wins": 5.0,
+                  "rank": 23.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Preston North End",
+                "id": "394",
+                "stats": {
+                  "gamesPlayed": 24.0,
+                  "losses": 13.0,
+                  "pointDifferential": -10.0,
+                  "points": 19.0,
+                  "ties": 7.0,
+                  "wins": 4.0,
+                  "rank": 24.0,
+                  "overall": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Middlesbrough",
+          "events": [
+            {
+              "id": "401880119",
+              "date": "2026-12-05T12:30Z",
+              "opponent": "Derby County",
+              "score": "1-1",
+              "result": "D"
+            },
+            {
+              "id": "401880106",
+              "date": "2026-12-08T20:00Z",
+              "opponent": "West Ham United",
+              "score": "2-0",
+              "result": "W"
+            },
+            {
+              "id": "401880094",
+              "date": "2026-12-12T12:30Z",
+              "opponent": "Preston North End",
+              "score": "3-1",
+              "result": "W"
+            },
+            {
+              "id": "401880084",
+              "date": "2026-12-19T15:00Z",
+              "opponent": "Portsmouth",
+              "score": "1-0",
+              "result": "W"
+            },
+            {
+              "id": "401879681",
+              "date": "2026-12-26T12:30Z",
+              "opponent": "Sheffield United",
+              "score": "1-0",
+              "result": "L"
+            }
+          ]
+        },
+        {
+          "team": "Bolton Wanderers",
+          "events": [
+            {
+              "id": "401880124",
+              "date": "2026-12-05T12:30Z",
+              "opponent": "Blackburn Rovers",
+              "score": "3-1",
+              "result": "W"
+            },
+            {
+              "id": "401880108",
+              "date": "2026-12-08T19:45Z",
+              "opponent": "Swansea City",
+              "score": "2-1",
+              "result": "W"
+            },
+            {
+              "id": "401880099",
+              "date": "2026-12-11T20:00Z",
+              "opponent": "Wrexham",
+              "score": "1-0",
+              "result": "W"
+            },
+            {
+              "id": "401880079",
+              "date": "2026-12-19T12:30Z",
+              "opponent": "Watford",
+              "score": "3-2",
+              "result": "L"
+            },
+            {
+              "id": "401880075",
+              "date": "2026-12-26T12:30Z",
+              "opponent": "Burnley",
+              "score": "2-1",
+              "result": "W"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:09:51.839181+00:00",
+    "missing_fields": [
+      "injuries"
+    ]
   }
 }

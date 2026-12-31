@@ -4,173 +4,8 @@
   "home": "Hull City",
   "away": "Leeds United",
   "sources": {
-    "fotmob": {
-      "match_id": 5795803,
-      "lineup": {
-        "matchId": 5795803,
-        "lineupType": "standard",
-        "availableFilters": [
-          "match"
-        ],
-        "homeTeam": {
-          "id": 8667,
-          "name": "Hull City",
-          "unavailable": [
-            {
-              "id": 1428427,
-              "name": "Nobel Mendy",
-              "unavailability": {
-                "injuryId": 42,
-                "lastUpdated": "2026-12-27T21:04:20Z",
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Nobel",
-              "lastName": "Mendy"
-            },
-            {
-              "id": 709148,
-              "name": "Lewie Coyle",
-              "unavailability": {
-                "injuryId": 9,
-                "lastUpdated": "2026-12-24T10:25:33Z",
-                "type": "injury",
-                "expectedReturn": "Late December 2026"
-              },
-              "firstName": "Lewie",
-              "lastName": "Coyle"
-            },
-            {
-              "id": 509151,
-              "name": "Oli McBurnie",
-              "unavailability": {
-                "injuryId": 87,
-                "lastUpdated": "2026-12-18T22:21:20Z",
-                "type": "injury",
-                "expectedReturn": "Mid January 2027"
-              },
-              "firstName": "Oli",
-              "lastName": "McBurnie"
-            },
-            {
-              "id": 1272349,
-              "name": "Elliot Stroud",
-              "unavailability": {
-                "injuryId": 104,
-                "lastUpdated": "2026-12-11T22:50:55Z",
-                "type": "injury",
-                "expectedReturn": "Mid January 2027"
-              },
-              "firstName": "Elliot",
-              "lastName": "Stroud"
-            },
-            {
-              "id": 1203512,
-              "name": "Tim Iroegbunam",
-              "unavailability": {
-                "injuryId": 42,
-                "lastUpdated": "2026-11-27T15:39:36Z",
-                "type": "injury",
-                "expectedReturn": "Late February 2027"
-              },
-              "firstName": "Tim",
-              "lastName": "Iroegbunam"
-            },
-            {
-              "id": 915102,
-              "name": "Hidemasa Morita",
-              "unavailability": {
-                "injuryId": 87,
-                "lastUpdated": "2026-12-27T21:09:38Z",
-                "type": "injury",
-                "expectedReturn": "Late December 2026"
-              },
-              "firstName": "Hidemasa",
-              "lastName": "Morita"
-            },
-            {
-              "id": 538112,
-              "name": "Matt Targett",
-              "unavailability": {
-                "injuryId": 30,
-                "lastUpdated": "2026-12-27T21:09:49Z",
-                "type": "injury",
-                "expectedReturn": "Late December 2026"
-              },
-              "firstName": "Matt",
-              "lastName": "Targett"
-            },
-            {
-              "id": 1178514,
-              "name": "Eliot Matazo",
-              "unavailability": {
-                "injuryId": 76,
-                "lastUpdated": "2026-12-11T22:45:52Z",
-                "type": "injury",
-                "expectedReturn": "Late February 2027"
-              },
-              "firstName": "Eliot",
-              "lastName": "Matazo"
-            }
-          ]
-        },
-        "awayTeam": {
-          "id": 10261,
-          "name": "Newcastle United",
-          "unavailable": [
-            {
-              "id": 1137407,
-              "name": "Malick Thiaw",
-              "unavailability": {
-                "injuryId": 85,
-                "lastUpdated": "2026-12-28T13:14:50Z",
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Malick",
-              "lastName": "Thiaw"
-            },
-            {
-              "id": 1107910,
-              "name": "Valentino Livramento",
-              "unavailability": {
-                "injuryId": 42,
-                "lastUpdated": "2026-12-23T14:10:43Z",
-                "type": "injury",
-                "expectedReturn": "Late December 2026"
-              },
-              "firstName": "Valentino",
-              "lastName": "Livramento"
-            },
-            {
-              "id": 1438570,
-              "name": "Ewen Jaouen",
-              "unavailability": {
-                "injuryId": 42,
-                "lastUpdated": "2026-12-23T14:01:04Z",
-                "type": "injury",
-                "expectedReturn": "Late December 2026"
-              },
-              "firstName": "Ewen",
-              "lastName": "Jaouen"
-            }
-          ]
-        }
-      },
-      "stats": null,
-      "h2h": false,
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [
-          "Injuries"
-        ],
-        "penaltyShootoutEvents": null
-      }
-    },
     "scores365": {
       "game_id": 4741926,
-      "sport": null,
       "competition": "England, Premier League",
       "status": "Ended",
       "scores": {
@@ -203,10 +38,1028 @@
             "isEnded": true
           }
         ]
-      },
-      "statistics": [],
-      "lineups": {}
+      }
     },
-    "espn": null
+    "espn": {
+      "espn_id": "401879190",
+      "league": "eng.1",
+      "score": {
+        "home": "0",
+        "away": "5",
+        "status": "STATUS_FULL_TIME"
+      },
+      "lineups": [
+        {
+          "team": "Hull City",
+          "homeAway": "home",
+          "formation": "4-2-3-1",
+          "roster": [
+            {
+              "name": "Konstantinos Tzolakis",
+              "jersey": "19",
+              "position": "G",
+              "starter": true,
+              "formationPlace": "1"
+            },
+            {
+              "name": "John Egan",
+              "jersey": "15",
+              "position": "CD-L",
+              "starter": true,
+              "formationPlace": "6"
+            },
+            {
+              "name": "Semi Ajayi",
+              "jersey": "6",
+              "position": "CD-R",
+              "starter": true,
+              "formationPlace": "5"
+            },
+            {
+              "name": "Ryan Giles",
+              "jersey": "3",
+              "position": "LB",
+              "starter": true,
+              "formationPlace": "3"
+            },
+            {
+              "name": "Paddy McNair",
+              "jersey": "17",
+              "position": "RB",
+              "starter": true,
+              "formationPlace": "2"
+            },
+            {
+              "name": "Joe Gelhardt",
+              "jersey": "11",
+              "position": "AM",
+              "starter": true,
+              "formationPlace": "10"
+            },
+            {
+              "name": "Matt Crooks",
+              "jersey": "25",
+              "position": "LM",
+              "starter": true,
+              "formationPlace": "4"
+            },
+            {
+              "name": "Regan Slater",
+              "jersey": "27",
+              "position": "RM",
+              "starter": true,
+              "formationPlace": "8"
+            },
+            {
+              "name": "Ilyas Ansah",
+              "jersey": "28",
+              "position": "F",
+              "starter": true,
+              "formationPlace": "9"
+            },
+            {
+              "name": "Sorba Thomas",
+              "jersey": "7",
+              "position": "AM-L",
+              "starter": true,
+              "formationPlace": "11"
+            },
+            {
+              "name": "Mohamed Belloumi",
+              "jersey": "10",
+              "position": "AM-R",
+              "starter": true,
+              "formationPlace": "7"
+            },
+            {
+              "name": "Dillon Phillips",
+              "jersey": "12",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Ben Robinson",
+              "jersey": "52",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Christos Mouzakitis",
+              "jersey": "36",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Charlie Hughes",
+              "jersey": "4",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Mohamed-Ali Cho",
+              "jersey": "50",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Jens Hjerto Dahl",
+              "jersey": "14",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Jack Butland",
+              "jersey": "1",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Abdülkadir Ömür",
+              "jersey": "33",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Lucas Herrington",
+              "jersey": "22",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            }
+          ]
+        },
+        {
+          "team": "Leeds United",
+          "homeAway": "away",
+          "formation": "3-4-2-1",
+          "roster": [
+            {
+              "name": "James Trafford",
+              "jersey": "1",
+              "position": "G",
+              "starter": true,
+              "formationPlace": "1"
+            },
+            {
+              "name": "Nico Elvedi",
+              "jersey": "30",
+              "position": "CD",
+              "starter": true,
+              "formationPlace": "5"
+            },
+            {
+              "name": "Tarik Muharemovic",
+              "jersey": "5",
+              "position": "CD-L",
+              "starter": true,
+              "formationPlace": "4"
+            },
+            {
+              "name": "Joe Rodon",
+              "jersey": "6",
+              "position": "CD-R",
+              "starter": true,
+              "formationPlace": "6"
+            },
+            {
+              "name": "Ao Tanaka",
+              "jersey": "22",
+              "position": "CM-L",
+              "starter": true,
+              "formationPlace": "8"
+            },
+            {
+              "name": "Ethan Ampadu",
+              "jersey": "4",
+              "position": "CM-R",
+              "starter": true,
+              "formationPlace": "7"
+            },
+            {
+              "name": "James Justin",
+              "jersey": "24",
+              "position": "LM",
+              "starter": true,
+              "formationPlace": "3"
+            },
+            {
+              "name": "Jayden Bogle",
+              "jersey": "2",
+              "position": "RM",
+              "starter": true,
+              "formationPlace": "2"
+            },
+            {
+              "name": "Dominic Calvert-Lewin",
+              "jersey": "9",
+              "position": "F",
+              "starter": true,
+              "formationPlace": "9"
+            },
+            {
+              "name": "Noah Okafor",
+              "jersey": "19",
+              "position": "CF-L",
+              "starter": true,
+              "formationPlace": "11"
+            },
+            {
+              "name": "Sean Longstaff",
+              "jersey": "8",
+              "position": "CF-R",
+              "starter": true,
+              "formationPlace": "10"
+            },
+            {
+              "name": "Harry Wilson",
+              "jersey": "10",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Lukas Nmecha",
+              "jersey": "14",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Gabriel Gudmundsson",
+              "jersey": "3",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Daniel James",
+              "jersey": "7",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Ilia Gruev",
+              "jersey": "44",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Melvin Bard",
+              "jersey": "26",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Jaka Bijol",
+              "jersey": "15",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Michael Zetterer",
+              "jersey": "16",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Anton Stach",
+              "jersey": "18",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            }
+          ]
+        }
+      ],
+      "statistics": [
+        {
+          "team": "Hull City",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "foulsCommitted",
+              "displayValue": "13"
+            },
+            {
+              "name": "yellowCards",
+              "displayValue": "3"
+            },
+            {
+              "name": "redCards",
+              "displayValue": "0"
+            },
+            {
+              "name": "offsides",
+              "displayValue": "0"
+            },
+            {
+              "name": "wonCorners",
+              "displayValue": "2"
+            },
+            {
+              "name": "saves",
+              "displayValue": "1"
+            },
+            {
+              "name": "possessionPct",
+              "displayValue": "28.9"
+            },
+            {
+              "name": "totalShots",
+              "displayValue": "2"
+            },
+            {
+              "name": "shotsOnTarget",
+              "displayValue": "2"
+            },
+            {
+              "name": "shotPct",
+              "displayValue": "1.0"
+            },
+            {
+              "name": "penaltyKickGoals",
+              "displayValue": "0"
+            },
+            {
+              "name": "penaltyKickShots",
+              "displayValue": "0"
+            },
+            {
+              "name": "accuratePasses",
+              "displayValue": "207"
+            },
+            {
+              "name": "totalPasses",
+              "displayValue": "291"
+            },
+            {
+              "name": "passPct",
+              "displayValue": "0.7"
+            },
+            {
+              "name": "accurateCrosses",
+              "displayValue": "2"
+            },
+            {
+              "name": "totalCrosses",
+              "displayValue": "6"
+            },
+            {
+              "name": "crossPct",
+              "displayValue": "0.3"
+            },
+            {
+              "name": "totalLongBalls",
+              "displayValue": "59"
+            },
+            {
+              "name": "accurateLongBalls",
+              "displayValue": "15"
+            },
+            {
+              "name": "longballPct",
+              "displayValue": "0.3"
+            },
+            {
+              "name": "blockedShots",
+              "displayValue": "0"
+            },
+            {
+              "name": "effectiveTackles",
+              "displayValue": "9"
+            },
+            {
+              "name": "totalTackles",
+              "displayValue": "12"
+            },
+            {
+              "name": "tacklePct",
+              "displayValue": "0.8"
+            },
+            {
+              "name": "interceptions",
+              "displayValue": "10"
+            },
+            {
+              "name": "effectiveClearance",
+              "displayValue": "25"
+            },
+            {
+              "name": "totalClearance",
+              "displayValue": "25"
+            }
+          ]
+        },
+        {
+          "team": "Leeds United",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "foulsCommitted",
+              "displayValue": "4"
+            },
+            {
+              "name": "yellowCards",
+              "displayValue": "0"
+            },
+            {
+              "name": "redCards",
+              "displayValue": "0"
+            },
+            {
+              "name": "offsides",
+              "displayValue": "0"
+            },
+            {
+              "name": "wonCorners",
+              "displayValue": "7"
+            },
+            {
+              "name": "saves",
+              "displayValue": "2"
+            },
+            {
+              "name": "possessionPct",
+              "displayValue": "71.1"
+            },
+            {
+              "name": "totalShots",
+              "displayValue": "15"
+            },
+            {
+              "name": "shotsOnTarget",
+              "displayValue": "6"
+            },
+            {
+              "name": "shotPct",
+              "displayValue": "0.4"
+            },
+            {
+              "name": "penaltyKickGoals",
+              "displayValue": "0"
+            },
+            {
+              "name": "penaltyKickShots",
+              "displayValue": "1"
+            },
+            {
+              "name": "accuratePasses",
+              "displayValue": "636"
+            },
+            {
+              "name": "totalPasses",
+              "displayValue": "714"
+            },
+            {
+              "name": "passPct",
+              "displayValue": "0.9"
+            },
+            {
+              "name": "accurateCrosses",
+              "displayValue": "8"
+            },
+            {
+              "name": "totalCrosses",
+              "displayValue": "23"
+            },
+            {
+              "name": "crossPct",
+              "displayValue": "0.3"
+            },
+            {
+              "name": "totalLongBalls",
+              "displayValue": "41"
+            },
+            {
+              "name": "accurateLongBalls",
+              "displayValue": "19"
+            },
+            {
+              "name": "longballPct",
+              "displayValue": "0.5"
+            },
+            {
+              "name": "blockedShots",
+              "displayValue": "4"
+            },
+            {
+              "name": "effectiveTackles",
+              "displayValue": "4"
+            },
+            {
+              "name": "totalTackles",
+              "displayValue": "9"
+            },
+            {
+              "name": "tacklePct",
+              "displayValue": "0.4"
+            },
+            {
+              "name": "interceptions",
+              "displayValue": "7"
+            },
+            {
+              "name": "effectiveClearance",
+              "displayValue": "14"
+            },
+            {
+              "name": "totalClearance",
+              "displayValue": "14"
+            }
+          ]
+        }
+      ],
+      "h2h": [
+        {
+          "title": "Hull City vs. Leeds United",
+          "summary": "LEE leads series 2-1-2",
+          "events": [
+            {
+              "id": "707925",
+              "date": "2025-01-04T15:00:00Z",
+              "competitors": [
+                {
+                  "team": "Hull City",
+                  "homeAway": "home",
+                  "score": "3",
+                  "winner": false
+                },
+                {
+                  "team": "Leeds United",
+                  "homeAway": "away",
+                  "score": "3",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "707663",
+              "date": "2024-08-31T14:00:00Z",
+              "competitors": [
+                {
+                  "team": "Leeds United",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": true
+                },
+                {
+                  "team": "Hull City",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "673937",
+              "date": "2024-04-01T19:00:00Z",
+              "competitors": [
+                {
+                  "team": "Leeds United",
+                  "homeAway": "home",
+                  "score": "3",
+                  "winner": true
+                },
+                {
+                  "team": "Hull City",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "673541",
+              "date": "2023-09-20T18:45:00Z",
+              "competitors": [
+                {
+                  "team": "Hull City",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "Leeds United",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "583443",
+              "date": "2020-09-16T18:45:00Z",
+              "competitors": [
+                {
+                  "team": "Leeds United",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": false
+                },
+                {
+                  "team": "Hull City",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "English Premier League Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Arsenal",
+                "id": "359",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 1.0,
+                  "pointDifferential": 15.0,
+                  "points": 41.0,
+                  "ties": 5.0,
+                  "wins": 12.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Manchester City",
+                "id": "382",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 3.0,
+                  "pointDifferential": 12.0,
+                  "points": 35.0,
+                  "ties": 5.0,
+                  "wins": 10.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Brighton & Hove Albion",
+                "id": "331",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 4.0,
+                  "pointDifferential": 25.0,
+                  "points": 34.0,
+                  "ties": 4.0,
+                  "wins": 10.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Liverpool",
+                "id": "364",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 3.0,
+                  "pointDifferential": 10.0,
+                  "points": 33.0,
+                  "ties": 6.0,
+                  "wins": 9.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Leeds United",
+                "id": "357",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 4.0,
+                  "pointDifferential": 13.0,
+                  "points": 30.0,
+                  "ties": 6.0,
+                  "wins": 8.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Brentford",
+                "id": "337",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 3.0,
+                  "pointDifferential": 14.0,
+                  "points": 29.0,
+                  "ties": 8.0,
+                  "wins": 7.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Chelsea",
+                "id": "363",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 7.0,
+                  "pointDifferential": 7.0,
+                  "points": 29.0,
+                  "ties": 2.0,
+                  "wins": 9.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Aston Villa",
+                "id": "362",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 4.0,
+                  "pointDifferential": 5.0,
+                  "points": 28.0,
+                  "ties": 7.0,
+                  "wins": 7.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Newcastle United",
+                "id": "361",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 6.0,
+                  "pointDifferential": 3.0,
+                  "points": 26.0,
+                  "ties": 5.0,
+                  "wins": 7.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "AFC Bournemouth",
+                "id": "349",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 6.0,
+                  "pointDifferential": 1.0,
+                  "points": 26.0,
+                  "ties": 5.0,
+                  "wins": 7.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Hull City",
+                "id": "306",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 5.0,
+                  "pointDifferential": 1.0,
+                  "points": 25.0,
+                  "ties": 7.0,
+                  "wins": 6.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Tottenham Hotspur",
+                "id": "367",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 6.0,
+                  "pointDifferential": 1.0,
+                  "points": 24.0,
+                  "ties": 6.0,
+                  "wins": 6.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Nottingham Forest",
+                "id": "393",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 7.0,
+                  "pointDifferential": -6.0,
+                  "points": 19.0,
+                  "ties": 7.0,
+                  "wins": 4.0,
+                  "rank": 13.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Everton",
+                "id": "368",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 7.0,
+                  "pointDifferential": -7.0,
+                  "points": 19.0,
+                  "ties": 7.0,
+                  "wins": 4.0,
+                  "rank": 14.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Manchester United",
+                "id": "360",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 9.0,
+                  "pointDifferential": -10.0,
+                  "points": 17.0,
+                  "ties": 5.0,
+                  "wins": 4.0,
+                  "rank": 15.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Sunderland",
+                "id": "366",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 9.0,
+                  "pointDifferential": -11.0,
+                  "points": 17.0,
+                  "ties": 5.0,
+                  "wins": 4.0,
+                  "rank": 16.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Coventry City",
+                "id": "388",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 12.0,
+                  "pointDifferential": -21.0,
+                  "points": 16.0,
+                  "ties": 1.0,
+                  "wins": 5.0,
+                  "rank": 17.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Fulham",
+                "id": "370",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 9.0,
+                  "pointDifferential": -13.0,
+                  "points": 13.0,
+                  "ties": 7.0,
+                  "wins": 2.0,
+                  "rank": 18.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Crystal Palace",
+                "id": "384",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 11.0,
+                  "pointDifferential": -18.0,
+                  "points": 13.0,
+                  "ties": 4.0,
+                  "wins": 3.0,
+                  "rank": 19.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Ipswich Town",
+                "id": "373",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 11.0,
+                  "pointDifferential": -21.0,
+                  "points": 13.0,
+                  "ties": 4.0,
+                  "wins": 3.0,
+                  "rank": 20.0,
+                  "overall": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Hull City",
+          "events": [
+            {
+              "id": "401879220",
+              "date": "2026-12-02T19:30Z",
+              "opponent": "Nottingham Forest",
+              "score": "1-1",
+              "result": "D"
+            },
+            {
+              "id": "401879216",
+              "date": "2026-12-05T15:00Z",
+              "opponent": "AFC Bournemouth",
+              "score": "2-0",
+              "result": "W"
+            },
+            {
+              "id": "401879205",
+              "date": "2026-12-14T20:00Z",
+              "opponent": "Tottenham Hotspur",
+              "score": "2-0",
+              "result": "W"
+            },
+            {
+              "id": "401879199",
+              "date": "2026-12-19T15:00Z",
+              "opponent": "Manchester City",
+              "score": "2-1",
+              "result": "L"
+            },
+            {
+              "id": "401878733",
+              "date": "2026-12-26T17:30Z",
+              "opponent": "Liverpool",
+              "score": "1-1",
+              "result": "D"
+            }
+          ]
+        },
+        {
+          "team": "Leeds United",
+          "events": [
+            {
+              "id": "401879218",
+              "date": "2026-12-02T19:30Z",
+              "opponent": "Manchester City",
+              "score": "2-0",
+              "result": "L"
+            },
+            {
+              "id": "401879211",
+              "date": "2026-12-05T15:00Z",
+              "opponent": "Ipswich Town",
+              "score": "2-1",
+              "result": "W"
+            },
+            {
+              "id": "401878743",
+              "date": "2026-12-12T15:00Z",
+              "opponent": "Liverpool",
+              "score": "0-0",
+              "result": "D"
+            },
+            {
+              "id": "401879201",
+              "date": "2026-12-19T15:00Z",
+              "opponent": "Fulham",
+              "score": "3-0",
+              "result": "W"
+            },
+            {
+              "id": "401878737",
+              "date": "2026-12-26T12:30Z",
+              "opponent": "Aston Villa",
+              "score": "2-0",
+              "result": "L"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:09:36.380027+00:00",
+    "missing_fields": [
+      "injuries"
+    ]
   }
 }

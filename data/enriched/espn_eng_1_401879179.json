@@ -4,1923 +4,538 @@
   "home": "Nottingham Forest",
   "away": "Fulham",
   "sources": {
-    "fotmob": {
-      "match_id": 5795603,
-      "lineup": {
-        "matchId": 5795603,
-        "lineupType": "predicted",
-        "source": "enetpulse",
-        "availableFilters": [
-          "marketValue",
-          "age",
-          "country"
-        ],
-        "homeTeam": {
-          "id": 10203,
-          "name": "Nottingham Forest",
-          "formation": "3-4-2-1",
-          "starters": [
-            {
-              "id": 181069,
-              "age": 34,
-              "name": "Matz Sels",
-              "positionId": 11,
-              "usualPlayingPositionId": 0,
-              "shirtNumber": "26",
-              "countryName": "Belgium",
-              "countryCode": "BEL",
-              "horizontalLayout": {
-                "x": 0.1,
-                "y": 0.5,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.5,
-                "y": 0.1,
-                "height": 0.192,
-                "width": 1
-              },
-              "marketValue": 2793591,
-              "firstName": "Matz",
-              "lastName": "Sels",
-              "nationalTeamId": 8263,
-              "rankings": null
-            },
-            {
-              "id": 766611,
-              "age": 29,
-              "name": "Nikola Milenković",
-              "positionId": 33,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "31",
-              "countryName": "Serbia",
-              "countryCode": "SRB",
-              "horizontalLayout": {
-                "x": 0.292,
-                "y": 0.79,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.21,
-                "y": 0.292,
-                "height": 0.192,
-                "width": 0.29
-              },
-              "marketValue": 33297876,
-              "firstName": "Nikola",
-              "lastName": "Milenković",
-              "nationalTeamId": 8205,
-              "rankings": null
-            },
-            {
-              "id": 1425182,
-              "age": 23,
-              "name": "Ousmane Diomande",
-              "positionId": 35,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "2",
-              "countryName": "Ivory Coast",
-              "countryCode": "CIV",
-              "horizontalLayout": {
-                "x": 0.292,
-                "y": 0.5,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.5,
-                "y": 0.292,
-                "height": 0.192,
-                "width": 0.29
-              },
-              "marketValue": 51084376,
-              "firstName": "Ousmane",
-              "lastName": "Diomande",
-              "nationalTeamId": 6709,
-              "rankings": null
-            },
-            {
-              "id": 1458711,
-              "age": 24,
-              "name": "Murillo",
-              "positionId": 37,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "5",
-              "countryName": "Brazil",
-              "countryCode": "BRA",
-              "horizontalLayout": {
-                "x": 0.292,
-                "y": 0.21,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.79,
-                "y": 0.292,
-                "height": 0.192,
-                "width": 0.29
-              },
-              "marketValue": 60479748,
-              "firstName": "",
-              "lastName": "Murillo",
-              "nationalTeamId": 8256,
-              "rankings": null
-            },
-            {
-              "id": 859282,
-              "age": 30,
-              "name": "Daniel Muñoz",
-              "positionId": 62,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "27",
-              "countryName": "Colombia",
-              "countryCode": "COL",
-              "horizontalLayout": {
-                "x": 0.485,
-                "y": 0.875,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.125,
-                "y": 0.485,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 22833323,
-              "firstName": "Daniel",
-              "lastName": "Muñoz",
-              "nationalTeamId": 8258,
-              "rankings": null
-            },
-            {
-              "id": 795371,
-              "age": 29,
-              "name": "Ibrahim Sangaré",
-              "positionId": 64,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "6",
-              "countryName": "Ivory Coast",
-              "countryCode": "CIV",
-              "horizontalLayout": {
-                "x": 0.485,
-                "y": 0.625,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.375,
-                "y": 0.485,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 23413832,
-              "firstName": "Ibrahim",
-              "lastName": "Sangaré",
-              "nationalTeamId": 6709,
-              "rankings": null
-            },
-            {
-              "id": 620027,
-              "age": 29,
-              "name": "Xaver Schlager",
-              "positionId": 66,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "21",
-              "countryName": "Austria",
-              "countryCode": "AUT",
-              "horizontalLayout": {
-                "x": 0.485,
-                "y": 0.375,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.625,
-                "y": 0.485,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 14714076,
-              "firstName": "Xaver",
-              "lastName": "Schlager",
-              "nationalTeamId": 8255,
-              "rankings": null
-            },
-            {
-              "id": 1155130,
-              "age": 23,
-              "name": "Luca Netz",
-              "positionId": 68,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "25",
-              "countryName": "Germany",
-              "countryCode": "GER",
-              "horizontalLayout": {
-                "x": 0.485,
-                "y": 0.125,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.875,
-                "y": 0.485,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 11609154,
-              "firstName": "Luca",
-              "lastName": "Netz",
-              "nationalTeamId": 8570,
-              "rankings": null
-            },
-            {
-              "id": 1022649,
-              "age": 26,
-              "name": "Dan Ndoye",
-              "positionId": 84,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "14",
-              "countryName": "Switzerland",
-              "countryCode": "SUI",
-              "horizontalLayout": {
-                "x": 0.678,
-                "y": 0.7,
-                "height": 0.25,
-                "width": 0.193
-              },
-              "verticalLayout": {
-                "x": 0.3,
-                "y": 0.678,
-                "height": 0.192,
-                "width": 0.4
-              },
-              "marketValue": 42799099,
-              "firstName": "Dan",
-              "lastName": "Ndoye",
-              "nationalTeamId": 6717,
-              "rankings": null
-            },
-            {
-              "id": 789502,
-              "age": 26,
-              "name": "Morgan Gibbs-White",
-              "positionId": 86,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "10",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.678,
-                "y": 0.3,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.7,
-                "y": 0.678,
-                "height": 0.192,
-                "width": 0.4
-              },
-              "marketValue": 75287104,
-              "firstName": "Morgan",
-              "lastName": "Gibbs-White",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 1113903,
-              "age": 23,
-              "name": "Liam Delap",
-              "positionId": 105,
-              "usualPlayingPositionId": 3,
-              "shirtNumber": "19",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.87,
-                "y": 0.5,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.5,
-                "y": 0.87,
-                "height": 0.192,
-                "width": 1
-              },
-              "marketValue": 48495989,
-              "firstName": "Liam",
-              "lastName": "Delap",
-              "nationalTeamId": 8491,
-              "rankings": null
-            }
-          ],
-          "coach": {
-            "id": 43009,
-            "age": 52,
-            "name": "Oliver Glasner",
-            "countryName": "Austria",
-            "countryCode": "AUT",
-            "firstName": "Oliver",
-            "lastName": "Glasner",
-            "nationalTeamId": 8255,
-            "primaryTeamId": 10203,
-            "primaryTeamName": "Nottingham Forest",
-            "usualPlayingPositionId": null,
-            "isCoach": true
-          },
-          "unavailable": [
-            {
-              "id": 1391209,
-              "age": 21,
-              "name": "Jair Cunha",
-              "countryName": "Brazil",
-              "countryCode": "BRA",
-              "marketValue": 28459646,
-              "unavailability": {
-                "injuryId": 130,
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Jair",
-              "lastName": "Cunha",
-              "nationalTeamId": 8256
-            },
-            {
-              "id": 1622290,
-              "age": 23,
-              "name": "Nicolò Savona",
-              "positionId": 1000,
-              "countryName": "Italy",
-              "countryCode": "ITA",
-              "marketValue": 19933993,
-              "unavailability": {
-                "injuryId": 14,
-                "type": "injury",
-                "expectedReturn": "Late December 2026"
-              },
-              "firstName": "Nicolò",
-              "lastName": "Savona",
-              "nationalTeamId": 8204
-            },
-            {
-              "id": 169719,
-              "age": 35,
-              "name": "Chris Wood",
-              "positionId": 1000,
-              "countryName": "New Zealand",
-              "countryCode": "NZL",
-              "marketValue": 2163874,
-              "unavailability": {
-                "injuryId": 42,
-                "type": "injury",
-                "expectedReturn": "Early January 2027"
-              },
-              "firstName": "Chris",
-              "lastName": "Wood",
-              "nationalTeamId": 5820
-            }
-          ],
-          "averageStarterAge": 27.4,
-          "totalStarterMarketValue": 386808168
-        },
-        "awayTeam": {
-          "id": 9879,
-          "name": "Fulham",
-          "formation": "4-2-3-1",
-          "starters": [
-            {
-              "id": 215168,
-              "age": 34,
-              "name": "Bernd Leno",
-              "positionId": 11,
-              "usualPlayingPositionId": 0,
-              "shirtNumber": "1",
-              "countryName": "Germany",
-              "countryCode": "GER",
-              "horizontalLayout": {
-                "x": 0.1,
-                "y": 0.5,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.5,
-                "y": 0.1,
-                "height": 0.192,
-                "width": 1
-              },
-              "marketValue": 4461777,
-              "firstName": "Bernd",
-              "lastName": "Leno",
-              "nationalTeamId": 8570,
-              "rankings": null
-            },
-            {
-              "id": 469804,
-              "age": 31,
-              "name": "Kenny Tete",
-              "positionId": 32,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "2",
-              "countryName": "Netherlands",
-              "countryCode": "NED",
-              "horizontalLayout": {
-                "x": 0.292,
-                "y": 0.875,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.125,
-                "y": 0.292,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 5222797,
-              "firstName": "Kenny",
-              "lastName": "Tete",
-              "nationalTeamId": 6708,
-              "rankings": null
-            },
-            {
-              "id": 1073980,
-              "age": 25,
-              "name": "David Affengruber",
-              "positionId": 34,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "22",
-              "countryName": "Austria",
-              "countryCode": "AUT",
-              "horizontalLayout": {
-                "x": 0.292,
-                "y": 0.625,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.375,
-                "y": 0.292,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 24701189,
-              "firstName": "David",
-              "lastName": "Affengruber",
-              "nationalTeamId": 8255,
-              "rankings": null
-            },
-            {
-              "id": 877401,
-              "age": 27,
-              "name": "Calvin Bassey",
-              "positionId": 36,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "3",
-              "countryName": "Nigeria",
-              "countryCode": "NGA",
-              "horizontalLayout": {
-                "x": 0.292,
-                "y": 0.375,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.625,
-                "y": 0.292,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 26640150,
-              "firstName": "Calvin",
-              "lastName": "Bassey",
-              "nationalTeamId": 6346,
-              "rankings": null
-            },
-            {
-              "id": 465750,
-              "age": 31,
-              "name": "Timothy Castagne",
-              "positionId": 38,
-              "usualPlayingPositionId": 1,
-              "shirtNumber": "21",
-              "countryName": "Belgium",
-              "countryCode": "BEL",
-              "horizontalLayout": {
-                "x": 0.292,
-                "y": 0.125,
-                "height": 0.25,
-                "width": 0.385
-              },
-              "verticalLayout": {
-                "x": 0.875,
-                "y": 0.292,
-                "height": 0.192,
-                "width": 0.25
-              },
-              "marketValue": 6130381,
-              "firstName": "Timothy",
-              "lastName": "Castagne",
-              "nationalTeamId": 8263,
-              "rankings": null
-            },
-            {
-              "id": 540963,
-              "age": 28,
-              "name": "Sander Berge",
-              "positionId": 64,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "16",
-              "countryName": "Norway",
-              "countryCode": "NOR",
-              "horizontalLayout": {
-                "x": 0.485,
-                "y": 0.7,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.3,
-                "y": 0.485,
-                "height": 0.192,
-                "width": 0.4
-              },
-              "marketValue": 25722183,
-              "firstName": "Sander",
-              "lastName": "Berge",
-              "nationalTeamId": 8492,
-              "rankings": null
-            },
-            {
-              "id": 502420,
-              "age": 31,
-              "name": "Harrison Reed",
-              "positionId": 66,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "6",
-              "countryName": "England",
-              "countryCode": "ENG",
-              "horizontalLayout": {
-                "x": 0.485,
-                "y": 0.3,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.7,
-                "y": 0.485,
-                "height": 0.192,
-                "width": 0.4
-              },
-              "marketValue": 1073476,
-              "firstName": "Harrison",
-              "lastName": "Reed",
-              "nationalTeamId": 8491,
-              "rankings": null
-            },
-            {
-              "id": 1631628,
-              "age": 18,
-              "name": "Macauley Zepa",
-              "positionId": 83,
-              "usualPlayingPositionId": 3,
-              "shirtNumber": "35",
-              "countryName": "France",
-              "countryCode": "FRA",
-              "horizontalLayout": {
-                "x": 0.678,
-                "y": 0.837,
-                "height": 0.25,
-                "width": 0.193
-              },
-              "verticalLayout": {
-                "x": 0.162,
-                "y": 0.678,
-                "height": 0.192,
-                "width": 0.325
-              },
-              "firstName": "Macauley",
-              "lastName": "Zepa",
-              "nationalTeamId": 6723,
-              "rankings": null
-            },
-            {
-              "id": 1508427,
-              "age": 22,
-              "name": "Manuel Ángel",
-              "positionId": 85,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "20",
-              "countryName": "Spain",
-              "countryCode": "ESP",
-              "horizontalLayout": {
-                "x": 0.678,
-                "y": 0.5,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.5,
-                "y": 0.678,
-                "height": 0.192,
-                "width": 0.337
-              },
-              "firstName": "Manuel",
-              "lastName": "Ángel",
-              "nationalTeamId": 6720,
-              "rankings": null
-            },
-            {
-              "id": 604785,
-              "age": 30,
-              "name": "Alex Iwobi",
-              "positionId": 87,
-              "usualPlayingPositionId": 2,
-              "shirtNumber": "17",
-              "countryName": "Nigeria",
-              "countryCode": "NGA",
-              "horizontalLayout": {
-                "x": 0.678,
-                "y": 0.163,
-                "height": 0.25,
-                "width": 0.385
-              },
-              "verticalLayout": {
-                "x": 0.837,
-                "y": 0.678,
-                "height": 0.192,
-                "width": 0.325
-              },
-              "marketValue": 17863835,
-              "firstName": "Alex",
-              "lastName": "Iwobi",
-              "nationalTeamId": 6346,
-              "rankings": null
-            },
-            {
-              "id": 1128945,
-              "age": 25,
-              "name": "Rodrigo Muniz",
-              "positionId": 115,
-              "usualPlayingPositionId": 3,
-              "shirtNumber": "9",
-              "countryName": "Brazil",
-              "countryCode": "BRA",
-              "horizontalLayout": {
-                "x": 0.87,
-                "y": 0.5,
-                "height": 0.25,
-                "width": 0.192
-              },
-              "verticalLayout": {
-                "x": 0.5,
-                "y": 0.87,
-                "height": 0.192,
-                "width": 1
-              },
-              "marketValue": 24526383,
-              "firstName": "Rodrigo",
-              "lastName": "Muniz",
-              "nationalTeamId": 8256,
-              "rankings": null
-            }
-          ],
-          "coach": {
-            "id": 37442,
-            "age": 43,
-            "name": "Álvaro Arbeloa",
-            "countryName": "Spain",
-            "countryCode": "ESP",
-            "firstName": "Álvaro",
-            "lastName": "Arbeloa",
-            "nationalTeamId": 6720,
-            "primaryTeamId": 9879,
-            "primaryTeamName": "Fulham",
-            "usualPlayingPositionId": null,
-            "isCoach": true
-          },
-          "unavailable": [
-            {
-              "id": 210114,
-              "age": 35,
-              "name": "Benjamin Lecomte",
-              "positionId": 1000,
-              "countryName": "France",
-              "countryCode": "FRA",
-              "marketValue": 835356,
-              "unavailability": {
-                "injuryId": 73,
-                "type": "injury",
-                "expectedReturn": "Early July 2027"
-              },
-              "firstName": "Benjamin",
-              "lastName": "Lecomte",
-              "nationalTeamId": 6723
-            },
-            {
-              "id": 773991,
-              "age": 26,
-              "name": "Ryan Sessegnon",
-              "positionId": 1000,
-              "countryName": "England",
-              "countryCode": "ENG",
-              "marketValue": 18801653,
-              "unavailability": {
-                "injuryId": 42,
-                "type": "injury",
-                "expectedReturn": "Early February 2027"
-              },
-              "firstName": "Ryan",
-              "lastName": "Sessegnon",
-              "nationalTeamId": 8491
-            },
-            {
-              "id": 1422593,
-              "age": 19,
-              "name": "Joshua King",
-              "positionId": 1000,
-              "countryName": "England",
-              "countryCode": "ENG",
-              "marketValue": 55176649,
-              "unavailability": {
-                "injuryId": 30,
-                "type": "injury",
-                "expectedReturn": "Late January 2027"
-              },
-              "firstName": "Joshua",
-              "lastName": "King",
-              "nationalTeamId": 8491
-            },
-            {
-              "id": 1113790,
-              "age": 23,
-              "name": "Oscar Bobb",
-              "positionId": 1000,
-              "countryName": "Norway",
-              "countryCode": "NOR",
-              "marketValue": 36322584,
-              "unavailability": {
-                "injuryId": 47,
-                "type": "injury",
-                "expectedReturn": "Early January 2027"
-              },
-              "firstName": "Oscar",
-              "lastName": "Bobb",
-              "nationalTeamId": 8492
-            }
-          ],
-          "averageStarterAge": 28,
-          "totalStarterMarketValue": 136342171
-        }
-      },
-      "stats": null,
-      "h2h": {
-        "summary": [
-          6,
-          2,
-          13
-        ],
-        "matches": [
-          {
-            "time": {
-              "utcTime": "2027-02-10T19:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/fulham-vs-nottingham-forest/3c2cdu#5795659",
-            "league": {
-              "name": "Premier League",
-              "id": "47",
-              "pageUrl": "/leagues/47/overview/premier-league"
-            },
-            "home": {
-              "name": "Fulham",
-              "id": "9879"
-            },
-            "status": {
-              "utcTime": "2027-02-10T19:30:00.000Z",
-              "timezone": "UTC",
-              "started": false,
-              "cancelled": false,
-              "finished": false
-            },
-            "finished": false,
-            "away": {
-              "name": "Nottingham Forest",
-              "id": "10203"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2026-03-15T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/fulham-vs-nottingham-forest/3c2cdu#4813672",
-            "league": {
-              "name": "Premier League",
-              "id": "47",
-              "pageUrl": "/leagues/47/overview/premier-league"
-            },
-            "home": {
-              "name": "Nottingham Forest",
-              "id": "10203"
-            },
-            "status": {
-              "utcTime": "2026-03-15T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fulham",
-              "id": "9879"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-12-22T20:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/fulham-vs-nottingham-forest/3c2cdu#4813539",
-            "league": {
-              "name": "Premier League",
-              "id": "47",
-              "pageUrl": "/leagues/47/overview/premier-league"
-            },
-            "home": {
-              "name": "Fulham",
-              "id": "9879"
-            },
-            "status": {
-              "utcTime": "2025-12-22T20:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Nottingham Forest",
-              "id": "10203"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-07-26T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/fulham-vs-nottingham-forest/3c2cdu#4885153",
-            "league": {
-              "name": "Club Friendlies",
-              "id": "489",
-              "pageUrl": "/leagues/489/overview/club-friendlies"
-            },
-            "home": {
-              "name": "Nottingham Forest",
-              "id": "10203"
-            },
-            "status": {
-              "utcTime": "2025-07-26T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fulham",
-              "id": "9879"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-02-15T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/fulham-vs-nottingham-forest/3c2cdu#4506626",
-            "league": {
-              "name": "Premier League",
-              "id": "47",
-              "pageUrl": "/leagues/47/overview/premier-league"
-            },
-            "home": {
-              "name": "Fulham",
-              "id": "9879"
-            },
-            "status": {
-              "utcTime": "2025-02-15T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Nottingham Forest",
-              "id": "10203"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2024-09-28T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/fulham-vs-nottingham-forest/3c2cdu#4506321",
-            "league": {
-              "name": "Premier League",
-              "id": "47",
-              "pageUrl": "/leagues/47/overview/premier-league"
-            },
-            "home": {
-              "name": "Nottingham Forest",
-              "id": "10203"
-            },
-            "status": {
-              "utcTime": "2024-09-28T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fulham",
-              "id": "9879"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2024-04-02T18:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/fulham-vs-nottingham-forest/3c2cdu#4193835",
-            "league": {
-              "name": "Premier League",
-              "id": "47",
-              "pageUrl": "/leagues/47/overview/premier-league"
-            },
-            "home": {
-              "name": "Nottingham Forest",
-              "id": "10203"
-            },
-            "status": {
-              "utcTime": "2024-04-02T18:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fulham",
-              "id": "9879"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2023-12-06T19:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/fulham-vs-nottingham-forest/3c2cdu#4193674",
-            "league": {
-              "name": "Premier League",
-              "id": "47",
-              "pageUrl": "/leagues/47/overview/premier-league"
-            },
-            "home": {
-              "name": "Fulham",
-              "id": "9879"
-            },
-            "status": {
-              "utcTime": "2023-12-06T19:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "5 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Nottingham Forest",
-              "id": "10203"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2023-02-11T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/fulham-vs-nottingham-forest/3c2cdu#3901155",
-            "league": {
-              "name": "Premier League",
-              "id": "47",
-              "pageUrl": "/leagues/47/overview/premier-league"
-            },
-            "home": {
-              "name": "Fulham",
-              "id": "9879"
-            },
-            "status": {
-              "utcTime": "2023-02-11T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Nottingham Forest",
-              "id": "10203"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2022-09-16T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/fulham-vs-nottingham-forest/3c2cdu#3901009",
-            "league": {
-              "name": "Premier League",
-              "id": "47",
-              "pageUrl": "/leagues/47/overview/premier-league"
-            },
-            "home": {
-              "name": "Nottingham Forest",
-              "id": "10203"
-            },
-            "status": {
-              "utcTime": "2022-09-16T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fulham",
-              "id": "9879"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2022-04-26T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/fulham-vs-nottingham-forest/3c2cdu#3620428",
-            "league": {
-              "name": "Championship",
-              "id": "48",
-              "pageUrl": "/leagues/48/overview/championship"
-            },
-            "home": {
-              "name": "Fulham",
-              "id": "9879"
-            },
-            "status": {
-              "utcTime": "2022-04-26T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Nottingham Forest",
-              "id": "10203"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2021-10-24T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/fulham-vs-nottingham-forest/3c2cdu#3619577",
-            "league": {
-              "name": "Championship",
-              "id": "48",
-              "pageUrl": "/leagues/48/overview/championship"
-            },
-            "home": {
-              "name": "Nottingham Forest",
-              "id": "10203"
-            },
-            "status": {
-              "utcTime": "2021-10-24T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 4",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fulham",
-              "id": "9879"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2020-07-07T16:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/fulham-vs-nottingham-forest/3c2cdu#3066342",
-            "league": {
-              "name": "Championship",
-              "id": "48",
-              "pageUrl": "/leagues/48/overview/championship"
-            },
-            "home": {
-              "name": "Nottingham Forest",
-              "id": "10203"
-            },
-            "status": {
-              "utcTime": "2020-07-07T16:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fulham",
-              "id": "9879"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2019-08-24T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/fulham-vs-nottingham-forest/3c2cdu#3065895",
-            "league": {
-              "name": "Championship",
-              "id": "48",
-              "pageUrl": "/leagues/48/overview/championship"
-            },
-            "home": {
-              "name": "Fulham",
-              "id": "9879"
-            },
-            "status": {
-              "utcTime": "2019-08-24T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Nottingham Forest",
-              "id": "10203"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2018-02-03T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/fulham-vs-nottingham-forest/3c2cdu#2529536",
-            "league": {
-              "name": "Championship",
-              "id": "48",
-              "pageUrl": "/leagues/48/overview/championship"
-            },
-            "home": {
-              "name": "Fulham",
-              "id": "9879"
-            },
-            "status": {
-              "utcTime": "2018-02-03T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Nottingham Forest",
-              "id": "10203"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2017-09-26T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/fulham-vs-nottingham-forest/3c2cdu#2529303",
-            "league": {
-              "name": "Championship",
-              "id": "48",
-              "pageUrl": "/leagues/48/overview/championship"
-            },
-            "home": {
-              "name": "Nottingham Forest",
-              "id": "10203"
-            },
-            "status": {
-              "utcTime": "2017-09-26T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fulham",
-              "id": "9879"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2017-02-14T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/fulham-vs-nottingham-forest/3c2cdu#2259659",
-            "league": {
-              "name": "Championship",
-              "id": "48",
-              "pageUrl": "/leagues/48/overview/championship"
-            },
-            "home": {
-              "name": "Fulham",
-              "id": "9879"
-            },
-            "status": {
-              "utcTime": "2017-02-14T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Nottingham Forest",
-              "id": "10203"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2016-09-27T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/fulham-vs-nottingham-forest/3c2cdu#2259401",
-            "league": {
-              "name": "Championship",
-              "id": "48",
-              "pageUrl": "/leagues/48/overview/championship"
-            },
-            "home": {
-              "name": "Nottingham Forest",
-              "id": "10203"
-            },
-            "status": {
-              "utcTime": "2016-09-27T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fulham",
-              "id": "9879"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2016-04-23T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/fulham-vs-nottingham-forest/3c2cdu#1988145",
-            "league": {
-              "name": "Championship",
-              "id": "48",
-              "pageUrl": "/leagues/48/overview/championship"
-            },
-            "home": {
-              "name": "Fulham",
-              "id": "9879"
-            },
-            "status": {
-              "utcTime": "2016-04-23T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Nottingham Forest",
-              "id": "10203"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2015-12-05T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/fulham-vs-nottingham-forest/3c2cdu#1987850",
-            "league": {
-              "name": "Championship",
-              "id": "48",
-              "pageUrl": "/leagues/48/overview/championship"
-            },
-            "home": {
-              "name": "Nottingham Forest",
-              "id": "10203"
-            },
-            "status": {
-              "utcTime": "2015-12-05T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fulham",
-              "id": "9879"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2015-01-21T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/fulham-vs-nottingham-forest/3c2cdu#1724682",
-            "league": {
-              "name": "Championship",
-              "id": "48",
-              "pageUrl": "/leagues/48/overview/championship"
-            },
-            "home": {
-              "name": "Fulham",
-              "id": "9879"
-            },
-            "status": {
-              "utcTime": "2015-01-21T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Nottingham Forest",
-              "id": "10203"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2014-09-17T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/fulham-vs-nottingham-forest/3c2cdu#1724445",
-            "league": {
-              "name": "Championship",
-              "id": "48",
-              "pageUrl": "/leagues/48/overview/championship"
-            },
-            "home": {
-              "name": "Nottingham Forest",
-              "id": "10203"
-            },
-            "status": {
-              "utcTime": "2014-09-17T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "5 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fulham",
-              "id": "9879"
-            }
-          }
-        ]
-      },
-      "table": {
-        "leagueId": "47",
-        "url": "https://data.fotmob.com/historic/47/season/36781/table.fot.gz",
-        "teams": [
-          10203,
-          9879
-        ],
-        "tournamentNameForUrl": "Premier League",
-        "parentLeagueId": 47,
-        "countryCode": "ENG"
-      },
-      "top_players": {
-        "homeTopPlayers": [],
-        "awayTopPlayers": []
-      },
-      "team_form": [
-        [
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8667.png",
-            "linkToMatch": "/matches/hull-city-vs-nottingham-forest/2y0dbc#5795540",
-            "date": {
-              "utcTime": "2026-12-02T19:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8667/overview/hull-city",
-            "tooltipText": {
-              "utcTime": "2026-12-02T19:30:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Hull City",
-              "homeTeamId": 8667,
-              "homeScore": "1",
-              "awayTeam": "Nottingham Forest",
-              "awayTeamId": 10203,
-              "awayScore": "1"
-            },
-            "score": "1 - 1",
-            "home": {
-              "id": "8667",
-              "name": "Hull City",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "10203",
-              "name": "Nottingham Forest",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10204.png",
-            "linkToMatch": "/matches/nottingham-forest-vs-brighton-hove-albion/3fzdi8#5795553",
-            "date": {
-              "utcTime": "2026-12-05T17:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/10204/overview/brighton-hove-albion",
-            "tooltipText": {
-              "utcTime": "2026-12-05T17:30:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Nottingham Forest",
-              "homeTeamId": 10203,
-              "homeScore": "0",
-              "awayTeam": "Brighton & Hove Albion",
-              "awayTeamId": 10204,
-              "awayScore": "0"
-            },
-            "score": "0 - 0",
-            "home": {
-              "id": "10203",
-              "name": "Nottingham Forest",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "10204",
-              "name": "Brighton & Hove Albion",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8472.png",
-            "linkToMatch": "/matches/sunderland-vs-nottingham-forest/2vtwiu#5795564",
-            "date": {
-              "utcTime": "2026-12-13T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8472/overview/sunderland",
-            "tooltipText": {
-              "utcTime": "2026-12-13T14:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Sunderland",
-              "homeTeamId": 8472,
-              "homeScore": "2",
-              "awayTeam": "Nottingham Forest",
-              "awayTeamId": 10203,
-              "awayScore": "2"
-            },
-            "score": "2 - 2",
-            "home": {
-              "id": "8472",
-              "name": "Sunderland",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "10203",
-              "name": "Nottingham Forest",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8668.png",
-            "linkToMatch": "/matches/everton-vs-nottingham-forest/2y0rvk#5795573",
-            "date": {
-              "utcTime": "2026-12-20T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8668/overview/everton",
-            "tooltipText": {
-              "utcTime": "2026-12-20T14:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Nottingham Forest",
-              "homeTeamId": 10203,
-              "homeScore": "2",
-              "awayTeam": "Everton",
-              "awayTeamId": 8668,
-              "awayScore": "1"
-            },
-            "score": "2 - 1",
-            "home": {
-              "id": "10203",
-              "name": "Nottingham Forest",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "8668",
-              "name": "Everton",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10260.png",
-            "linkToMatch": "/matches/nottingham-forest-vs-manchester-united/3gnwkc#5795582",
-            "date": {
-              "utcTime": "2026-12-27T16:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/10260/overview/manchester-united",
-            "tooltipText": {
-              "utcTime": "2026-12-27T16:30:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Manchester United",
-              "homeTeamId": 10260,
-              "homeScore": "2",
-              "awayTeam": "Nottingham Forest",
-              "awayTeamId": 10203,
-              "awayScore": "0"
-            },
-            "score": "2 - 0",
-            "home": {
-              "id": "10260",
-              "name": "Manchester United",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "10203",
-              "name": "Nottingham Forest",
-              "isOurTeam": true
-            }
-          }
-        ],
-        [
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8586.png",
-            "linkToMatch": "/matches/tottenham-hotspur-vs-fulham/2tici0#5795544",
-            "date": {
-              "utcTime": "2026-12-03T20:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8586/overview/tottenham-hotspur",
-            "tooltipText": {
-              "utcTime": "2026-12-03T20:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Tottenham Hotspur",
-              "homeTeamId": 8586,
-              "homeScore": "1",
-              "awayTeam": "Fulham",
-              "awayTeamId": 9879,
-              "awayScore": "1"
-            },
-            "score": "1 - 1",
-            "home": {
-              "id": "8586",
-              "name": "Tottenham Hotspur",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "9879",
-              "name": "Fulham",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8668.png",
-            "linkToMatch": "/matches/everton-vs-fulham/2uevfp#5795549",
-            "date": {
-              "utcTime": "2026-12-06T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8668/overview/everton",
-            "tooltipText": {
-              "utcTime": "2026-12-06T14:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Everton",
-              "homeTeamId": 8668,
-              "homeScore": "2",
-              "awayTeam": "Fulham",
-              "awayTeamId": 9879,
-              "awayScore": "2"
-            },
-            "score": "2 - 2",
-            "home": {
-              "id": "8668",
-              "name": "Everton",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "9879",
-              "name": "Fulham",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9937.png",
-            "linkToMatch": "/matches/fulham-vs-brentford/38wlut#5795559",
-            "date": {
-              "utcTime": "2026-12-12T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/9937/overview/brentford",
-            "tooltipText": {
-              "utcTime": "2026-12-12T15:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Fulham",
-              "homeTeamId": 9879,
-              "homeScore": "0",
-              "awayTeam": "Brentford",
-              "awayTeamId": 9937,
-              "awayScore": "2"
-            },
-            "score": "0 - 2",
-            "home": {
-              "id": "9879",
-              "name": "Fulham",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "9937",
-              "name": "Brentford",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8463.png",
-            "linkToMatch": "/matches/leeds-united-vs-fulham/2s5tto#5795570",
-            "date": {
-              "utcTime": "2026-12-19T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8463/overview/leeds-united",
-            "tooltipText": {
-              "utcTime": "2026-12-19T15:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Leeds United",
-              "homeTeamId": 8463,
-              "homeScore": "3",
-              "awayTeam": "Fulham",
-              "awayTeamId": 9879,
-              "awayScore": "0"
-            },
-            "score": "3 - 0",
-            "home": {
-              "id": "8463",
-              "name": "Leeds United",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "9879",
-              "name": "Fulham",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10204.png",
-            "linkToMatch": "/matches/fulham-vs-brighton-hove-albion/3c2rvp#5795579",
-            "date": {
-              "utcTime": "2026-12-26T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/10204/overview/brighton-hove-albion",
-            "tooltipText": {
-              "utcTime": "2026-12-26T15:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Fulham",
-              "homeTeamId": 9879,
-              "homeScore": "0",
-              "awayTeam": "Brighton & Hove Albion",
-              "awayTeamId": 10204,
-              "awayScore": "4"
-            },
-            "score": "0 - 4",
-            "home": {
-              "id": "9879",
-              "name": "Fulham",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "10204",
-              "name": "Brighton & Hove Albion",
-              "isOurTeam": false
-            }
-          }
-        ]
-      ],
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [
-          "Injuries"
-        ],
-        "penaltyShootoutEvents": null
-      }
-    },
     "scores365": null,
-    "espn": null
+    "espn": {
+      "espn_id": "401879179",
+      "league": "eng.1",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Nottingham Forest",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "goalDifference",
+              "displayValue": "-6"
+            },
+            {
+              "name": "totalGoals",
+              "displayValue": "17"
+            },
+            {
+              "name": "goalAssists",
+              "displayValue": "12"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "23"
+            }
+          ]
+        },
+        {
+          "team": "Fulham",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "goalDifference",
+              "displayValue": "-12"
+            },
+            {
+              "name": "totalGoals",
+              "displayValue": "15"
+            },
+            {
+              "name": "goalAssists",
+              "displayValue": "7"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "27"
+            }
+          ]
+        }
+      ],
+      "h2h": [
+        {
+          "title": "Nottingham Forest vs. Fulham",
+          "summary": "FUL leads series 3-1-1",
+          "events": [
+            {
+              "id": "740893",
+              "date": "2026-03-15T14:00:00Z",
+              "competitors": [
+                {
+                  "team": "Nottingham Forest",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "Fulham",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "740758",
+              "date": "2025-12-22T20:00:00Z",
+              "competitors": [
+                {
+                  "team": "Fulham",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": true
+                },
+                {
+                  "team": "Nottingham Forest",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "704519",
+              "date": "2025-02-15T15:00:00Z",
+              "competitors": [
+                {
+                  "team": "Fulham",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": true
+                },
+                {
+                  "team": "Nottingham Forest",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "704333",
+              "date": "2024-09-28T14:00:00Z",
+              "competitors": [
+                {
+                  "team": "Nottingham Forest",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "Fulham",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "671335",
+              "date": "2024-04-02T18:30:00Z",
+              "competitors": [
+                {
+                  "team": "Nottingham Forest",
+                  "homeAway": "home",
+                  "score": "3",
+                  "winner": true
+                },
+                {
+                  "team": "Fulham",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "English Premier League Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Arsenal",
+                "id": "359",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 1.0,
+                  "pointDifferential": 15.0,
+                  "points": 41.0,
+                  "ties": 5.0,
+                  "wins": 12.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Manchester City",
+                "id": "382",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 3.0,
+                  "pointDifferential": 12.0,
+                  "points": 35.0,
+                  "ties": 5.0,
+                  "wins": 10.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Brighton & Hove Albion",
+                "id": "331",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 4.0,
+                  "pointDifferential": 25.0,
+                  "points": 34.0,
+                  "ties": 4.0,
+                  "wins": 10.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Liverpool",
+                "id": "364",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 3.0,
+                  "pointDifferential": 10.0,
+                  "points": 33.0,
+                  "ties": 6.0,
+                  "wins": 9.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Leeds United",
+                "id": "357",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 4.0,
+                  "pointDifferential": 13.0,
+                  "points": 30.0,
+                  "ties": 6.0,
+                  "wins": 8.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Brentford",
+                "id": "337",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 3.0,
+                  "pointDifferential": 14.0,
+                  "points": 29.0,
+                  "ties": 8.0,
+                  "wins": 7.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Chelsea",
+                "id": "363",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 7.0,
+                  "pointDifferential": 7.0,
+                  "points": 29.0,
+                  "ties": 2.0,
+                  "wins": 9.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Aston Villa",
+                "id": "362",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 4.0,
+                  "pointDifferential": 5.0,
+                  "points": 28.0,
+                  "ties": 7.0,
+                  "wins": 7.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Newcastle United",
+                "id": "361",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 6.0,
+                  "pointDifferential": 3.0,
+                  "points": 26.0,
+                  "ties": 5.0,
+                  "wins": 7.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "AFC Bournemouth",
+                "id": "349",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 6.0,
+                  "pointDifferential": 1.0,
+                  "points": 26.0,
+                  "ties": 5.0,
+                  "wins": 7.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Hull City",
+                "id": "306",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 5.0,
+                  "pointDifferential": 1.0,
+                  "points": 25.0,
+                  "ties": 7.0,
+                  "wins": 6.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Tottenham Hotspur",
+                "id": "367",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 6.0,
+                  "pointDifferential": 1.0,
+                  "points": 24.0,
+                  "ties": 6.0,
+                  "wins": 6.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Nottingham Forest",
+                "id": "393",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 7.0,
+                  "pointDifferential": -6.0,
+                  "points": 19.0,
+                  "ties": 7.0,
+                  "wins": 4.0,
+                  "rank": 13.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Everton",
+                "id": "368",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 7.0,
+                  "pointDifferential": -7.0,
+                  "points": 19.0,
+                  "ties": 7.0,
+                  "wins": 4.0,
+                  "rank": 14.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Manchester United",
+                "id": "360",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 9.0,
+                  "pointDifferential": -10.0,
+                  "points": 17.0,
+                  "ties": 5.0,
+                  "wins": 4.0,
+                  "rank": 15.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Sunderland",
+                "id": "366",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 9.0,
+                  "pointDifferential": -11.0,
+                  "points": 17.0,
+                  "ties": 5.0,
+                  "wins": 4.0,
+                  "rank": 16.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Coventry City",
+                "id": "388",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 12.0,
+                  "pointDifferential": -21.0,
+                  "points": 16.0,
+                  "ties": 1.0,
+                  "wins": 5.0,
+                  "rank": 17.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Fulham",
+                "id": "370",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 9.0,
+                  "pointDifferential": -13.0,
+                  "points": 13.0,
+                  "ties": 7.0,
+                  "wins": 2.0,
+                  "rank": 18.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Crystal Palace",
+                "id": "384",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 11.0,
+                  "pointDifferential": -18.0,
+                  "points": 13.0,
+                  "ties": 4.0,
+                  "wins": 3.0,
+                  "rank": 19.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Ipswich Town",
+                "id": "373",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 11.0,
+                  "pointDifferential": -21.0,
+                  "points": 13.0,
+                  "ties": 4.0,
+                  "wins": 3.0,
+                  "rank": 20.0,
+                  "overall": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Nottingham Forest",
+          "events": [
+            {
+              "id": "401878747",
+              "date": "2026-12-05T17:30Z",
+              "opponent": "Brighton & Hove Albion",
+              "score": "0-0",
+              "result": "D"
+            },
+            {
+              "id": "401878741",
+              "date": "2026-12-13T14:00Z",
+              "opponent": "Sunderland",
+              "score": "2-2",
+              "result": "D"
+            },
+            {
+              "id": "401879198",
+              "date": "2026-12-20T14:00Z",
+              "opponent": "Everton",
+              "score": "2-1",
+              "result": "W"
+            },
+            {
+              "id": "401879195",
+              "date": "2026-12-27T16:30Z",
+              "opponent": "Manchester United",
+              "score": "2-0",
+              "result": "L"
+            },
+            {
+              "id": "401879187",
+              "date": "2026-12-30T19:30Z",
+              "opponent": "Newcastle United",
+              "score": "2-2",
+              "result": "D"
+            }
+          ]
+        },
+        {
+          "team": "Fulham",
+          "events": [
+            {
+              "id": "401879212",
+              "date": "2026-12-06T14:00Z",
+              "opponent": "Everton",
+              "score": "2-2",
+              "result": "D"
+            },
+            {
+              "id": "401879206",
+              "date": "2026-12-12T15:00Z",
+              "opponent": "Brentford",
+              "score": "2-0",
+              "result": "L"
+            },
+            {
+              "id": "401879201",
+              "date": "2026-12-19T15:00Z",
+              "opponent": "Leeds United",
+              "score": "3-0",
+              "result": "L"
+            },
+            {
+              "id": "401878734",
+              "date": "2026-12-26T15:00Z",
+              "opponent": "Brighton & Hove Albion",
+              "score": "4-0",
+              "result": "L"
+            },
+            {
+              "id": "401879191",
+              "date": "2026-12-30T19:30Z",
+              "opponent": "Arsenal",
+              "score": "2-1",
+              "result": "L"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:14:58.832188+00:00",
+    "missing_fields": [
+      "lineup",
+      "score",
+      "injuries"
+    ]
   }
 }

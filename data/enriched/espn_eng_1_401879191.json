@@ -4,869 +4,8 @@
   "home": "Fulham",
   "away": "Arsenal",
   "sources": {
-    "fotmob": {
-      "match_id": 5795666,
-      "lineup": {
-        "matchId": 5795666,
-        "lineupType": "standard",
-        "availableFilters": [
-          "match"
-        ],
-        "homeTeam": {
-          "id": 9825,
-          "name": "Arsenal",
-          "unavailable": [
-            {
-              "id": 942381,
-              "name": "Jurriën Timber",
-              "unavailability": {
-                "injuryId": 121,
-                "lastUpdated": "2026-12-29T13:34:26Z",
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Jurriën",
-              "lastName": "Timber"
-            },
-            {
-              "id": 961995,
-              "name": "Bukayo Saka",
-              "unavailability": {
-                "injuryId": 87,
-                "lastUpdated": "2026-12-23T21:32:21Z",
-                "type": "injury",
-                "expectedReturn": "Back in training"
-              },
-              "firstName": "Bukayo",
-              "lastName": "Saka"
-            }
-          ]
-        },
-        "awayTeam": {
-          "id": 9879,
-          "name": "Fulham",
-          "unavailable": [
-            {
-              "id": 1422593,
-              "name": "Joshua King",
-              "unavailability": {
-                "injuryId": 30,
-                "lastUpdated": "2026-12-11T13:01:26Z",
-                "type": "injury",
-                "expectedReturn": "Late January 2027"
-              },
-              "firstName": "Joshua",
-              "lastName": "King"
-            },
-            {
-              "id": 773991,
-              "name": "Ryan Sessegnon",
-              "unavailability": {
-                "injuryId": 42,
-                "lastUpdated": "2026-12-11T13:01:15Z",
-                "type": "injury",
-                "expectedReturn": "Early February 2027"
-              },
-              "firstName": "Ryan",
-              "lastName": "Sessegnon"
-            },
-            {
-              "id": 1113790,
-              "name": "Oscar Bobb",
-              "unavailability": {
-                "injuryId": 47,
-                "lastUpdated": "2026-11-30T21:11:42Z",
-                "type": "injury",
-                "expectedReturn": "Early January 2027"
-              },
-              "firstName": "Oscar",
-              "lastName": "Bobb"
-            },
-            {
-              "id": 210114,
-              "name": "Benjamin Lecomte",
-              "unavailability": {
-                "injuryId": 73,
-                "lastUpdated": "2026-11-21T07:10:40Z",
-                "type": "injury",
-                "expectedReturn": "Early July 2027"
-              },
-              "firstName": "Benjamin",
-              "lastName": "Lecomte"
-            }
-          ]
-        }
-      },
-      "stats": null,
-      "h2h": {
-        "summary": [
-          12,
-          6,
-          2
-        ],
-        "matches": [
-          {
-            "time": {
-              "utcTime": "2026-12-30T19:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/arsenal-vs-fulham/37l643#5795589",
-            "league": {
-              "name": "Premier League",
-              "id": "47",
-              "pageUrl": "/leagues/47/overview/premier-league"
-            },
-            "home": {
-              "name": "Fulham",
-              "id": "9879"
-            },
-            "status": {
-              "utcTime": "2026-12-30T19:30:00.000Z",
-              "timezone": "UTC",
-              "started": false,
-              "cancelled": false,
-              "finished": false
-            },
-            "finished": false,
-            "away": {
-              "name": "Arsenal",
-              "id": "9825"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2026-05-02T16:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/arsenal-vs-fulham/37l643#4813716",
-            "league": {
-              "name": "Premier League",
-              "id": "47",
-              "pageUrl": "/leagues/47/overview/premier-league"
-            },
-            "home": {
-              "name": "Arsenal",
-              "id": "9825"
-            },
-            "status": {
-              "utcTime": "2026-05-02T16:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fulham",
-              "id": "9879"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-10-18T16:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/arsenal-vs-fulham/37l643#4813448",
-            "league": {
-              "name": "Premier League",
-              "id": "47",
-              "pageUrl": "/leagues/47/overview/premier-league"
-            },
-            "home": {
-              "name": "Fulham",
-              "id": "9879"
-            },
-            "status": {
-              "utcTime": "2025-10-18T16:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Arsenal",
-              "id": "9825"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-04-01T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/arsenal-vs-fulham/37l643#4506364",
-            "league": {
-              "name": "Premier League",
-              "id": "47",
-              "pageUrl": "/leagues/47/overview/premier-league"
-            },
-            "home": {
-              "name": "Arsenal",
-              "id": "9825"
-            },
-            "status": {
-              "utcTime": "2025-04-01T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fulham",
-              "id": "9879"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2024-12-08T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/arsenal-vs-fulham/37l643#4506437",
-            "league": {
-              "name": "Premier League",
-              "id": "47",
-              "pageUrl": "/leagues/47/overview/premier-league"
-            },
-            "home": {
-              "name": "Fulham",
-              "id": "9879"
-            },
-            "status": {
-              "utcTime": "2024-12-08T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Arsenal",
-              "id": "9825"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2023-12-31T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/arsenal-vs-fulham/37l643#4193723",
-            "league": {
-              "name": "Premier League",
-              "id": "47",
-              "pageUrl": "/leagues/47/overview/premier-league"
-            },
-            "home": {
-              "name": "Fulham",
-              "id": "9879"
-            },
-            "status": {
-              "utcTime": "2023-12-31T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Arsenal",
-              "id": "9825"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2023-08-26T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/arsenal-vs-fulham/37l643#4193481",
-            "league": {
-              "name": "Premier League",
-              "id": "47",
-              "pageUrl": "/leagues/47/overview/premier-league"
-            },
-            "home": {
-              "name": "Arsenal",
-              "id": "9825"
-            },
-            "status": {
-              "utcTime": "2023-08-26T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fulham",
-              "id": "9879"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2023-03-12T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/arsenal-vs-fulham/37l643#3901195",
-            "league": {
-              "name": "Premier League",
-              "id": "47",
-              "pageUrl": "/leagues/47/overview/premier-league"
-            },
-            "home": {
-              "name": "Fulham",
-              "id": "9879"
-            },
-            "status": {
-              "utcTime": "2023-03-12T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Arsenal",
-              "id": "9825"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2022-08-27T16:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/arsenal-vs-fulham/37l643#3900962",
-            "league": {
-              "name": "Premier League",
-              "id": "47",
-              "pageUrl": "/leagues/47/overview/premier-league"
-            },
-            "home": {
-              "name": "Arsenal",
-              "id": "9825"
-            },
-            "status": {
-              "utcTime": "2022-08-27T16:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fulham",
-              "id": "9879"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2021-04-18T12:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/arsenal-vs-fulham/37l643#3411659",
-            "league": {
-              "name": "Premier League",
-              "id": "47",
-              "pageUrl": "/leagues/47/overview/premier-league"
-            },
-            "home": {
-              "name": "Arsenal",
-              "id": "9825"
-            },
-            "status": {
-              "utcTime": "2021-04-18T12:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fulham",
-              "id": "9879"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2020-09-12T11:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/arsenal-vs-fulham/37l643#3411352",
-            "league": {
-              "name": "Premier League",
-              "id": "47",
-              "pageUrl": "/leagues/47/overview/premier-league"
-            },
-            "home": {
-              "name": "Fulham",
-              "id": "9879"
-            },
-            "status": {
-              "utcTime": "2020-09-12T11:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Arsenal",
-              "id": "9825"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2019-01-01T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/arsenal-vs-fulham/37l643#2782154",
-            "league": {
-              "name": "Premier League",
-              "id": "47",
-              "pageUrl": "/leagues/47/overview/premier-league"
-            },
-            "home": {
-              "name": "Arsenal",
-              "id": "9825"
-            },
-            "status": {
-              "utcTime": "2019-01-01T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "4 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fulham",
-              "id": "9879"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2018-10-07T11:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/arsenal-vs-fulham/37l643#2782027",
-            "league": {
-              "name": "Premier League",
-              "id": "47",
-              "pageUrl": "/leagues/47/overview/premier-league"
-            },
-            "home": {
-              "name": "Fulham",
-              "id": "9879"
-            },
-            "status": {
-              "utcTime": "2018-10-07T11:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 5",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Arsenal",
-              "id": "9825"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2014-01-18T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/arsenal-vs-fulham/37l643#1474922",
-            "league": {
-              "name": "Premier League",
-              "id": "47",
-              "pageUrl": "/leagues/47/overview/premier-league"
-            },
-            "home": {
-              "name": "Arsenal",
-              "id": "9825"
-            },
-            "status": {
-              "utcTime": "2014-01-18T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fulham",
-              "id": "9879"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2013-08-24T11:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/arsenal-vs-fulham/37l643#1474128",
-            "league": {
-              "name": "Premier League",
-              "id": "47",
-              "pageUrl": "/leagues/47/overview/premier-league"
-            },
-            "home": {
-              "name": "Fulham",
-              "id": "9879"
-            },
-            "status": {
-              "utcTime": "2013-08-24T11:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Arsenal",
-              "id": "9825"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2013-04-20T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/arsenal-vs-fulham/37l643#1229461",
-            "league": {
-              "name": "Premier League",
-              "id": "47",
-              "pageUrl": "/leagues/47/overview/premier-league"
-            },
-            "home": {
-              "name": "Fulham",
-              "id": "9879"
-            },
-            "status": {
-              "utcTime": "2013-04-20T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Arsenal",
-              "id": "9825"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2012-11-10T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/arsenal-vs-fulham/37l643#1229208",
-            "league": {
-              "name": "Premier League",
-              "id": "47",
-              "pageUrl": "/leagues/47/overview/premier-league"
-            },
-            "home": {
-              "name": "Arsenal",
-              "id": "9825"
-            },
-            "status": {
-              "utcTime": "2012-11-10T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fulham",
-              "id": "9879"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2012-01-02T17:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/arsenal-vs-fulham/37l643#1025202",
-            "league": {
-              "name": "Premier League",
-              "id": "47",
-              "pageUrl": "/leagues/47/overview/premier-league"
-            },
-            "home": {
-              "name": "Fulham",
-              "id": "9879"
-            },
-            "status": {
-              "utcTime": "2012-01-02T17:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Arsenal",
-              "id": "9825"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2011-11-26T17:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/arsenal-vs-fulham/37l643#1024830",
-            "league": {
-              "name": "Premier League",
-              "id": "47",
-              "pageUrl": "/leagues/47/overview/premier-league"
-            },
-            "home": {
-              "name": "Arsenal",
-              "id": "9825"
-            },
-            "status": {
-              "utcTime": "2011-11-26T17:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fulham",
-              "id": "9879"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2011-05-22T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/arsenal-vs-fulham/37l643#840232",
-            "league": {
-              "name": "Premier League",
-              "id": "47",
-              "pageUrl": "/leagues/47/overview/premier-league"
-            },
-            "home": {
-              "name": "Fulham",
-              "id": "9879"
-            },
-            "status": {
-              "utcTime": "2011-05-22T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Arsenal",
-              "id": "9825"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2010-12-04T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/arsenal-vs-fulham/37l643#839964",
-            "league": {
-              "name": "Premier League",
-              "id": "47",
-              "pageUrl": "/leagues/47/overview/premier-league"
-            },
-            "home": {
-              "name": "Arsenal",
-              "id": "9825"
-            },
-            "status": {
-              "utcTime": "2010-12-04T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Fulham",
-              "id": "9879"
-            }
-          }
-        ]
-      },
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [
-          "Injuries"
-        ],
-        "penaltyShootoutEvents": null
-      }
-    },
     "scores365": {
       "game_id": 4807890,
-      "sport": null,
       "competition": "England, Premier League 2 - Regular Season",
       "status": "Scheduled",
       "scores": {
@@ -896,10 +35,1028 @@
             "isCurrent": true
           }
         ]
-      },
-      "statistics": [],
-      "lineups": {}
+      }
     },
-    "espn": null
+    "espn": {
+      "espn_id": "401879191",
+      "league": "eng.1",
+      "score": {
+        "home": "1",
+        "away": "2",
+        "status": "STATUS_FULL_TIME"
+      },
+      "lineups": [
+        {
+          "team": "Fulham",
+          "homeAway": "home",
+          "formation": "4-2-3-1",
+          "roster": [
+            {
+              "name": "Bernd Leno",
+              "jersey": "1",
+              "position": "G",
+              "starter": true,
+              "formationPlace": "1"
+            },
+            {
+              "name": "Calvin Bassey",
+              "jersey": "3",
+              "position": "CD-L",
+              "starter": true,
+              "formationPlace": "6"
+            },
+            {
+              "name": "David Affengruber",
+              "jersey": "22",
+              "position": "CD-R",
+              "starter": true,
+              "formationPlace": "5"
+            },
+            {
+              "name": "Antonee Robinson",
+              "jersey": "33",
+              "position": "LB",
+              "starter": true,
+              "formationPlace": "3"
+            },
+            {
+              "name": "Kenny Tete",
+              "jersey": "2",
+              "position": "RB",
+              "starter": true,
+              "formationPlace": "2"
+            },
+            {
+              "name": "Tom Cairney",
+              "jersey": "10",
+              "position": "AM",
+              "starter": true,
+              "formationPlace": "10"
+            },
+            {
+              "name": "Shea Charles",
+              "jersey": "19",
+              "position": "LM",
+              "starter": true,
+              "formationPlace": "4"
+            },
+            {
+              "name": "Sander Berge",
+              "jersey": "16",
+              "position": "RM",
+              "starter": true,
+              "formationPlace": "8"
+            },
+            {
+              "name": "Rodrigo Muniz",
+              "jersey": "9",
+              "position": "F",
+              "starter": true,
+              "formationPlace": "9"
+            },
+            {
+              "name": "Alex Iwobi",
+              "jersey": "17",
+              "position": "AM-L",
+              "starter": true,
+              "formationPlace": "11"
+            },
+            {
+              "name": "Timothy Castagne",
+              "jersey": "21",
+              "position": "AM-R",
+              "starter": true,
+              "formationPlace": "7"
+            },
+            {
+              "name": "Gonzalo García",
+              "jersey": "7",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Kevin",
+              "jersey": "11",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Emile Smith Rowe",
+              "jersey": "32",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Macauley Zepa",
+              "jersey": "35",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Harrison Reed",
+              "jersey": "6",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Hugo Larsson",
+              "jersey": "15",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "César Palacios",
+              "jersey": "8",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Dino Kaiser",
+              "jersey": "37",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Joachim Andersen",
+              "jersey": "5",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            }
+          ]
+        },
+        {
+          "team": "Arsenal",
+          "homeAway": "away",
+          "formation": "4-2-3-1",
+          "roster": [
+            {
+              "name": "David Raya",
+              "jersey": "1",
+              "position": "G",
+              "starter": true,
+              "formationPlace": "1"
+            },
+            {
+              "name": "Gabriel Magalhães",
+              "jersey": "6",
+              "position": "CD-L",
+              "starter": true,
+              "formationPlace": "6"
+            },
+            {
+              "name": "William Saliba",
+              "jersey": "2",
+              "position": "CD-R",
+              "starter": true,
+              "formationPlace": "5"
+            },
+            {
+              "name": "Piero Hincapié",
+              "jersey": "5",
+              "position": "LB",
+              "starter": true,
+              "formationPlace": "3"
+            },
+            {
+              "name": "Jurriën Timber",
+              "jersey": "12",
+              "position": "RB",
+              "starter": true,
+              "formationPlace": "2"
+            },
+            {
+              "name": "Martin Ødegaard",
+              "jersey": "8",
+              "position": "AM",
+              "starter": true,
+              "formationPlace": "10"
+            },
+            {
+              "name": "Bruno Guimarães",
+              "jersey": "39",
+              "position": "LM",
+              "starter": true,
+              "formationPlace": "4"
+            },
+            {
+              "name": "Declan Rice",
+              "jersey": "41",
+              "position": "RM",
+              "starter": true,
+              "formationPlace": "8"
+            },
+            {
+              "name": "Kai Havertz",
+              "jersey": "29",
+              "position": "F",
+              "starter": true,
+              "formationPlace": "9"
+            },
+            {
+              "name": "Christos Tzolis",
+              "jersey": "17",
+              "position": "AM-L",
+              "starter": true,
+              "formationPlace": "11"
+            },
+            {
+              "name": "Noni Madueke",
+              "jersey": "20",
+              "position": "AM-R",
+              "starter": true,
+              "formationPlace": "7"
+            },
+            {
+              "name": "Eberechi Eze",
+              "jersey": "10",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Martín Zubimendi",
+              "jersey": "36",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Illan Meslier",
+              "jersey": "30",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Viktor Gyökeres",
+              "jersey": "14",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Mikel Merino",
+              "jersey": "23",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Riccardo Calafiori",
+              "jersey": "33",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Ezri Konsa",
+              "jersey": "15",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Max Dowman",
+              "jersey": "56",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Ben White",
+              "jersey": "4",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            }
+          ]
+        }
+      ],
+      "statistics": [
+        {
+          "team": "Fulham",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "foulsCommitted",
+              "displayValue": "10"
+            },
+            {
+              "name": "yellowCards",
+              "displayValue": "1"
+            },
+            {
+              "name": "redCards",
+              "displayValue": "0"
+            },
+            {
+              "name": "offsides",
+              "displayValue": "0"
+            },
+            {
+              "name": "wonCorners",
+              "displayValue": "1"
+            },
+            {
+              "name": "saves",
+              "displayValue": "5"
+            },
+            {
+              "name": "possessionPct",
+              "displayValue": "44.7"
+            },
+            {
+              "name": "totalShots",
+              "displayValue": "8"
+            },
+            {
+              "name": "shotsOnTarget",
+              "displayValue": "1"
+            },
+            {
+              "name": "shotPct",
+              "displayValue": "0.1"
+            },
+            {
+              "name": "penaltyKickGoals",
+              "displayValue": "0"
+            },
+            {
+              "name": "penaltyKickShots",
+              "displayValue": "0"
+            },
+            {
+              "name": "accuratePasses",
+              "displayValue": "345"
+            },
+            {
+              "name": "totalPasses",
+              "displayValue": "434"
+            },
+            {
+              "name": "passPct",
+              "displayValue": "0.8"
+            },
+            {
+              "name": "accurateCrosses",
+              "displayValue": "4"
+            },
+            {
+              "name": "totalCrosses",
+              "displayValue": "19"
+            },
+            {
+              "name": "crossPct",
+              "displayValue": "0.2"
+            },
+            {
+              "name": "totalLongBalls",
+              "displayValue": "55"
+            },
+            {
+              "name": "accurateLongBalls",
+              "displayValue": "24"
+            },
+            {
+              "name": "longballPct",
+              "displayValue": "0.4"
+            },
+            {
+              "name": "blockedShots",
+              "displayValue": "2"
+            },
+            {
+              "name": "effectiveTackles",
+              "displayValue": "7"
+            },
+            {
+              "name": "totalTackles",
+              "displayValue": "16"
+            },
+            {
+              "name": "tacklePct",
+              "displayValue": "0.4"
+            },
+            {
+              "name": "interceptions",
+              "displayValue": "5"
+            },
+            {
+              "name": "effectiveClearance",
+              "displayValue": "28"
+            },
+            {
+              "name": "totalClearance",
+              "displayValue": "28"
+            }
+          ]
+        },
+        {
+          "team": "Arsenal",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "foulsCommitted",
+              "displayValue": "11"
+            },
+            {
+              "name": "yellowCards",
+              "displayValue": "1"
+            },
+            {
+              "name": "redCards",
+              "displayValue": "0"
+            },
+            {
+              "name": "offsides",
+              "displayValue": "1"
+            },
+            {
+              "name": "wonCorners",
+              "displayValue": "5"
+            },
+            {
+              "name": "saves",
+              "displayValue": "0"
+            },
+            {
+              "name": "possessionPct",
+              "displayValue": "55.3"
+            },
+            {
+              "name": "totalShots",
+              "displayValue": "15"
+            },
+            {
+              "name": "shotsOnTarget",
+              "displayValue": "8"
+            },
+            {
+              "name": "shotPct",
+              "displayValue": "0.5"
+            },
+            {
+              "name": "penaltyKickGoals",
+              "displayValue": "0"
+            },
+            {
+              "name": "penaltyKickShots",
+              "displayValue": "0"
+            },
+            {
+              "name": "accuratePasses",
+              "displayValue": "477"
+            },
+            {
+              "name": "totalPasses",
+              "displayValue": "550"
+            },
+            {
+              "name": "passPct",
+              "displayValue": "0.9"
+            },
+            {
+              "name": "accurateCrosses",
+              "displayValue": "3"
+            },
+            {
+              "name": "totalCrosses",
+              "displayValue": "13"
+            },
+            {
+              "name": "crossPct",
+              "displayValue": "0.2"
+            },
+            {
+              "name": "totalLongBalls",
+              "displayValue": "57"
+            },
+            {
+              "name": "accurateLongBalls",
+              "displayValue": "29"
+            },
+            {
+              "name": "longballPct",
+              "displayValue": "0.5"
+            },
+            {
+              "name": "blockedShots",
+              "displayValue": "3"
+            },
+            {
+              "name": "effectiveTackles",
+              "displayValue": "5"
+            },
+            {
+              "name": "totalTackles",
+              "displayValue": "11"
+            },
+            {
+              "name": "tacklePct",
+              "displayValue": "0.5"
+            },
+            {
+              "name": "interceptions",
+              "displayValue": "10"
+            },
+            {
+              "name": "effectiveClearance",
+              "displayValue": "26"
+            },
+            {
+              "name": "totalClearance",
+              "displayValue": "26"
+            }
+          ]
+        }
+      ],
+      "h2h": [
+        {
+          "title": "Fulham vs. Arsenal",
+          "summary": "ARS leads series 3-1-1",
+          "events": [
+            {
+              "id": "740936",
+              "date": "2026-05-02T16:30:00Z",
+              "competitors": [
+                {
+                  "team": "Arsenal",
+                  "homeAway": "home",
+                  "score": "3",
+                  "winner": true
+                },
+                {
+                  "team": "Fulham",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "740669",
+              "date": "2025-10-18T16:30:00Z",
+              "competitors": [
+                {
+                  "team": "Fulham",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "Arsenal",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "704572",
+              "date": "2025-04-01T18:45:00Z",
+              "competitors": [
+                {
+                  "team": "Arsenal",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": true
+                },
+                {
+                  "team": "Fulham",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "704421",
+              "date": "2024-12-08T14:00:00Z",
+              "competitors": [
+                {
+                  "team": "Fulham",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": false
+                },
+                {
+                  "team": "Arsenal",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "671221",
+              "date": "2023-12-31T14:00:00Z",
+              "competitors": [
+                {
+                  "team": "Fulham",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": true
+                },
+                {
+                  "team": "Arsenal",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "English Premier League Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Arsenal",
+                "id": "359",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 1.0,
+                  "pointDifferential": 15.0,
+                  "points": 41.0,
+                  "ties": 5.0,
+                  "wins": 12.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Manchester City",
+                "id": "382",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 3.0,
+                  "pointDifferential": 12.0,
+                  "points": 35.0,
+                  "ties": 5.0,
+                  "wins": 10.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Brighton & Hove Albion",
+                "id": "331",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 4.0,
+                  "pointDifferential": 25.0,
+                  "points": 34.0,
+                  "ties": 4.0,
+                  "wins": 10.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Liverpool",
+                "id": "364",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 3.0,
+                  "pointDifferential": 10.0,
+                  "points": 33.0,
+                  "ties": 6.0,
+                  "wins": 9.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Leeds United",
+                "id": "357",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 4.0,
+                  "pointDifferential": 13.0,
+                  "points": 30.0,
+                  "ties": 6.0,
+                  "wins": 8.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Brentford",
+                "id": "337",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 3.0,
+                  "pointDifferential": 14.0,
+                  "points": 29.0,
+                  "ties": 8.0,
+                  "wins": 7.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Chelsea",
+                "id": "363",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 7.0,
+                  "pointDifferential": 7.0,
+                  "points": 29.0,
+                  "ties": 2.0,
+                  "wins": 9.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Aston Villa",
+                "id": "362",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 4.0,
+                  "pointDifferential": 5.0,
+                  "points": 28.0,
+                  "ties": 7.0,
+                  "wins": 7.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Newcastle United",
+                "id": "361",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 6.0,
+                  "pointDifferential": 3.0,
+                  "points": 26.0,
+                  "ties": 5.0,
+                  "wins": 7.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "AFC Bournemouth",
+                "id": "349",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 6.0,
+                  "pointDifferential": 1.0,
+                  "points": 26.0,
+                  "ties": 5.0,
+                  "wins": 7.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Hull City",
+                "id": "306",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 5.0,
+                  "pointDifferential": 1.0,
+                  "points": 25.0,
+                  "ties": 7.0,
+                  "wins": 6.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Tottenham Hotspur",
+                "id": "367",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 6.0,
+                  "pointDifferential": 1.0,
+                  "points": 24.0,
+                  "ties": 6.0,
+                  "wins": 6.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Nottingham Forest",
+                "id": "393",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 7.0,
+                  "pointDifferential": -6.0,
+                  "points": 19.0,
+                  "ties": 7.0,
+                  "wins": 4.0,
+                  "rank": 13.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Everton",
+                "id": "368",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 7.0,
+                  "pointDifferential": -7.0,
+                  "points": 19.0,
+                  "ties": 7.0,
+                  "wins": 4.0,
+                  "rank": 14.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Manchester United",
+                "id": "360",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 9.0,
+                  "pointDifferential": -10.0,
+                  "points": 17.0,
+                  "ties": 5.0,
+                  "wins": 4.0,
+                  "rank": 15.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Sunderland",
+                "id": "366",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 9.0,
+                  "pointDifferential": -11.0,
+                  "points": 17.0,
+                  "ties": 5.0,
+                  "wins": 4.0,
+                  "rank": 16.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Coventry City",
+                "id": "388",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 12.0,
+                  "pointDifferential": -21.0,
+                  "points": 16.0,
+                  "ties": 1.0,
+                  "wins": 5.0,
+                  "rank": 17.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Fulham",
+                "id": "370",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 9.0,
+                  "pointDifferential": -13.0,
+                  "points": 13.0,
+                  "ties": 7.0,
+                  "wins": 2.0,
+                  "rank": 18.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Crystal Palace",
+                "id": "384",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 11.0,
+                  "pointDifferential": -18.0,
+                  "points": 13.0,
+                  "ties": 4.0,
+                  "wins": 3.0,
+                  "rank": 19.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Ipswich Town",
+                "id": "373",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 11.0,
+                  "pointDifferential": -21.0,
+                  "points": 13.0,
+                  "ties": 4.0,
+                  "wins": 3.0,
+                  "rank": 20.0,
+                  "overall": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Fulham",
+          "events": [
+            {
+              "id": "401878749",
+              "date": "2026-12-03T20:00Z",
+              "opponent": "Tottenham Hotspur",
+              "score": "1-1",
+              "result": "D"
+            },
+            {
+              "id": "401879212",
+              "date": "2026-12-06T14:00Z",
+              "opponent": "Everton",
+              "score": "2-2",
+              "result": "D"
+            },
+            {
+              "id": "401879206",
+              "date": "2026-12-12T15:00Z",
+              "opponent": "Brentford",
+              "score": "2-0",
+              "result": "L"
+            },
+            {
+              "id": "401879201",
+              "date": "2026-12-19T15:00Z",
+              "opponent": "Leeds United",
+              "score": "3-0",
+              "result": "L"
+            },
+            {
+              "id": "401878734",
+              "date": "2026-12-26T15:00Z",
+              "opponent": "Brighton & Hove Albion",
+              "score": "4-0",
+              "result": "L"
+            }
+          ]
+        },
+        {
+          "team": "Arsenal",
+          "events": [
+            {
+              "id": "401879209",
+              "date": "2026-12-06T16:30Z",
+              "opponent": "Tottenham Hotspur",
+              "score": "1-1",
+              "result": "D"
+            },
+            {
+              "id": "401915367",
+              "date": "2026-12-09T20:00Z",
+              "opponent": "Real Madrid",
+              "score": "4-2",
+              "result": "L"
+            },
+            {
+              "id": "401878746",
+              "date": "2026-12-13T14:00Z",
+              "opponent": "AFC Bournemouth",
+              "score": "4-1",
+              "result": "W"
+            },
+            {
+              "id": "401879204",
+              "date": "2026-12-20T16:30Z",
+              "opponent": "Manchester United",
+              "score": "3-2",
+              "result": "W"
+            },
+            {
+              "id": "401878735",
+              "date": "2026-12-27T19:00Z",
+              "opponent": "Crystal Palace",
+              "score": "1-1",
+              "result": "D"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:11:04.228440+00:00",
+    "missing_fields": [
+      "injuries"
+    ]
   }
 }
