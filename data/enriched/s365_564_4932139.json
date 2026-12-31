@@ -9,10 +9,10 @@
       "game_id": 4932139,
       "competition_id": 564,
       "competition": "Syria, Syrian Premier League",
-      "status": "Halftime",
+      "status": "Ended",
       "scores": {
         "home": 0.0,
-        "away": 0.0,
+        "away": 1.0,
         "stages": [
           {
             "id": 7,
@@ -20,23 +20,24 @@
             "shortName": "HT",
             "homeCompetitorScore": 0.0,
             "awayCompetitorScore": 0.0,
-            "isLive": true
+            "isEnded": true
           },
           {
             "id": 9,
             "name": "End of 90 Minutes",
             "shortName": "90 Min.",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 0.0,
+            "awayCompetitorScore": 1.0,
+            "isEnded": true
           },
           {
             "id": 1,
             "name": "Current",
             "shortName": "Current",
             "homeCompetitorScore": 0.0,
-            "awayCompetitorScore": 0.0,
+            "awayCompetitorScore": 1.0,
             "isCurrent": true,
-            "isLive": true
+            "isEnded": true
           }
         ]
       },
@@ -152,11 +153,11 @@
             "team": "Hottin",
             "teamId": 8339,
             "played": 12,
-            "won": 4,
-            "drawn": 5,
+            "won": 5,
+            "drawn": 4,
             "lost": 3,
-            "gd": -4.0,
-            "points": 17.0
+            "gd": -3.0,
+            "points": 19.0
           },
           {
             "pos": 6,
@@ -241,10 +242,10 @@
             "teamId": 8342,
             "played": 12,
             "won": 1,
-            "drawn": 5,
-            "lost": 6,
-            "gd": -4.0,
-            "points": 8.0
+            "drawn": 4,
+            "lost": 7,
+            "gd": -5.0,
+            "points": 7.0
           },
           {
             "pos": 14,
@@ -261,6 +262,11 @@
       },
       "form": {
         "home": [
+          {
+            "result": "L",
+            "opponent": "Hottin",
+            "score": "0 - 1"
+          },
           {
             "result": "L",
             "opponent": "Al Ittihad Aleppo",
@@ -280,14 +286,14 @@
             "result": "L",
             "opponent": "Al Wahda Damascus",
             "score": "0 - 1"
-          },
-          {
-            "result": "D",
-            "opponent": "Homs Al Fidaa SC",
-            "score": "1 - 1"
           }
         ],
         "away": [
+          {
+            "result": "W",
+            "opponent": "Damascus Al Ahli Club",
+            "score": "0 - 1"
+          },
           {
             "result": "D",
             "opponent": "Al Taliya Hama",
@@ -307,11 +313,6 @@
             "result": "L",
             "opponent": "Al Karamah",
             "score": "0 - 2"
-          },
-          {
-            "result": "L",
-            "opponent": "Jaish",
-            "score": "4 - 1"
           }
         ]
       },

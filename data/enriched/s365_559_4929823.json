@@ -9,10 +9,10 @@
       "game_id": 4929823,
       "competition_id": 559,
       "competition": "Libya, Premier League",
-      "status": "Scheduled",
+      "status": "1st Half",
       "scores": {
-        "home": -1.0,
-        "away": -1.0,
+        "home": 0.0,
+        "away": 0.0,
         "stages": [
           {
             "id": 7,
@@ -32,9 +32,10 @@
             "id": 1,
             "name": "Current",
             "shortName": "Current",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0,
-            "isCurrent": true
+            "homeCompetitorScore": 0.0,
+            "awayCompetitorScore": 0.0,
+            "isCurrent": true,
+            "isLive": true
           }
         ]
       },
@@ -281,11 +282,11 @@
             "pos": 3,
             "team": "Tahaddy Benghazi",
             "teamId": 8268,
-            "played": 9,
+            "played": 10,
             "won": 5,
             "drawn": 3,
-            "lost": 1,
-            "gd": 6.0,
+            "lost": 2,
+            "gd": 5.0,
             "points": 18.0
           },
           {
@@ -369,15 +370,26 @@
             "pos": 11,
             "team": "New Benghazi FC",
             "teamId": 98022,
-            "played": 9,
+            "played": 10,
             "won": 2,
-            "drawn": 2,
+            "drawn": 3,
             "lost": 5,
             "gd": -6.0,
-            "points": 8.0
+            "points": 9.0
           },
           {
             "pos": 12,
+            "team": "Khaleej Sirte",
+            "teamId": 8318,
+            "played": 10,
+            "won": 1,
+            "drawn": 4,
+            "lost": 5,
+            "gd": -7.0,
+            "points": 7.0
+          },
+          {
+            "pos": 13,
             "team": "Al Sharara",
             "teamId": 30722,
             "played": 9,
@@ -388,26 +400,15 @@
             "points": 6.0
           },
           {
-            "pos": 13,
+            "pos": 14,
             "team": "Al Sadaqa",
             "teamId": 55471,
-            "played": 9,
+            "played": 10,
             "won": 1,
-            "drawn": 2,
+            "drawn": 3,
             "lost": 6,
             "gd": -14.0,
-            "points": 5.0
-          },
-          {
-            "pos": 14,
-            "team": "Khaleej Sirte",
-            "teamId": 8318,
-            "played": 9,
-            "won": 0,
-            "drawn": 4,
-            "lost": 5,
-            "gd": -8.0,
-            "points": 4.0
+            "points": 6.0
           }
         ]
       },
@@ -473,7 +474,7 @@
         "name": "Wadi Al Kabir Stadium",
         "shortName": "wadi-al-kabir-stadium"
       },
-      "has_stats": true,
+      "has_stats": false,
       "has_lineups": false
     }
   }

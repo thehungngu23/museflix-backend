@@ -9,17 +9,18 @@
       "game_id": 4772943,
       "competition_id": 6994,
       "competition": "Egypt, Second Division",
-      "status": "Final Result Only",
+      "status": "Halftime",
       "scores": {
-        "home": -1.0,
-        "away": -1.0,
+        "home": 1.0,
+        "away": 0.0,
         "stages": [
           {
             "id": 7,
             "name": "Halftime",
             "shortName": "HT",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 1.0,
+            "awayCompetitorScore": 0.0,
+            "isLive": true
           },
           {
             "id": 9,
@@ -32,14 +33,261 @@
             "id": 1,
             "name": "Current",
             "shortName": "Current",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0,
+            "homeCompetitorScore": 1.0,
+            "awayCompetitorScore": 0.0,
             "isCurrent": true,
-            "isEnded": true
+            "isLive": true
           }
         ]
       },
-      "statistics": [],
+      "statistics": [
+        {
+          "id": 10,
+          "name": "Possession",
+          "competitorId": 85756,
+          "isMajor": true,
+          "value": "54%",
+          "valuePercentage": 0.54,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 3,
+          "name": "Total Shots",
+          "competitorId": 85756,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "isMajor": true,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 1,
+          "order": 2,
+          "isTop": true
+        },
+        {
+          "id": 4,
+          "name": "Shots On Target",
+          "competitorId": 85756,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "isMajor": true,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 1,
+          "order": 3,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Corners",
+          "competitorId": 85756,
+          "value": "3",
+          "valuePercentage": 1.0,
+          "order": 5,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Offsides",
+          "competitorId": 85756,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "order": 7,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Red Cards",
+          "competitorId": 85756,
+          "categoryId": 50,
+          "categoryName": "Discipline",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 5,
+          "order": 9,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Attacks",
+          "competitorId": 85756,
+          "value": "76",
+          "valuePercentage": 0.52,
+          "order": 10,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 13,
+          "name": "Free Kicks",
+          "competitorId": 85756,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "order": 15
+        },
+        {
+          "id": 15,
+          "name": "Throw-Ins",
+          "competitorId": 85756,
+          "categoryId": 47,
+          "categoryName": "Passes",
+          "value": "9",
+          "valuePercentage": 0.38,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 2
+        },
+        {
+          "id": 14,
+          "name": "Goal Kicks",
+          "competitorId": 85756,
+          "categoryId": 47,
+          "categoryName": "Passes",
+          "value": "1",
+          "valuePercentage": 0.25,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 2
+        },
+        {
+          "id": 1,
+          "name": "Yellow Cards",
+          "competitorId": 85756,
+          "categoryId": 50,
+          "categoryName": "Discipline",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 5,
+          "order": 92,
+          "markedTeam": 1
+        },
+        {
+          "id": 10,
+          "name": "Possession",
+          "competitorId": 20475,
+          "isMajor": true,
+          "value": "46%",
+          "valuePercentage": 0.46,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 3,
+          "name": "Total Shots",
+          "competitorId": 20475,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "isMajor": true,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 1,
+          "order": 2,
+          "isTop": true
+        },
+        {
+          "id": 4,
+          "name": "Shots On Target",
+          "competitorId": 20475,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "isMajor": true,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 1,
+          "order": 3,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Corners",
+          "competitorId": 20475,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "order": 5,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Offsides",
+          "competitorId": 20475,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "order": 7,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Red Cards",
+          "competitorId": 20475,
+          "categoryId": 50,
+          "categoryName": "Discipline",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 5,
+          "order": 9,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Attacks",
+          "competitorId": 20475,
+          "value": "69",
+          "valuePercentage": 0.48,
+          "order": 10,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 13,
+          "name": "Free Kicks",
+          "competitorId": 20475,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "order": 15
+        },
+        {
+          "id": 15,
+          "name": "Throw-Ins",
+          "competitorId": 20475,
+          "categoryId": 47,
+          "categoryName": "Passes",
+          "value": "15",
+          "valuePercentage": 0.62,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 2
+        },
+        {
+          "id": 14,
+          "name": "Goal Kicks",
+          "competitorId": 20475,
+          "categoryId": 47,
+          "categoryName": "Passes",
+          "value": "3",
+          "valuePercentage": 0.75,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 2
+        },
+        {
+          "id": 1,
+          "name": "Yellow Cards",
+          "competitorId": 20475,
+          "categoryId": 50,
+          "categoryName": "Discipline",
+          "value": "1",
+          "valuePercentage": 1.0,
+          "categoryOrder": 5,
+          "order": 92,
+          "markedTeam": 1
+        }
+      ],
       "lineups": {},
       "members": [],
       "home_competitor": {
@@ -282,12 +530,12 @@
             "pos": 17,
             "team": "Team FC",
             "teamId": 85756,
-            "played": 18,
-            "won": 4,
+            "played": 19,
+            "won": 5,
             "drawn": 4,
             "lost": 10,
-            "gd": -10.0,
-            "points": 16.0
+            "gd": -9.0,
+            "points": 19.0
           },
           {
             "pos": 18,
@@ -315,11 +563,11 @@
             "pos": 20,
             "team": "Dayrout",
             "teamId": 20475,
-            "played": 18,
+            "played": 19,
             "won": 1,
             "drawn": 5,
-            "lost": 12,
-            "gd": -27.0,
+            "lost": 13,
+            "gd": -28.0,
             "points": 8.0
           }
         ]
@@ -386,7 +634,7 @@
         "name": "New Administrative Capital Stadium",
         "shortName": "new-administrative-capital-stadium"
       },
-      "has_stats": false,
+      "has_stats": true,
       "has_lineups": false
     }
   }
