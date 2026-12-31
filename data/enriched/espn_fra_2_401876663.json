@@ -4,510 +4,612 @@
   "home": "Clermont Foot",
   "away": "Pau",
   "sources": {
-    "scores365": null,
-    "espn": {
-      "espn_id": "401876663",
-      "league": "fra.2",
-      "score": null,
-      "lineups": null,
-      "statistics": [
-        {
-          "team": "Clermont Foot",
-          "homeAway": "home",
-          "statistics": [
-            {
-              "name": "goalDifference",
-              "displayValue": "-9"
-            },
-            {
-              "name": "totalGoals",
-              "displayValue": "14"
-            },
-            {
-              "name": "goalAssists",
-              "displayValue": "12"
-            },
-            {
-              "name": "goalsConceded",
-              "displayValue": "23"
-            }
-          ]
-        },
-        {
-          "team": "Pau",
-          "homeAway": "away",
-          "statistics": [
-            {
-              "name": "goalDifference",
-              "displayValue": "1"
-            },
-            {
-              "name": "totalGoals",
-              "displayValue": "23"
-            },
-            {
-              "name": "goalAssists",
-              "displayValue": "15"
-            },
-            {
-              "name": "goalsConceded",
-              "displayValue": "22"
-            }
-          ]
-        }
-      ],
-      "h2h": [
-        {
-          "title": "Clermont Foot vs. Pau",
-          "summary": "PAU leads series 3-0-2",
-          "events": [
-            {
-              "id": "747697",
-              "date": "2026-03-13T19:00:00Z",
-              "competitors": [
-                {
-                  "team": "Clermont Foot",
-                  "homeAway": "home",
-                  "score": "0",
-                  "winner": false
-                },
-                {
-                  "team": "Pau",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": true
-                }
-              ]
-            },
-            {
-              "id": "747535",
-              "date": "2025-10-03T18:00:00Z",
-              "competitors": [
-                {
-                  "team": "Pau",
-                  "homeAway": "home",
-                  "score": "3",
-                  "winner": true
-                },
-                {
-                  "team": "Clermont Foot",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "707051",
-              "date": "2025-04-11T18:00:00Z",
-              "competitors": [
-                {
-                  "team": "Pau",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": false
-                },
-                {
-                  "team": "Clermont Foot",
-                  "homeAway": "away",
-                  "score": "2",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "706787",
-              "date": "2024-08-16T18:00:00Z",
-              "competitors": [
-                {
-                  "team": "Clermont Foot",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": false
-                },
-                {
-                  "team": "Pau",
-                  "homeAway": "away",
-                  "score": "2",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "573618",
-              "date": "2021-04-10T18:00:00Z",
-              "competitors": [
-                {
-                  "team": "Pau",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": true
-                },
-                {
-                  "team": "Clermont Foot",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "table": {
-        "header": "French Ligue 2 Standings",
-        "groups": [
+    "fotmob": {
+      "match_id": 5803345,
+      "lineup": null,
+      "stats": null,
+      "h2h": {
+        "summary": [
+          1,
+          2,
+          3
+        ],
+        "matches": [
           {
-            "name": null,
-            "entries": [
-              {
-                "team": "Saint-Étienne",
-                "id": "178",
-                "stats": {
-                  "gamesPlayed": 15.0,
-                  "losses": 2.0,
-                  "pointDifferential": 15.0,
-                  "points": 33.0,
-                  "ties": 3.0,
-                  "wins": 10.0,
-                  "rank": 1.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "AS Nancy Lorraine",
-                "id": "3267",
-                "stats": {
-                  "gamesPlayed": 15.0,
-                  "losses": 3.0,
-                  "pointDifferential": 9.0,
-                  "points": 30.0,
-                  "ties": 3.0,
-                  "wins": 9.0,
-                  "rank": 2.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Stade de Reims",
-                "id": "3243",
-                "stats": {
-                  "gamesPlayed": 15.0,
-                  "losses": 2.0,
-                  "pointDifferential": 10.0,
-                  "points": 27.0,
-                  "ties": 6.0,
-                  "wins": 7.0,
-                  "rank": 3.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Montpellier",
-                "id": "274",
-                "stats": {
-                  "gamesPlayed": 15.0,
-                  "losses": 3.0,
-                  "pointDifferential": 8.0,
-                  "points": 26.0,
-                  "ties": 5.0,
-                  "wins": 7.0,
-                  "rank": 4.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Dunkerque",
-                "id": "7732",
-                "stats": {
-                  "gamesPlayed": 15.0,
-                  "losses": 5.0,
-                  "pointDifferential": 4.0,
-                  "points": 24.0,
-                  "ties": 3.0,
-                  "wins": 7.0,
-                  "rank": 5.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Metz",
-                "id": "177",
-                "stats": {
-                  "gamesPlayed": 15.0,
-                  "losses": 4.0,
-                  "pointDifferential": 4.0,
-                  "points": 23.0,
-                  "ties": 5.0,
-                  "wins": 6.0,
-                  "rank": 6.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Red Star FC 93",
-                "id": "11884",
-                "stats": {
-                  "gamesPlayed": 15.0,
-                  "losses": 6.0,
-                  "pointDifferential": -2.0,
-                  "points": 23.0,
-                  "ties": 2.0,
-                  "wins": 7.0,
-                  "rank": 7.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Dijon FCO",
-                "id": "3170",
-                "stats": {
-                  "gamesPlayed": 15.0,
-                  "losses": 5.0,
-                  "pointDifferential": 2.0,
-                  "points": 22.0,
-                  "ties": 4.0,
-                  "wins": 6.0,
-                  "rank": 8.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Pau",
-                "id": "10678",
-                "stats": {
-                  "gamesPlayed": 15.0,
-                  "losses": 6.0,
-                  "pointDifferential": 1.0,
-                  "points": 21.0,
-                  "ties": 3.0,
-                  "wins": 6.0,
-                  "rank": 9.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Annecy",
-                "id": "18066",
-                "stats": {
-                  "gamesPlayed": 15.0,
-                  "losses": 6.0,
-                  "pointDifferential": -2.0,
-                  "points": 21.0,
-                  "ties": 3.0,
-                  "wins": 6.0,
-                  "rank": 10.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Boulogne",
-                "id": "7869",
-                "stats": {
-                  "gamesPlayed": 15.0,
-                  "losses": 4.0,
-                  "pointDifferential": 3.0,
-                  "points": 19.0,
-                  "ties": 7.0,
-                  "wins": 4.0,
-                  "rank": 11.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Nantes",
-                "id": "165",
-                "stats": {
-                  "gamesPlayed": 15.0,
-                  "losses": 6.0,
-                  "pointDifferential": -3.0,
-                  "points": 17.0,
-                  "ties": 5.0,
-                  "wins": 4.0,
-                  "rank": 12.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Guingamp",
-                "id": "171",
-                "stats": {
-                  "gamesPlayed": 15.0,
-                  "losses": 8.0,
-                  "pointDifferential": -4.0,
-                  "points": 17.0,
-                  "ties": 2.0,
-                  "wins": 5.0,
-                  "rank": 13.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Rodez Aveyron",
-                "id": "7719",
-                "stats": {
-                  "gamesPlayed": 15.0,
-                  "losses": 9.0,
-                  "pointDifferential": -6.0,
-                  "points": 16.0,
-                  "ties": 1.0,
-                  "wins": 5.0,
-                  "rank": 14.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Sochaux",
-                "id": "272",
-                "stats": {
-                  "gamesPlayed": 15.0,
-                  "losses": 6.0,
-                  "pointDifferential": -8.0,
-                  "points": 13.0,
-                  "ties": 7.0,
-                  "wins": 2.0,
-                  "rank": 15.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Stade Laval",
-                "id": "3266",
-                "stats": {
-                  "gamesPlayed": 15.0,
-                  "losses": 8.0,
-                  "pointDifferential": -10.0,
-                  "points": 13.0,
-                  "ties": 4.0,
-                  "wins": 3.0,
-                  "rank": 16.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Clermont Foot",
-                "id": "3171",
-                "stats": {
-                  "gamesPlayed": 15.0,
-                  "losses": 5.0,
-                  "pointDifferential": -9.0,
-                  "points": 12.0,
-                  "ties": 9.0,
-                  "wins": 1.0,
-                  "rank": 17.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Grenoble",
-                "id": "6994",
-                "stats": {
-                  "gamesPlayed": 15.0,
-                  "losses": 10.0,
-                  "pointDifferential": -12.0,
-                  "points": 11.0,
-                  "ties": 2.0,
-                  "wins": 3.0,
-                  "rank": 18.0,
-                  "overall": null
-                }
+            "time": {
+              "utcTime": "2027-03-05T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/pau-vs-clermont-foot/1s1exa#5803421",
+            "league": {
+              "name": "Ligue 2",
+              "id": "110",
+              "pageUrl": "/leagues/110/overview/ligue-2"
+            },
+            "home": {
+              "name": "Pau",
+              "id": "6355"
+            },
+            "status": {
+              "utcTime": "2027-03-05T19:00:00.000Z",
+              "timezone": "UTC",
+              "started": false,
+              "cancelled": false,
+              "finished": false
+            },
+            "finished": false,
+            "away": {
+              "name": "Clermont Foot",
+              "id": "8311"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2026-03-13T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/pau-vs-clermont-foot/1s1exa#4832103",
+            "league": {
+              "name": "Ligue 2",
+              "id": "110",
+              "pageUrl": "/leagues/110/overview/ligue-2"
+            },
+            "home": {
+              "name": "Clermont Foot",
+              "id": "8311"
+            },
+            "status": {
+              "utcTime": "2026-03-13T19:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
               }
-            ]
+            },
+            "finished": false,
+            "away": {
+              "name": "Pau",
+              "id": "6355"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-10-03T18:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/pau-vs-clermont-foot/1s1exa#4831945",
+            "league": {
+              "name": "Ligue 2",
+              "id": "110",
+              "pageUrl": "/leagues/110/overview/ligue-2"
+            },
+            "home": {
+              "name": "Pau",
+              "id": "6355"
+            },
+            "status": {
+              "utcTime": "2025-10-03T18:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Clermont Foot",
+              "id": "8311"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-04-11T18:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/pau-vs-clermont-foot/1s1exa#4513689",
+            "league": {
+              "name": "Ligue 2",
+              "id": "110",
+              "pageUrl": "/leagues/110/overview/ligue-2"
+            },
+            "home": {
+              "name": "Pau",
+              "id": "6355"
+            },
+            "status": {
+              "utcTime": "2025-04-11T18:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Clermont Foot",
+              "id": "8311"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2024-08-16T18:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/pau-vs-clermont-foot/1s1exa#4513036",
+            "league": {
+              "name": "Ligue 2",
+              "id": "110",
+              "pageUrl": "/leagues/110/overview/ligue-2"
+            },
+            "home": {
+              "name": "Clermont Foot",
+              "id": "8311"
+            },
+            "status": {
+              "utcTime": "2024-08-16T18:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Pau",
+              "id": "6355"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2021-04-10T18:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/pau-vs-clermont-foot/1s1exa#3362306",
+            "league": {
+              "name": "Ligue 2",
+              "id": "110",
+              "pageUrl": "/leagues/110/overview/ligue-2"
+            },
+            "home": {
+              "name": "Pau",
+              "id": "6355"
+            },
+            "status": {
+              "utcTime": "2021-04-10T18:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Clermont Foot",
+              "id": "8311"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2020-12-05T18:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/pau-vs-clermont-foot/1s1exa#3362042",
+            "league": {
+              "name": "Ligue 2",
+              "id": "110",
+              "pageUrl": "/leagues/110/overview/ligue-2"
+            },
+            "home": {
+              "name": "Clermont Foot",
+              "id": "8311"
+            },
+            "status": {
+              "utcTime": "2020-12-05T18:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Pau",
+              "id": "6355"
+            }
           }
         ]
       },
-      "form": [
-        {
-          "team": "Clermont Foot",
-          "events": [
-            {
-              "id": "401876691",
-              "date": "2026-11-20T19:00Z",
-              "opponent": "Annecy",
-              "score": "4-2",
-              "result": "L"
+      "table": {
+        "leagueId": "110",
+        "url": "https://data.fotmob.com/historic/110/season/37299/table.fot.gz",
+        "teams": [
+          8311,
+          6355
+        ],
+        "tournamentNameForUrl": "Ligue 2",
+        "parentLeagueId": 110,
+        "countryCode": "FRA"
+      },
+      "top_players": {
+        "homeTopPlayers": [],
+        "awayTopPlayers": []
+      },
+      "team_form": [
+        [
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/293352.png",
+            "linkToMatch": "/matches/clermont-foot-vs-annecy-fc/kwhsdon#5803317",
+            "date": {
+              "utcTime": "2026-11-20T19:00:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401934484",
-              "date": "2026-11-28T18:00Z",
-              "opponent": "Montlucon Football",
-              "score": "2-0",
-              "result": "W"
+            "teamPageUrl": "/teams/293352/overview/annecy-fc",
+            "tooltipText": {
+              "utcTime": "2026-11-20T19:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Annecy FC",
+              "homeTeamId": 293352,
+              "homeScore": "4",
+              "awayTeam": "Clermont Foot",
+              "awayTeamId": 8311,
+              "awayScore": "2"
             },
-            {
-              "id": "401876680",
-              "date": "2026-12-04T19:00Z",
-              "opponent": "Metz",
-              "score": "3-0",
-              "result": "L"
+            "score": "4 - 2",
+            "home": {
+              "id": "293352",
+              "name": "Annecy FC",
+              "isOurTeam": false
             },
-            {
-              "id": "401876669",
-              "date": "2026-12-11T19:00Z",
-              "opponent": "AS Nancy Lorraine",
-              "score": "1-1",
-              "result": "D"
-            },
-            {
-              "id": "401937571",
-              "date": "2026-12-18T19:45Z",
-              "opponent": "Red Star FC 93",
-              "score": "6-1",
-              "result": "W"
+            "away": {
+              "id": "8311",
+              "name": "Clermont Foot",
+              "isOurTeam": true
             }
-          ]
-        },
-        {
-          "team": "Pau",
-          "events": [
-            {
-              "id": "401932837",
-              "date": "2026-11-14T18:00Z",
-              "opponent": "FC Lourdes",
-              "score": "4-0",
-              "result": "W"
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6369.png",
+            "linkToMatch": "/matches/montlucon-football-vs-clermont-foot/1s5tfn#6667611",
+            "date": {
+              "utcTime": "2026-11-28T18:00:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401876685",
-              "date": "2026-11-20T19:00Z",
-              "opponent": "Red Star FC 93",
-              "score": "2-1",
-              "result": "L"
+            "teamPageUrl": "/teams/6369/overview/montlucon-football",
+            "tooltipText": {
+              "utcTime": "2026-11-28T18:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Montlucon Football",
+              "homeTeamId": 6369,
+              "homeScore": "0",
+              "awayTeam": "Clermont Foot",
+              "awayTeamId": 8311,
+              "awayScore": "2"
             },
-            {
-              "id": "401934512",
-              "date": "2026-11-28T17:30Z",
-              "opponent": "Castanet",
-              "score": "0-0",
-              "result": "L"
+            "score": "0 - 2",
+            "home": {
+              "id": "6369",
+              "name": "Montlucon Football",
+              "isOurTeam": false
             },
-            {
-              "id": "401876681",
-              "date": "2026-12-04T19:00Z",
-              "opponent": "Boulogne",
-              "score": "4-3",
-              "result": "L"
-            },
-            {
-              "id": "401876667",
-              "date": "2026-12-12T13:00Z",
-              "opponent": "Saint-Étienne",
-              "score": "3-3",
-              "result": "D"
+            "away": {
+              "id": "8311",
+              "name": "Clermont Foot",
+              "isOurTeam": true
             }
-          ]
-        }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8550.png",
+            "linkToMatch": "/matches/clermont-foot-vs-metz/2cn261#5803328",
+            "date": {
+              "utcTime": "2026-12-04T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8550/overview/metz",
+            "tooltipText": {
+              "utcTime": "2026-12-04T19:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Clermont Foot",
+              "homeTeamId": 8311,
+              "homeScore": "0",
+              "awayTeam": "Metz",
+              "awayTeamId": 8550,
+              "awayScore": "3"
+            },
+            "score": "0 - 3",
+            "home": {
+              "id": "8311",
+              "name": "Clermont Foot",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8550",
+              "name": "Metz",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8481.png",
+            "linkToMatch": "/matches/clermont-foot-vs-nancy/2by68d#5803339",
+            "date": {
+              "utcTime": "2026-12-11T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8481/overview/nancy",
+            "tooltipText": {
+              "utcTime": "2026-12-11T19:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Nancy",
+              "homeTeamId": 8481,
+              "homeScore": "1",
+              "awayTeam": "Clermont Foot",
+              "awayTeamId": 8311,
+              "awayScore": "1"
+            },
+            "score": "1 - 1",
+            "home": {
+              "id": "8481",
+              "name": "Nancy",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8311",
+              "name": "Clermont Foot",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6390.png",
+            "linkToMatch": "/matches/red-star-vs-clermont-foot/1scfhe#6839087",
+            "date": {
+              "utcTime": "2026-12-18T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/6390/overview/red-star",
+            "tooltipText": {
+              "utcTime": "2026-12-18T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Clermont Foot",
+              "homeTeamId": 8311,
+              "homeScore": "6",
+              "awayTeam": "Red Star",
+              "awayTeamId": 6390,
+              "awayScore": "1"
+            },
+            "score": "6 - 1",
+            "home": {
+              "id": "8311",
+              "name": "Clermont Foot",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "6390",
+              "name": "Red Star",
+              "isOurTeam": false
+            }
+          }
+        ],
+        [
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/591801.png",
+            "linkToMatch": "/matches/pau-vs-lourdes-fc/2a6ltopt#6538595",
+            "date": {
+              "utcTime": "2026-11-14T18:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/591801/overview/lourdes-fc",
+            "tooltipText": {
+              "utcTime": "2026-11-14T18:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Lourdes FC",
+              "homeTeamId": 591801,
+              "homeScore": "0",
+              "awayTeam": "Pau",
+              "awayTeamId": 6355,
+              "awayScore": "4"
+            },
+            "score": "0 - 4",
+            "home": {
+              "id": "591801",
+              "name": "Lourdes FC",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "6355",
+              "name": "Pau",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6390.png",
+            "linkToMatch": "/matches/pau-vs-red-star/1cd1oj#5803323",
+            "date": {
+              "utcTime": "2026-11-20T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/6390/overview/red-star",
+            "tooltipText": {
+              "utcTime": "2026-11-20T19:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Red Star",
+              "homeTeamId": 6390,
+              "homeScore": "2",
+              "awayTeam": "Pau",
+              "awayTeamId": 6355,
+              "awayScore": "1"
+            },
+            "score": "2 - 1",
+            "home": {
+              "id": "6390",
+              "name": "Red Star",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "6355",
+              "name": "Pau",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/293333.png",
+            "linkToMatch": "/matches/pau-vs-castanet-us/kmo8e2v#6667607",
+            "date": {
+              "utcTime": "2026-11-28T17:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/293333/overview/castanet-us",
+            "tooltipText": {
+              "utcTime": "2026-11-28T17:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Castanet US",
+              "homeTeamId": 293333,
+              "homeScore": "0",
+              "awayTeam": "Pau",
+              "awayTeamId": 6355,
+              "awayScore": "0"
+            },
+            "score": "0 - 0",
+            "home": {
+              "id": "293333",
+              "name": "Castanet US",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "6355",
+              "name": "Pau",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/4170.png",
+            "linkToMatch": "/matches/boulogne-vs-pau/wzeh2#5803327",
+            "date": {
+              "utcTime": "2026-12-04T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/4170/overview/boulogne",
+            "tooltipText": {
+              "utcTime": "2026-12-04T19:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Boulogne",
+              "homeTeamId": 4170,
+              "homeScore": "4",
+              "awayTeam": "Pau",
+              "awayTeamId": 6355,
+              "awayScore": "3"
+            },
+            "score": "4 - 3",
+            "home": {
+              "id": "4170",
+              "name": "Boulogne",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "6355",
+              "name": "Pau",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9853.png",
+            "linkToMatch": "/matches/pau-vs-saint-etienne/267nvp#5803341",
+            "date": {
+              "utcTime": "2026-12-12T13:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9853/overview/saint-etienne",
+            "tooltipText": {
+              "utcTime": "2026-12-12T13:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Pau",
+              "homeTeamId": 6355,
+              "homeScore": "3",
+              "awayTeam": "Saint-Étienne",
+              "awayTeamId": 9853,
+              "awayScore": "3"
+            },
+            "score": "3 - 3",
+            "home": {
+              "id": "6355",
+              "name": "Pau",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "9853",
+              "name": "Saint-Étienne",
+              "isOurTeam": false
+            }
+          }
+        ]
       ],
-      "injuries": null
-    }
-  },
-  "_meta": {
-    "enricher": "v2-365scores-espn-only",
-    "scanned_at": "2026-12-31T03:01:25.254186+00:00",
-    "missing_fields": [
-      "lineup",
-      "score",
-      "injuries"
-    ]
+      "events": {
+        "ongoing": true,
+        "events": [],
+        "eventTypes": [],
+        "penaltyShootoutEvents": null
+      }
+    },
+    "sofascore": null,
+    "scores365": null
   }
 }

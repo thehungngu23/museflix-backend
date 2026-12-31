@@ -4,460 +4,1581 @@
   "home": "Auckland FC",
   "away": "Adelaide United FC",
   "sources": {
-    "scores365": {
-      "game_id": 4860799,
-      "competition": "New Zealand, National League",
-      "status": "Ended",
-      "scores": {
-        "home": 2.0,
-        "away": 2.0,
-        "stages": [
-          {
-            "id": 7,
-            "name": "Halftime",
-            "shortName": "HT",
-            "homeCompetitorScore": 2.0,
-            "awayCompetitorScore": 1.0,
-            "isEnded": true
+    "fotmob": {
+      "match_id": 1000017610,
+      "lineup": {
+        "matchId": 1000017610,
+        "lineupType": "lastStarting11",
+        "source": "lastStartingLineups",
+        "availableFilters": [
+          "marketValue",
+          "age",
+          "country"
+        ],
+        "homeTeam": {
+          "id": 1642068,
+          "name": "Auckland FC",
+          "formation": "3-5-2",
+          "starters": [
+            {
+              "id": 848317,
+              "age": 27,
+              "optaId": "218315",
+              "name": "Michael Woud",
+              "positionId": 11,
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "1",
+              "countryName": "New Zealand",
+              "countryCode": "NZL",
+              "horizontalLayout": {
+                "x": 0.1,
+                "y": 0.5,
+                "height": 0.195,
+                "width": 0.2
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.1,
+                "height": 0.2,
+                "width": 1
+              },
+              "marketValue": 111454,
+              "firstName": "Michael",
+              "lastName": "Woud",
+              "nationalTeamId": 5820,
+              "rankings": null
+            },
+            {
+              "id": 116645,
+              "age": 36,
+              "optaId": "109404",
+              "name": "Hiroki Sakai",
+              "positionId": 33,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "2",
+              "isCaptain": true,
+              "countryName": "Japan",
+              "countryCode": "JPN",
+              "horizontalLayout": {
+                "x": 0.357,
+                "y": 0.79,
+                "height": 0.195,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.21,
+                "y": 0.357,
+                "height": 0.2,
+                "width": 0.29
+              },
+              "marketValue": 110422,
+              "firstName": "Hiroki",
+              "lastName": "Sakai",
+              "nationalTeamId": 6715,
+              "rankings": null
+            },
+            {
+              "id": 312764,
+              "age": 32,
+              "optaId": "105692",
+              "name": "Cameron Howieson",
+              "positionId": 35,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "7",
+              "countryName": "New Zealand",
+              "countryCode": "NZL",
+              "horizontalLayout": {
+                "x": 0.357,
+                "y": 0.5,
+                "height": 0.195,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.357,
+                "height": 0.2,
+                "width": 0.29
+              },
+              "marketValue": 133514,
+              "firstName": "Cameron",
+              "lastName": "Howieson",
+              "nationalTeamId": 5820,
+              "rankings": null
+            },
+            {
+              "id": 825593,
+              "age": 32,
+              "optaId": "244993",
+              "name": "Francis De Vries",
+              "positionId": 37,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "15",
+              "countryName": "New Zealand",
+              "countryCode": "NZL",
+              "horizontalLayout": {
+                "x": 0.357,
+                "y": 0.21,
+                "height": 0.195,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.79,
+                "y": 0.357,
+                "height": 0.2,
+                "width": 0.29
+              },
+              "marketValue": 333669,
+              "firstName": "Francis",
+              "lastName": "De Vries",
+              "nationalTeamId": 5820,
+              "rankings": null
+            },
+            {
+              "id": 676431,
+              "age": 28,
+              "optaId": "217871",
+              "name": "Logan Rogerson",
+              "positionId": 71,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "27",
+              "countryName": "New Zealand",
+              "countryCode": "NZL",
+              "horizontalLayout": {
+                "x": 0.613,
+                "y": 0.89,
+                "height": 0.195,
+                "width": 0.773
+              },
+              "verticalLayout": {
+                "x": 0.11,
+                "y": 0.613,
+                "height": 0.2,
+                "width": 0.195
+              },
+              "marketValue": 152920,
+              "firstName": "Logan",
+              "lastName": "Rogerson",
+              "nationalTeamId": 5820,
+              "rankings": null
+            },
+            {
+              "id": 845381,
+              "age": 25,
+              "optaId": "242720",
+              "name": "Lachlan Brook",
+              "positionId": 73,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "77",
+              "countryName": "Australia",
+              "countryCode": "AUS",
+              "horizontalLayout": {
+                "x": 0.613,
+                "y": 0.695,
+                "height": 0.195,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.305,
+                "y": 0.613,
+                "height": 0.2,
+                "width": 0.195
+              },
+              "marketValue": 500181,
+              "firstName": "Lachlan",
+              "lastName": "Brook",
+              "nationalTeamId": 6716,
+              "rankings": null
+            },
+            {
+              "id": 1789405,
+              "age": 20,
+              "optaId": "519912",
+              "name": "Marley Leuluai",
+              "positionId": 75,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "18",
+              "countryName": "New Zealand",
+              "countryCode": "NZL",
+              "horizontalLayout": {
+                "x": 0.613,
+                "y": 0.5,
+                "height": 0.195,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.613,
+                "height": 0.2,
+                "width": 0.195
+              },
+              "firstName": "Marley",
+              "lastName": "Leuluai",
+              "nationalTeamId": 5820,
+              "rankings": null
+            },
+            {
+              "id": 1565865,
+              "age": 24,
+              "optaId": "597739",
+              "name": "Lachlan Bayliss",
+              "positionId": 77,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "10",
+              "countryName": "New Zealand",
+              "countryCode": "NZL",
+              "horizontalLayout": {
+                "x": 0.613,
+                "y": 0.305,
+                "height": 0.195,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.695,
+                "y": 0.613,
+                "height": 0.2,
+                "width": 0.195
+              },
+              "marketValue": 471017,
+              "firstName": "Lachlan",
+              "lastName": "Bayliss",
+              "nationalTeamId": 5820,
+              "rankings": null
+            },
+            {
+              "id": 206847,
+              "age": 35,
+              "optaId": "122839",
+              "name": "Luis Gallegos",
+              "positionId": 79,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "8",
+              "countryName": "Chile",
+              "countryCode": "CHI",
+              "horizontalLayout": {
+                "x": 0.613,
+                "y": 0.11,
+                "height": 0.195,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.89,
+                "y": 0.613,
+                "height": 0.2,
+                "width": 0.195
+              },
+              "marketValue": 117492,
+              "firstName": "Luis",
+              "lastName": "Gallegos",
+              "nationalTeamId": 9762,
+              "rankings": null
+            },
+            {
+              "id": 609501,
+              "age": 30,
+              "optaId": "202034",
+              "name": "Sam Cosgrove",
+              "positionId": 104,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "9",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.7,
+                "height": 0.195,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.3,
+                "y": 0.87,
+                "height": 0.2,
+                "width": 0.4
+              },
+              "marketValue": 259141,
+              "firstName": "Sam",
+              "lastName": "Cosgrove",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1580225,
+              "age": 22,
+              "optaId": "660369",
+              "name": "Jonty Bidois",
+              "positionId": 106,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "35",
+              "countryName": "New Zealand",
+              "countryCode": "NZL",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.3,
+                "height": 0.195,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.7,
+                "y": 0.87,
+                "height": 0.2,
+                "width": 0.4
+              },
+              "marketValue": 230986,
+              "firstName": "Jonty",
+              "lastName": "Bidois",
+              "nationalTeamId": 5820,
+              "rankings": null
+            }
+          ],
+          "coach": {
+            "id": 27768,
+            "age": 53,
+            "optaId": "8",
+            "name": "Luke Casserly",
+            "countryName": "Australia",
+            "countryCode": "AUS",
+            "firstName": "Luke",
+            "lastName": "Casserly",
+            "nationalTeamId": 6716,
+            "primaryTeamId": 1642068,
+            "primaryTeamName": "Auckland FC",
+            "usualPlayingPositionId": null,
+            "isCoach": true
           },
-          {
-            "id": 9,
-            "name": "End of 90 Minutes",
-            "shortName": "90 Min.",
-            "homeCompetitorScore": 2.0,
-            "awayCompetitorScore": 2.0,
-            "isEnded": true
-          },
-          {
-            "id": 1,
-            "name": "Current",
-            "shortName": "Current",
-            "homeCompetitorScore": 2.0,
-            "awayCompetitorScore": 2.0,
-            "isCurrent": true,
-            "isEnded": true
+          "subs": [
+            {
+              "id": 1541878,
+              "age": 22,
+              "optaId": "670135",
+              "name": "Joseph Knowles",
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "30",
+              "countryName": "New Zealand",
+              "countryCode": "NZL",
+              "firstName": "Joseph",
+              "lastName": "Knowles",
+              "nationalTeamId": 5820,
+              "rankings": null
+            },
+            {
+              "id": 1909947,
+              "age": 20,
+              "optaId": "641275",
+              "name": "Matthew D'Hotman",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "45",
+              "countryName": "New Zealand",
+              "countryCode": "NZL",
+              "marketValue": 215346,
+              "firstName": "Matthew",
+              "lastName": "D'Hotman",
+              "nationalTeamId": 5820,
+              "rankings": null
+            },
+            {
+              "id": 1689129,
+              "age": 21,
+              "optaId": "726846",
+              "name": "Isa Prins",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "21",
+              "countryName": "New Zealand",
+              "countryCode": "NZL",
+              "firstName": "Isa",
+              "lastName": "Prins",
+              "nationalTeamId": 5820,
+              "rankings": null
+            },
+            {
+              "id": 1683878,
+              "age": 19,
+              "optaId": "726843",
+              "name": "Dejaun Naidoo",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "47",
+              "countryName": "New Zealand",
+              "countryCode": "NZL",
+              "firstName": "Dejaun",
+              "lastName": "Naidoo",
+              "nationalTeamId": 5820,
+              "rankings": null
+            },
+            {
+              "id": 1910643,
+              "age": 18,
+              "optaId": "717604",
+              "name": "Nathan Martin",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "58",
+              "countryName": "New Zealand",
+              "countryCode": "NZL",
+              "firstName": "Nathan",
+              "lastName": "Martin",
+              "nationalTeamId": 5820,
+              "rankings": null
+            },
+            {
+              "id": 1566308,
+              "age": 21,
+              "optaId": "660368",
+              "name": "Oliver Middleton",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "19",
+              "countryName": "New Zealand",
+              "countryCode": "NZL",
+              "marketValue": 182421,
+              "firstName": "Oliver",
+              "lastName": "Middleton",
+              "nationalTeamId": 5820,
+              "rankings": null
+            },
+            {
+              "id": 1814031,
+              "age": 18,
+              "optaId": "702488",
+              "name": "Aaron Cartwright",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "24",
+              "countryName": "New Zealand",
+              "countryCode": "NZL",
+              "firstName": "Aaron",
+              "lastName": "Cartwright",
+              "nationalTeamId": 5820,
+              "rankings": null
+            }
+          ],
+          "unavailable": [
+            {
+              "id": 1053731,
+              "age": 27,
+              "name": "Nando Pijnaker",
+              "countryName": "New Zealand",
+              "countryCode": "NZL",
+              "marketValue": 138713,
+              "unavailability": {
+                "injuryId": 6,
+                "type": "injury",
+                "expectedReturn": "Unknown"
+              },
+              "firstName": "Nando",
+              "lastName": "Pijnaker",
+              "nationalTeamId": 5820
+            },
+            {
+              "id": 760713,
+              "age": 28,
+              "name": "Jake Brimmer",
+              "countryName": "Malta",
+              "countryCode": "MLT",
+              "marketValue": 322977,
+              "unavailability": {
+                "injuryId": 6,
+                "type": "injury",
+                "expectedReturn": "A few weeks"
+              },
+              "firstName": "Jake",
+              "lastName": "Brimmer",
+              "nationalTeamId": 8495
+            },
+            {
+              "id": 419514,
+              "age": 30,
+              "name": "Aaron Calver",
+              "countryName": "Australia",
+              "countryCode": "AUS",
+              "marketValue": 106707,
+              "unavailability": {
+                "injuryId": 30,
+                "type": "injury",
+                "expectedReturn": "A few weeks"
+              },
+              "firstName": "Aaron",
+              "lastName": "Calver",
+              "nationalTeamId": 6716
+            },
+            {
+              "id": 512614,
+              "age": 30,
+              "name": "Oliver Sail",
+              "countryName": "New Zealand",
+              "countryCode": "NZL",
+              "marketValue": 64839,
+              "unavailability": {
+                "injuryId": 14,
+                "type": "injury",
+                "expectedReturn": "Mid February 2027"
+              },
+              "firstName": "Oliver",
+              "lastName": "Sail",
+              "nationalTeamId": 5820
+            }
+          ],
+          "averageStarterAge": 28.7,
+          "totalStarterMarketValue": 2420796,
+          "lastMatch": {
+            "matchId": 1000017604,
+            "homeTeamId": 203576,
+            "awayTeamId": 1642068,
+            "homeTeamName": "Melbourne City FC",
+            "awayTeamName": "Auckland FC",
+            "homeScore": 3,
+            "awayScore": 0,
+            "matchDate": "2026-12-27T08:00:00"
           }
-        ]
-      }
-    },
-    "espn": {
-      "espn_id": "401892109",
-      "league": "aus.1",
-      "score": null,
-      "lineups": null,
-      "statistics": [
-        {
-          "team": "Auckland FC",
-          "homeAway": "home",
-          "statistics": [
-            {
-              "name": "goalDifference",
-              "displayValue": "-2"
-            },
-            {
-              "name": "totalGoals",
-              "displayValue": "13"
-            },
-            {
-              "name": "goalAssists",
-              "displayValue": "8"
-            },
-            {
-              "name": "goalsConceded",
-              "displayValue": "15"
-            }
-          ]
         },
-        {
-          "team": "Adelaide United FC",
-          "homeAway": "away",
-          "statistics": [
+        "awayTeam": {
+          "id": 8008,
+          "name": "Adelaide United",
+          "formation": "4-1-4-1",
+          "starters": [
             {
-              "name": "goalDifference",
-              "displayValue": "-7"
+              "id": 279120,
+              "age": 34,
+              "optaId": "101364",
+              "name": "Joshua Smits",
+              "positionId": 11,
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "22",
+              "countryName": "Netherlands",
+              "countryCode": "NED",
+              "horizontalLayout": {
+                "x": 0.1,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.1,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 118686,
+              "firstName": "Joshua",
+              "lastName": "Smits",
+              "nationalTeamId": 6708,
+              "rankings": null
             },
             {
-              "name": "totalGoals",
-              "displayValue": "10"
+              "id": 1016844,
+              "age": 25,
+              "optaId": "439438",
+              "name": "Jay Barnett",
+              "positionId": 32,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "14",
+              "countryName": "Australia",
+              "countryCode": "AUS",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 289037,
+              "firstName": "Jay",
+              "lastName": "Barnett",
+              "nationalTeamId": 6716,
+              "rankings": null
             },
             {
-              "name": "goalAssists",
-              "displayValue": "7"
+              "id": 150589,
+              "age": 35,
+              "optaId": "56409",
+              "name": "Bart Vriends",
+              "positionId": 34,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "3",
+              "isCaptain": true,
+              "countryName": "Netherlands",
+              "countryCode": "NED",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 129055,
+              "firstName": "Bart",
+              "lastName": "Vriends",
+              "nationalTeamId": 6708,
+              "rankings": null
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "17"
+              "id": 1432502,
+              "age": 21,
+              "optaId": "608461",
+              "name": "Panagiotis Kikianis",
+              "positionId": 36,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "4",
+              "countryName": "Australia",
+              "countryCode": "AUS",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 1271581,
+              "firstName": "Panagiotis",
+              "lastName": "Kikianis",
+              "nationalTeamId": 6716,
+              "rankings": null
+            },
+            {
+              "id": 497657,
+              "age": 32,
+              "optaId": "174243",
+              "name": "Ryan Kitto",
+              "positionId": 38,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "7",
+              "countryName": "Australia",
+              "countryCode": "AUS",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 116248,
+              "firstName": "Ryan",
+              "lastName": "Kitto",
+              "nationalTeamId": 6716,
+              "rankings": null
+            },
+            {
+              "id": 202343,
+              "age": 37,
+              "optaId": "119668",
+              "name": "Anselmo",
+              "positionId": 65,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "87",
+              "countryName": "Brazil",
+              "countryCode": "BRA",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 118713,
+              "firstName": "",
+              "lastName": "Anselmo",
+              "nationalTeamId": 8256,
+              "rankings": null
+            },
+            {
+              "id": 1713669,
+              "age": 19,
+              "optaId": "666556",
+              "name": "Harry Crawford",
+              "positionId": 82,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "58",
+              "countryName": "Australia",
+              "countryCode": "AUS",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 431346,
+              "firstName": "Harry",
+              "lastName": "Crawford",
+              "nationalTeamId": 6716,
+              "rankings": null
+            },
+            {
+              "id": 2855,
+              "age": 34,
+              "optaId": "83579",
+              "name": "Juan Muñiz",
+              "positionId": 84,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "10",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.193
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 206917,
+              "firstName": "Juan",
+              "lastName": "Muñiz",
+              "nationalTeamId": 6720,
+              "rankings": null
+            },
+            {
+              "id": 1409525,
+              "age": 23,
+              "optaId": "553791",
+              "name": "Ethan Alagich",
+              "positionId": 86,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "55",
+              "countryName": "Australia",
+              "countryCode": "AUS",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 965907,
+              "firstName": "Ethan",
+              "lastName": "Alagich",
+              "nationalTeamId": 6716,
+              "rankings": null
+            },
+            {
+              "id": 1225025,
+              "age": 21,
+              "optaId": "529987",
+              "name": "Jonny Yull",
+              "positionId": 88,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "12",
+              "countryName": "Australia",
+              "countryCode": "AUS",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 560431,
+              "firstName": "Jonny",
+              "lastName": "Yull",
+              "nationalTeamId": 6716,
+              "rankings": null
+            },
+            {
+              "id": 2333079,
+              "age": 19,
+              "optaId": "726463",
+              "name": "Mitchell Smith",
+              "positionId": 115,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "27",
+              "countryName": "Australia",
+              "countryCode": "AUS",
+              "horizontalLayout": {
+                "x": 0.89,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.212
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.89,
+                "height": 0.192,
+                "width": 1
+              },
+              "firstName": "Mitchell",
+              "lastName": "Smith",
+              "nationalTeamId": 6716,
+              "rankings": null
             }
-          ]
-        }
-      ],
-      "h2h": [
-        {
-          "title": "Auckland FC vs. Adelaide United FC",
-          "summary": "AUC leads series 2-0-3",
-          "events": [
+          ],
+          "coach": {
+            "id": 259480,
+            "age": 39,
+            "optaId": "4",
+            "name": "Isaías",
+            "countryName": "Spain",
+            "countryCode": "ESP",
+            "firstName": "",
+            "lastName": "Isaías",
+            "nationalTeamId": 6720,
+            "primaryTeamId": 8008,
+            "primaryTeamName": "Adelaide United",
+            "usualPlayingPositionId": null,
+            "isCoach": true
+          },
+          "subs": [
             {
-              "id": "401870492",
-              "date": "2026-05-15T09:35:00Z",
-              "competitors": [
-                {
-                  "team": "Adelaide United FC",
-                  "homeAway": "home",
-                  "score": "0",
-                  "winner": false
-                },
-                {
-                  "team": "Auckland FC",
-                  "homeAway": "away",
-                  "score": "3",
-                  "winner": true
-                }
-              ]
+              "id": 1352512,
+              "age": 22,
+              "optaId": "497958",
+              "name": "Ethan Cox",
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "40",
+              "countryName": "Australia",
+              "countryCode": "AUS",
+              "firstName": "Ethan",
+              "lastName": "Cox",
+              "nationalTeamId": 6716,
+              "rankings": null
             },
             {
-              "id": "401870491",
-              "date": "2026-05-09T06:00:00Z",
-              "competitors": [
-                {
-                  "team": "Auckland FC",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": false
-                },
-                {
-                  "team": "Adelaide United FC",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
+              "id": 1724151,
+              "age": 20,
+              "optaId": "597466",
+              "name": "Sotiri Phillis",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "52",
+              "countryName": "Australia",
+              "countryCode": "AUS",
+              "marketValue": 408260,
+              "firstName": "Sotiri",
+              "lastName": "Phillis",
+              "nationalTeamId": 6716,
+              "rankings": null
             },
             {
-              "id": "758548",
-              "date": "2026-04-03T08:35:00Z",
-              "competitors": [
-                {
-                  "team": "Adelaide United FC",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": false
-                },
-                {
-                  "team": "Auckland FC",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
+              "id": 823541,
+              "age": 26,
+              "optaId": "247624",
+              "name": "Dylan Pierias",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "20",
+              "countryName": "Australia",
+              "countryCode": "AUS",
+              "marketValue": 213852,
+              "firstName": "Dylan",
+              "lastName": "Pierias",
+              "nationalTeamId": 6716,
+              "rankings": null
             },
             {
-              "id": "758429",
-              "date": "2025-11-01T04:00:00Z",
-              "competitors": [
-                {
-                  "team": "Auckland FC",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": true
-                },
-                {
-                  "team": "Adelaide United FC",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
+              "id": 1101267,
+              "age": 24,
+              "optaId": "444238",
+              "name": "Luke Đuzel",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "23",
+              "countryName": "Australia",
+              "countryCode": "AUS",
+              "marketValue": 315241,
+              "firstName": "Luke",
+              "lastName": "Đuzel",
+              "nationalTeamId": 6716,
+              "rankings": null
             },
             {
-              "id": "718034",
-              "date": "2025-03-01T04:00:00Z",
-              "competitors": [
-                {
-                  "team": "Auckland FC",
-                  "homeAway": "home",
-                  "score": "4",
-                  "winner": false
-                },
-                {
-                  "team": "Adelaide United FC",
-                  "homeAway": "away",
-                  "score": "4",
-                  "winner": false
-                }
-              ]
+              "id": 1823327,
+              "age": 20,
+              "optaId": "670438",
+              "name": "Joey Garuccio",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "65",
+              "countryName": "Australia",
+              "countryCode": "AUS",
+              "marketValue": 420443,
+              "firstName": "Joey",
+              "lastName": "Garuccio",
+              "nationalTeamId": 6716,
+              "rankings": null
+            },
+            {
+              "id": 1394949,
+              "age": 26,
+              "optaId": "569473",
+              "name": "Ajak Riak",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "99",
+              "countryName": "South Sudan",
+              "countryCode": "SSD",
+              "marketValue": 216478,
+              "firstName": "Ajak",
+              "lastName": "Riak",
+              "nationalTeamId": 408231,
+              "rankings": null
+            },
+            {
+              "id": 1686105,
+              "age": 18,
+              "optaId": "660042",
+              "name": "Amlani Tatu",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "19",
+              "countryName": "Australia",
+              "countryCode": "AUS",
+              "marketValue": 505231,
+              "firstName": "Amlani",
+              "lastName": "Tatu",
+              "nationalTeamId": 6716,
+              "rankings": null
             }
-          ]
+          ],
+          "averageStarterAge": 27.9,
+          "totalStarterMarketValue": 4207921,
+          "lastMatch": {
+            "matchId": 1000017605,
+            "homeTeamId": 8008,
+            "awayTeamId": 8164,
+            "homeTeamName": "Adelaide United",
+            "awayTeamName": "Central Coast Mariners",
+            "homeScore": 3,
+            "awayScore": 0,
+            "matchDate": "2026-12-27T10:00:00"
+          }
         }
-      ],
-      "table": {
-        "header": "Australian A-League Men Standings",
-        "groups": [
+      },
+      "stats": null,
+      "h2h": {
+        "summary": [
+          2,
+          4,
+          0
+        ],
+        "matches": [
           {
-            "name": null,
-            "entries": [
-              {
-                "team": "Wellington Phoenix",
-                "id": "8352",
-                "stats": {
-                  "gamesPlayed": 9.0,
-                  "losses": 2.0,
-                  "pointDifferential": 10.0,
-                  "points": 19.0,
-                  "ties": 1.0,
-                  "wins": 6.0,
-                  "rank": 1.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Western Sydney Wanderers FC",
-                "id": "13696",
-                "stats": {
-                  "gamesPlayed": 9.0,
-                  "losses": 2.0,
-                  "pointDifferential": 5.0,
-                  "points": 17.0,
-                  "ties": 2.0,
-                  "wins": 5.0,
-                  "rank": 2.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Sydney FC",
-                "id": "5327",
-                "stats": {
-                  "gamesPlayed": 9.0,
-                  "losses": 1.0,
-                  "pointDifferential": 5.0,
-                  "points": 16.0,
-                  "ties": 4.0,
-                  "wins": 4.0,
-                  "rank": 3.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Macarthur FC",
-                "id": "19340",
-                "stats": {
-                  "gamesPlayed": 9.0,
-                  "losses": 2.0,
-                  "pointDifferential": 3.0,
-                  "points": 15.0,
-                  "ties": 3.0,
-                  "wins": 4.0,
-                  "rank": 4.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Melbourne City FC",
-                "id": "11143",
-                "stats": {
-                  "gamesPlayed": 8.0,
-                  "losses": 2.0,
-                  "pointDifferential": 2.0,
-                  "points": 14.0,
-                  "ties": 2.0,
-                  "wins": 4.0,
-                  "rank": 5.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Brisbane Roar FC",
-                "id": "5326",
-                "stats": {
-                  "gamesPlayed": 8.0,
-                  "losses": 2.0,
-                  "pointDifferential": -1.0,
-                  "points": 14.0,
-                  "ties": 2.0,
-                  "wins": 4.0,
-                  "rank": 6.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Auckland FC",
-                "id": "22344",
-                "stats": {
-                  "gamesPlayed": 9.0,
-                  "losses": 3.0,
-                  "pointDifferential": -2.0,
-                  "points": 12.0,
-                  "ties": 3.0,
-                  "wins": 3.0,
-                  "rank": 7.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Perth Glory FC",
-                "id": "5322",
-                "stats": {
-                  "gamesPlayed": 9.0,
-                  "losses": 5.0,
-                  "pointDifferential": 2.0,
-                  "points": 10.0,
-                  "ties": 1.0,
-                  "wins": 3.0,
-                  "rank": 8.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Melbourne Victory",
-                "id": "5328",
-                "stats": {
-                  "gamesPlayed": 9.0,
-                  "losses": 2.0,
-                  "pointDifferential": -1.0,
-                  "points": 9.0,
-                  "ties": 6.0,
-                  "wins": 1.0,
-                  "rank": 9.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Central Coast Mariners FC",
-                "id": "5325",
-                "stats": {
-                  "gamesPlayed": 9.0,
-                  "losses": 5.0,
-                  "pointDifferential": -9.0,
-                  "points": 6.0,
-                  "ties": 3.0,
-                  "wins": 1.0,
-                  "rank": 10.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Adelaide United FC",
-                "id": "5321",
-                "stats": {
-                  "gamesPlayed": 9.0,
-                  "losses": 6.0,
-                  "pointDifferential": -7.0,
-                  "points": 5.0,
-                  "ties": 2.0,
-                  "wins": 1.0,
-                  "rank": 11.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Newcastle Jets",
-                "id": "5323",
-                "stats": {
-                  "gamesPlayed": 7.0,
-                  "losses": 4.0,
-                  "pointDifferential": -7.0,
-                  "points": 3.0,
-                  "ties": 3.0,
-                  "wins": 0.0,
-                  "rank": 12.0,
-                  "overall": null
-                }
+            "time": {
+              "utcTime": "2027-05-01T07:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/adelaide-united-vs-auckland-fc/hdeo9ehq#1000017704",
+            "league": {
+              "name": "A-League",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league"
+            },
+            "home": {
+              "name": "Adelaide United",
+              "id": "8008"
+            },
+            "status": {
+              "utcTime": "2027-05-01T07:00:00.000Z",
+              "timezone": "UTC",
+              "started": false,
+              "cancelled": false,
+              "finished": false
+            },
+            "finished": false,
+            "away": {
+              "name": "Auckland FC",
+              "id": "1642068"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2026-05-15T09:35:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/adelaide-united-vs-auckland-fc/hdeo9ehq#5428198",
+            "league": {
+              "name": "A-League Men Playoff",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league-men-playoff"
+            },
+            "home": {
+              "name": "Adelaide United",
+              "id": "8008"
+            },
+            "status": {
+              "utcTime": "2026-05-15T09:35:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 3",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
               }
-            ]
+            },
+            "finished": false,
+            "away": {
+              "name": "Auckland FC",
+              "id": "1642068"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2026-05-09T06:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/adelaide-united-vs-auckland-fc/hdeo9ehq#5428196",
+            "league": {
+              "name": "A-League Men Playoff",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league-men-playoff"
+            },
+            "home": {
+              "name": "Auckland FC",
+              "id": "1642068"
+            },
+            "status": {
+              "utcTime": "2026-05-09T06:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Adelaide United",
+              "id": "8008"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2026-04-03T08:35:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/adelaide-united-vs-auckland-fc/hdeo9ehq#4965740",
+            "league": {
+              "name": "A-League Men",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league-men"
+            },
+            "home": {
+              "name": "Adelaide United",
+              "id": "8008"
+            },
+            "status": {
+              "utcTime": "2026-04-03T08:35:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Auckland FC",
+              "id": "1642068"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-11-01T04:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/adelaide-united-vs-auckland-fc/hdeo9ehq#4965621",
+            "league": {
+              "name": "A-League Men",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league-men"
+            },
+            "home": {
+              "name": "Auckland FC",
+              "id": "1642068"
+            },
+            "status": {
+              "utcTime": "2025-11-01T04:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Adelaide United",
+              "id": "8008"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-03-01T04:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/adelaide-united-vs-auckland-fc/hdeo9ehq#4587761",
+            "league": {
+              "name": "A-League Men",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league-men"
+            },
+            "home": {
+              "name": "Auckland FC",
+              "id": "1642068"
+            },
+            "status": {
+              "utcTime": "2025-03-01T04:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "4 - 4",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Adelaide United",
+              "id": "8008"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-01-22T08:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/adelaide-united-vs-auckland-fc/hdeo9ehq#4587749",
+            "league": {
+              "name": "A-League Men",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league-men"
+            },
+            "home": {
+              "name": "Adelaide United",
+              "id": "8008"
+            },
+            "status": {
+              "utcTime": "2025-01-22T08:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Auckland FC",
+              "id": "1642068"
+            }
           }
         ]
       },
-      "form": [
-        {
-          "team": "Auckland FC",
-          "events": [
-            {
-              "id": "401892137",
-              "date": "2026-11-21T04:00Z",
-              "opponent": "Melbourne Victory",
-              "score": "1-1",
-              "result": "D"
+      "table": {
+        "leagueId": "113",
+        "url": "https://data.fotmob.com/historic/113/season/1000000464/table.fot.gz",
+        "teams": [
+          1642068,
+          8008
+        ],
+        "tournamentNameForUrl": "A-League",
+        "parentLeagueId": 113,
+        "countryCode": "AUS"
+      },
+      "top_players": {
+        "homeTopPlayers": [],
+        "awayTopPlayers": []
+      },
+      "team_form": [
+        [
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6230.png",
+            "linkToMatch": "/matches/melbourne-victory-vs-auckland-fc/hc26gye5#1000017582",
+            "date": {
+              "utcTime": "2026-11-21T04:00:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401892132",
-              "date": "2026-11-28T08:40Z",
-              "opponent": "Central Coast Mariners FC",
-              "score": "3-2",
-              "result": "W"
+            "teamPageUrl": "/teams/6230/overview/melbourne-victory",
+            "tooltipText": {
+              "utcTime": "2026-11-21T04:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Auckland FC",
+              "homeTeamId": 1642068,
+              "homeScore": "1",
+              "awayTeam": "Melbourne Victory",
+              "awayTeamId": 6230,
+              "awayScore": "1"
             },
-            {
-              "id": "401892126",
-              "date": "2026-12-12T04:00Z",
-              "opponent": "Sydney FC",
-              "score": "1-0",
-              "result": "L"
+            "score": "1 - 1",
+            "home": {
+              "id": "1642068",
+              "name": "Auckland FC",
+              "isOurTeam": true
             },
-            {
-              "id": "401892121",
-              "date": "2026-12-19T04:00Z",
-              "opponent": "Wellington Phoenix",
-              "score": "3-1",
-              "result": "W"
-            },
-            {
-              "id": "401892115",
-              "date": "2026-12-27T07:00Z",
-              "opponent": "Melbourne City FC",
-              "score": "3-0",
-              "result": "L"
+            "away": {
+              "id": "6230",
+              "name": "Melbourne Victory",
+              "isOurTeam": false
             }
-          ]
-        },
-        {
-          "team": "Adelaide United FC",
-          "events": [
-            {
-              "id": "401892131",
-              "date": "2026-12-06T02:00Z",
-              "opponent": "Wellington Phoenix",
-              "score": "2-1",
-              "result": "L"
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8164.png",
+            "linkToMatch": "/matches/central-coast-mariners-vs-auckland-fc/hdixiwbk#1000017587",
+            "date": {
+              "utcTime": "2026-11-28T08:40:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401892128",
-              "date": "2026-12-11T08:40Z",
-              "opponent": "Macarthur FC",
-              "score": "1-0",
-              "result": "L"
+            "teamPageUrl": "/teams/8164/overview/central-coast-mariners",
+            "tooltipText": {
+              "utcTime": "2026-11-28T08:40:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Central Coast Mariners",
+              "homeTeamId": 8164,
+              "homeScore": "2",
+              "awayTeam": "Auckland FC",
+              "awayTeamId": 1642068,
+              "awayScore": "3"
             },
-            {
-              "id": "401892157",
-              "date": "2026-12-15T08:30Z",
-              "opponent": "Brisbane Roar FC",
-              "score": "1-0",
-              "result": "L"
+            "score": "2 - 3",
+            "home": {
+              "id": "8164",
+              "name": "Central Coast Mariners",
+              "isOurTeam": false
             },
-            {
-              "id": "401892118",
-              "date": "2026-12-20T08:00Z",
-              "opponent": "Newcastle Jets",
-              "score": "1-1",
-              "result": "D"
-            },
-            {
-              "id": "401892114",
-              "date": "2026-12-27T09:00Z",
-              "opponent": "Central Coast Mariners FC",
-              "score": "3-0",
-              "result": "W"
+            "away": {
+              "id": "1642068",
+              "name": "Auckland FC",
+              "isOurTeam": true
             }
-          ]
-        }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10164.png",
+            "linkToMatch": "/matches/sydney-fc-vs-auckland-fc/hf1kp7co#1000017593",
+            "date": {
+              "utcTime": "2026-12-12T04:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/10164/overview/sydney-fc",
+            "tooltipText": {
+              "utcTime": "2026-12-12T04:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Auckland FC",
+              "homeTeamId": 1642068,
+              "homeScore": "0",
+              "awayTeam": "Sydney FC",
+              "awayTeamId": 10164,
+              "awayScore": "1"
+            },
+            "score": "0 - 1",
+            "home": {
+              "id": "1642068",
+              "name": "Auckland FC",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "10164",
+              "name": "Sydney FC",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/78785.png",
+            "linkToMatch": "/matches/wellington-phoenix-vs-auckland-fc/iw7jru08#1000017598",
+            "date": {
+              "utcTime": "2026-12-19T04:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/78785/overview/wellington-phoenix",
+            "tooltipText": {
+              "utcTime": "2026-12-19T04:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Wellington Phoenix",
+              "homeTeamId": 78785,
+              "homeScore": "1",
+              "awayTeam": "Auckland FC",
+              "awayTeamId": 1642068,
+              "awayScore": "3"
+            },
+            "score": "1 - 3",
+            "home": {
+              "id": "78785",
+              "name": "Wellington Phoenix",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "1642068",
+              "name": "Auckland FC",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/203576.png",
+            "linkToMatch": "/matches/melbourne-city-fc-vs-auckland-fc/lqfui4p2#1000017604",
+            "date": {
+              "utcTime": "2026-12-27T07:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/203576/overview/melbourne-city-fc",
+            "tooltipText": {
+              "utcTime": "2026-12-27T07:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Melbourne City FC",
+              "homeTeamId": 203576,
+              "homeScore": "3",
+              "awayTeam": "Auckland FC",
+              "awayTeamId": 1642068,
+              "awayScore": "0"
+            },
+            "score": "3 - 0",
+            "home": {
+              "id": "203576",
+              "name": "Melbourne City FC",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "1642068",
+              "name": "Auckland FC",
+              "isOurTeam": true
+            }
+          }
+        ],
+        [
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/78785.png",
+            "linkToMatch": "/matches/adelaide-united-vs-wellington-phoenix/1qaij91#1000017588",
+            "date": {
+              "utcTime": "2026-12-06T02:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/78785/overview/wellington-phoenix",
+            "tooltipText": {
+              "utcTime": "2026-12-06T02:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Wellington Phoenix",
+              "homeTeamId": 78785,
+              "homeScore": "2",
+              "awayTeam": "Adelaide United",
+              "awayTeamId": 8008,
+              "awayScore": "1"
+            },
+            "score": "2 - 1",
+            "home": {
+              "id": "78785",
+              "name": "Wellington Phoenix",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8008",
+              "name": "Adelaide United",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1209973.png",
+            "linkToMatch": "/matches/adelaide-united-vs-macarthur-fc/9gr0j5yj#1000017591",
+            "date": {
+              "utcTime": "2026-12-11T08:40:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/1209973/overview/macarthur-fc",
+            "tooltipText": {
+              "utcTime": "2026-12-11T08:40:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Adelaide United",
+              "homeTeamId": 8008,
+              "homeScore": "0",
+              "awayTeam": "Macarthur FC",
+              "awayTeamId": 1209973,
+              "awayScore": "1"
+            },
+            "score": "0 - 1",
+            "home": {
+              "id": "8008",
+              "name": "Adelaide United",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "1209973",
+              "name": "Macarthur FC",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8118.png",
+            "linkToMatch": "/matches/adelaide-united-vs-brisbane-roar-fc/25f7lj#1000017562",
+            "date": {
+              "utcTime": "2026-12-15T08:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8118/overview/brisbane-roar-fc",
+            "tooltipText": {
+              "utcTime": "2026-12-15T08:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Adelaide United",
+              "homeTeamId": 8008,
+              "homeScore": "0",
+              "awayTeam": "Brisbane Roar FC",
+              "awayTeamId": 8118,
+              "awayScore": "1"
+            },
+            "score": "0 - 1",
+            "home": {
+              "id": "8008",
+              "name": "Adelaide United",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8118",
+              "name": "Brisbane Roar FC",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6454.png",
+            "linkToMatch": "/matches/newcastle-jets-vs-adelaide-united/1q9q4p#1000017601",
+            "date": {
+              "utcTime": "2026-12-20T08:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/6454/overview/newcastle-jets",
+            "tooltipText": {
+              "utcTime": "2026-12-20T08:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Adelaide United",
+              "homeTeamId": 8008,
+              "homeScore": "1",
+              "awayTeam": "Newcastle Jets",
+              "awayTeamId": 6454,
+              "awayScore": "1"
+            },
+            "score": "1 - 1",
+            "home": {
+              "id": "8008",
+              "name": "Adelaide United",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "6454",
+              "name": "Newcastle Jets",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8164.png",
+            "linkToMatch": "/matches/adelaide-united-vs-central-coast-mariners/25v4ua#1000017605",
+            "date": {
+              "utcTime": "2026-12-27T09:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8164/overview/central-coast-mariners",
+            "tooltipText": {
+              "utcTime": "2026-12-27T09:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Adelaide United",
+              "homeTeamId": 8008,
+              "homeScore": "3",
+              "awayTeam": "Central Coast Mariners",
+              "awayTeamId": 8164,
+              "awayScore": "0"
+            },
+            "score": "3 - 0",
+            "home": {
+              "id": "8008",
+              "name": "Adelaide United",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8164",
+              "name": "Central Coast Mariners",
+              "isOurTeam": false
+            }
+          }
+        ]
       ],
-      "injuries": null
-    }
-  },
-  "_meta": {
-    "enricher": "v2-365scores-espn-only",
-    "scanned_at": "2026-12-31T03:00:52.748854+00:00",
-    "missing_fields": [
-      "lineup",
-      "injuries"
-    ]
+      "events": {
+        "ongoing": true,
+        "events": [],
+        "eventTypes": [
+          "Injuries"
+        ],
+        "penaltyShootoutEvents": null
+      }
+    },
+    "sofascore": null,
+    "scores365": null
   }
 }

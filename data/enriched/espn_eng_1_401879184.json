@@ -4,538 +4,1687 @@
   "home": "Brentford",
   "away": "Crystal Palace",
   "sources": {
-    "scores365": null,
-    "espn": {
-      "espn_id": "401879184",
-      "league": "eng.1",
-      "score": null,
-      "lineups": null,
-      "statistics": [
-        {
-          "team": "Brentford",
-          "homeAway": "home",
-          "statistics": [
+    "fotmob": {
+      "match_id": 5795597,
+      "lineup": {
+        "matchId": 5795597,
+        "lineupType": "predicted",
+        "source": "enetpulse",
+        "availableFilters": [
+          "marketValue",
+          "age",
+          "country"
+        ],
+        "homeTeam": {
+          "id": 9937,
+          "name": "Brentford",
+          "formation": "4-2-3-1",
+          "starters": [
             {
-              "name": "goalDifference",
-              "displayValue": "12"
+              "id": 806579,
+              "age": 27,
+              "name": "Ellery Balcombe",
+              "positionId": 11,
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "31",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.1,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.1,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 634558,
+              "firstName": "Ellery",
+              "lastName": "Balcombe",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "name": "totalGoals",
-              "displayValue": "29"
+              "id": 1429912,
+              "age": 22,
+              "name": "Michael Kayode",
+              "positionId": 32,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "33",
+              "countryName": "Italy",
+              "countryCode": "ITA",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 55649944,
+              "firstName": "Michael",
+              "lastName": "Kayode",
+              "nationalTeamId": 8204,
+              "rankings": null
             },
             {
-              "name": "goalAssists",
-              "displayValue": "17"
+              "id": 552718,
+              "age": 28,
+              "name": "Kristoffer Ajer",
+              "positionId": 34,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "20",
+              "countryName": "Norway",
+              "countryCode": "NOR",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 26021311,
+              "firstName": "Kristoffer",
+              "lastName": "Ajer",
+              "nationalTeamId": 8492,
+              "rankings": null
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "17"
+              "id": 919435,
+              "age": 25,
+              "name": "Sepp van den Berg",
+              "positionId": 36,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "4",
+              "countryName": "Netherlands",
+              "countryCode": "NED",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 41178907,
+              "firstName": "Sepp",
+              "lastName": "van den Berg",
+              "nationalTeamId": 6708,
+              "rankings": null
+            },
+            {
+              "id": 1010426,
+              "age": 25,
+              "name": "Keane Lewis-Potter",
+              "positionId": 38,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "23",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 36645092,
+              "firstName": "Keane",
+              "lastName": "Lewis-Potter",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1157236,
+              "age": 22,
+              "name": "Yehor Yarmoliuk",
+              "positionId": 64,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "6",
+              "countryName": "Ukraine",
+              "countryCode": "UKR",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.7,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.3,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 44193224,
+              "firstName": "Yehor",
+              "lastName": "Yarmoliuk",
+              "nationalTeamId": 6718,
+              "rankings": null
+            },
+            {
+              "id": 688273,
+              "age": 28,
+              "name": "Vitaly Janelt",
+              "positionId": 66,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "27",
+              "countryName": "Germany",
+              "countryCode": "GER",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.3,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.7,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 23160378,
+              "firstName": "Vitaly",
+              "lastName": "Janelt",
+              "nationalTeamId": 8570,
+              "rankings": null
+            },
+            {
+              "id": 1250253,
+              "age": 24,
+              "name": "Dango Ouattara",
+              "positionId": 83,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "11",
+              "countryName": "Burkina Faso",
+              "countryCode": "BFA",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.837,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.162,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.325
+              },
+              "marketValue": 42902456,
+              "firstName": "Dango",
+              "lastName": "Ouattara",
+              "nationalTeamId": 6323,
+              "rankings": null
+            },
+            {
+              "id": 888912,
+              "age": 26,
+              "name": "Mikkel Damsgaard",
+              "positionId": 85,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "24",
+              "countryName": "Denmark",
+              "countryCode": "DEN",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.337
+              },
+              "marketValue": 37649676,
+              "firstName": "Mikkel",
+              "lastName": "Damsgaard",
+              "nationalTeamId": 8238,
+              "rankings": null
+            },
+            {
+              "id": 1171140,
+              "age": 27,
+              "name": "Jaidon Anthony",
+              "positionId": 87,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "19",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.163,
+                "height": 0.25,
+                "width": 0.193
+              },
+              "verticalLayout": {
+                "x": 0.837,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.325
+              },
+              "marketValue": 24454415,
+              "firstName": "Jaidon",
+              "lastName": "Anthony",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1302005,
+              "age": 25,
+              "name": "Igor Thiago",
+              "positionId": 115,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "9",
+              "countryName": "Brazil",
+              "countryCode": "BRA",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.87,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 68212810,
+              "firstName": "Igor",
+              "lastName": "Thiago",
+              "nationalTeamId": 8256,
+              "rankings": null
             }
-          ]
+          ],
+          "coach": {
+            "id": 38711,
+            "age": 46,
+            "name": "Keith Andrews",
+            "countryName": "Ireland",
+            "countryCode": "IRL",
+            "firstName": "Keith",
+            "lastName": "Andrews",
+            "nationalTeamId": 5791,
+            "primaryTeamId": 9937,
+            "primaryTeamName": "Brentford",
+            "usualPlayingPositionId": null,
+            "isCoach": true
+          },
+          "unavailable": [
+            {
+              "id": 1002039,
+              "age": 24,
+              "name": "Aaron Hickey",
+              "positionId": 1000,
+              "countryName": "Scotland",
+              "countryCode": "SCO",
+              "marketValue": 22236011,
+              "unavailability": {
+                "injuryId": 42,
+                "type": "injury",
+                "expectedReturn": "Late December 2026"
+              },
+              "firstName": "Aaron",
+              "lastName": "Hickey",
+              "nationalTeamId": 8498
+            },
+            {
+              "id": 1572340,
+              "age": 20,
+              "name": "Jannik Schuster",
+              "positionId": 1000,
+              "countryName": "Austria",
+              "countryCode": "AUT",
+              "marketValue": 27765423,
+              "unavailability": {
+                "injuryId": 30,
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Jannik",
+              "lastName": "Schuster",
+              "nationalTeamId": 8255
+            },
+            {
+              "id": 961306,
+              "age": 25,
+              "name": "Nathan Collins",
+              "positionId": 1000,
+              "countryName": "Ireland",
+              "countryCode": "IRL",
+              "marketValue": 37926826,
+              "unavailability": {
+                "injuryId": 14,
+                "type": "injury",
+                "expectedReturn": "Late December 2026"
+              },
+              "firstName": "Nathan",
+              "lastName": "Collins",
+              "nationalTeamId": 5791
+            },
+            {
+              "id": 562892,
+              "age": 29,
+              "name": "Rico Henry",
+              "positionId": 1000,
+              "countryName": "Jamaica",
+              "countryCode": "JAM",
+              "marketValue": 7719910,
+              "unavailability": {
+                "injuryId": 87,
+                "type": "injury",
+                "expectedReturn": "Late December 2026"
+              },
+              "firstName": "Rico",
+              "lastName": "Henry",
+              "nationalTeamId": 5806
+            },
+            {
+              "id": 184321,
+              "age": 34,
+              "name": "Callum Wilson",
+              "positionId": 1000,
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 2333684,
+              "unavailability": {
+                "injuryId": 21,
+                "type": "injury",
+                "expectedReturn": "Late December 2026"
+              },
+              "firstName": "Callum",
+              "lastName": "Wilson",
+              "nationalTeamId": 8491
+            }
+          ],
+          "averageStarterAge": 25.9,
+          "totalStarterMarketValue": 400702771
         },
-        {
-          "team": "Crystal Palace",
-          "homeAway": "away",
-          "statistics": [
+        "awayTeam": {
+          "id": 9826,
+          "name": "Crystal Palace",
+          "formation": "3-4-2-1",
+          "starters": [
             {
-              "name": "goalDifference",
-              "displayValue": "-16"
+              "id": 719330,
+              "age": 29,
+              "name": "Dean Henderson",
+              "positionId": 11,
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "1",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.1,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.1,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 34798425,
+              "firstName": "Dean",
+              "lastName": "Henderson",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "name": "totalGoals",
-              "displayValue": "23"
+              "id": 950829,
+              "age": 26,
+              "name": "Chris Richards",
+              "positionId": 33,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "26",
+              "countryName": "USA",
+              "countryCode": "USA",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.79,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.21,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.29
+              },
+              "marketValue": 28093122,
+              "firstName": "Chris",
+              "lastName": "Richards",
+              "nationalTeamId": 6713,
+              "rankings": null
             },
             {
-              "name": "goalAssists",
-              "displayValue": "17"
+              "id": 696646,
+              "age": 28,
+              "name": "Axel Disasi",
+              "positionId": 35,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "5",
+              "countryName": "France",
+              "countryCode": "FRA",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.29
+              },
+              "marketValue": 17678481,
+              "firstName": "Axel",
+              "lastName": "Disasi",
+              "nationalTeamId": 6723,
+              "rankings": null
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "39"
+              "id": 1664722,
+              "age": 20,
+              "name": "Jaydee Canvot",
+              "positionId": 37,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "6",
+              "countryName": "France",
+              "countryCode": "FRA",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.21,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.79,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.29
+              },
+              "marketValue": 51271142,
+              "firstName": "Jaydee",
+              "lastName": "Canvot",
+              "nationalTeamId": 6723,
+              "rankings": null
+            },
+            {
+              "id": 1477878,
+              "age": 22,
+              "name": "Anan Khalaili",
+              "positionId": 62,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "25",
+              "countryName": "Israel",
+              "countryCode": "ISR",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 26557191,
+              "firstName": "Anan",
+              "lastName": "Khalaili",
+              "nationalTeamId": 8567,
+              "rankings": null
+            },
+            {
+              "id": 1296650,
+              "age": 22,
+              "name": "Adam Wharton",
+              "positionId": 64,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "20",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 80070723,
+              "firstName": "Adam",
+              "lastName": "Wharton",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 621515,
+              "age": 30,
+              "name": "Daichi Kamada",
+              "positionId": 66,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "18",
+              "countryName": "Japan",
+              "countryCode": "JPN",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 7559767,
+              "firstName": "Daichi",
+              "lastName": "Kamada",
+              "nationalTeamId": 6715,
+              "rankings": null
+            },
+            {
+              "id": 1120224,
+              "age": 27,
+              "name": "Tyrick Mitchell",
+              "positionId": 68,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "3",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 18042364,
+              "firstName": "Tyrick",
+              "lastName": "Mitchell",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1329007,
+              "age": 22,
+              "name": "Darío Osorio",
+              "positionId": 84,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "24",
+              "countryName": "Chile",
+              "countryCode": "CHI",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.7,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.3,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 25605299,
+              "firstName": "Darío",
+              "lastName": "Osorio",
+              "nationalTeamId": 9762,
+              "rankings": null
+            },
+            {
+              "id": 1047676,
+              "age": 24,
+              "name": "Yéremi Pino",
+              "positionId": 86,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "10",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.3,
+                "height": 0.25,
+                "width": 0.193
+              },
+              "verticalLayout": {
+                "x": 0.7,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 39295313,
+              "firstName": "Yéremi",
+              "lastName": "Pino",
+              "nationalTeamId": 6720,
+              "rankings": null
+            },
+            {
+              "id": 860920,
+              "age": 27,
+              "name": "Edward Nketiah",
+              "positionId": 105,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "9",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.87,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 17258850,
+              "firstName": "Edward",
+              "lastName": "Nketiah",
+              "nationalTeamId": 8491,
+              "rankings": null
             }
-          ]
-        }
-      ],
-      "h2h": [
-        {
-          "title": "Brentford vs. Crystal Palace",
-          "summary": "Series tied 2-2-1",
-          "events": [
+          ],
+          "coach": {
+            "id": 11238,
+            "age": 53,
+            "name": "Thomas Frank",
+            "countryName": "Denmark",
+            "countryCode": "DEN",
+            "firstName": "Thomas",
+            "lastName": "Frank",
+            "nationalTeamId": 8238,
+            "primaryTeamId": 9826,
+            "primaryTeamName": "Crystal Palace",
+            "usualPlayingPositionId": null,
+            "isCoach": true
+          },
+          "unavailable": [
             {
-              "id": "740959",
-              "date": "2026-05-17T14:00:00Z",
-              "competitors": [
-                {
-                  "team": "Brentford",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": false
-                },
-                {
-                  "team": "Crystal Palace",
-                  "homeAway": "away",
-                  "score": "2",
-                  "winner": false
-                }
-              ]
+              "id": 672469,
+              "age": 30,
+              "name": "Ben Chilwell",
+              "positionId": 1000,
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 6434840,
+              "unavailability": {
+                "injuryId": 101,
+                "type": "injury",
+                "expectedReturn": "Late December 2026"
+              },
+              "firstName": "Ben",
+              "lastName": "Chilwell",
+              "nationalTeamId": 8491
             },
             {
-              "id": "740688",
-              "date": "2025-11-01T15:00:00Z",
-              "competitors": [
-                {
-                  "team": "Crystal Palace",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": true
-                },
-                {
-                  "team": "Brentford",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
+              "id": 1187506,
+              "age": 23,
+              "name": "Chadi Riad",
+              "positionId": 1000,
+              "countryName": "Morocco",
+              "countryCode": "MAR",
+              "marketValue": 19933993,
+              "unavailability": {
+                "injuryId": 14,
+                "type": "injury",
+                "expectedReturn": "Late June 2027"
+              },
+              "firstName": "Chadi",
+              "lastName": "Riad",
+              "nationalTeamId": 6262
             },
             {
-              "id": "704505",
-              "date": "2025-01-26T14:00:00Z",
-              "competitors": [
-                {
-                  "team": "Crystal Palace",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": false
-                },
-                {
-                  "team": "Brentford",
-                  "homeAway": "away",
-                  "score": "2",
-                  "winner": true
-                }
-              ]
+              "id": 1669629,
+              "age": 18,
+              "name": "Honest Ahanor",
+              "positionId": 1000,
+              "countryName": "Italy",
+              "countryCode": "ITA",
+              "marketValue": 54081715,
+              "unavailability": {
+                "injuryId": 42,
+                "type": "injury",
+                "expectedReturn": "Early January 2027"
+              },
+              "firstName": "Honest",
+              "lastName": "Ahanor",
+              "nationalTeamId": 8204
             },
             {
-              "id": "704286",
-              "date": "2024-08-18T13:00:00Z",
-              "competitors": [
-                {
-                  "team": "Brentford",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": true
-                },
-                {
-                  "team": "Crystal Palace",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
+              "id": 951954,
+              "age": 26,
+              "name": "Cheick Oumar Doucouré",
+              "positionId": 1000,
+              "countryName": "Mali",
+              "countryCode": "MLI",
+              "marketValue": 8275939,
+              "unavailability": {
+                "injuryId": 130,
+                "type": "injury",
+                "expectedReturn": "Early January 2027"
+              },
+              "firstName": "Cheick Oumar",
+              "lastName": "Doucouré",
+              "nationalTeamId": 5815
             },
             {
-              "id": "671226",
-              "date": "2023-12-30T15:00:00Z",
-              "competitors": [
-                {
-                  "team": "Crystal Palace",
-                  "homeAway": "home",
-                  "score": "3",
-                  "winner": true
-                },
-                {
-                  "team": "Brentford",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
+              "id": 970563,
+              "age": 25,
+              "name": "Quinten Timber",
+              "positionId": 1000,
+              "countryName": "Netherlands",
+              "countryCode": "NED",
+              "marketValue": 26983289,
+              "unavailability": {
+                "injuryId": 30,
+                "type": "injury",
+                "expectedReturn": "Early January 2027"
+              },
+              "firstName": "Quinten",
+              "lastName": "Timber",
+              "nationalTeamId": 6708
+            },
+            {
+              "id": 771294,
+              "age": 28,
+              "name": "Ismaïla Sarr",
+              "positionId": 1000,
+              "countryName": "Senegal",
+              "countryCode": "SEN",
+              "marketValue": 48798216,
+              "unavailability": {
+                "injuryId": 47,
+                "type": "injury",
+                "expectedReturn": "Late December 2026"
+              },
+              "firstName": "Ismaïla",
+              "lastName": "Sarr",
+              "nationalTeamId": 6395
+            },
+            {
+              "id": 706297,
+              "age": 29,
+              "name": "Jean-Philippe Mateta",
+              "positionId": 1000,
+              "countryName": "France",
+              "countryCode": "FRA",
+              "marketValue": 26088254,
+              "unavailability": {
+                "injuryId": 42,
+                "type": "injury",
+                "expectedReturn": "Late December 2026"
+              },
+              "firstName": "Jean-Philippe",
+              "lastName": "Mateta",
+              "nationalTeamId": 6723
             }
-          ]
+          ],
+          "averageStarterAge": 25.8,
+          "totalStarterMarketValue": 346230677
         }
-      ],
-      "table": {
-        "header": "English Premier League Standings",
-        "groups": [
+      },
+      "stats": null,
+      "h2h": {
+        "summary": [
+          3,
+          7,
+          2
+        ],
+        "matches": [
           {
-            "name": null,
-            "entries": [
-              {
-                "team": "Arsenal",
-                "id": "359",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 1.0,
-                  "pointDifferential": 15.0,
-                  "points": 41.0,
-                  "ties": 5.0,
-                  "wins": 12.0,
-                  "rank": 1.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Manchester City",
-                "id": "382",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 3.0,
-                  "pointDifferential": 12.0,
-                  "points": 35.0,
-                  "ties": 5.0,
-                  "wins": 10.0,
-                  "rank": 2.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Brighton & Hove Albion",
-                "id": "331",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 4.0,
-                  "pointDifferential": 25.0,
-                  "points": 34.0,
-                  "ties": 4.0,
-                  "wins": 10.0,
-                  "rank": 3.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Liverpool",
-                "id": "364",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 3.0,
-                  "pointDifferential": 10.0,
-                  "points": 33.0,
-                  "ties": 6.0,
-                  "wins": 9.0,
-                  "rank": 4.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Leeds United",
-                "id": "357",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 4.0,
-                  "pointDifferential": 13.0,
-                  "points": 30.0,
-                  "ties": 6.0,
-                  "wins": 8.0,
-                  "rank": 5.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Brentford",
-                "id": "337",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 3.0,
-                  "pointDifferential": 14.0,
-                  "points": 29.0,
-                  "ties": 8.0,
-                  "wins": 7.0,
-                  "rank": 6.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Chelsea",
-                "id": "363",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 7.0,
-                  "pointDifferential": 7.0,
-                  "points": 29.0,
-                  "ties": 2.0,
-                  "wins": 9.0,
-                  "rank": 7.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Aston Villa",
-                "id": "362",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 4.0,
-                  "pointDifferential": 5.0,
-                  "points": 28.0,
-                  "ties": 7.0,
-                  "wins": 7.0,
-                  "rank": 8.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Newcastle United",
-                "id": "361",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 6.0,
-                  "pointDifferential": 3.0,
-                  "points": 26.0,
-                  "ties": 5.0,
-                  "wins": 7.0,
-                  "rank": 9.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "AFC Bournemouth",
-                "id": "349",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 6.0,
-                  "pointDifferential": 1.0,
-                  "points": 26.0,
-                  "ties": 5.0,
-                  "wins": 7.0,
-                  "rank": 10.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Hull City",
-                "id": "306",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 5.0,
-                  "pointDifferential": 1.0,
-                  "points": 25.0,
-                  "ties": 7.0,
-                  "wins": 6.0,
-                  "rank": 11.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Tottenham Hotspur",
-                "id": "367",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 6.0,
-                  "pointDifferential": 1.0,
-                  "points": 24.0,
-                  "ties": 6.0,
-                  "wins": 6.0,
-                  "rank": 12.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Nottingham Forest",
-                "id": "393",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 7.0,
-                  "pointDifferential": -6.0,
-                  "points": 19.0,
-                  "ties": 7.0,
-                  "wins": 4.0,
-                  "rank": 13.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Everton",
-                "id": "368",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 7.0,
-                  "pointDifferential": -7.0,
-                  "points": 19.0,
-                  "ties": 7.0,
-                  "wins": 4.0,
-                  "rank": 14.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Manchester United",
-                "id": "360",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 9.0,
-                  "pointDifferential": -10.0,
-                  "points": 17.0,
-                  "ties": 5.0,
-                  "wins": 4.0,
-                  "rank": 15.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Sunderland",
-                "id": "366",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 9.0,
-                  "pointDifferential": -11.0,
-                  "points": 17.0,
-                  "ties": 5.0,
-                  "wins": 4.0,
-                  "rank": 16.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Coventry City",
-                "id": "388",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 12.0,
-                  "pointDifferential": -21.0,
-                  "points": 16.0,
-                  "ties": 1.0,
-                  "wins": 5.0,
-                  "rank": 17.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Fulham",
-                "id": "370",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 9.0,
-                  "pointDifferential": -13.0,
-                  "points": 13.0,
-                  "ties": 7.0,
-                  "wins": 2.0,
-                  "rank": 18.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Crystal Palace",
-                "id": "384",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 11.0,
-                  "pointDifferential": -18.0,
-                  "points": 13.0,
-                  "ties": 4.0,
-                  "wins": 3.0,
-                  "rank": 19.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Ipswich Town",
-                "id": "373",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 11.0,
-                  "pointDifferential": -21.0,
-                  "points": 13.0,
-                  "ties": 4.0,
-                  "wins": 3.0,
-                  "rank": 20.0,
-                  "overall": null
-                }
+            "time": {
+              "utcTime": "2027-02-09T19:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/crystal-palace-vs-brentford/38a4jj#5795657",
+            "league": {
+              "name": "Premier League",
+              "id": "47",
+              "pageUrl": "/leagues/47/overview/premier-league"
+            },
+            "home": {
+              "name": "Crystal Palace",
+              "id": "9826"
+            },
+            "status": {
+              "utcTime": "2027-02-09T19:30:00.000Z",
+              "timezone": "UTC",
+              "started": false,
+              "cancelled": false,
+              "finished": false
+            },
+            "finished": false,
+            "away": {
+              "name": "Brentford",
+              "id": "9937"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2026-05-17T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/crystal-palace-vs-brentford/38a4jj#4813738",
+            "league": {
+              "name": "Premier League",
+              "id": "47",
+              "pageUrl": "/leagues/47/overview/premier-league"
+            },
+            "home": {
+              "name": "Brentford",
+              "id": "9937"
+            },
+            "status": {
+              "utcTime": "2026-05-17T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
               }
-            ]
+            },
+            "finished": false,
+            "away": {
+              "name": "Crystal Palace",
+              "id": "9826"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-11-01T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/crystal-palace-vs-brentford/38a4jj#4813467",
+            "league": {
+              "name": "Premier League",
+              "id": "47",
+              "pageUrl": "/leagues/47/overview/premier-league"
+            },
+            "home": {
+              "name": "Crystal Palace",
+              "id": "9826"
+            },
+            "status": {
+              "utcTime": "2025-11-01T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brentford",
+              "id": "9937"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-01-26T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/crystal-palace-vs-brentford/38a4jj#4506606",
+            "league": {
+              "name": "Premier League",
+              "id": "47",
+              "pageUrl": "/leagues/47/overview/premier-league"
+            },
+            "home": {
+              "name": "Crystal Palace",
+              "id": "9826"
+            },
+            "status": {
+              "utcTime": "2025-01-26T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brentford",
+              "id": "9937"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2024-08-18T13:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/crystal-palace-vs-brentford/38a4jj#4506270",
+            "league": {
+              "name": "Premier League",
+              "id": "47",
+              "pageUrl": "/leagues/47/overview/premier-league"
+            },
+            "home": {
+              "name": "Brentford",
+              "id": "9937"
+            },
+            "status": {
+              "utcTime": "2024-08-18T13:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Crystal Palace",
+              "id": "9826"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2023-12-30T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/crystal-palace-vs-brentford/38a4jj#4193722",
+            "league": {
+              "name": "Premier League",
+              "id": "47",
+              "pageUrl": "/leagues/47/overview/premier-league"
+            },
+            "home": {
+              "name": "Crystal Palace",
+              "id": "9826"
+            },
+            "status": {
+              "utcTime": "2023-12-30T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brentford",
+              "id": "9937"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2023-08-26T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/crystal-palace-vs-brentford/38a4jj#4193482",
+            "league": {
+              "name": "Premier League",
+              "id": "47",
+              "pageUrl": "/leagues/47/overview/premier-league"
+            },
+            "home": {
+              "name": "Brentford",
+              "id": "9937"
+            },
+            "status": {
+              "utcTime": "2023-08-26T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Crystal Palace",
+              "id": "9826"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2023-02-18T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/crystal-palace-vs-brentford/38a4jj#3901163",
+            "league": {
+              "name": "Premier League",
+              "id": "47",
+              "pageUrl": "/leagues/47/overview/premier-league"
+            },
+            "home": {
+              "name": "Brentford",
+              "id": "9937"
+            },
+            "status": {
+              "utcTime": "2023-02-18T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Crystal Palace",
+              "id": "9826"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2022-08-30T18:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/crystal-palace-vs-brentford/38a4jj#3900978",
+            "league": {
+              "name": "Premier League",
+              "id": "47",
+              "pageUrl": "/leagues/47/overview/premier-league"
+            },
+            "home": {
+              "name": "Crystal Palace",
+              "id": "9826"
+            },
+            "status": {
+              "utcTime": "2022-08-30T18:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brentford",
+              "id": "9937"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2022-02-12T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/crystal-palace-vs-brentford/38a4jj#3610170",
+            "league": {
+              "name": "Premier League",
+              "id": "47",
+              "pageUrl": "/leagues/47/overview/premier-league"
+            },
+            "home": {
+              "name": "Brentford",
+              "id": "9937"
+            },
+            "status": {
+              "utcTime": "2022-02-12T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Crystal Palace",
+              "id": "9826"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2021-08-21T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/crystal-palace-vs-brentford/38a4jj#3609942",
+            "league": {
+              "name": "Premier League",
+              "id": "47",
+              "pageUrl": "/leagues/47/overview/premier-league"
+            },
+            "home": {
+              "name": "Crystal Palace",
+              "id": "9826"
+            },
+            "status": {
+              "utcTime": "2021-08-21T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brentford",
+              "id": "9937"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2014-08-02T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/crystal-palace-vs-brentford/38a4jj#1713811",
+            "league": {
+              "name": "Club Friendlies",
+              "id": "489",
+              "pageUrl": "/leagues/489/overview/club-friendlies"
+            },
+            "home": {
+              "name": "Brentford",
+              "id": "9937"
+            },
+            "status": {
+              "utcTime": "2014-08-02T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Crystal Palace",
+              "id": "9826"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2010-07-30T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/crystal-palace-vs-brentford/38a4jj#881583",
+            "league": {
+              "name": "Club Friendlies",
+              "id": "489",
+              "pageUrl": "/leagues/489/overview/club-friendlies"
+            },
+            "home": {
+              "name": "Brentford",
+              "id": "9937"
+            },
+            "status": {
+              "utcTime": "2010-07-30T19:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Crystal Palace",
+              "id": "9826"
+            }
           }
         ]
       },
-      "form": [
-        {
-          "team": "Brentford",
-          "events": [
-            {
-              "id": "401879214",
-              "date": "2026-12-05T20:00Z",
-              "opponent": "Manchester City",
-              "score": "1-1",
-              "result": "D"
+      "table": {
+        "leagueId": "47",
+        "url": "https://data.fotmob.com/historic/47/season/36781/table.fot.gz",
+        "teams": [
+          9937,
+          9826
+        ],
+        "tournamentNameForUrl": "Premier League",
+        "parentLeagueId": 47,
+        "countryCode": "ENG"
+      },
+      "top_players": {
+        "homeTopPlayers": [],
+        "awayTopPlayers": []
+      },
+      "team_form": [
+        [
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8456.png",
+            "linkToMatch": "/matches/manchester-city-vs-brentford/2spwom#5795547",
+            "date": {
+              "utcTime": "2026-12-05T20:00:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401879206",
-              "date": "2026-12-12T15:00Z",
-              "opponent": "Fulham",
-              "score": "2-0",
-              "result": "W"
+            "teamPageUrl": "/teams/8456/overview/manchester-city",
+            "tooltipText": {
+              "utcTime": "2026-12-05T20:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Brentford",
+              "homeTeamId": 9937,
+              "homeScore": "1",
+              "awayTeam": "Manchester City",
+              "awayTeamId": 8456,
+              "awayScore": "1"
             },
-            {
-              "id": "401879203",
-              "date": "2026-12-19T12:30Z",
-              "opponent": "Newcastle United",
-              "score": "4-1",
-              "result": "L"
+            "score": "1 - 1",
+            "home": {
+              "id": "9937",
+              "name": "Brentford",
+              "isOurTeam": true
             },
-            {
-              "id": "401879196",
-              "date": "2026-12-26T15:00Z",
-              "opponent": "Ipswich Town",
-              "score": "0-0",
-              "result": "D"
-            },
-            {
-              "id": "401878730",
-              "date": "2026-12-30T19:30Z",
-              "opponent": "Coventry City",
-              "score": "3-1",
-              "result": "W"
+            "away": {
+              "id": "8456",
+              "name": "Manchester City",
+              "isOurTeam": false
             }
-          ]
-        },
-        {
-          "team": "Crystal Palace",
-          "events": [
-            {
-              "id": "401879207",
-              "date": "2026-12-13T19:00Z",
-              "opponent": "Manchester United",
-              "score": "2-1",
-              "result": "W"
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9879.png",
+            "linkToMatch": "/matches/fulham-vs-brentford/38wlut#5795559",
+            "date": {
+              "utcTime": "2026-12-12T15:00:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401932163",
-              "date": "2026-12-16T19:30Z",
-              "opponent": "Sunderland",
-              "score": "1-0",
-              "result": "W"
+            "teamPageUrl": "/teams/9879/overview/fulham",
+            "tooltipText": {
+              "utcTime": "2026-12-12T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Fulham",
+              "homeTeamId": 9879,
+              "homeScore": "0",
+              "awayTeam": "Brentford",
+              "awayTeamId": 9937,
+              "awayScore": "2"
             },
-            {
-              "id": "401878738",
-              "date": "2026-12-20T14:00Z",
-              "opponent": "Sunderland",
-              "score": "2-2",
-              "result": "D"
+            "score": "0 - 2",
+            "home": {
+              "id": "9879",
+              "name": "Fulham",
+              "isOurTeam": false
             },
-            {
-              "id": "401878735",
-              "date": "2026-12-27T19:00Z",
-              "opponent": "Arsenal",
-              "score": "1-1",
-              "result": "D"
-            },
-            {
-              "id": "401879193",
-              "date": "2026-12-30T19:30Z",
-              "opponent": "AFC Bournemouth",
-              "score": "2-0",
-              "result": "L"
+            "away": {
+              "id": "9937",
+              "name": "Brentford",
+              "isOurTeam": true
             }
-          ]
-        }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10261.png",
+            "linkToMatch": "/matches/brentford-vs-newcastle-united/3dgf4m#5795567",
+            "date": {
+              "utcTime": "2026-12-19T12:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/10261/overview/newcastle-united",
+            "tooltipText": {
+              "utcTime": "2026-12-19T12:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Brentford",
+              "homeTeamId": 9937,
+              "homeScore": "1",
+              "awayTeam": "Newcastle United",
+              "awayTeamId": 10261,
+              "awayScore": "4"
+            },
+            "score": "1 - 4",
+            "home": {
+              "id": "9937",
+              "name": "Brentford",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "10261",
+              "name": "Newcastle United",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9902.png",
+            "linkToMatch": "/matches/ipswich-town-vs-brentford/396dqp#5795581",
+            "date": {
+              "utcTime": "2026-12-26T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9902/overview/ipswich-town",
+            "tooltipText": {
+              "utcTime": "2026-12-26T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Ipswich Town",
+              "homeTeamId": 9902,
+              "homeScore": "0",
+              "awayTeam": "Brentford",
+              "awayTeamId": 9937,
+              "awayScore": "0"
+            },
+            "score": "0 - 0",
+            "home": {
+              "id": "9902",
+              "name": "Ipswich Town",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "9937",
+              "name": "Brentford",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8669.png",
+            "linkToMatch": "/matches/coventry-city-vs-brentford/2v2d6y#5795586",
+            "date": {
+              "utcTime": "2026-12-30T19:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8669/overview/coventry-city",
+            "tooltipText": {
+              "utcTime": "2026-12-30T19:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Coventry City",
+              "homeTeamId": 8669,
+              "homeScore": "1",
+              "awayTeam": "Brentford",
+              "awayTeamId": 9937,
+              "awayScore": "3"
+            },
+            "score": "1 - 3",
+            "home": {
+              "id": "8669",
+              "name": "Coventry City",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "9937",
+              "name": "Brentford",
+              "isOurTeam": true
+            }
+          }
+        ],
+        [
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10260.png",
+            "linkToMatch": "/matches/crystal-palace-vs-manchester-united/3c42bz#5795558",
+            "date": {
+              "utcTime": "2026-12-13T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/10260/overview/manchester-united",
+            "tooltipText": {
+              "utcTime": "2026-12-13T19:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Crystal Palace",
+              "homeTeamId": 9826,
+              "homeScore": "2",
+              "awayTeam": "Manchester United",
+              "awayTeamId": 10260,
+              "awayScore": "1"
+            },
+            "score": "2 - 1",
+            "home": {
+              "id": "9826",
+              "name": "Crystal Palace",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "10260",
+              "name": "Manchester United",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8472.png",
+            "linkToMatch": "/matches/sunderland-vs-crystal-palace/2rojsh#6532339",
+            "date": {
+              "utcTime": "2026-12-16T19:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8472/overview/sunderland",
+            "tooltipText": {
+              "utcTime": "2026-12-16T19:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Crystal Palace",
+              "homeTeamId": 9826,
+              "homeScore": "1",
+              "awayTeam": "Sunderland",
+              "awayTeamId": 8472,
+              "awayScore": "0"
+            },
+            "score": "1 - 0",
+            "home": {
+              "id": "9826",
+              "name": "Crystal Palace",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8472",
+              "name": "Sunderland",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8472.png",
+            "linkToMatch": "/matches/sunderland-vs-crystal-palace/2rojsh#5795574",
+            "date": {
+              "utcTime": "2026-12-20T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8472/overview/sunderland",
+            "tooltipText": {
+              "utcTime": "2026-12-20T14:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Sunderland",
+              "homeTeamId": 8472,
+              "homeScore": "2",
+              "awayTeam": "Crystal Palace",
+              "awayTeamId": 9826,
+              "awayScore": "2"
+            },
+            "score": "2 - 2",
+            "home": {
+              "id": "8472",
+              "name": "Sunderland",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "9826",
+              "name": "Crystal Palace",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9825.png",
+            "linkToMatch": "/matches/arsenal-vs-crystal-palace/36ytc8#5795577",
+            "date": {
+              "utcTime": "2026-12-27T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9825/overview/arsenal",
+            "tooltipText": {
+              "utcTime": "2026-12-27T19:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Crystal Palace",
+              "homeTeamId": 9826,
+              "homeScore": "1",
+              "awayTeam": "Arsenal",
+              "awayTeamId": 9825,
+              "awayScore": "1"
+            },
+            "score": "1 - 1",
+            "home": {
+              "id": "9826",
+              "name": "Crystal Palace",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "9825",
+              "name": "Arsenal",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8678.png",
+            "linkToMatch": "/matches/afc-bournemouth-vs-crystal-palace/2txspy#5795587",
+            "date": {
+              "utcTime": "2026-12-30T19:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8678/overview/afc-bournemouth",
+            "tooltipText": {
+              "utcTime": "2026-12-30T19:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Crystal Palace",
+              "homeTeamId": 9826,
+              "homeScore": "0",
+              "awayTeam": "AFC Bournemouth",
+              "awayTeamId": 8678,
+              "awayScore": "2"
+            },
+            "score": "0 - 2",
+            "home": {
+              "id": "9826",
+              "name": "Crystal Palace",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8678",
+              "name": "AFC Bournemouth",
+              "isOurTeam": false
+            }
+          }
+        ]
       ],
-      "injuries": null
-    }
-  },
-  "_meta": {
-    "enricher": "v2-365scores-espn-only",
-    "scanned_at": "2026-12-31T03:01:15.370635+00:00",
-    "missing_fields": [
-      "lineup",
-      "score",
-      "injuries"
-    ]
+      "events": {
+        "ongoing": true,
+        "events": [],
+        "eventTypes": [
+          "Injuries"
+        ],
+        "penaltyShootoutEvents": null
+      }
+    },
+    "sofascore": null,
+    "scores365": null
   }
 }

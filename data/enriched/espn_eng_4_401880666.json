@@ -4,594 +4,746 @@
   "home": "Walsall",
   "away": "Cheltenham Town",
   "sources": {
-    "scores365": null,
-    "espn": {
-      "espn_id": "401880666",
-      "league": "eng.4",
-      "score": null,
-      "lineups": null,
-      "statistics": [
-        {
-          "team": "Walsall",
-          "homeAway": "home",
-          "statistics": [
-            {
-              "name": "goalDifference",
-              "displayValue": "13"
-            },
-            {
-              "name": "totalGoals",
-              "displayValue": "33"
-            },
-            {
-              "name": "goalAssists",
-              "displayValue": "24"
-            },
-            {
-              "name": "goalsConceded",
-              "displayValue": "20"
-            }
-          ]
+    "fotmob": {
+      "match_id": 5838350,
+      "lineup": {
+        "matchId": 5838350,
+        "lineupType": "standard",
+        "availableFilters": [
+          "match"
+        ],
+        "homeTeam": {
+          "id": 10006,
+          "name": "Walsall",
+          "unavailable": []
         },
-        {
-          "team": "Cheltenham Town",
-          "homeAway": "away",
-          "statistics": [
+        "awayTeam": {
+          "id": 45723,
+          "name": "Fleetwood Town",
+          "unavailable": [
             {
-              "name": "goalDifference",
-              "displayValue": "-5"
+              "id": 1441821,
+              "name": "Finley Potter",
+              "unavailability": {
+                "injuryId": 6,
+                "lastUpdated": "2026-12-15T23:01:28Z",
+                "type": "injury",
+                "expectedReturn": "Doubtful"
+              },
+              "firstName": "Finley",
+              "lastName": "Potter"
             },
             {
-              "name": "totalGoals",
-              "displayValue": "32"
+              "id": 1288868,
+              "name": "Kane Thompson-Sommers",
+              "unavailability": {
+                "injuryId": 6,
+                "lastUpdated": "2026-12-16T08:16:27Z",
+                "type": "injury",
+                "expectedReturn": "Back in training"
+              },
+              "firstName": "Kane",
+              "lastName": "Thompson-Sommers"
             },
             {
-              "name": "goalAssists",
-              "displayValue": "20"
-            },
-            {
-              "name": "goalsConceded",
-              "displayValue": "37"
+              "id": 1447053,
+              "name": "Will Johnson",
+              "unavailability": {
+                "injuryId": 87,
+                "lastUpdated": "2026-10-23T11:44:13Z",
+                "type": "injury",
+                "expectedReturn": "Unknown"
+              },
+              "firstName": "Will",
+              "lastName": "Johnson"
             }
           ]
         }
-      ],
-      "h2h": [
-        {
-          "title": "Walsall vs. Cheltenham Town",
-          "summary": "CHL leads series 3-1-1",
-          "events": [
-            {
-              "id": "746219",
-              "date": "2026-04-11T14:00:00Z",
-              "competitors": [
-                {
-                  "team": "Walsall",
-                  "homeAway": "home",
-                  "score": "0",
-                  "winner": false
-                },
-                {
-                  "team": "Cheltenham Town",
-                  "homeAway": "away",
-                  "score": "4",
-                  "winner": true
-                }
-              ]
-            },
-            {
-              "id": "745861",
-              "date": "2025-10-25T11:30:00Z",
-              "competitors": [
-                {
-                  "team": "Cheltenham Town",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": true
-                },
-                {
-                  "team": "Walsall",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "709025",
-              "date": "2025-02-25T19:45:00Z",
-              "competitors": [
-                {
-                  "team": "Cheltenham Town",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": false
-                },
-                {
-                  "team": "Walsall",
-                  "homeAway": "away",
-                  "score": "2",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "708769",
-              "date": "2024-08-31T14:00:00Z",
-              "competitors": [
-                {
-                  "team": "Walsall",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": true
-                },
-                {
-                  "team": "Cheltenham Town",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "646607",
-              "date": "2022-09-20T18:00:00Z",
-              "competitors": [
-                {
-                  "team": "Cheltenham Town",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": true
-                },
-                {
-                  "team": "Walsall",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "table": {
-        "header": "English League Two Standings",
-        "groups": [
+      },
+      "stats": null,
+      "h2h": {
+        "summary": [
+          8,
+          4,
+          6
+        ],
+        "matches": [
           {
-            "name": null,
-            "entries": [
-              {
-                "team": "Barnet",
-                "id": "280",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 3.0,
-                  "pointDifferential": 14.0,
-                  "points": 40.0,
-                  "ties": 7.0,
-                  "wins": 11.0,
-                  "rank": 1.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Salford City",
-                "id": "4703",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 5.0,
-                  "pointDifferential": 9.0,
-                  "points": 39.0,
-                  "ties": 6.0,
-                  "wins": 11.0,
-                  "rank": 2.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Chesterfield",
-                "id": "343",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 7.0,
-                  "pointDifferential": 12.0,
-                  "points": 37.0,
-                  "ties": 4.0,
-                  "wins": 11.0,
-                  "rank": 3.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Walsall",
-                "id": "401",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 3.0,
-                  "pointDifferential": 13.0,
-                  "points": 36.0,
-                  "ties": 9.0,
-                  "wins": 9.0,
-                  "rank": 4.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Grimsby Town",
-                "id": "386",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 5.0,
-                  "pointDifferential": 11.0,
-                  "points": 35.0,
-                  "ties": 8.0,
-                  "wins": 9.0,
-                  "rank": 5.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Tranmere Rovers",
-                "id": "345",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 5.0,
-                  "pointDifferential": 9.0,
-                  "points": 35.0,
-                  "ties": 8.0,
-                  "wins": 9.0,
-                  "rank": 6.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Port Vale",
-                "id": "348",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 7.0,
-                  "pointDifferential": 4.0,
-                  "points": 35.0,
-                  "ties": 5.0,
-                  "wins": 10.0,
-                  "rank": 7.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Gillingham",
-                "id": "389",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 6.0,
-                  "pointDifferential": 2.0,
-                  "points": 34.0,
-                  "ties": 7.0,
-                  "wins": 9.0,
-                  "rank": 8.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Fleetwood Town",
-                "id": "3891",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 6.0,
-                  "pointDifferential": 4.0,
-                  "points": 32.0,
-                  "ties": 8.0,
-                  "wins": 8.0,
-                  "rank": 9.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Crewe Alexandra",
-                "id": "396",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 4.0,
-                  "pointDifferential": 0.0,
-                  "points": 32.0,
-                  "ties": 11.0,
-                  "wins": 7.0,
-                  "rank": 10.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "York City",
-                "id": "315",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 7.0,
-                  "pointDifferential": 3.0,
-                  "points": 31.0,
-                  "ties": 7.0,
-                  "wins": 8.0,
-                  "rank": 11.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Exeter City",
-                "id": "324",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 7.0,
-                  "pointDifferential": 2.0,
-                  "points": 31.0,
-                  "ties": 7.0,
-                  "wins": 8.0,
-                  "rank": 12.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Newport County",
-                "id": "635",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 5.0,
-                  "pointDifferential": 6.0,
-                  "points": 29.0,
-                  "ties": 11.0,
-                  "wins": 6.0,
-                  "rank": 13.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Accrington Stanley",
-                "id": "2731",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 6.0,
-                  "pointDifferential": 3.0,
-                  "points": 28.0,
-                  "ties": 10.0,
-                  "wins": 6.0,
-                  "rank": 14.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Cheltenham Town",
-                "id": "320",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 10.0,
-                  "pointDifferential": -5.0,
-                  "points": 28.0,
-                  "ties": 4.0,
-                  "wins": 8.0,
-                  "rank": 15.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Rochdale",
-                "id": "303",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 10.0,
-                  "pointDifferential": -8.0,
-                  "points": 28.0,
-                  "ties": 4.0,
-                  "wins": 8.0,
-                  "rank": 16.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Shrewsbury Town",
-                "id": "302",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 11.0,
-                  "pointDifferential": -13.0,
-                  "points": 25.0,
-                  "ties": 4.0,
-                  "wins": 7.0,
-                  "rank": 17.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Oldham Athletic",
-                "id": "332",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 10.0,
-                  "pointDifferential": -5.0,
-                  "points": 24.0,
-                  "ties": 6.0,
-                  "wins": 6.0,
-                  "rank": 18.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Colchester United",
-                "id": "339",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 10.0,
-                  "pointDifferential": -6.0,
-                  "points": 24.0,
-                  "ties": 6.0,
-                  "wins": 6.0,
-                  "rank": 19.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Northampton Town",
-                "id": "353",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 9.0,
-                  "pointDifferential": -7.0,
-                  "points": 23.0,
-                  "ties": 8.0,
-                  "wins": 5.0,
-                  "rank": 20.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Swindon Town",
-                "id": "341",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 11.0,
-                  "pointDifferential": -12.0,
-                  "points": 23.0,
-                  "ties": 5.0,
-                  "wins": 6.0,
-                  "rank": 21.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Bristol Rovers",
-                "id": "308",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 14.0,
-                  "pointDifferential": -12.0,
-                  "points": 20.0,
-                  "ties": 2.0,
-                  "wins": 6.0,
-                  "rank": 22.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Crawley Town",
-                "id": "2594",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 10.0,
-                  "pointDifferential": -14.0,
-                  "points": 19.0,
-                  "ties": 7.0,
-                  "wins": 4.0,
-                  "rank": 23.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Rotherham United",
-                "id": "402",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 10.0,
-                  "pointDifferential": -10.0,
-                  "points": 17.0,
-                  "ties": 8.0,
-                  "wins": 3.0,
-                  "rank": 24.0,
-                  "overall": null
-                }
+            "time": {
+              "utcTime": "2026-10-10T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/walsall-vs-fleetwood-town/pokrs4#5837970",
+            "league": {
+              "name": "League Two",
+              "id": "109",
+              "pageUrl": "/leagues/109/overview/league-two"
+            },
+            "home": {
+              "name": "Fleetwood Town",
+              "id": "45723"
+            },
+            "status": {
+              "utcTime": "2026-10-10T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
               }
-            ]
+            },
+            "finished": false,
+            "away": {
+              "name": "Walsall",
+              "id": "10006"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2026-03-03T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/walsall-vs-fleetwood-town/pokrs4#4826444",
+            "league": {
+              "name": "League Two",
+              "id": "109",
+              "pageUrl": "/leagues/109/overview/league-two"
+            },
+            "home": {
+              "name": "Walsall",
+              "id": "10006"
+            },
+            "status": {
+              "utcTime": "2026-03-03T19:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Fleetwood Town",
+              "id": "45723"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-09-13T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/walsall-vs-fleetwood-town/pokrs4#4826234",
+            "league": {
+              "name": "League Two",
+              "id": "109",
+              "pageUrl": "/leagues/109/overview/league-two"
+            },
+            "home": {
+              "name": "Fleetwood Town",
+              "id": "45723"
+            },
+            "status": {
+              "utcTime": "2025-09-13T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Walsall",
+              "id": "10006"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-01-28T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/walsall-vs-fleetwood-town/pokrs4#4521285",
+            "league": {
+              "name": "League Two",
+              "id": "109",
+              "pageUrl": "/leagues/109/overview/league-two"
+            },
+            "home": {
+              "name": "Fleetwood Town",
+              "id": "45723"
+            },
+            "status": {
+              "utcTime": "2025-01-28T19:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Walsall",
+              "id": "10006"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2024-10-01T18:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/walsall-vs-fleetwood-town/pokrs4#4520719",
+            "league": {
+              "name": "League Two",
+              "id": "109",
+              "pageUrl": "/leagues/109/overview/league-two"
+            },
+            "home": {
+              "name": "Walsall",
+              "id": "10006"
+            },
+            "status": {
+              "utcTime": "2024-10-01T18:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 6",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Fleetwood Town",
+              "id": "45723"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2019-03-09T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/walsall-vs-fleetwood-town/pokrs4#2792858",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "Walsall",
+              "id": "10006"
+            },
+            "status": {
+              "utcTime": "2019-03-09T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Fleetwood Town",
+              "id": "45723"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2018-11-17T12:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/walsall-vs-fleetwood-town/pokrs4#2792636",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "Fleetwood Town",
+              "id": "45723"
+            },
+            "status": {
+              "utcTime": "2018-11-17T12:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Walsall",
+              "id": "10006"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2018-05-05T16:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/walsall-vs-fleetwood-town/pokrs4#2530280",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "Fleetwood Town",
+              "id": "45723"
+            },
+            "status": {
+              "utcTime": "2018-05-05T16:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Walsall",
+              "id": "10006"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2017-11-21T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/walsall-vs-fleetwood-town/pokrs4#2529964",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "Walsall",
+              "id": "10006"
+            },
+            "status": {
+              "utcTime": "2017-11-21T19:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "4 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Fleetwood Town",
+              "id": "45723"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2017-03-14T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/walsall-vs-fleetwood-town/pokrs4#2260291",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "Walsall",
+              "id": "10006"
+            },
+            "status": {
+              "utcTime": "2017-03-14T19:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Fleetwood Town",
+              "id": "45723"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2016-12-10T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/walsall-vs-fleetwood-town/pokrs4#2260079",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "Fleetwood Town",
+              "id": "45723"
+            },
+            "status": {
+              "utcTime": "2016-12-10T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Walsall",
+              "id": "10006"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2016-05-02T11:15:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/walsall-vs-fleetwood-town/pokrs4#1987637",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "Walsall",
+              "id": "10006"
+            },
+            "status": {
+              "utcTime": "2016-05-02T11:15:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Fleetwood Town",
+              "id": "45723"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2016-03-15T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/walsall-vs-fleetwood-town/pokrs4#1987332",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "Fleetwood Town",
+              "id": "45723"
+            },
+            "status": {
+              "utcTime": "2016-03-15T19:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Walsall",
+              "id": "10006"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2015-11-07T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/walsall-vs-fleetwood-town/pokrs4#2130910",
+            "league": {
+              "name": "FA Cup",
+              "id": "132",
+              "pageUrl": "/leagues/132/overview/fa-cup"
+            },
+            "home": {
+              "name": "Walsall",
+              "id": "10006"
+            },
+            "status": {
+              "utcTime": "2015-11-07T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Fleetwood Town",
+              "id": "45723"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2015-04-11T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/walsall-vs-fleetwood-town/pokrs4#1725408",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "Walsall",
+              "id": "10006"
+            },
+            "status": {
+              "utcTime": "2015-04-11T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Fleetwood Town",
+              "id": "45723"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2014-11-22T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/walsall-vs-fleetwood-town/pokrs4#1725123",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "Fleetwood Town",
+              "id": "45723"
+            },
+            "status": {
+              "utcTime": "2014-11-22T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Walsall",
+              "id": "10006"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2010-11-16T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/walsall-vs-fleetwood-town/pokrs4#946684",
+            "league": {
+              "name": "FA Cup",
+              "id": "132",
+              "pageUrl": "/leagues/132/overview/fa-cup"
+            },
+            "home": {
+              "name": "Walsall",
+              "id": "10006"
+            },
+            "status": {
+              "utcTime": "2010-11-16T19:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Fleetwood Town",
+              "id": "45723"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2010-11-06T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/walsall-vs-fleetwood-town/pokrs4#938267",
+            "league": {
+              "name": "FA Cup",
+              "id": "132",
+              "pageUrl": "/leagues/132/overview/fa-cup"
+            },
+            "home": {
+              "name": "Fleetwood Town",
+              "id": "45723"
+            },
+            "status": {
+              "utcTime": "2010-11-06T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Walsall",
+              "id": "10006"
+            }
           }
         ]
       },
-      "form": [
-        {
-          "team": "Walsall",
-          "events": [
-            {
-              "id": "401881337",
-              "date": "2026-12-05T15:00Z",
-              "opponent": "Crawley Town",
-              "score": "2-0",
-              "result": "L"
-            },
-            {
-              "id": "401881220",
-              "date": "2026-12-12T15:00Z",
-              "opponent": "Rotherham United",
-              "score": "2-0",
-              "result": "W"
-            },
-            {
-              "id": "401881206",
-              "date": "2026-12-19T15:00Z",
-              "opponent": "Shrewsbury Town",
-              "score": "2-1",
-              "result": "L"
-            },
-            {
-              "id": "401880699",
-              "date": "2026-12-26T15:00Z",
-              "opponent": "Bristol Rovers",
-              "score": "2-1",
-              "result": "W"
-            },
-            {
-              "id": "401880678",
-              "date": "2026-12-29T19:45Z",
-              "opponent": "Chesterfield",
-              "score": "2-1",
-              "result": "W"
-            }
-          ]
-        },
-        {
-          "team": "Cheltenham Town",
-          "events": [
-            {
-              "id": "401933817",
-              "date": "2026-12-05T15:00Z",
-              "opponent": "Chesterfield",
-              "score": "3-1",
-              "result": "L"
-            },
-            {
-              "id": "401881226",
-              "date": "2026-12-12T15:00Z",
-              "opponent": "Crewe Alexandra",
-              "score": "4-2",
-              "result": "W"
-            },
-            {
-              "id": "401881213",
-              "date": "2026-12-19T15:00Z",
-              "opponent": "Gillingham",
-              "score": "1-0",
-              "result": "L"
-            },
-            {
-              "id": "401880698",
-              "date": "2026-12-26T15:00Z",
-              "opponent": "Port Vale",
-              "score": "1-1",
-              "result": "D"
-            },
-            {
-              "id": "401880682",
-              "date": "2026-12-29T19:45Z",
-              "opponent": "Northampton Town",
-              "score": "1-0",
-              "result": "L"
-            }
-          ]
-        }
-      ],
-      "injuries": null
-    }
-  },
-  "_meta": {
-    "enricher": "v2-365scores-espn-only",
-    "scanned_at": "2026-12-31T03:01:02.724332+00:00",
-    "missing_fields": [
-      "lineup",
-      "score",
-      "injuries"
-    ]
+      "table": {
+        "leagueId": "109",
+        "url": "https://data.fotmob.com/historic/109/season/1000000505/table.fot.gz",
+        "teams": [
+          10006,
+          45723
+        ],
+        "tournamentNameForUrl": "League Two",
+        "parentLeagueId": 109,
+        "countryCode": "ENG"
+      },
+      "top_players": {
+        "homeTopPlayers": [],
+        "awayTopPlayers": []
+      },
+      "team_form": null,
+      "events": {
+        "ongoing": true,
+        "events": [],
+        "eventTypes": [
+          "Injuries"
+        ],
+        "penaltyShootoutEvents": null
+      }
+    },
+    "sofascore": null,
+    "scores365": null
   }
 }

@@ -4,538 +4,939 @@
   "home": "Málaga",
   "away": "Elche",
   "sources": {
-    "scores365": null,
-    "espn": {
-      "espn_id": "401882752",
-      "league": "esp.1",
-      "score": null,
-      "lineups": null,
-      "statistics": [
-        {
-          "team": "Málaga",
-          "homeAway": "home",
-          "statistics": [
+    "fotmob": {
+      "match_id": 5868185,
+      "lineup": {
+        "matchId": 5868185,
+        "lineupType": "unavailable",
+        "source": "enetpulse",
+        "availableFilters": [],
+        "homeTeam": {
+          "id": 9864,
+          "name": "Málaga",
+          "formation": "",
+          "starters": [],
+          "unavailable": [
             {
-              "name": "goalDifference",
-              "displayValue": "-28"
+              "id": 1187478,
+              "age": 26,
+              "name": "José Salinas",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "marketValue": 1582712,
+              "unavailability": {
+                "injuryId": 12,
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "José",
+              "lastName": "Salinas",
+              "nationalTeamId": 6720
             },
             {
-              "name": "totalGoals",
-              "displayValue": "15"
+              "id": 1317624,
+              "age": 23,
+              "name": "Dani Lorenzo",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "marketValue": 2261453,
+              "unavailability": {
+                "injuryId": 101,
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Dani",
+              "lastName": "Lorenzo",
+              "nationalTeamId": 6720
             },
             {
-              "name": "goalAssists",
-              "displayValue": "8"
+              "id": 1209421,
+              "age": 25,
+              "name": "Carlos Dotor",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "marketValue": 1157620,
+              "unavailability": {
+                "injuryId": 87,
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Carlos",
+              "lastName": "Dotor",
+              "nationalTeamId": 6720
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "43"
+              "id": 1717331,
+              "age": 22,
+              "name": "Rafita",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "marketValue": 1510136,
+              "unavailability": {
+                "injuryId": 42,
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "",
+              "lastName": "Rafita",
+              "nationalTeamId": 6720
+            },
+            {
+              "id": 1098594,
+              "age": 26,
+              "name": "Julen Lobete",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "marketValue": 716140,
+              "unavailability": {
+                "injuryId": 76,
+                "type": "injury",
+                "expectedReturn": "Out for season"
+              },
+              "firstName": "Julen",
+              "lastName": "Lobete",
+              "nationalTeamId": 6720
+            },
+            {
+              "id": 1669621,
+              "age": 19,
+              "name": "Aarón Ochoa",
+              "countryName": "Ireland",
+              "countryCode": "IRL",
+              "marketValue": 1486989,
+              "unavailability": {
+                "injuryId": 70,
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Aarón",
+              "lastName": "Ochoa",
+              "nationalTeamId": 5791
             }
           ]
         },
-        {
-          "team": "Elche",
-          "homeAway": "away",
-          "statistics": [
+        "awayTeam": {
+          "id": 10268,
+          "name": "Elche",
+          "formation": "",
+          "starters": [],
+          "unavailable": [
             {
-              "name": "goalDifference",
-              "displayValue": "-11"
+              "id": 881773,
+              "age": 28,
+              "name": "Gonzalo Villar",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "marketValue": 1306813,
+              "unavailability": {
+                "injuryId": 87,
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Gonzalo",
+              "lastName": "Villar",
+              "nationalTeamId": 6720
             },
             {
-              "name": "totalGoals",
-              "displayValue": "17"
+              "id": 291635,
+              "age": 36,
+              "name": "Pedro Bigas",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "marketValue": 347525,
+              "unavailability": {
+                "injuryId": 87,
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Pedro",
+              "lastName": "Bigas",
+              "nationalTeamId": 6720
             },
             {
-              "name": "goalAssists",
-              "displayValue": "12"
+              "id": 468931,
+              "age": 31,
+              "name": "Thomas Lemar",
+              "countryName": "France",
+              "countryCode": "FRA",
+              "marketValue": 1288627,
+              "unavailability": {
+                "injuryId": 42,
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Thomas",
+              "lastName": "Lemar",
+              "nationalTeamId": 6723
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "28"
+              "id": 1137497,
+              "age": 23,
+              "name": "Yago Santiago",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "marketValue": 905571,
+              "unavailability": {
+                "injuryId": 14,
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Yago",
+              "lastName": "Santiago",
+              "nationalTeamId": 6720
             }
           ]
         }
-      ],
-      "h2h": [
-        {
-          "title": "Málaga vs. Elche",
-          "summary": "ELC leads series 3-1-1",
-          "events": [
-            {
-              "id": "709721",
-              "date": "2025-05-25T16:30:00Z",
-              "competitors": [
-                {
-                  "team": "Elche",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": true
-                },
-                {
-                  "team": "Málaga",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "709352",
-              "date": "2024-09-28T19:00:00Z",
-              "competitors": [
-                {
-                  "team": "Málaga",
-                  "homeAway": "home",
-                  "score": "0",
-                  "winner": false
-                },
-                {
-                  "team": "Elche",
-                  "homeAway": "away",
-                  "score": "3",
-                  "winner": true
-                }
-              ]
-            },
-            {
-              "id": "550796",
-              "date": "2020-02-01T20:00:00Z",
-              "competitors": [
-                {
-                  "team": "Elche",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": true
-                },
-                {
-                  "team": "Málaga",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "550890",
-              "date": "2019-11-24T15:00:00Z",
-              "competitors": [
-                {
-                  "team": "Málaga",
-                  "homeAway": "home",
-                  "score": "3",
-                  "winner": false
-                },
-                {
-                  "team": "Elche",
-                  "homeAway": "away",
-                  "score": "3",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "522385",
-              "date": "2019-06-08T18:30:00Z",
-              "competitors": [
-                {
-                  "team": "Málaga",
-                  "homeAway": "home",
-                  "score": "3",
-                  "winner": true
-                },
-                {
-                  "team": "Elche",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "table": {
-        "header": "Spanish LALIGA Standings",
-        "groups": [
+      },
+      "stats": null,
+      "h2h": {
+        "summary": [
+          3,
+          1,
+          6
+        ],
+        "matches": [
           {
-            "name": null,
-            "entries": [
-              {
-                "team": "Barcelona",
-                "id": "83",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 1.0,
-                  "pointDifferential": 53.0,
-                  "points": 51.0,
-                  "ties": 0.0,
-                  "wins": 17.0,
-                  "rank": 1.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Real Madrid",
-                "id": "86",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 3.0,
-                  "pointDifferential": 33.0,
-                  "points": 43.0,
-                  "ties": 1.0,
-                  "wins": 14.0,
-                  "rank": 2.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Atlético Madrid",
-                "id": "1068",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 4.0,
-                  "pointDifferential": 17.0,
-                  "points": 38.0,
-                  "ties": 2.0,
-                  "wins": 12.0,
-                  "rank": 3.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Real Betis",
-                "id": "244",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 4.0,
-                  "pointDifferential": 4.0,
-                  "points": 31.0,
-                  "ties": 4.0,
-                  "wins": 9.0,
-                  "rank": 4.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Sevilla",
-                "id": "243",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 4.0,
-                  "pointDifferential": 9.0,
-                  "points": 29.0,
-                  "ties": 5.0,
-                  "wins": 8.0,
-                  "rank": 5.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Athletic Club",
-                "id": "93",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 4.0,
-                  "pointDifferential": 10.0,
-                  "points": 27.0,
-                  "ties": 6.0,
-                  "wins": 7.0,
-                  "rank": 6.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Villarreal",
-                "id": "102",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 6.0,
-                  "pointDifferential": 8.0,
-                  "points": 27.0,
-                  "ties": 3.0,
-                  "wins": 8.0,
-                  "rank": 7.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Real Sociedad",
-                "id": "89",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 9.0,
-                  "pointDifferential": -9.0,
-                  "points": 25.0,
-                  "ties": 1.0,
-                  "wins": 8.0,
-                  "rank": 8.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Alavés",
-                "id": "96",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 5.0,
-                  "pointDifferential": 3.0,
-                  "points": 24.0,
-                  "ties": 6.0,
-                  "wins": 6.0,
-                  "rank": 9.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Espanyol",
-                "id": "88",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 6.0,
-                  "pointDifferential": 2.0,
-                  "points": 21.0,
-                  "ties": 6.0,
-                  "wins": 5.0,
-                  "rank": 10.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Rayo Vallecano",
-                "id": "101",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 8.0,
-                  "pointDifferential": -11.0,
-                  "points": 21.0,
-                  "ties": 3.0,
-                  "wins": 6.0,
-                  "rank": 11.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Racing Santander",
-                "id": "87",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 8.0,
-                  "pointDifferential": -15.0,
-                  "points": 21.0,
-                  "ties": 3.0,
-                  "wins": 6.0,
-                  "rank": 12.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Deportivo",
-                "id": "90",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 6.0,
-                  "pointDifferential": -7.0,
-                  "points": 19.0,
-                  "ties": 7.0,
-                  "wins": 4.0,
-                  "rank": 13.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Osasuna",
-                "id": "97",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 8.0,
-                  "pointDifferential": -15.0,
-                  "points": 19.0,
-                  "ties": 4.0,
-                  "wins": 5.0,
-                  "rank": 14.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Valencia",
-                "id": "94",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 8.0,
-                  "pointDifferential": -10.0,
-                  "points": 17.0,
-                  "ties": 5.0,
-                  "wins": 4.0,
-                  "rank": 15.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Getafe",
-                "id": "2922",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 9.0,
-                  "pointDifferential": -17.0,
-                  "points": 16.0,
-                  "ties": 4.0,
-                  "wins": 4.0,
-                  "rank": 16.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Celta Vigo",
-                "id": "85",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 7.0,
-                  "pointDifferential": -7.0,
-                  "points": 14.0,
-                  "ties": 8.0,
-                  "wins": 2.0,
-                  "rank": 17.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Levante",
-                "id": "1538",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 8.0,
-                  "pointDifferential": -9.0,
-                  "points": 13.0,
-                  "ties": 7.0,
-                  "wins": 2.0,
-                  "rank": 18.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Elche",
-                "id": "3751",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 9.0,
-                  "pointDifferential": -11.0,
-                  "points": 12.0,
-                  "ties": 6.0,
-                  "wins": 2.0,
-                  "rank": 19.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Málaga",
-                "id": "99",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 12.0,
-                  "pointDifferential": -28.0,
-                  "points": 5.0,
-                  "ties": 5.0,
-                  "wins": 0.0,
-                  "rank": 20.0,
-                  "overall": null
-                }
+            "time": {
+              "utcTime": "2027-03-07T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/malaga-vs-elche/3cnw4i#5868274",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Elche",
+              "id": "10268"
+            },
+            "status": {
+              "utcTime": "2027-03-07T14:00:00.000Z",
+              "timezone": "UTC",
+              "started": false,
+              "cancelled": false,
+              "finished": false
+            },
+            "finished": false,
+            "away": {
+              "name": "Málaga",
+              "id": "9864"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-05-25T16:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/malaga-vs-elche/3cnw4i#4522277",
+            "league": {
+              "name": "LaLiga2",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/laliga2"
+            },
+            "home": {
+              "name": "Elche",
+              "id": "10268"
+            },
+            "status": {
+              "utcTime": "2025-05-25T16:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
               }
-            ]
+            },
+            "finished": false,
+            "away": {
+              "name": "Málaga",
+              "id": "9864"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2024-09-28T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/malaga-vs-elche/3cnw4i#4521873",
+            "league": {
+              "name": "LaLiga2",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/laliga2"
+            },
+            "home": {
+              "name": "Málaga",
+              "id": "9864"
+            },
+            "status": {
+              "utcTime": "2024-09-28T19:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 3",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Elche",
+              "id": "10268"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2020-02-01T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/malaga-vs-elche/3cnw4i#3094522",
+            "league": {
+              "name": "LaLiga2",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/laliga2"
+            },
+            "home": {
+              "name": "Elche",
+              "id": "10268"
+            },
+            "status": {
+              "utcTime": "2020-02-01T20:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Málaga",
+              "id": "9864"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2019-11-24T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/malaga-vs-elche/3cnw4i#3094428",
+            "league": {
+              "name": "LaLiga2",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/laliga2"
+            },
+            "home": {
+              "name": "Málaga",
+              "id": "9864"
+            },
+            "status": {
+              "utcTime": "2019-11-24T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 3",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Elche",
+              "id": "10268"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2019-06-08T18:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/malaga-vs-elche/3cnw4i#2845842",
+            "league": {
+              "name": "LaLiga2",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/laliga2"
+            },
+            "home": {
+              "name": "Málaga",
+              "id": "9864"
+            },
+            "status": {
+              "utcTime": "2019-06-08T18:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Elche",
+              "id": "10268"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2018-10-19T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/malaga-vs-elche/3cnw4i#2845494",
+            "league": {
+              "name": "LaLiga2",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/laliga2"
+            },
+            "home": {
+              "name": "Elche",
+              "id": "10268"
+            },
+            "status": {
+              "utcTime": "2018-10-19T19:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Málaga",
+              "id": "9864"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2015-05-03T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/malaga-vs-elche/3cnw4i#1778374",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Málaga",
+              "id": "9864"
+            },
+            "status": {
+              "utcTime": "2015-05-03T19:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Elche",
+              "id": "10268"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2014-12-21T18:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/malaga-vs-elche/3cnw4i#1778184",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Elche",
+              "id": "10268"
+            },
+            "status": {
+              "utcTime": "2014-12-21T18:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Málaga",
+              "id": "9864"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2014-05-03T16:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/malaga-vs-elche/3cnw4i#1506163",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Málaga",
+              "id": "9864"
+            },
+            "status": {
+              "utcTime": "2014-05-03T16:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Elche",
+              "id": "10268"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2013-12-20T19:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/malaga-vs-elche/3cnw4i#1505973",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Elche",
+              "id": "10268"
+            },
+            "status": {
+              "utcTime": "2013-12-20T19:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Málaga",
+              "id": "9864"
+            }
           }
         ]
       },
-      "form": [
-        {
-          "team": "Málaga",
-          "events": [
-            {
-              "id": "401936407",
-              "date": "2026-12-03T20:00Z",
-              "opponent": "Coria",
-              "score": "2-0",
-              "result": "W"
+      "table": {
+        "leagueId": "87",
+        "url": "https://data.fotmob.com/historic/87/season/38843/table.fot.gz",
+        "teams": [
+          9864,
+          10268
+        ],
+        "tournamentNameForUrl": "LaLiga",
+        "parentLeagueId": 87,
+        "countryCode": "ESP"
+      },
+      "top_players": {
+        "homeTopPlayers": [],
+        "awayTopPlayers": []
+      },
+      "team_form": [
+        [
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/189807.png",
+            "linkToMatch": "/matches/malaga-vs-cd-coria/95oelkc#1000024665",
+            "date": {
+              "utcTime": "2026-12-03T20:00:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401882778",
-              "date": "2026-12-07T20:00Z",
-              "opponent": "Sevilla",
-              "score": "6-1",
-              "result": "L"
+            "teamPageUrl": "/teams/189807/overview/cd-coria",
+            "tooltipText": {
+              "utcTime": "2026-12-03T20:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "CD Coria",
+              "homeTeamId": 189807,
+              "homeScore": "0",
+              "awayTeam": "Málaga",
+              "awayTeamId": 9864,
+              "awayScore": "2"
             },
-            {
-              "id": "401882770",
-              "date": "2026-12-12T17:30Z",
-              "opponent": "Barcelona",
-              "score": "6-0",
-              "result": "L"
+            "score": "0 - 2",
+            "home": {
+              "id": "189807",
+              "name": "CD Coria",
+              "isOurTeam": false
             },
-            {
-              "id": "401938086",
-              "date": "2026-12-15T18:00Z",
-              "opponent": "CE Europa",
-              "score": "1-0",
-              "result": "L"
-            },
-            {
-              "id": "401882759",
-              "date": "2026-12-20T13:00Z",
-              "opponent": "Rayo Vallecano",
-              "score": "3-2",
-              "result": "L"
+            "away": {
+              "id": "9864",
+              "name": "Málaga",
+              "isOurTeam": true
             }
-          ]
-        },
-        {
-          "team": "Elche",
-          "events": [
-            {
-              "id": "401882793",
-              "date": "2026-11-28T17:30Z",
-              "opponent": "Atlético Madrid",
-              "score": "3-2",
-              "result": "L"
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8302.png",
+            "linkToMatch": "/matches/sevilla-vs-malaga/2q8yt1#5868159",
+            "date": {
+              "utcTime": "2026-12-07T20:00:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401936408",
-              "date": "2026-12-01T20:00Z",
-              "opponent": "FC Cartagena",
-              "score": "4-3",
-              "result": "L"
+            "teamPageUrl": "/teams/8302/overview/sevilla",
+            "tooltipText": {
+              "utcTime": "2026-12-07T20:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Sevilla",
+              "homeTeamId": 8302,
+              "homeScore": "6",
+              "awayTeam": "Málaga",
+              "awayTeamId": 9864,
+              "awayScore": "1"
             },
-            {
-              "id": "401882781",
-              "date": "2026-12-06T13:00Z",
-              "opponent": "Osasuna",
-              "score": "2-0",
-              "result": "L"
+            "score": "6 - 1",
+            "home": {
+              "id": "8302",
+              "name": "Sevilla",
+              "isOurTeam": false
             },
-            {
-              "id": "401882773",
-              "date": "2026-12-11T20:00Z",
-              "opponent": "Sevilla",
-              "score": "0-0",
-              "result": "D"
-            },
-            {
-              "id": "401882766",
-              "date": "2026-12-20T17:30Z",
-              "opponent": "Alavés",
-              "score": "2-0",
-              "result": "L"
+            "away": {
+              "id": "9864",
+              "name": "Málaga",
+              "isOurTeam": true
             }
-          ]
-        }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8634.png",
+            "linkToMatch": "/matches/barcelona-vs-malaga/2tvf3f#5868167",
+            "date": {
+              "utcTime": "2026-12-12T17:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8634/overview/barcelona",
+            "tooltipText": {
+              "utcTime": "2026-12-12T17:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Málaga",
+              "homeTeamId": 9864,
+              "homeScore": "0",
+              "awayTeam": "Barcelona",
+              "awayTeamId": 8634,
+              "awayScore": "6"
+            },
+            "score": "0 - 6",
+            "home": {
+              "id": "9864",
+              "name": "Málaga",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8634",
+              "name": "Barcelona",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/189639.png",
+            "linkToMatch": "/matches/malaga-vs-ce-europa/954fx40#1000025107",
+            "date": {
+              "utcTime": "2026-12-15T18:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/189639/overview/ce-europa",
+            "tooltipText": {
+              "utcTime": "2026-12-15T18:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "CE Europa",
+              "homeTeamId": 189639,
+              "homeScore": "1",
+              "awayTeam": "Málaga",
+              "awayTeamId": 9864,
+              "awayScore": "0"
+            },
+            "score": "1 - 0",
+            "home": {
+              "id": "189639",
+              "name": "CE Europa",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "9864",
+              "name": "Málaga",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8370.png",
+            "linkToMatch": "/matches/rayo-vallecano-vs-malaga/2qzhrr#5868178",
+            "date": {
+              "utcTime": "2026-12-20T13:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8370/overview/rayo-vallecano",
+            "tooltipText": {
+              "utcTime": "2026-12-20T13:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Rayo Vallecano",
+              "homeTeamId": 8370,
+              "homeScore": "3",
+              "awayTeam": "Málaga",
+              "awayTeamId": 9864,
+              "awayScore": "2"
+            },
+            "score": "3 - 2",
+            "home": {
+              "id": "8370",
+              "name": "Rayo Vallecano",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "9864",
+              "name": "Málaga",
+              "isOurTeam": true
+            }
+          }
+        ],
+        [
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9906.png",
+            "linkToMatch": "/matches/atletico-madrid-vs-elche/3d61a3#5868144",
+            "date": {
+              "utcTime": "2026-11-28T17:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9906/overview/atletico-madrid",
+            "tooltipText": {
+              "utcTime": "2026-11-28T17:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Elche",
+              "homeTeamId": 10268,
+              "homeScore": "2",
+              "awayTeam": "Atlético Madrid",
+              "awayTeamId": 9906,
+              "awayScore": "3"
+            },
+            "score": "2 - 3",
+            "home": {
+              "id": "10268",
+              "name": "Elche",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "9906",
+              "name": "Atlético Madrid",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8554.png",
+            "linkToMatch": "/matches/cartagena-vs-elche/2xgz7j#1000024664",
+            "date": {
+              "utcTime": "2026-12-01T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8554/overview/cartagena",
+            "tooltipText": {
+              "utcTime": "2026-12-01T20:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Cartagena",
+              "homeTeamId": 8554,
+              "homeScore": "4",
+              "awayTeam": "Elche",
+              "awayTeamId": 10268,
+              "awayScore": "3"
+            },
+            "score": "4 - 3",
+            "home": {
+              "id": "8554",
+              "name": "Cartagena",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "10268",
+              "name": "Elche",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8371.png",
+            "linkToMatch": "/matches/osasuna-vs-elche/2vfi6j#5868156",
+            "date": {
+              "utcTime": "2026-12-06T13:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8371/overview/osasuna",
+            "tooltipText": {
+              "utcTime": "2026-12-06T13:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Osasuna",
+              "homeTeamId": 8371,
+              "homeScore": "2",
+              "awayTeam": "Elche",
+              "awayTeamId": 10268,
+              "awayScore": "0"
+            },
+            "score": "2 - 0",
+            "home": {
+              "id": "8371",
+              "name": "Osasuna",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "10268",
+              "name": "Elche",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8302.png",
+            "linkToMatch": "/matches/sevilla-vs-elche/2unzl1#5868164",
+            "date": {
+              "utcTime": "2026-12-11T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8302/overview/sevilla",
+            "tooltipText": {
+              "utcTime": "2026-12-11T20:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Elche",
+              "homeTeamId": 10268,
+              "homeScore": "0",
+              "awayTeam": "Sevilla",
+              "awayTeamId": 8302,
+              "awayScore": "0"
+            },
+            "score": "0 - 0",
+            "home": {
+              "id": "10268",
+              "name": "Elche",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8302",
+              "name": "Sevilla",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9866.png",
+            "linkToMatch": "/matches/deportivo-alaves-vs-elche/3cor73#5868171",
+            "date": {
+              "utcTime": "2026-12-20T17:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9866/overview/deportivo-alaves",
+            "tooltipText": {
+              "utcTime": "2026-12-20T17:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Deportivo Alavés",
+              "homeTeamId": 9866,
+              "homeScore": "2",
+              "awayTeam": "Elche",
+              "awayTeamId": 10268,
+              "awayScore": "0"
+            },
+            "score": "2 - 0",
+            "home": {
+              "id": "9866",
+              "name": "Deportivo Alavés",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "10268",
+              "name": "Elche",
+              "isOurTeam": true
+            }
+          }
+        ]
       ],
-      "injuries": null
-    }
-  },
-  "_meta": {
-    "enricher": "v2-365scores-espn-only",
-    "scanned_at": "2026-12-31T03:01:37.855945+00:00",
-    "missing_fields": [
-      "lineup",
-      "score",
-      "injuries"
-    ]
+      "events": {
+        "ongoing": true,
+        "events": [],
+        "eventTypes": [
+          "Injuries"
+        ],
+        "penaltyShootoutEvents": null
+      }
+    },
+    "sofascore": null,
+    "scores365": null
   }
 }

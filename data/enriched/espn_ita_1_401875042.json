@@ -4,520 +4,1314 @@
   "home": "Torino",
   "away": "Venezia",
   "sources": {
-    "scores365": null,
-    "espn": {
-      "espn_id": "401875042",
-      "league": "ita.1",
-      "score": null,
-      "lineups": null,
-      "statistics": [
-        {
-          "team": "Torino",
-          "homeAway": "home",
-          "statistics": [
+    "fotmob": {
+      "match_id": 5749808,
+      "lineup": {
+        "matchId": 5749808,
+        "lineupType": "predicted",
+        "source": "enetpulse",
+        "availableFilters": [
+          "marketValue",
+          "age",
+          "country"
+        ],
+        "homeTeam": {
+          "id": 9804,
+          "name": "Torino",
+          "formation": "3-5-2",
+          "starters": [
             {
-              "name": "goalDifference",
-              "displayValue": "-3"
+              "id": 637656,
+              "age": 29,
+              "name": "Lucas Perri",
+              "positionId": 11,
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "20",
+              "countryName": "Brazil",
+              "countryCode": "BRA",
+              "horizontalLayout": {
+                "x": 0.1,
+                "y": 0.5,
+                "height": 0.195,
+                "width": 0.2
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.1,
+                "height": 0.2,
+                "width": 1
+              },
+              "marketValue": 10505419,
+              "firstName": "Lucas",
+              "lastName": "Perri",
+              "nationalTeamId": 8256,
+              "rankings": null
             },
             {
-              "name": "totalGoals",
-              "displayValue": "22"
+              "id": 941953,
+              "age": 27,
+              "name": "Saúl Coco",
+              "positionId": 33,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "23",
+              "countryName": "Equatorial Guinea",
+              "countryCode": "EQG",
+              "horizontalLayout": {
+                "x": 0.357,
+                "y": 0.79,
+                "height": 0.195,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.21,
+                "y": 0.357,
+                "height": 0.2,
+                "width": 0.29
+              },
+              "marketValue": 7361590,
+              "firstName": "Saúl",
+              "lastName": "Coco",
+              "nationalTeamId": 8323,
+              "rankings": null
             },
             {
-              "name": "goalAssists",
-              "displayValue": "15"
+              "id": 239350,
+              "age": 34,
+              "name": "Cristiano Biraghi",
+              "positionId": 35,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "3",
+              "countryName": "Italy",
+              "countryCode": "ITA",
+              "horizontalLayout": {
+                "x": 0.357,
+                "y": 0.5,
+                "height": 0.195,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.357,
+                "height": 0.2,
+                "width": 0.29
+              },
+              "marketValue": 391419,
+              "firstName": "Cristiano",
+              "lastName": "Biraghi",
+              "nationalTeamId": 8204,
+              "rankings": null
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "25"
+              "id": 1112684,
+              "age": 25,
+              "name": "Nathan Patterson",
+              "positionId": 37,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "2",
+              "countryName": "Scotland",
+              "countryCode": "SCO",
+              "horizontalLayout": {
+                "x": 0.357,
+                "y": 0.21,
+                "height": 0.195,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.79,
+                "y": 0.357,
+                "height": 0.2,
+                "width": 0.29
+              },
+              "marketValue": 5353274,
+              "firstName": "Nathan",
+              "lastName": "Patterson",
+              "nationalTeamId": 8498,
+              "rankings": null
+            },
+            {
+              "id": 1110045,
+              "age": 24,
+              "name": "Gaetano Oristanio",
+              "positionId": 71,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "11",
+              "countryName": "Italy",
+              "countryCode": "ITA",
+              "horizontalLayout": {
+                "x": 0.613,
+                "y": 0.89,
+                "height": 0.195,
+                "width": 0.773
+              },
+              "verticalLayout": {
+                "x": 0.11,
+                "y": 0.613,
+                "height": 0.2,
+                "width": 0.195
+              },
+              "marketValue": 5752583,
+              "firstName": "Gaetano",
+              "lastName": "Oristanio",
+              "nationalTeamId": 8204,
+              "rankings": null
+            },
+            {
+              "id": 1339372,
+              "age": 23,
+              "name": "Cesare Casadei",
+              "positionId": 73,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "22",
+              "countryName": "Italy",
+              "countryCode": "ITA",
+              "horizontalLayout": {
+                "x": 0.613,
+                "y": 0.695,
+                "height": 0.195,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.305,
+                "y": 0.613,
+                "height": 0.2,
+                "width": 0.195
+              },
+              "marketValue": 18150656,
+              "firstName": "Cesare",
+              "lastName": "Casadei",
+              "nationalTeamId": 8204,
+              "rankings": null
+            },
+            {
+              "id": 705484,
+              "age": 28,
+              "name": "Eray Cömert",
+              "positionId": 75,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "5",
+              "countryName": "Switzerland",
+              "countryCode": "SUI",
+              "horizontalLayout": {
+                "x": 0.613,
+                "y": 0.5,
+                "height": 0.195,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.613,
+                "height": 0.2,
+                "width": 0.195
+              },
+              "marketValue": 1743179,
+              "firstName": "Eray",
+              "lastName": "Cömert",
+              "nationalTeamId": 6717,
+              "rankings": null
+            },
+            {
+              "id": 1014980,
+              "age": 27,
+              "name": "Daniel Bragança",
+              "positionId": 77,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "21",
+              "countryName": "Portugal",
+              "countryCode": "POR",
+              "horizontalLayout": {
+                "x": 0.613,
+                "y": 0.305,
+                "height": 0.195,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.695,
+                "y": 0.613,
+                "height": 0.2,
+                "width": 0.195
+              },
+              "marketValue": 6065119,
+              "firstName": "Daniel",
+              "lastName": "Bragança",
+              "nationalTeamId": 8361,
+              "rankings": null
+            },
+            {
+              "id": 1421505,
+              "age": 22,
+              "name": "Gvidas Gineitis",
+              "positionId": 79,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "66",
+              "countryName": "Lithuania",
+              "countryCode": "LTU",
+              "horizontalLayout": {
+                "x": 0.613,
+                "y": 0.11,
+                "height": 0.195,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.89,
+                "y": 0.613,
+                "height": 0.2,
+                "width": 0.195
+              },
+              "marketValue": 6033484,
+              "firstName": "Gvidas",
+              "lastName": "Gineitis",
+              "nationalTeamId": 8254,
+              "rankings": null
+            },
+            {
+              "id": 599353,
+              "age": 30,
+              "name": "Ché Adams",
+              "positionId": 104,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "19",
+              "countryName": "Scotland",
+              "countryCode": "SCO",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.7,
+                "height": 0.195,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.3,
+                "y": 0.87,
+                "height": 0.2,
+                "width": 0.4
+              },
+              "marketValue": 2357426,
+              "firstName": "Ché",
+              "lastName": "Adams",
+              "nationalTeamId": 8498,
+              "rankings": null
+            },
+            {
+              "id": 469615,
+              "age": 31,
+              "name": "Giovanni Simeone",
+              "positionId": 106,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "18",
+              "countryName": "Argentina",
+              "countryCode": "ARG",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.3,
+                "height": 0.195,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.7,
+                "y": 0.87,
+                "height": 0.2,
+                "width": 0.4
+              },
+              "marketValue": 5570490,
+              "firstName": "Giovanni",
+              "lastName": "Simeone",
+              "nationalTeamId": 6706,
+              "rankings": null
             }
-          ]
+          ],
+          "coach": {
+            "id": 39555,
+            "age": 40,
+            "name": "Ignazio Abate",
+            "countryName": "Italy",
+            "countryCode": "ITA",
+            "firstName": "Ignazio",
+            "lastName": "Abate",
+            "nationalTeamId": 8204,
+            "primaryTeamId": 9804,
+            "primaryTeamName": "Torino",
+            "usualPlayingPositionId": null,
+            "isCoach": true
+          },
+          "unavailable": [
+            {
+              "id": 750880,
+              "age": 30,
+              "name": "Ardian Ismajli",
+              "positionId": 1000,
+              "countryName": "Albania",
+              "countryCode": "ALB",
+              "marketValue": 2226711,
+              "unavailability": {
+                "injuryId": 69,
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Ardian",
+              "lastName": "Ismajli",
+              "nationalTeamId": 10024
+            },
+            {
+              "id": 1231029,
+              "age": 24,
+              "name": "Rafik Belghali",
+              "positionId": 1000,
+              "countryName": "Algeria",
+              "countryCode": "ALG",
+              "marketValue": 9787130,
+              "unavailability": {
+                "injuryId": 32,
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Rafik",
+              "lastName": "Belghali",
+              "nationalTeamId": 6317
+            },
+            {
+              "id": 577911,
+              "age": 29,
+              "name": "Rolando Mandragora",
+              "positionId": 1000,
+              "countryName": "Italy",
+              "countryCode": "ITA",
+              "marketValue": 6997802,
+              "unavailability": {
+                "injuryId": 69,
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Rolando",
+              "lastName": "Mandragora",
+              "nationalTeamId": 8204
+            },
+            {
+              "id": 116555,
+              "age": 35,
+              "name": "Duván Zapata",
+              "positionId": 1000,
+              "countryName": "Colombia",
+              "countryCode": "COL",
+              "marketValue": 1553300,
+              "unavailability": {
+                "injuryId": 87,
+                "type": "injury",
+                "expectedReturn": "Doubtful"
+              },
+              "firstName": "Duván",
+              "lastName": "Zapata",
+              "nationalTeamId": 8258
+            }
+          ],
+          "averageStarterAge": 27.8,
+          "totalStarterMarketValue": 69284639
         },
-        {
-          "team": "Venezia",
-          "homeAway": "away",
-          "statistics": [
+        "awayTeam": {
+          "id": 7881,
+          "name": "Venezia",
+          "formation": "3-4-2-1",
+          "starters": [
             {
-              "name": "goalDifference",
-              "displayValue": "-17"
+              "id": 1130600,
+              "age": 24,
+              "name": "Filip Stanković",
+              "positionId": 11,
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "1",
+              "countryName": "Serbia",
+              "countryCode": "SRB",
+              "horizontalLayout": {
+                "x": 0.1,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.1,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 8970326,
+              "firstName": "Filip",
+              "lastName": "Stanković",
+              "nationalTeamId": 8205,
+              "rankings": null
             },
             {
-              "name": "totalGoals",
-              "displayValue": "11"
+              "id": 1298186,
+              "age": 23,
+              "name": "Redouane Halhal",
+              "positionId": 33,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "25",
+              "countryName": "Morocco",
+              "countryCode": "MAR",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.79,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.21,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.29
+              },
+              "marketValue": 5914608,
+              "firstName": "Redouane",
+              "lastName": "Halhal",
+              "nationalTeamId": 6262,
+              "rankings": null
             },
             {
-              "name": "goalAssists",
-              "displayValue": "10"
+              "id": 1605748,
+              "age": 23,
+              "name": "Matías Moreno",
+              "positionId": 35,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "2",
+              "countryName": "Argentina",
+              "countryCode": "ARG",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.29
+              },
+              "marketValue": 9317374,
+              "firstName": "Matías",
+              "lastName": "Moreno",
+              "nationalTeamId": 6706,
+              "rankings": null
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "28"
+              "id": 951765,
+              "age": 25,
+              "name": "Armel Bella-Kotchap",
+              "positionId": 37,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "17",
+              "countryName": "Germany",
+              "countryCode": "GER",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.21,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.79,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.29
+              },
+              "marketValue": 7210719,
+              "firstName": "Armel",
+              "lastName": "Bella-Kotchap",
+              "nationalTeamId": 8570,
+              "rankings": null
+            },
+            {
+              "id": 1290968,
+              "age": 24,
+              "name": "Antoine Hainaut",
+              "positionId": 62,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "18",
+              "countryName": "France",
+              "countryCode": "FRA",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 2885720,
+              "firstName": "Antoine",
+              "lastName": "Hainaut",
+              "nationalTeamId": 6723,
+              "rankings": null
+            },
+            {
+              "id": 651435,
+              "age": 30,
+              "name": "Toma Bašić",
+              "positionId": 64,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "26",
+              "countryName": "Croatia",
+              "countryCode": "CRO",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 2118714,
+              "firstName": "Toma",
+              "lastName": "Bašić",
+              "nationalTeamId": 10155,
+              "rankings": null
+            },
+            {
+              "id": 1592168,
+              "age": 22,
+              "name": "Matteo Dagasso",
+              "positionId": 66,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "30",
+              "countryName": "Italy",
+              "countryCode": "ITA",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 4512166,
+              "firstName": "Matteo",
+              "lastName": "Dagasso",
+              "nationalTeamId": 8204,
+              "rankings": null
+            },
+            {
+              "id": 414232,
+              "age": 33,
+              "name": "Ridgeciano Haps",
+              "positionId": 68,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "5",
+              "countryName": "Suriname",
+              "countryCode": "SUR",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 578571,
+              "firstName": "Ridgeciano",
+              "lastName": "Haps",
+              "nationalTeamId": 127411,
+              "rankings": null
+            },
+            {
+              "id": 1665438,
+              "age": 18,
+              "name": "Toni Fernández",
+              "positionId": 84,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "77",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.7,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.3,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "firstName": "Toni",
+              "lastName": "Fernández",
+              "nationalTeamId": 6720,
+              "rankings": null
+            },
+            {
+              "id": 924431,
+              "age": 24,
+              "name": "Gianluca Busio",
+              "positionId": 86,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "6",
+              "countryName": "USA",
+              "countryCode": "USA",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.3,
+                "height": 0.25,
+                "width": 0.193
+              },
+              "verticalLayout": {
+                "x": 0.7,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 9426600,
+              "firstName": "Gianluca",
+              "lastName": "Busio",
+              "nationalTeamId": 6713,
+              "rankings": null
+            },
+            {
+              "id": 958640,
+              "age": 26,
+              "name": "Akor Adams",
+              "positionId": 105,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "45",
+              "countryName": "Nigeria",
+              "countryCode": "NGA",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.87,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 16629841,
+              "firstName": "Akor",
+              "lastName": "Adams",
+              "nationalTeamId": 6346,
+              "rankings": null
             }
-          ]
-        }
-      ],
-      "h2h": [
-        {
-          "title": "Torino vs. Venezia",
-          "summary": "Series tied 1-1-2",
-          "events": [
+          ],
+          "coach": {
+            "id": 42451,
+            "age": 53,
+            "name": "Davide Nicola",
+            "countryName": "Italy",
+            "countryCode": "ITA",
+            "firstName": "Davide",
+            "lastName": "Nicola",
+            "nationalTeamId": 8204,
+            "primaryTeamId": 7881,
+            "primaryTeamName": "Venezia",
+            "usualPlayingPositionId": null,
+            "isCoach": true
+          },
+          "unavailable": [
             {
-              "id": "712460",
-              "date": "2025-05-02T18:45:00Z",
-              "competitors": [
-                {
-                  "team": "Torino",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": false
-                },
-                {
-                  "team": "Venezia",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
+              "id": 1072710,
+              "age": 26,
+              "name": "Bartol Franjić",
+              "positionId": 1000,
+              "countryName": "Croatia",
+              "countryCode": "CRO",
+              "marketValue": 674553,
+              "unavailability": {
+                "injuryId": 32,
+                "type": "injury",
+                "expectedReturn": "Doubtful"
+              },
+              "firstName": "Bartol",
+              "lastName": "Franjić",
+              "nationalTeamId": 10155
             },
             {
-              "id": "712142",
-              "date": "2024-08-30T16:30:00Z",
-              "competitors": [
-                {
-                  "team": "Venezia",
-                  "homeAway": "home",
-                  "score": "0",
-                  "winner": false
-                },
-                {
-                  "team": "Torino",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": true
-                }
-              ]
+              "id": 197352,
+              "age": 35,
+              "name": "Juan Jesus",
+              "positionId": 1100,
+              "countryName": "Brazil",
+              "countryCode": "BRA",
+              "marketValue": 837916,
+              "unavailability": {
+                "type": "suspension",
+                "expectedReturn": "Early January 2027",
+                "expectedReturnDate": "2027-01-02T15:30:00Z"
+              },
+              "firstName": "Juan",
+              "lastName": "Jesus",
+              "nationalTeamId": 8256
             },
             {
-              "id": "614685",
-              "date": "2022-02-12T19:45:00Z",
-              "competitors": [
-                {
-                  "team": "Torino",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": false
-                },
-                {
-                  "team": "Venezia",
-                  "homeAway": "away",
-                  "score": "2",
-                  "winner": true
-                }
-              ]
-            },
-            {
-              "id": "614875",
-              "date": "2021-09-27T18:45:00Z",
-              "competitors": [
-                {
-                  "team": "Venezia",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": false
-                },
-                {
-                  "team": "Torino",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
+              "id": 782703,
+              "age": 28,
+              "name": "Marin Šverko",
+              "positionId": 1000,
+              "countryName": "Croatia",
+              "countryCode": "CRO",
+              "marketValue": 1197028,
+              "unavailability": {
+                "injuryId": 69,
+                "type": "injury",
+                "expectedReturn": "Unknown"
+              },
+              "firstName": "Marin",
+              "lastName": "Šverko",
+              "nationalTeamId": 10155
             }
-          ]
+          ],
+          "averageStarterAge": 25.3,
+          "totalStarterMarketValue": 67564639
         }
-      ],
-      "table": {
-        "header": "Italian Serie A Standings",
-        "groups": [
+      },
+      "stats": null,
+      "h2h": {
+        "summary": [
+          1,
+          2,
+          1
+        ],
+        "matches": [
           {
-            "name": null,
-            "entries": [
-              {
-                "team": "Lazio",
-                "id": "112",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 0.0,
-                  "pointDifferential": 25.0,
-                  "points": 42.0,
-                  "ties": 3.0,
-                  "wins": 13.0,
-                  "rank": 1.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Internazionale",
-                "id": "110",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 1.0,
-                  "pointDifferential": 23.0,
-                  "points": 37.0,
-                  "ties": 4.0,
-                  "wins": 11.0,
-                  "rank": 2.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "AC Milan",
-                "id": "103",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 1.0,
-                  "pointDifferential": 16.0,
-                  "points": 35.0,
-                  "ties": 5.0,
-                  "wins": 10.0,
-                  "rank": 3.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "AS Roma",
-                "id": "104",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 3.0,
-                  "pointDifferential": 24.0,
-                  "points": 33.0,
-                  "ties": 3.0,
-                  "wins": 10.0,
-                  "rank": 4.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Como",
-                "id": "2572",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 3.0,
-                  "pointDifferential": 12.0,
-                  "points": 33.0,
-                  "ties": 3.0,
-                  "wins": 10.0,
-                  "rank": 5.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Juventus",
-                "id": "111",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 5.0,
-                  "pointDifferential": 10.0,
-                  "points": 27.0,
-                  "ties": 3.0,
-                  "wins": 8.0,
-                  "rank": 6.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Frosinone",
-                "id": "4057",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 5.0,
-                  "pointDifferential": 5.0,
-                  "points": 27.0,
-                  "ties": 3.0,
-                  "wins": 8.0,
-                  "rank": 7.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Bologna",
-                "id": "107",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 5.0,
-                  "pointDifferential": 4.0,
-                  "points": 25.0,
-                  "ties": 4.0,
-                  "wins": 7.0,
-                  "rank": 8.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Atalanta",
-                "id": "105",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 5.0,
-                  "pointDifferential": 1.0,
-                  "points": 23.0,
-                  "ties": 5.0,
-                  "wins": 6.0,
-                  "rank": 9.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Napoli",
-                "id": "114",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 5.0,
-                  "pointDifferential": 4.0,
-                  "points": 21.0,
-                  "ties": 6.0,
-                  "wins": 5.0,
-                  "rank": 10.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Torino",
-                "id": "239",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 7.0,
-                  "pointDifferential": -3.0,
-                  "points": 19.0,
-                  "ties": 4.0,
-                  "wins": 5.0,
-                  "rank": 11.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Monza",
-                "id": "4007",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 9.0,
-                  "pointDifferential": -5.0,
-                  "points": 19.0,
-                  "ties": 1.0,
-                  "wins": 6.0,
-                  "rank": 12.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Cagliari",
-                "id": "2925",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 9.0,
-                  "pointDifferential": -11.0,
-                  "points": 17.0,
-                  "ties": 2.0,
-                  "wins": 5.0,
-                  "rank": 13.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Genoa",
-                "id": "3263",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 9.0,
-                  "pointDifferential": -12.0,
-                  "points": 17.0,
-                  "ties": 2.0,
-                  "wins": 5.0,
-                  "rank": 14.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Sassuolo",
-                "id": "3997",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 9.0,
-                  "pointDifferential": -12.0,
-                  "points": 15.0,
-                  "ties": 3.0,
-                  "wins": 4.0,
-                  "rank": 15.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Lecce",
-                "id": "113",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 11.0,
-                  "pointDifferential": -18.0,
-                  "points": 13.0,
-                  "ties": 1.0,
-                  "wins": 4.0,
-                  "rank": 16.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Fiorentina",
-                "id": "109",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 10.0,
-                  "pointDifferential": -13.0,
-                  "points": 12.0,
-                  "ties": 3.0,
-                  "wins": 3.0,
-                  "rank": 17.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Udinese",
-                "id": "118",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 10.0,
-                  "pointDifferential": -15.0,
-                  "points": 12.0,
-                  "ties": 3.0,
-                  "wins": 3.0,
-                  "rank": 18.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Venezia",
-                "id": "17530",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 11.0,
-                  "pointDifferential": -17.0,
-                  "points": 11.0,
-                  "ties": 2.0,
-                  "wins": 3.0,
-                  "rank": 19.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Parma",
-                "id": "115",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 11.0,
-                  "pointDifferential": -18.0,
-                  "points": 11.0,
-                  "ties": 2.0,
-                  "wins": 3.0,
-                  "rank": 20.0,
-                  "overall": null
-                }
+            "time": {
+              "utcTime": "2027-04-25T16:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/venezia-vs-torino/2l45o3#5749969",
+            "league": {
+              "name": "Serie A",
+              "id": "55",
+              "pageUrl": "/leagues/55/overview/serie"
+            },
+            "home": {
+              "name": "Venezia",
+              "id": "7881"
+            },
+            "status": {
+              "utcTime": "2027-04-25T16:30:00.000Z",
+              "timezone": "UTC",
+              "started": false,
+              "cancelled": false,
+              "finished": false
+            },
+            "finished": false,
+            "away": {
+              "name": "Torino",
+              "id": "9804"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-05-02T18:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/venezia-vs-torino/2l45o3#4535621",
+            "league": {
+              "name": "Serie A",
+              "id": "55",
+              "pageUrl": "/leagues/55/overview/serie"
+            },
+            "home": {
+              "name": "Torino",
+              "id": "9804"
+            },
+            "status": {
+              "utcTime": "2025-05-02T18:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
               }
-            ]
+            },
+            "finished": false,
+            "away": {
+              "name": "Venezia",
+              "id": "7881"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2024-08-30T16:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/venezia-vs-torino/2l45o3#4535279",
+            "league": {
+              "name": "Serie A",
+              "id": "55",
+              "pageUrl": "/leagues/55/overview/serie"
+            },
+            "home": {
+              "name": "Venezia",
+              "id": "7881"
+            },
+            "status": {
+              "utcTime": "2024-08-30T16:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Torino",
+              "id": "9804"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2022-02-12T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/venezia-vs-torino/2l45o3#3657262",
+            "league": {
+              "name": "Serie A",
+              "id": "55",
+              "pageUrl": "/leagues/55/overview/serie"
+            },
+            "home": {
+              "name": "Torino",
+              "id": "9804"
+            },
+            "status": {
+              "utcTime": "2022-02-12T19:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Venezia",
+              "id": "7881"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2021-09-27T18:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/venezia-vs-torino/2l45o3#3657062",
+            "league": {
+              "name": "Serie A",
+              "id": "55",
+              "pageUrl": "/leagues/55/overview/serie"
+            },
+            "home": {
+              "name": "Venezia",
+              "id": "7881"
+            },
+            "status": {
+              "utcTime": "2021-09-27T18:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Torino",
+              "id": "9804"
+            }
           }
         ]
       },
-      "form": [
-        {
-          "team": "Torino",
-          "events": [
-            {
-              "id": "401875067",
-              "date": "2026-11-21T19:45Z",
-              "opponent": "Napoli",
-              "score": "1-0",
-              "result": "L"
+      "table": {
+        "leagueId": "55",
+        "url": "https://data.fotmob.com/historic/55/season/36072/table.fot.gz",
+        "teams": [
+          9804,
+          7881
+        ],
+        "tournamentNameForUrl": "Serie A",
+        "parentLeagueId": 55,
+        "countryCode": "ITA"
+      },
+      "top_players": {
+        "homeTopPlayers": [],
+        "awayTopPlayers": []
+      },
+      "team_form": [
+        [
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9875.png",
+            "linkToMatch": "/matches/torino-vs-napoli/37am8z#5749757",
+            "date": {
+              "utcTime": "2026-11-21T19:45:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401874826",
-              "date": "2026-11-28T17:00Z",
-              "opponent": "Lazio",
-              "score": "2-1",
-              "result": "L"
+            "teamPageUrl": "/teams/9875/overview/napoli",
+            "tooltipText": {
+              "utcTime": "2026-11-21T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Napoli",
+              "homeTeamId": 9875,
+              "homeScore": "1",
+              "awayTeam": "Torino",
+              "awayTeamId": 9804,
+              "awayScore": "0"
             },
-            {
-              "id": "401875017",
-              "date": "2026-12-06T11:30Z",
-              "opponent": "Genoa",
-              "score": "2-2",
-              "result": "D"
+            "score": "1 - 0",
+            "home": {
+              "id": "9875",
+              "name": "Napoli",
+              "isOurTeam": false
             },
-            {
-              "id": "401874766",
-              "date": "2026-12-13T14:00Z",
-              "opponent": "Internazionale",
-              "score": "3-3",
-              "result": "D"
-            },
-            {
-              "id": "401874785",
-              "date": "2026-12-20T14:00Z",
-              "opponent": "Cagliari",
-              "score": "1-0",
-              "result": "W"
+            "away": {
+              "id": "9804",
+              "name": "Torino",
+              "isOurTeam": true
             }
-          ]
-        },
-        {
-          "team": "Venezia",
-          "events": [
-            {
-              "id": "401875008",
-              "date": "2026-11-22T11:30Z",
-              "opponent": "Juventus",
-              "score": "4-0",
-              "result": "L"
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8543.png",
+            "linkToMatch": "/matches/lazio-vs-torino/2s7sji#5749767",
+            "date": {
+              "utcTime": "2026-11-28T17:00:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401875004",
-              "date": "2026-11-27T19:45Z",
-              "opponent": "Bologna",
-              "score": "0-0",
-              "result": "D"
+            "teamPageUrl": "/teams/8543/overview/lazio",
+            "tooltipText": {
+              "utcTime": "2026-11-28T17:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Torino",
+              "homeTeamId": 9804,
+              "homeScore": "1",
+              "awayTeam": "Lazio",
+              "awayTeamId": 8543,
+              "awayScore": "2"
             },
-            {
-              "id": "401875011",
-              "date": "2026-12-07T17:30Z",
-              "opponent": "Sassuolo",
-              "score": "2-1",
-              "result": "W"
+            "score": "1 - 2",
+            "home": {
+              "id": "9804",
+              "name": "Torino",
+              "isOurTeam": true
             },
-            {
-              "id": "401874820",
-              "date": "2026-12-12T14:00Z",
-              "opponent": "Cagliari",
-              "score": "0-0",
-              "result": "D"
-            },
-            {
-              "id": "401875118",
-              "date": "2026-12-20T14:00Z",
-              "opponent": "Monza",
-              "score": "2-1",
-              "result": "L"
+            "away": {
+              "id": "8543",
+              "name": "Lazio",
+              "isOurTeam": false
             }
-          ]
-        }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10233.png",
+            "linkToMatch": "/matches/torino-vs-genoa/3bizsr#5749774",
+            "date": {
+              "utcTime": "2026-12-06T11:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/10233/overview/genoa",
+            "tooltipText": {
+              "utcTime": "2026-12-06T11:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Genoa",
+              "homeTeamId": 10233,
+              "homeScore": "2",
+              "awayTeam": "Torino",
+              "awayTeamId": 9804,
+              "awayScore": "2"
+            },
+            "score": "2 - 2",
+            "home": {
+              "id": "10233",
+              "name": "Genoa",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "9804",
+              "name": "Torino",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8636.png",
+            "linkToMatch": "/matches/inter-vs-torino/2t8ghc#5749783",
+            "date": {
+              "utcTime": "2026-12-13T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8636/overview/inter",
+            "tooltipText": {
+              "utcTime": "2026-12-13T14:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Inter",
+              "homeTeamId": 8636,
+              "homeScore": "3",
+              "awayTeam": "Torino",
+              "awayTeamId": 9804,
+              "awayScore": "3"
+            },
+            "score": "3 - 3",
+            "home": {
+              "id": "8636",
+              "name": "Inter",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "9804",
+              "name": "Torino",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8529.png",
+            "linkToMatch": "/matches/cagliari-vs-torino/2s2af3#5749798",
+            "date": {
+              "utcTime": "2026-12-20T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8529/overview/cagliari",
+            "tooltipText": {
+              "utcTime": "2026-12-20T14:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Torino",
+              "homeTeamId": 9804,
+              "homeScore": "1",
+              "awayTeam": "Cagliari",
+              "awayTeamId": 8529,
+              "awayScore": "0"
+            },
+            "score": "1 - 0",
+            "home": {
+              "id": "9804",
+              "name": "Torino",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8529",
+              "name": "Cagliari",
+              "isOurTeam": false
+            }
+          }
+        ],
+        [
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9885.png",
+            "linkToMatch": "/matches/venezia-vs-juventus/2lyxlu#5749754",
+            "date": {
+              "utcTime": "2026-11-22T11:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9885/overview/juventus",
+            "tooltipText": {
+              "utcTime": "2026-11-22T11:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Juventus",
+              "homeTeamId": 9885,
+              "homeScore": "4",
+              "awayTeam": "Venezia",
+              "awayTeamId": 7881,
+              "awayScore": "0"
+            },
+            "score": "4 - 0",
+            "home": {
+              "id": "9885",
+              "name": "Juventus",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "7881",
+              "name": "Venezia",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9857.png",
+            "linkToMatch": "/matches/venezia-vs-bologna/2loa1k#5749769",
+            "date": {
+              "utcTime": "2026-11-27T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9857/overview/bologna",
+            "tooltipText": {
+              "utcTime": "2026-11-27T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Venezia",
+              "homeTeamId": 7881,
+              "homeScore": "0",
+              "awayTeam": "Bologna",
+              "awayTeamId": 9857,
+              "awayScore": "0"
+            },
+            "score": "0 - 0",
+            "home": {
+              "id": "7881",
+              "name": "Venezia",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "9857",
+              "name": "Bologna",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7943.png",
+            "linkToMatch": "/matches/venezia-vs-sassuolo/22jsrz#5749779",
+            "date": {
+              "utcTime": "2026-12-07T17:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/7943/overview/sassuolo",
+            "tooltipText": {
+              "utcTime": "2026-12-07T17:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Venezia",
+              "homeTeamId": 7881,
+              "homeScore": "2",
+              "awayTeam": "Sassuolo",
+              "awayTeamId": 7943,
+              "awayScore": "1"
+            },
+            "score": "2 - 1",
+            "home": {
+              "id": "7881",
+              "name": "Venezia",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "7943",
+              "name": "Sassuolo",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8529.png",
+            "linkToMatch": "/matches/venezia-vs-cagliari/2868xc#5749781",
+            "date": {
+              "utcTime": "2026-12-12T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8529/overview/cagliari",
+            "tooltipText": {
+              "utcTime": "2026-12-12T14:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Cagliari",
+              "homeTeamId": 8529,
+              "homeScore": "0",
+              "awayTeam": "Venezia",
+              "awayTeamId": 7881,
+              "awayScore": "0"
+            },
+            "score": "0 - 0",
+            "home": {
+              "id": "8529",
+              "name": "Cagliari",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "7881",
+              "name": "Venezia",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6504.png",
+            "linkToMatch": "/matches/monza-vs-venezia/1plx1u#5749799",
+            "date": {
+              "utcTime": "2026-12-20T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/6504/overview/monza",
+            "tooltipText": {
+              "utcTime": "2026-12-20T14:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Venezia",
+              "homeTeamId": 7881,
+              "homeScore": "1",
+              "awayTeam": "Monza",
+              "awayTeamId": 6504,
+              "awayScore": "2"
+            },
+            "score": "1 - 2",
+            "home": {
+              "id": "7881",
+              "name": "Venezia",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "6504",
+              "name": "Monza",
+              "isOurTeam": false
+            }
+          }
+        ]
       ],
-      "injuries": null
-    }
-  },
-  "_meta": {
-    "enricher": "v2-365scores-espn-only",
-    "scanned_at": "2026-12-31T03:01:26.525540+00:00",
-    "missing_fields": [
-      "lineup",
-      "score",
-      "injuries"
-    ]
+      "events": {
+        "ongoing": true,
+        "events": [],
+        "eventTypes": [
+          "Injuries",
+          "InternationalDuty"
+        ],
+        "penaltyShootoutEvents": null
+      }
+    },
+    "sofascore": null,
+    "scores365": null
   }
 }

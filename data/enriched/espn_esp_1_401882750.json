@@ -4,538 +4,963 @@
   "home": "Rayo Vallecano",
   "away": "Atlético Madrid",
   "sources": {
-    "scores365": null,
-    "espn": {
-      "espn_id": "401882750",
-      "league": "esp.1",
-      "score": null,
-      "lineups": null,
-      "statistics": [
-        {
-          "team": "Rayo Vallecano",
-          "homeAway": "home",
-          "statistics": [
+    "fotmob": {
+      "match_id": 5868228,
+      "lineup": {
+        "matchId": 5868228,
+        "lineupType": "standard",
+        "availableFilters": [
+          "match"
+        ],
+        "homeTeam": {
+          "id": 8370,
+          "name": "Rayo Vallecano",
+          "unavailable": [
             {
-              "name": "goalDifference",
-              "displayValue": "-11"
+              "id": 184521,
+              "name": "Florian Lejeune",
+              "unavailability": {
+                "injuryId": 87,
+                "lastUpdated": "2026-12-30T13:25:37Z",
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Florian",
+              "lastName": "Lejeune"
             },
             {
-              "name": "totalGoals",
-              "displayValue": "21"
+              "id": 672840,
+              "name": "Luiz Felipe",
+              "unavailability": {
+                "injuryId": 76,
+                "lastUpdated": "2026-10-17T00:25:10Z",
+                "type": "injury",
+                "expectedReturn": "Out for season"
+              },
+              "firstName": "Luiz",
+              "lastName": "Felipe"
             },
             {
-              "name": "goalAssists",
-              "displayValue": "15"
-            },
-            {
-              "name": "goalsConceded",
-              "displayValue": "32"
+              "id": 621415,
+              "name": "Augusto Batalla",
+              "unavailability": {
+                "injuryId": 2,
+                "lastUpdated": "2026-12-29T15:43:13Z",
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Augusto",
+              "lastName": "Batalla"
             }
           ]
         },
-        {
-          "team": "Atlético Madrid",
-          "homeAway": "away",
-          "statistics": [
+        "awayTeam": {
+          "id": 8633,
+          "name": "Real Madrid",
+          "unavailable": [
             {
-              "name": "goalDifference",
-              "displayValue": "17"
+              "id": 1367619,
+              "name": "Dean Huijsen",
+              "unavailability": {
+                "injuryId": 71,
+                "lastUpdated": "2026-12-16T18:27:36Z",
+                "type": "injury",
+                "expectedReturn": "Early March 2027"
+              },
+              "firstName": "Dean",
+              "lastName": "Huijsen"
             },
             {
-              "name": "totalGoals",
-              "displayValue": "39"
+              "id": 1580528,
+              "name": "Raúl Asencio",
+              "unavailability": {
+                "injuryId": 74,
+                "lastUpdated": "2026-12-17T14:24:51Z",
+                "type": "injury",
+                "expectedReturn": "Early February 2027"
+              },
+              "firstName": "Raúl",
+              "lastName": "Asencio"
             },
             {
-              "name": "goalAssists",
-              "displayValue": "27"
-            },
-            {
-              "name": "goalsConceded",
-              "displayValue": "22"
+              "id": 895362,
+              "name": "Rodrygo",
+              "unavailability": {
+                "injuryId": 76,
+                "lastUpdated": "2026-12-29T15:40:29Z",
+                "type": "injury",
+                "expectedReturn": "Back in training"
+              },
+              "firstName": "",
+              "lastName": "Rodrygo"
             }
           ]
         }
-      ],
-      "h2h": [
-        {
-          "title": "Rayo Vallecano vs. Atlético Madrid",
-          "summary": "ATM leads series 3-1-1",
-          "events": [
-            {
-              "id": "748382",
-              "date": "2026-02-15T15:15:00Z",
-              "competitors": [
-                {
-                  "team": "Rayo Vallecano",
-                  "homeAway": "home",
-                  "score": "3",
-                  "winner": true
-                },
-                {
-                  "team": "Atlético Madrid",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "748195",
-              "date": "2025-09-24T19:30:00Z",
-              "competitors": [
-                {
-                  "team": "Atlético Madrid",
-                  "homeAway": "home",
-                  "score": "3",
-                  "winner": true
-                },
-                {
-                  "team": "Rayo Vallecano",
-                  "homeAway": "away",
-                  "score": "2",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "704980",
-              "date": "2025-04-24T19:30:00Z",
-              "competitors": [
-                {
-                  "team": "Atlético Madrid",
-                  "homeAway": "home",
-                  "score": "3",
-                  "winner": true
-                },
-                {
-                  "team": "Rayo Vallecano",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "704714",
-              "date": "2024-09-22T19:00:00Z",
-              "competitors": [
-                {
-                  "team": "Rayo Vallecano",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": false
-                },
-                {
-                  "team": "Atlético Madrid",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "674208",
-              "date": "2024-01-31T20:00:00Z",
-              "competitors": [
-                {
-                  "team": "Atlético Madrid",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": true
-                },
-                {
-                  "team": "Rayo Vallecano",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "table": {
-        "header": "Spanish LALIGA Standings",
-        "groups": [
+      },
+      "stats": null,
+      "h2h": {
+        "summary": [
+          2,
+          4,
+          17
+        ],
+        "matches": [
           {
-            "name": null,
-            "entries": [
-              {
-                "team": "Barcelona",
-                "id": "83",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 1.0,
-                  "pointDifferential": 53.0,
-                  "points": 51.0,
-                  "ties": 0.0,
-                  "wins": 17.0,
-                  "rank": 1.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Real Madrid",
-                "id": "86",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 3.0,
-                  "pointDifferential": 33.0,
-                  "points": 43.0,
-                  "ties": 1.0,
-                  "wins": 14.0,
-                  "rank": 2.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Atlético Madrid",
-                "id": "1068",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 4.0,
-                  "pointDifferential": 17.0,
-                  "points": 38.0,
-                  "ties": 2.0,
-                  "wins": 12.0,
-                  "rank": 3.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Real Betis",
-                "id": "244",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 4.0,
-                  "pointDifferential": 4.0,
-                  "points": 31.0,
-                  "ties": 4.0,
-                  "wins": 9.0,
-                  "rank": 4.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Sevilla",
-                "id": "243",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 4.0,
-                  "pointDifferential": 9.0,
-                  "points": 29.0,
-                  "ties": 5.0,
-                  "wins": 8.0,
-                  "rank": 5.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Athletic Club",
-                "id": "93",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 4.0,
-                  "pointDifferential": 10.0,
-                  "points": 27.0,
-                  "ties": 6.0,
-                  "wins": 7.0,
-                  "rank": 6.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Villarreal",
-                "id": "102",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 6.0,
-                  "pointDifferential": 8.0,
-                  "points": 27.0,
-                  "ties": 3.0,
-                  "wins": 8.0,
-                  "rank": 7.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Real Sociedad",
-                "id": "89",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 9.0,
-                  "pointDifferential": -9.0,
-                  "points": 25.0,
-                  "ties": 1.0,
-                  "wins": 8.0,
-                  "rank": 8.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Alavés",
-                "id": "96",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 5.0,
-                  "pointDifferential": 3.0,
-                  "points": 24.0,
-                  "ties": 6.0,
-                  "wins": 6.0,
-                  "rank": 9.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Espanyol",
-                "id": "88",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 6.0,
-                  "pointDifferential": 2.0,
-                  "points": 21.0,
-                  "ties": 6.0,
-                  "wins": 5.0,
-                  "rank": 10.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Rayo Vallecano",
-                "id": "101",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 8.0,
-                  "pointDifferential": -11.0,
-                  "points": 21.0,
-                  "ties": 3.0,
-                  "wins": 6.0,
-                  "rank": 11.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Racing Santander",
-                "id": "87",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 8.0,
-                  "pointDifferential": -15.0,
-                  "points": 21.0,
-                  "ties": 3.0,
-                  "wins": 6.0,
-                  "rank": 12.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Deportivo",
-                "id": "90",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 6.0,
-                  "pointDifferential": -7.0,
-                  "points": 19.0,
-                  "ties": 7.0,
-                  "wins": 4.0,
-                  "rank": 13.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Osasuna",
-                "id": "97",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 8.0,
-                  "pointDifferential": -15.0,
-                  "points": 19.0,
-                  "ties": 4.0,
-                  "wins": 5.0,
-                  "rank": 14.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Valencia",
-                "id": "94",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 8.0,
-                  "pointDifferential": -10.0,
-                  "points": 17.0,
-                  "ties": 5.0,
-                  "wins": 4.0,
-                  "rank": 15.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Getafe",
-                "id": "2922",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 9.0,
-                  "pointDifferential": -17.0,
-                  "points": 16.0,
-                  "ties": 4.0,
-                  "wins": 4.0,
-                  "rank": 16.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Celta Vigo",
-                "id": "85",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 7.0,
-                  "pointDifferential": -7.0,
-                  "points": 14.0,
-                  "ties": 8.0,
-                  "wins": 2.0,
-                  "rank": 17.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Levante",
-                "id": "1538",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 8.0,
-                  "pointDifferential": -9.0,
-                  "points": 13.0,
-                  "ties": 7.0,
-                  "wins": 2.0,
-                  "rank": 18.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Elche",
-                "id": "3751",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 9.0,
-                  "pointDifferential": -11.0,
-                  "points": 12.0,
-                  "ties": 6.0,
-                  "wins": 2.0,
-                  "rank": 19.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Málaga",
-                "id": "99",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 12.0,
-                  "pointDifferential": -28.0,
-                  "points": 5.0,
-                  "ties": 5.0,
-                  "wins": 0.0,
-                  "rank": 20.0,
-                  "overall": null
-                }
+            "time": {
+              "utcTime": "2026-09-12T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/rayo-vallecano-vs-real-madrid/2e2lhn#5868057",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Real Madrid",
+              "id": "8633"
+            },
+            "status": {
+              "utcTime": "2026-09-12T19:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "4 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
               }
-            ]
+            },
+            "finished": false,
+            "away": {
+              "name": "Rayo Vallecano",
+              "id": "8370"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2026-02-01T13:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/rayo-vallecano-vs-real-madrid/2e2lhn#4837329",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Real Madrid",
+              "id": "8633"
+            },
+            "status": {
+              "utcTime": "2026-02-01T13:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Rayo Vallecano",
+              "id": "8370"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-11-09T15:15:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/rayo-vallecano-vs-real-madrid/2e2lhn#4837224",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Rayo Vallecano",
+              "id": "8370"
+            },
+            "status": {
+              "utcTime": "2025-11-09T15:15:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Real Madrid",
+              "id": "8633"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-03-09T15:15:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/rayo-vallecano-vs-real-madrid/2e2lhn#4507024",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Real Madrid",
+              "id": "8633"
+            },
+            "status": {
+              "utcTime": "2025-03-09T15:15:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Rayo Vallecano",
+              "id": "8370"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2024-12-14T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/rayo-vallecano-vs-real-madrid/2e2lhn#4506917",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Rayo Vallecano",
+              "id": "8370"
+            },
+            "status": {
+              "utcTime": "2024-12-14T20:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 3",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Real Madrid",
+              "id": "8633"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2024-02-18T13:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/rayo-vallecano-vs-real-madrid/2e2lhn#4205586",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Rayo Vallecano",
+              "id": "8370"
+            },
+            "status": {
+              "utcTime": "2024-02-18T13:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Real Madrid",
+              "id": "8633"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2023-11-05T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/rayo-vallecano-vs-real-madrid/2e2lhn#4205461",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Real Madrid",
+              "id": "8633"
+            },
+            "status": {
+              "utcTime": "2023-11-05T20:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Rayo Vallecano",
+              "id": "8370"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2023-05-24T17:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/rayo-vallecano-vs-real-madrid/2e2lhn#3918297",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Real Madrid",
+              "id": "8633"
+            },
+            "status": {
+              "utcTime": "2023-05-24T17:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Rayo Vallecano",
+              "id": "8370"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2022-11-07T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/rayo-vallecano-vs-real-madrid/2e2lhn#3918062",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Rayo Vallecano",
+              "id": "8370"
+            },
+            "status": {
+              "utcTime": "2022-11-07T20:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Real Madrid",
+              "id": "8633"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2022-02-26T17:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/rayo-vallecano-vs-real-madrid/2e2lhn#3629352",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Rayo Vallecano",
+              "id": "8370"
+            },
+            "status": {
+              "utcTime": "2022-02-26T17:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Real Madrid",
+              "id": "8633"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2021-11-06T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/rayo-vallecano-vs-real-madrid/2e2lhn#3629221",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Real Madrid",
+              "id": "8633"
+            },
+            "status": {
+              "utcTime": "2021-11-06T20:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Rayo Vallecano",
+              "id": "8370"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2019-04-28T18:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/rayo-vallecano-vs-real-madrid/2e2lhn#2844920",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Rayo Vallecano",
+              "id": "8370"
+            },
+            "status": {
+              "utcTime": "2019-04-28T18:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Real Madrid",
+              "id": "8633"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2018-12-15T17:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/rayo-vallecano-vs-real-madrid/2e2lhn#2844733",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Real Madrid",
+              "id": "8633"
+            },
+            "status": {
+              "utcTime": "2018-12-15T17:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Rayo Vallecano",
+              "id": "8370"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2016-04-23T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/rayo-vallecano-vs-real-madrid/2e2lhn#2030498",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Rayo Vallecano",
+              "id": "8370"
+            },
+            "status": {
+              "utcTime": "2016-04-23T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 3",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Real Madrid",
+              "id": "8633"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2015-12-20T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/rayo-vallecano-vs-real-madrid/2e2lhn#2030233",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Real Madrid",
+              "id": "8633"
+            },
+            "status": {
+              "utcTime": "2015-12-20T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "10 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Rayo Vallecano",
+              "id": "8370"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2015-04-08T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/rayo-vallecano-vs-real-madrid/2e2lhn#1778332",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Rayo Vallecano",
+              "id": "8370"
+            },
+            "status": {
+              "utcTime": "2015-04-08T20:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Real Madrid",
+              "id": "8633"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2014-11-08T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/rayo-vallecano-vs-real-madrid/2e2lhn#1778142",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Real Madrid",
+              "id": "8633"
+            },
+            "status": {
+              "utcTime": "2014-11-08T19:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "5 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Rayo Vallecano",
+              "id": "8370"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2014-03-29T21:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/rayo-vallecano-vs-real-madrid/2e2lhn#1506119",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Real Madrid",
+              "id": "8633"
+            },
+            "status": {
+              "utcTime": "2014-03-29T21:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "5 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Rayo Vallecano",
+              "id": "8370"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2013-11-02T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/rayo-vallecano-vs-real-madrid/2e2lhn#1505929",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Rayo Vallecano",
+              "id": "8370"
+            },
+            "status": {
+              "utcTime": "2013-11-02T19:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 3",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Real Madrid",
+              "id": "8633"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2013-02-17T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/rayo-vallecano-vs-real-madrid/2e2lhn#1260067",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Real Madrid",
+              "id": "8633"
+            },
+            "status": {
+              "utcTime": "2013-02-17T20:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Rayo Vallecano",
+              "id": "8370"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2012-09-24T17:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/rayo-vallecano-vs-real-madrid/2e2lhn#1260044",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Rayo Vallecano",
+              "id": "8370"
+            },
+            "status": {
+              "utcTime": "2012-09-24T17:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Real Madrid",
+              "id": "8633"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2012-02-26T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/rayo-vallecano-vs-real-madrid/2e2lhn#1051885",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Rayo Vallecano",
+              "id": "8370"
+            },
+            "status": {
+              "utcTime": "2012-02-26T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Real Madrid",
+              "id": "8633"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2011-09-24T18:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/rayo-vallecano-vs-real-madrid/2e2lhn#1051700",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Real Madrid",
+              "id": "8633"
+            },
+            "status": {
+              "utcTime": "2011-09-24T18:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "6 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Rayo Vallecano",
+              "id": "8370"
+            }
           }
         ]
       },
-      "form": [
-        {
-          "team": "Rayo Vallecano",
-          "events": [
-            {
-              "id": "401936400",
-              "date": "2026-12-01T20:00Z",
-              "opponent": "CE Europa",
-              "score": "4-4",
-              "result": "L"
-            },
-            {
-              "id": "401882779",
-              "date": "2026-12-05T15:15Z",
-              "opponent": "Levante",
-              "score": "2-1",
-              "result": "W"
-            },
-            {
-              "id": "401882849",
-              "date": "2026-12-09T19:00Z",
-              "opponent": "Athletic Club",
-              "score": "5-0",
-              "result": "L"
-            },
-            {
-              "id": "401882767",
-              "date": "2026-12-12T15:15Z",
-              "opponent": "Villarreal",
-              "score": "2-0",
-              "result": "L"
-            },
-            {
-              "id": "401882759",
-              "date": "2026-12-20T13:00Z",
-              "opponent": "Málaga",
-              "score": "3-2",
-              "result": "W"
-            }
-          ]
-        },
-        {
-          "team": "Atlético Madrid",
-          "events": [
-            {
-              "id": "401882784",
-              "date": "2026-12-06T20:00Z",
-              "opponent": "Real Betis",
-              "score": "6-5",
-              "result": "L"
-            },
-            {
-              "id": "401915366",
-              "date": "2026-12-09T20:00Z",
-              "opponent": "PSV Eindhoven",
-              "score": "1-1",
-              "result": "D"
-            },
-            {
-              "id": "401882776",
-              "date": "2026-12-13T13:00Z",
-              "opponent": "Valencia",
-              "score": "2-2",
-              "result": "D"
-            },
-            {
-              "id": "401938081",
-              "date": "2026-12-16T20:00Z",
-              "opponent": "Arosa",
-              "score": "5-0",
-              "result": "W"
-            },
-            {
-              "id": "401882764",
-              "date": "2026-12-20T15:15Z",
-              "opponent": "Celta Vigo",
-              "score": "2-0",
-              "result": "W"
-            }
-          ]
-        }
-      ],
-      "injuries": null
-    }
-  },
-  "_meta": {
-    "enricher": "v2-365scores-espn-only",
-    "scanned_at": "2026-12-31T03:01:18.568046+00:00",
-    "missing_fields": [
-      "lineup",
-      "score",
-      "injuries"
-    ]
+      "table": {
+        "leagueId": "87",
+        "url": "https://data.fotmob.com/historic/87/season/38843/table.fot.gz",
+        "teams": [
+          8370,
+          8633
+        ],
+        "tournamentNameForUrl": "LaLiga",
+        "parentLeagueId": 87,
+        "countryCode": "ESP"
+      },
+      "top_players": {
+        "homeTopPlayers": [],
+        "awayTopPlayers": []
+      },
+      "team_form": null,
+      "events": {
+        "ongoing": true,
+        "events": [],
+        "eventTypes": [
+          "Injuries"
+        ],
+        "penaltyShootoutEvents": null
+      }
+    },
+    "sofascore": null,
+    "scores365": null
   }
 }

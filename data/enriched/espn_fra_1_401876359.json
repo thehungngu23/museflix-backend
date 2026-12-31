@@ -4,510 +4,1152 @@
   "home": "Lens",
   "away": "Paris Saint-Germain",
   "sources": {
-    "scores365": null,
-    "espn": {
-      "espn_id": "401876359",
-      "league": "fra.1",
-      "score": null,
-      "lineups": null,
-      "statistics": [
-        {
-          "team": "Lens",
-          "homeAway": "home",
-          "statistics": [
+    "fotmob": {
+      "match_id": 5803035,
+      "lineup": {
+        "matchId": 5803035,
+        "lineupType": "standard",
+        "availableFilters": [
+          "match"
+        ],
+        "homeTeam": {
+          "id": 8588,
+          "name": "Lens",
+          "unavailable": [
             {
-              "name": "goalDifference",
-              "displayValue": "5"
+              "id": 637746,
+              "name": "Odsonne Édouard",
+              "unavailability": {
+                "injuryId": 47,
+                "lastUpdated": "2026-10-28T20:06:21Z",
+                "type": "injury",
+                "expectedReturn": "Early January 2027"
+              },
+              "firstName": "Odsonne",
+              "lastName": "Édouard"
             },
             {
-              "name": "totalGoals",
-              "displayValue": "25"
-            },
-            {
-              "name": "goalAssists",
-              "displayValue": "17"
-            },
-            {
-              "name": "goalsConceded",
-              "displayValue": "20"
+              "id": 1053713,
+              "name": "Maik Nawrocki",
+              "unavailability": {
+                "injuryId": 76,
+                "lastUpdated": "2026-09-03T13:05:38Z",
+                "type": "injury",
+                "expectedReturn": "Mid May 2027"
+              },
+              "firstName": "Maik",
+              "lastName": "Nawrocki"
             }
           ]
         },
-        {
-          "team": "Paris Saint-Germain",
-          "homeAway": "away",
-          "statistics": [
+        "awayTeam": {
+          "id": 9847,
+          "name": "Paris Saint-Germain",
+          "unavailable": [
             {
-              "name": "goalDifference",
-              "displayValue": "19"
+              "id": 1339208,
+              "name": "Désiré Doué",
+              "unavailability": {
+                "injuryId": 76,
+                "lastUpdated": "2026-11-22T13:11:19Z",
+                "type": "injury",
+                "expectedReturn": "Out for season"
+              },
+              "firstName": "Désiré",
+              "lastName": "Doué"
             },
             {
-              "name": "totalGoals",
-              "displayValue": "31"
-            },
-            {
-              "name": "goalAssists",
-              "displayValue": "22"
-            },
-            {
-              "name": "goalsConceded",
-              "displayValue": "12"
+              "id": 900433,
+              "name": "Khvicha Kvaratskhelia",
+              "unavailability": {
+                "injuryId": 76,
+                "lastUpdated": "2026-10-21T11:29:56Z",
+                "type": "injury",
+                "expectedReturn": "Out for season"
+              },
+              "firstName": "Khvicha",
+              "lastName": "Kvaratskhelia"
             }
           ]
         }
-      ],
-      "h2h": [
-        {
-          "title": "Lens vs. Paris Saint-Germain",
-          "summary": "PSG leads series 4-1",
-          "events": [
-            {
-              "id": "401873661",
-              "date": "2026-08-16T18:45:00Z",
-              "competitors": [
-                {
-                  "team": "Lens",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": true
-                },
-                {
-                  "team": "Paris Saint-Germain",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "746666",
-              "date": "2026-05-13T19:00:00Z",
-              "competitors": [
-                {
-                  "team": "Lens",
-                  "homeAway": "home",
-                  "score": "0",
-                  "winner": false
-                },
-                {
-                  "team": "Paris Saint-Germain",
-                  "homeAway": "away",
-                  "score": "2",
-                  "winner": true
-                }
-              ]
-            },
-            {
-              "id": "746445",
-              "date": "2025-09-14T15:15:00Z",
-              "competitors": [
-                {
-                  "team": "Paris Saint-Germain",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": true
-                },
-                {
-                  "team": "Lens",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "706580",
-              "date": "2025-01-18T16:00:00Z",
-              "competitors": [
-                {
-                  "team": "Lens",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": false
-                },
-                {
-                  "team": "Paris Saint-Germain",
-                  "homeAway": "away",
-                  "score": "2",
-                  "winner": true
-                }
-              ]
-            },
-            {
-              "id": "724043",
-              "date": "2024-12-22T20:00:00Z",
-              "competitors": [
-                {
-                  "team": "Lens",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": false
-                },
-                {
-                  "team": "Paris Saint-Germain",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": true
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "table": {
-        "header": "French Ligue 1 Standings",
-        "groups": [
+      },
+      "stats": null,
+      "h2h": {
+        "summary": [
+          3,
+          4,
+          12
+        ],
+        "matches": [
           {
-            "name": null,
-            "entries": [
-              {
-                "team": "Paris Saint-Germain",
-                "id": "160",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 1.0,
-                  "pointDifferential": 19.0,
-                  "points": 35.0,
-                  "ties": 2.0,
-                  "wins": 11.0,
-                  "rank": 1.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Marseille",
-                "id": "176",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 5.0,
-                  "pointDifferential": 11.0,
-                  "points": 27.0,
-                  "ties": 0.0,
-                  "wins": 9.0,
-                  "rank": 2.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Paris FC",
-                "id": "6851",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 4.0,
-                  "pointDifferential": 8.0,
-                  "points": 24.0,
-                  "ties": 3.0,
-                  "wins": 7.0,
-                  "rank": 3.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Lyon",
-                "id": "167",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 5.0,
-                  "pointDifferential": 5.0,
-                  "points": 23.0,
-                  "ties": 2.0,
-                  "wins": 7.0,
-                  "rank": 4.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "AS Monaco",
-                "id": "174",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 3.0,
-                  "pointDifferential": 3.0,
-                  "points": 23.0,
-                  "ties": 5.0,
-                  "wins": 6.0,
-                  "rank": 5.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Stade Rennais",
-                "id": "169",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 5.0,
-                  "pointDifferential": 2.0,
-                  "points": 23.0,
-                  "ties": 2.0,
-                  "wins": 7.0,
-                  "rank": 6.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Lille",
-                "id": "166",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 4.0,
-                  "pointDifferential": 3.0,
-                  "points": 22.0,
-                  "ties": 4.0,
-                  "wins": 6.0,
-                  "rank": 7.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Lorient",
-                "id": "273",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 4.0,
-                  "pointDifferential": 3.0,
-                  "points": 22.0,
-                  "ties": 4.0,
-                  "wins": 6.0,
-                  "rank": 8.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Brest",
-                "id": "6997",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 5.0,
-                  "pointDifferential": 6.0,
-                  "points": 21.0,
-                  "ties": 3.0,
-                  "wins": 6.0,
-                  "rank": 9.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Lens",
-                "id": "175",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 6.0,
-                  "pointDifferential": 5.0,
-                  "points": 20.0,
-                  "ties": 2.0,
-                  "wins": 6.0,
-                  "rank": 10.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Nice",
-                "id": "2502",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 6.0,
-                  "pointDifferential": 3.0,
-                  "points": 20.0,
-                  "ties": 2.0,
-                  "wins": 6.0,
-                  "rank": 11.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Toulouse",
-                "id": "179",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 4.0,
-                  "pointDifferential": 0.0,
-                  "points": 18.0,
-                  "ties": 6.0,
-                  "wins": 4.0,
-                  "rank": 12.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Le Mans",
-                "id": "2697",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 5.0,
-                  "pointDifferential": -7.0,
-                  "points": 15.0,
-                  "ties": 6.0,
-                  "wins": 3.0,
-                  "rank": 13.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Troyes",
-                "id": "170",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 8.0,
-                  "pointDifferential": -11.0,
-                  "points": 14.0,
-                  "ties": 2.0,
-                  "wins": 4.0,
-                  "rank": 14.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Strasbourg",
-                "id": "180",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 9.0,
-                  "pointDifferential": -6.0,
-                  "points": 13.0,
-                  "ties": 1.0,
-                  "wins": 4.0,
-                  "rank": 15.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "AJ Auxerre",
-                "id": "172",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 7.0,
-                  "pointDifferential": -13.0,
-                  "points": 13.0,
-                  "ties": 4.0,
-                  "wins": 3.0,
-                  "rank": 16.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Angers",
-                "id": "7868",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 9.0,
-                  "pointDifferential": -17.0,
-                  "points": 11.0,
-                  "ties": 2.0,
-                  "wins": 3.0,
-                  "rank": 17.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Le Havre AC",
-                "id": "3236",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 10.0,
-                  "pointDifferential": -14.0,
-                  "points": 8.0,
-                  "ties": 2.0,
-                  "wins": 2.0,
-                  "rank": 18.0,
-                  "overall": null
-                }
+            "time": {
+              "utcTime": "2027-02-28T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/lens-vs-paris-saint-germain/2t6hdp#5803098",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Paris Saint-Germain",
+              "id": "9847"
+            },
+            "status": {
+              "utcTime": "2027-02-28T19:45:00.000Z",
+              "timezone": "UTC",
+              "started": false,
+              "cancelled": false,
+              "finished": false
+            },
+            "finished": false,
+            "away": {
+              "name": "Lens",
+              "id": "8588"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2026-08-16T18:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/lens-vs-paris-saint-germain/2t6hdp#5740646",
+            "league": {
+              "name": "Super Cup",
+              "id": "207",
+              "pageUrl": "/leagues/207/overview/super-cup"
+            },
+            "home": {
+              "name": "Lens",
+              "id": "8588"
+            },
+            "status": {
+              "utcTime": "2026-08-16T18:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
               }
-            ]
+            },
+            "finished": false,
+            "away": {
+              "name": "Paris Saint-Germain",
+              "id": "9847"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2026-05-13T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/lens-vs-paris-saint-germain/2t6hdp#4830712",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Lens",
+              "id": "8588"
+            },
+            "status": {
+              "utcTime": "2026-05-13T19:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Paris Saint-Germain",
+              "id": "9847"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-09-14T15:15:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/lens-vs-paris-saint-germain/2t6hdp#4830491",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Paris Saint-Germain",
+              "id": "9847"
+            },
+            "status": {
+              "utcTime": "2025-09-14T15:15:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Lens",
+              "id": "8588"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-01-18T16:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/lens-vs-paris-saint-germain/2t6hdp#4513831",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Lens",
+              "id": "8588"
+            },
+            "status": {
+              "utcTime": "2025-01-18T16:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Paris Saint-Germain",
+              "id": "9847"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2024-12-22T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/lens-vs-paris-saint-germain/2t6hdp#4684127",
+            "league": {
+              "name": "Coupe de France",
+              "id": "134",
+              "pageUrl": "/leagues/134/overview/coupe-de-france"
+            },
+            "home": {
+              "name": "Lens",
+              "id": "8588"
+            },
+            "status": {
+              "utcTime": "2024-12-22T20:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "Pen",
+                "shortKey": "penalties_short",
+                "long": "Pen 3 - 4",
+                "longKey": "afterpenalties",
+                "penalties": [
+                  "3",
+                  "4"
+                ]
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Paris Saint-Germain",
+              "id": "9847"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2024-11-02T16:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/lens-vs-paris-saint-germain/2t6hdp#4513975",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Paris Saint-Germain",
+              "id": "9847"
+            },
+            "status": {
+              "utcTime": "2024-11-02T16:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Lens",
+              "id": "8588"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2024-01-14T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/lens-vs-paris-saint-germain/2t6hdp#4219195",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Lens",
+              "id": "8588"
+            },
+            "status": {
+              "utcTime": "2024-01-14T19:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Paris Saint-Germain",
+              "id": "9847"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2023-08-26T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/lens-vs-paris-saint-germain/2t6hdp#4219274",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Paris Saint-Germain",
+              "id": "9847"
+            },
+            "status": {
+              "utcTime": "2023-08-26T19:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Lens",
+              "id": "8588"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2023-04-15T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/lens-vs-paris-saint-germain/2t6hdp#3904696",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Paris Saint-Germain",
+              "id": "9847"
+            },
+            "status": {
+              "utcTime": "2023-04-15T19:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Lens",
+              "id": "8588"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2023-01-01T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/lens-vs-paris-saint-germain/2t6hdp#3904657",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Lens",
+              "id": "8588"
+            },
+            "status": {
+              "utcTime": "2023-01-01T19:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Paris Saint-Germain",
+              "id": "9847"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2022-04-23T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/lens-vs-paris-saint-germain/2t6hdp#3626162",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Paris Saint-Germain",
+              "id": "9847"
+            },
+            "status": {
+              "utcTime": "2022-04-23T19:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Lens",
+              "id": "8588"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2021-12-04T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/lens-vs-paris-saint-germain/2t6hdp#3625987",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Lens",
+              "id": "8588"
+            },
+            "status": {
+              "utcTime": "2021-12-04T20:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Paris Saint-Germain",
+              "id": "9847"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2021-05-01T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/lens-vs-paris-saint-germain/2t6hdp#3362233",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Paris Saint-Germain",
+              "id": "9847"
+            },
+            "status": {
+              "utcTime": "2021-05-01T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Lens",
+              "id": "8588"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2020-09-10T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/lens-vs-paris-saint-germain/2t6hdp#3361618",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Lens",
+              "id": "8588"
+            },
+            "status": {
+              "utcTime": "2020-09-10T19:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Paris Saint-Germain",
+              "id": "9847"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2015-03-07T16:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/lens-vs-paris-saint-germain/2t6hdp#1709972",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Paris Saint-Germain",
+              "id": "9847"
+            },
+            "status": {
+              "utcTime": "2015-03-07T16:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "4 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Lens",
+              "id": "8588"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2014-10-17T18:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/lens-vs-paris-saint-germain/2t6hdp#1709788",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Lens",
+              "id": "8588"
+            },
+            "status": {
+              "utcTime": "2014-10-17T18:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 3",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Paris Saint-Germain",
+              "id": "9847"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2011-02-12T18:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/lens-vs-paris-saint-germain/2t6hdp#830183",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Paris Saint-Germain",
+              "id": "9847"
+            },
+            "status": {
+              "utcTime": "2011-02-12T18:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Lens",
+              "id": "8588"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2011-01-08T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/lens-vs-paris-saint-germain/2t6hdp#955719",
+            "league": {
+              "name": "FA Cup",
+              "id": "134",
+              "pageUrl": "/leagues/134/overview/fa-cup"
+            },
+            "home": {
+              "name": "Paris Saint-Germain",
+              "id": "9847"
+            },
+            "status": {
+              "utcTime": "2011-01-08T19:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "5 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Lens",
+              "id": "8588"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2010-09-26T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/lens-vs-paris-saint-germain/2t6hdp#829936",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Lens",
+              "id": "8588"
+            },
+            "status": {
+              "utcTime": "2010-09-26T19:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Paris Saint-Germain",
+              "id": "9847"
+            }
           }
         ]
       },
-      "form": [
-        {
-          "team": "Lens",
-          "events": [
-            {
-              "id": "401876394",
-              "date": "2026-11-28T16:15Z",
-              "opponent": "Angers",
-              "score": "5-2",
-              "result": "W"
+      "table": {
+        "leagueId": "53",
+        "url": "https://data.fotmob.com/historic/53/season/1000001834/table.fot.gz",
+        "teams": [
+          8588,
+          9847
+        ],
+        "tournamentNameForUrl": "Ligue 1",
+        "parentLeagueId": 53,
+        "countryCode": "FRA"
+      },
+      "top_players": {
+        "homeTopPlayers": [],
+        "awayTopPlayers": []
+      },
+      "team_form": [
+        [
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8121.png",
+            "linkToMatch": "/matches/angers-vs-lens/2b4diz#5803000",
+            "date": {
+              "utcTime": "2026-11-28T16:15:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401876385",
-              "date": "2026-12-05T19:45Z",
-              "opponent": "Le Havre AC",
-              "score": "1-0",
-              "result": "L"
+            "teamPageUrl": "/teams/8121/overview/angers",
+            "tooltipText": {
+              "utcTime": "2026-11-28T16:15:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Angers",
+              "homeTeamId": 8121,
+              "homeScore": "2",
+              "awayTeam": "Lens",
+              "awayTeamId": 8588,
+              "awayScore": "5"
             },
-            {
-              "id": "401915370",
-              "date": "2026-12-09T20:00Z",
-              "opponent": "Bodo/Glimt",
-              "score": "4-0",
-              "result": "W"
+            "score": "2 - 5",
+            "home": {
+              "id": "8121",
+              "name": "Angers",
+              "isOurTeam": false
             },
-            {
-              "id": "401876371",
-              "date": "2026-12-12T19:45Z",
-              "opponent": "Nice",
-              "score": "2-1",
-              "result": "W"
-            },
-            {
-              "id": "401937580",
-              "date": "2026-12-20T20:00Z",
-              "opponent": "Reipertswiller",
-              "score": "2-0",
-              "result": "W"
+            "away": {
+              "id": "8588",
+              "name": "Lens",
+              "isOurTeam": true
             }
-          ]
-        },
-        {
-          "team": "Paris Saint-Germain",
-          "events": [
-            {
-              "id": "401876378",
-              "date": "2026-12-04T19:45Z",
-              "opponent": "Toulouse",
-              "score": "2-0",
-              "result": "W"
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9746.png",
+            "linkToMatch": "/matches/lens-vs-le-havre/2s2oir#5803009",
+            "date": {
+              "utcTime": "2026-12-05T19:45:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401915286",
-              "date": "2026-12-08T20:00Z",
-              "opponent": "Aston Villa",
-              "score": "1-1",
-              "result": "D"
+            "teamPageUrl": "/teams/9746/overview/le-havre",
+            "tooltipText": {
+              "utcTime": "2026-12-05T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Lens",
+              "homeTeamId": 8588,
+              "homeScore": "0",
+              "awayTeam": "Le Havre",
+              "awayTeamId": 9746,
+              "awayScore": "1"
             },
-            {
-              "id": "401876370",
-              "date": "2026-12-12T16:15Z",
-              "opponent": "Paris FC",
-              "score": "2-0",
-              "result": "W"
+            "score": "0 - 1",
+            "home": {
+              "id": "8588",
+              "name": "Lens",
+              "isOurTeam": true
             },
-            {
-              "id": "401931554",
-              "date": "2026-12-16T16:00Z",
-              "opponent": "Mamelodi Sundowns",
-              "score": "2-0",
-              "result": "W"
-            },
-            {
-              "id": "401937577",
-              "date": "2026-12-19T20:00Z",
-              "opponent": "Saint-Pierre Milizac",
-              "score": "6-0",
-              "result": "W"
+            "away": {
+              "id": "9746",
+              "name": "Le Havre",
+              "isOurTeam": false
             }
-          ]
-        }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8402.png",
+            "linkToMatch": "/matches/bodoglimt-vs-lens/2dxuyl#6106415",
+            "date": {
+              "utcTime": "2026-12-09T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8402/overview/bodoglimt",
+            "tooltipText": {
+              "utcTime": "2026-12-09T20:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Lens",
+              "homeTeamId": 8588,
+              "homeScore": "4",
+              "awayTeam": "Bodø/Glimt",
+              "awayTeamId": 8402,
+              "awayScore": "0"
+            },
+            "score": "4 - 0",
+            "home": {
+              "id": "8588",
+              "name": "Lens",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8402",
+              "name": "Bodø/Glimt",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9831.png",
+            "linkToMatch": "/matches/lens-vs-nice/2t05v9#5803023",
+            "date": {
+              "utcTime": "2026-12-12T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9831/overview/nice",
+            "tooltipText": {
+              "utcTime": "2026-12-12T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Nice",
+              "homeTeamId": 9831,
+              "homeScore": "1",
+              "awayTeam": "Lens",
+              "awayTeamId": 8588,
+              "awayScore": "2"
+            },
+            "score": "1 - 2",
+            "home": {
+              "id": "9831",
+              "name": "Nice",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8588",
+              "name": "Lens",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/292125.png",
+            "linkToMatch": "/matches/lens-vs-us-reipertswiller/krrfnah#6839096",
+            "date": {
+              "utcTime": "2026-12-20T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/292125/overview/us-reipertswiller",
+            "tooltipText": {
+              "utcTime": "2026-12-20T20:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Lens",
+              "homeTeamId": 8588,
+              "homeScore": "2",
+              "awayTeam": "US Reipertswiller",
+              "awayTeamId": 292125,
+              "awayScore": "0"
+            },
+            "score": "2 - 0",
+            "home": {
+              "id": "8588",
+              "name": "Lens",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "292125",
+              "name": "US Reipertswiller",
+              "isOurTeam": false
+            }
+          }
+        ],
+        [
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9941.png",
+            "linkToMatch": "/matches/paris-saint-germain-vs-toulouse/38kq0z#5803016",
+            "date": {
+              "utcTime": "2026-12-04T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9941/overview/toulouse",
+            "tooltipText": {
+              "utcTime": "2026-12-04T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Toulouse",
+              "homeTeamId": 9941,
+              "homeScore": "0",
+              "awayTeam": "Paris Saint-Germain",
+              "awayTeamId": 9847,
+              "awayScore": "2"
+            },
+            "score": "0 - 2",
+            "home": {
+              "id": "9941",
+              "name": "Toulouse",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "9847",
+              "name": "Paris Saint-Germain",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10252.png",
+            "linkToMatch": "/matches/paris-saint-germain-vs-aston-villa/3c9nwd#6106282",
+            "date": {
+              "utcTime": "2026-12-08T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/10252/overview/aston-villa",
+            "tooltipText": {
+              "utcTime": "2026-12-08T20:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Aston Villa",
+              "homeTeamId": 10252,
+              "homeScore": "1",
+              "awayTeam": "Paris Saint-Germain",
+              "awayTeamId": 9847,
+              "awayScore": "1"
+            },
+            "score": "1 - 1",
+            "home": {
+              "id": "10252",
+              "name": "Aston Villa",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "9847",
+              "name": "Paris Saint-Germain",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6379.png",
+            "linkToMatch": "/matches/paris-fc-vs-paris-saint-germain/26dx4a#5803024",
+            "date": {
+              "utcTime": "2026-12-12T16:15:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/6379/overview/paris-fc",
+            "tooltipText": {
+              "utcTime": "2026-12-12T16:15:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Paris Saint-Germain",
+              "homeTeamId": 9847,
+              "homeScore": "2",
+              "awayTeam": "Paris FC",
+              "awayTeamId": 6379,
+              "awayScore": "0"
+            },
+            "score": "2 - 0",
+            "home": {
+              "id": "9847",
+              "name": "Paris Saint-Germain",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "6379",
+              "name": "Paris FC",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/4530.png",
+            "linkToMatch": "/matches/mamelodi-sundowns-fc-vs-paris-saint-germain/1pjhsk#6879857",
+            "date": {
+              "utcTime": "2026-12-16T16:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/4530/overview/mamelodi-sundowns-fc",
+            "tooltipText": {
+              "utcTime": "2026-12-16T16:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Paris Saint-Germain",
+              "homeTeamId": 9847,
+              "homeScore": "2",
+              "awayTeam": "Mamelodi Sundowns FC",
+              "awayTeamId": 4530,
+              "awayScore": "0"
+            },
+            "score": "2 - 0",
+            "home": {
+              "id": "9847",
+              "name": "Paris Saint-Germain",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "4530",
+              "name": "Mamelodi Sundowns FC",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1103615.png",
+            "linkToMatch": "/matches/paris-saint-germain-vs-saint-pierre-milizac/7ws032as#6839094",
+            "date": {
+              "utcTime": "2026-12-19T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/1103615/overview/saint-pierre-milizac",
+            "tooltipText": {
+              "utcTime": "2026-12-19T20:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Saint Pierre Milizac",
+              "homeTeamId": 1103615,
+              "homeScore": "0",
+              "awayTeam": "Paris Saint-Germain",
+              "awayTeamId": 9847,
+              "awayScore": "6"
+            },
+            "score": "0 - 6",
+            "home": {
+              "id": "1103615",
+              "name": "Saint Pierre Milizac",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "9847",
+              "name": "Paris Saint-Germain",
+              "isOurTeam": true
+            }
+          }
+        ]
       ],
-      "injuries": null
-    }
-  },
-  "_meta": {
-    "enricher": "v2-365scores-espn-only",
-    "scanned_at": "2026-12-31T03:01:40.725950+00:00",
-    "missing_fields": [
-      "lineup",
-      "score",
-      "injuries"
-    ]
+      "events": {
+        "ongoing": true,
+        "events": [],
+        "eventTypes": [
+          "Injuries"
+        ],
+        "penaltyShootoutEvents": null
+      }
+    },
+    "sofascore": null,
+    "scores365": null
   }
 }

@@ -4,594 +4,1770 @@
   "home": "Newport County",
   "away": "Barnet",
   "sources": {
-    "scores365": null,
-    "espn": {
-      "espn_id": "401880671",
-      "league": "eng.4",
-      "score": null,
-      "lineups": null,
-      "statistics": [
-        {
-          "team": "Newport County",
-          "homeAway": "home",
-          "statistics": [
+    "fotmob": {
+      "match_id": 5838128,
+      "lineup": {
+        "matchId": 5838128,
+        "lineupType": "lastStarting11",
+        "source": "lastStartingLineups",
+        "availableFilters": [
+          "marketValue",
+          "age",
+          "country"
+        ],
+        "homeTeam": {
+          "id": 10262,
+          "name": "Newport County",
+          "formation": "4-2-3-1",
+          "starters": [
             {
-              "name": "goalDifference",
-              "displayValue": "6"
+              "id": 788719,
+              "age": 27,
+              "optaId": "235192",
+              "name": "Jake Turner",
+              "positionId": 11,
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "25",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.1,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.1,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 80513,
+              "firstName": "Jake",
+              "lastName": "Turner",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "name": "totalGoals",
-              "displayValue": "32"
+              "id": 690181,
+              "age": 31,
+              "optaId": "156699",
+              "name": "Cameron Norman",
+              "positionId": 32,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "22",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 104789,
+              "firstName": "Cameron",
+              "lastName": "Norman",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "name": "goalAssists",
-              "displayValue": "20"
+              "id": 1428295,
+              "age": 25,
+              "optaId": "438432",
+              "name": "Lee Jenkins",
+              "positionId": 34,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "5",
+              "countryName": "Wales",
+              "countryCode": "WAL",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 176079,
+              "firstName": "Lee",
+              "lastName": "Jenkins",
+              "nationalTeamId": 5790,
+              "rankings": null
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "26"
+              "id": 718093,
+              "age": 29,
+              "optaId": "172549",
+              "name": "Kyle Cameron",
+              "positionId": 36,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "4",
+              "isCaptain": true,
+              "countryName": "Scotland",
+              "countryCode": "SCO",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 108968,
+              "firstName": "Kyle",
+              "lastName": "Cameron",
+              "nationalTeamId": 8498,
+              "rankings": null
+            },
+            {
+              "id": 1187308,
+              "age": 25,
+              "optaId": "449428",
+              "name": "Matty Jacob",
+              "positionId": 38,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "16",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 91956,
+              "firstName": "Matty",
+              "lastName": "Jacob",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1217143,
+              "age": 23,
+              "optaId": "515023",
+              "name": "Matt Dibley-Dias",
+              "positionId": 64,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "24",
+              "countryName": "New Zealand",
+              "countryCode": "NZL",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.7,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.3,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 181873,
+              "firstName": "Matt",
+              "lastName": "Dibley-Dias",
+              "nationalTeamId": 5820,
+              "rankings": null
+            },
+            {
+              "id": 1164489,
+              "age": 26,
+              "optaId": "479532",
+              "name": "Ciarán Brennan",
+              "positionId": 66,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "6",
+              "countryName": "Republic of Ireland",
+              "countryCode": "IRL",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.3,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.7,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 178470,
+              "firstName": "Ciarán",
+              "lastName": "Brennan",
+              "nationalTeamId": 5791,
+              "rankings": null
+            },
+            {
+              "id": 1431301,
+              "age": 27,
+              "optaId": "663638",
+              "name": "Yahya Bamba",
+              "positionId": 83,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "20",
+              "countryName": "France",
+              "countryCode": "FRA",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.837,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.162,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.325
+              },
+              "firstName": "Yahya",
+              "lastName": "Bamba",
+              "nationalTeamId": 6723,
+              "rankings": null
+            },
+            {
+              "id": 711188,
+              "age": 30,
+              "optaId": "249111",
+              "name": "Harrison Biggins",
+              "positionId": 85,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "10",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.337
+              },
+              "marketValue": 104205,
+              "firstName": "Harrison",
+              "lastName": "Biggins",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1396776,
+              "age": 25,
+              "optaId": "742481",
+              "name": "Shaquille Gwengwe",
+              "positionId": 87,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "9",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.163,
+                "height": 0.25,
+                "width": 0.193
+              },
+              "verticalLayout": {
+                "x": 0.837,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.325
+              },
+              "firstName": "Shaquille",
+              "lastName": "Gwengwe",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1430857,
+              "age": 22,
+              "optaId": "532076",
+              "name": "James Crole",
+              "positionId": 115,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "11",
+              "countryName": "Wales",
+              "countryCode": "WAL",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.87,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 269631,
+              "firstName": "James",
+              "lastName": "Crole",
+              "nationalTeamId": 5790,
+              "rankings": null
             }
-          ]
+          ],
+          "coach": {
+            "id": 24747,
+            "age": 47,
+            "optaId": "35",
+            "name": "Hayden Mullins",
+            "countryName": "England",
+            "countryCode": "ENG",
+            "firstName": "Hayden",
+            "lastName": "Mullins",
+            "nationalTeamId": 8491,
+            "primaryTeamId": 10262,
+            "primaryTeamName": "Newport County",
+            "usualPlayingPositionId": null,
+            "isCoach": true
+          },
+          "subs": [
+            {
+              "id": 748384,
+              "age": 27,
+              "optaId": "222775",
+              "name": "Jordan Wright",
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "1",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 148369,
+              "firstName": "Jordan",
+              "lastName": "Wright",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1290735,
+              "age": 23,
+              "optaId": "514231",
+              "name": "Dan Sassi",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "34",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 162668,
+              "firstName": "Dan",
+              "lastName": "Sassi",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1286791,
+              "age": 23,
+              "optaId": "530025",
+              "name": "Thomas Davies",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "3",
+              "countryName": "Wales",
+              "countryCode": "WAL",
+              "marketValue": 158121,
+              "firstName": "Thomas",
+              "lastName": "Davies",
+              "nationalTeamId": 5790,
+              "rankings": null
+            },
+            {
+              "id": 872962,
+              "age": 27,
+              "optaId": "197112",
+              "name": "Matt Smith",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "8",
+              "countryName": "Wales",
+              "countryCode": "WAL",
+              "marketValue": 142327,
+              "firstName": "Matt",
+              "lastName": "Smith",
+              "nationalTeamId": 5790,
+              "rankings": null
+            },
+            {
+              "id": 426326,
+              "age": 34,
+              "optaId": "153352",
+              "name": "Christian Doidge",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "27",
+              "countryName": "Wales",
+              "countryCode": "WAL",
+              "marketValue": 120220,
+              "firstName": "Christian",
+              "lastName": "Doidge",
+              "nationalTeamId": 5790,
+              "rankings": null
+            },
+            {
+              "id": 930627,
+              "age": 28,
+              "optaId": "432585",
+              "name": "Gerard Garner",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "19",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 152456,
+              "firstName": "Gerard",
+              "lastName": "Garner",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1430834,
+              "age": 21,
+              "optaId": "608031",
+              "name": "Michael Adu-Poku",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "23",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 238319,
+              "firstName": "Michael",
+              "lastName": "Adu-Poku",
+              "nationalTeamId": 8491,
+              "rankings": null
+            }
+          ],
+          "averageStarterAge": 27,
+          "totalStarterMarketValue": 1296484,
+          "lastMatch": {
+            "matchId": 5838116,
+            "homeTeamId": 10262,
+            "awayTeamId": 9896,
+            "homeTeamName": "Newport County",
+            "awayTeamName": "Shrewsbury Town",
+            "homeScore": 0,
+            "awayScore": 0,
+            "matchDate": "2026-12-29T20:45:00"
+          }
         },
-        {
-          "team": "Barnet",
-          "homeAway": "away",
-          "statistics": [
+        "awayTeam": {
+          "id": 8175,
+          "name": "Barnet",
+          "formation": "4-3-3",
+          "starters": [
             {
-              "name": "goalDifference",
-              "displayValue": "14"
+              "id": 1184672,
+              "age": 23,
+              "optaId": "503300",
+              "name": "Matthew Cox",
+              "positionId": 11,
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "13",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.1,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.2
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.1,
+                "height": 0.2,
+                "width": 1
+              },
+              "marketValue": 523471,
+              "firstName": "Matthew",
+              "lastName": "Cox",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "name": "totalGoals",
-              "displayValue": "39"
+              "id": 1076712,
+              "age": 24,
+              "optaId": "467389",
+              "name": "Adam Senior",
+              "positionId": 32,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "5",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.357,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.357,
+                "height": 0.2,
+                "width": 0.25
+              },
+              "marketValue": 174764,
+              "firstName": "Adam",
+              "lastName": "Senior",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "name": "goalAssists",
-              "displayValue": "21"
+              "id": 524801,
+              "age": 28,
+              "optaId": "173808",
+              "name": "Danny Collinge",
+              "positionId": 34,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "4",
+              "isCaptain": true,
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.357,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.357,
+                "height": 0.2,
+                "width": 0.25
+              },
+              "marketValue": 101078,
+              "firstName": "Danny",
+              "lastName": "Collinge",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "25"
+              "id": 1252009,
+              "age": 22,
+              "optaId": "536375",
+              "name": "Zac Williams",
+              "positionId": 36,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "6",
+              "countryName": "Wales",
+              "countryCode": "WAL",
+              "horizontalLayout": {
+                "x": 0.357,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.357,
+                "height": 0.2,
+                "width": 0.25
+              },
+              "marketValue": 196959,
+              "firstName": "Zac",
+              "lastName": "Williams",
+              "nationalTeamId": 5790,
+              "rankings": null
+            },
+            {
+              "id": 1076328,
+              "age": 27,
+              "optaId": "432817",
+              "name": "Romoney Crichlow-Noble",
+              "positionId": 38,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "3",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.357,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.357,
+                "height": 0.2,
+                "width": 0.25
+              },
+              "marketValue": 126967,
+              "firstName": "Romoney",
+              "lastName": "Crichlow-Noble",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 261303,
+              "age": 33,
+              "optaId": "93658",
+              "name": "Jake Reeves",
+              "positionId": 73,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "23",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.613,
+                "y": 0.79,
+                "height": 0.25,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.21,
+                "y": 0.613,
+                "height": 0.2,
+                "width": 0.29
+              },
+              "marketValue": 85998,
+              "firstName": "Jake",
+              "lastName": "Reeves",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1299857,
+              "age": 22,
+              "optaId": "553756",
+              "name": "Oisín Gallagher",
+              "positionId": 75,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "22",
+              "countryName": "Republic of Ireland",
+              "countryCode": "IRL",
+              "horizontalLayout": {
+                "x": 0.613,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.613,
+                "height": 0.2,
+                "width": 0.29
+              },
+              "marketValue": 351534,
+              "firstName": "Oisín",
+              "lastName": "Gallagher",
+              "nationalTeamId": 5791,
+              "rankings": null
+            },
+            {
+              "id": 959401,
+              "age": 27,
+              "optaId": "444181",
+              "name": "Nnamdi Ofoborh",
+              "positionId": 77,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "10",
+              "countryName": "Nigeria",
+              "countryCode": "NGA",
+              "horizontalLayout": {
+                "x": 0.613,
+                "y": 0.21,
+                "height": 0.25,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.79,
+                "y": 0.613,
+                "height": 0.2,
+                "width": 0.29
+              },
+              "marketValue": 144914,
+              "firstName": "Nnamdi",
+              "lastName": "Ofoborh",
+              "nationalTeamId": 6346,
+              "rankings": null
+            },
+            {
+              "id": 918334,
+              "age": 27,
+              "optaId": "220336",
+              "name": "Charlie Lakin",
+              "positionId": 103,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "8",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.79,
+                "height": 0.25,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.21,
+                "y": 0.87,
+                "height": 0.2,
+                "width": 0.29
+              },
+              "marketValue": 132903,
+              "firstName": "Charlie",
+              "lastName": "Lakin",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 911499,
+              "age": 28,
+              "optaId": "442547",
+              "name": "Tom Knowles",
+              "positionId": 105,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "7",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.87,
+                "height": 0.2,
+                "width": 0.29
+              },
+              "marketValue": 154536,
+              "firstName": "Tom",
+              "lastName": "Knowles",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 799263,
+              "age": 27,
+              "optaId": "208996",
+              "name": "Idris Kanu",
+              "positionId": 107,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "11",
+              "countryName": "Sierra Leone",
+              "countryCode": "SLE",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.21,
+                "height": 0.25,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.79,
+                "y": 0.87,
+                "height": 0.2,
+                "width": 0.29
+              },
+              "marketValue": 147352,
+              "firstName": "Idris",
+              "lastName": "Kanu",
+              "nationalTeamId": 5803,
+              "rankings": null
             }
-          ]
-        }
-      ],
-      "h2h": [
-        {
-          "title": "Newport County vs. Barnet",
-          "summary": "NEW leads series 3-0-2",
-          "events": [
+          ],
+          "coach": {
+            "id": 32154,
+            "age": 46,
+            "optaId": "24",
+            "name": "Dean Brennan",
+            "countryName": "Republic of Ireland",
+            "countryCode": "IRL",
+            "firstName": "Dean",
+            "lastName": "Brennan",
+            "nationalTeamId": 5791,
+            "primaryTeamId": 8175,
+            "primaryTeamName": "Barnet",
+            "usualPlayingPositionId": null,
+            "isCoach": true
+          },
+          "subs": [
             {
-              "id": "746137",
-              "date": "2026-03-14T15:00:00Z",
-              "competitors": [
-                {
-                  "team": "Barnet",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": false
-                },
-                {
-                  "team": "Newport County",
-                  "homeAway": "away",
-                  "score": "2",
-                  "winner": true
-                }
-              ]
+              "id": 873241,
+              "age": 27,
+              "optaId": "174587",
+              "name": "Taye Ashby-Hammond",
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "1",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 101151,
+              "firstName": "Taye",
+              "lastName": "Ashby-Hammond",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "id": "745964",
-              "date": "2025-12-26T15:00:00Z",
-              "competitors": [
-                {
-                  "team": "Newport County",
-                  "homeAway": "home",
-                  "score": "0",
-                  "winner": false
-                },
-                {
-                  "team": "Barnet",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
+              "id": 666881,
+              "age": 30,
+              "optaId": "215217",
+              "name": "Myles Kenlock",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "30",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 61089,
+              "firstName": "Myles",
+              "lastName": "Kenlock",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "id": "746256",
-              "date": "2025-07-29T18:30:00Z",
-              "competitors": [
-                {
-                  "team": "Barnet",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": false
-                },
-                {
-                  "team": "Newport County",
-                  "homeAway": "away",
-                  "score": "2",
-                  "winner": true
-                }
-              ]
+              "id": 1938110,
+              "age": 20,
+              "optaId": "698937",
+              "name": "Bright Siaw",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "33",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "firstName": "Bright",
+              "lastName": "Siaw",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "id": "690633",
-              "date": "2023-12-12T19:45:00Z",
-              "competitors": [
-                {
-                  "team": "Barnet",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": false
-                },
-                {
-                  "team": "Newport County",
-                  "homeAway": "away",
-                  "score": "4",
-                  "winner": true
-                }
-              ]
+              "id": 1089073,
+              "age": 23,
+              "optaId": "461047",
+              "name": "Evan Khouri",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "16",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 293795,
+              "firstName": "Evan",
+              "lastName": "Khouri",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "id": "689914",
-              "date": "2023-12-02T15:00:00Z",
-              "competitors": [
-                {
-                  "team": "Newport County",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": false
-                },
-                {
-                  "team": "Barnet",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
+              "id": 1400214,
+              "age": 21,
+              "optaId": "574799",
+              "name": "Damola Ajayi",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "17",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "firstName": "Damola",
+              "lastName": "Ajayi",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 597964,
+              "age": 29,
+              "optaId": "135715",
+              "name": "Kabongo Tshimanga",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "20",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 230869,
+              "firstName": "Kabongo",
+              "lastName": "Tshimanga",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 0,
+              "optaId": "779889",
+              "name": "Aaron Talwar",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "29",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "firstName": "Aaron",
+              "lastName": "Talwar",
+              "nationalTeamId": 8491,
+              "rankings": null
             }
-          ]
+          ],
+          "averageStarterAge": 26.7,
+          "totalStarterMarketValue": 2140476,
+          "lastMatch": {
+            "matchId": 5838114,
+            "homeTeamId": 10173,
+            "awayTeamId": 8175,
+            "homeTeamName": "Gillingham",
+            "awayTeamName": "Barnet",
+            "homeScore": 3,
+            "awayScore": 1,
+            "matchDate": "2026-12-29T20:45:00"
+          }
         }
-      ],
-      "table": {
-        "header": "English League Two Standings",
-        "groups": [
+      },
+      "stats": null,
+      "h2h": {
+        "summary": [
+          3,
+          5,
+          5
+        ],
+        "matches": [
           {
-            "name": null,
-            "entries": [
-              {
-                "team": "Barnet",
-                "id": "280",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 3.0,
-                  "pointDifferential": 14.0,
-                  "points": 40.0,
-                  "ties": 7.0,
-                  "wins": 11.0,
-                  "rank": 1.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Salford City",
-                "id": "4703",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 5.0,
-                  "pointDifferential": 9.0,
-                  "points": 39.0,
-                  "ties": 6.0,
-                  "wins": 11.0,
-                  "rank": 2.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Chesterfield",
-                "id": "343",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 7.0,
-                  "pointDifferential": 12.0,
-                  "points": 37.0,
-                  "ties": 4.0,
-                  "wins": 11.0,
-                  "rank": 3.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Walsall",
-                "id": "401",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 3.0,
-                  "pointDifferential": 13.0,
-                  "points": 36.0,
-                  "ties": 9.0,
-                  "wins": 9.0,
-                  "rank": 4.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Grimsby Town",
-                "id": "386",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 5.0,
-                  "pointDifferential": 11.0,
-                  "points": 35.0,
-                  "ties": 8.0,
-                  "wins": 9.0,
-                  "rank": 5.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Tranmere Rovers",
-                "id": "345",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 5.0,
-                  "pointDifferential": 9.0,
-                  "points": 35.0,
-                  "ties": 8.0,
-                  "wins": 9.0,
-                  "rank": 6.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Port Vale",
-                "id": "348",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 7.0,
-                  "pointDifferential": 4.0,
-                  "points": 35.0,
-                  "ties": 5.0,
-                  "wins": 10.0,
-                  "rank": 7.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Gillingham",
-                "id": "389",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 6.0,
-                  "pointDifferential": 2.0,
-                  "points": 34.0,
-                  "ties": 7.0,
-                  "wins": 9.0,
-                  "rank": 8.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Fleetwood Town",
-                "id": "3891",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 6.0,
-                  "pointDifferential": 4.0,
-                  "points": 32.0,
-                  "ties": 8.0,
-                  "wins": 8.0,
-                  "rank": 9.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Crewe Alexandra",
-                "id": "396",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 4.0,
-                  "pointDifferential": 0.0,
-                  "points": 32.0,
-                  "ties": 11.0,
-                  "wins": 7.0,
-                  "rank": 10.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "York City",
-                "id": "315",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 7.0,
-                  "pointDifferential": 3.0,
-                  "points": 31.0,
-                  "ties": 7.0,
-                  "wins": 8.0,
-                  "rank": 11.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Exeter City",
-                "id": "324",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 7.0,
-                  "pointDifferential": 2.0,
-                  "points": 31.0,
-                  "ties": 7.0,
-                  "wins": 8.0,
-                  "rank": 12.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Newport County",
-                "id": "635",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 5.0,
-                  "pointDifferential": 6.0,
-                  "points": 29.0,
-                  "ties": 11.0,
-                  "wins": 6.0,
-                  "rank": 13.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Accrington Stanley",
-                "id": "2731",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 6.0,
-                  "pointDifferential": 3.0,
-                  "points": 28.0,
-                  "ties": 10.0,
-                  "wins": 6.0,
-                  "rank": 14.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Cheltenham Town",
-                "id": "320",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 10.0,
-                  "pointDifferential": -5.0,
-                  "points": 28.0,
-                  "ties": 4.0,
-                  "wins": 8.0,
-                  "rank": 15.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Rochdale",
-                "id": "303",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 10.0,
-                  "pointDifferential": -8.0,
-                  "points": 28.0,
-                  "ties": 4.0,
-                  "wins": 8.0,
-                  "rank": 16.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Shrewsbury Town",
-                "id": "302",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 11.0,
-                  "pointDifferential": -13.0,
-                  "points": 25.0,
-                  "ties": 4.0,
-                  "wins": 7.0,
-                  "rank": 17.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Oldham Athletic",
-                "id": "332",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 10.0,
-                  "pointDifferential": -5.0,
-                  "points": 24.0,
-                  "ties": 6.0,
-                  "wins": 6.0,
-                  "rank": 18.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Colchester United",
-                "id": "339",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 10.0,
-                  "pointDifferential": -6.0,
-                  "points": 24.0,
-                  "ties": 6.0,
-                  "wins": 6.0,
-                  "rank": 19.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Northampton Town",
-                "id": "353",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 9.0,
-                  "pointDifferential": -7.0,
-                  "points": 23.0,
-                  "ties": 8.0,
-                  "wins": 5.0,
-                  "rank": 20.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Swindon Town",
-                "id": "341",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 11.0,
-                  "pointDifferential": -12.0,
-                  "points": 23.0,
-                  "ties": 5.0,
-                  "wins": 6.0,
-                  "rank": 21.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Bristol Rovers",
-                "id": "308",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 14.0,
-                  "pointDifferential": -12.0,
-                  "points": 20.0,
-                  "ties": 2.0,
-                  "wins": 6.0,
-                  "rank": 22.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Crawley Town",
-                "id": "2594",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 10.0,
-                  "pointDifferential": -14.0,
-                  "points": 19.0,
-                  "ties": 7.0,
-                  "wins": 4.0,
-                  "rank": 23.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Rotherham United",
-                "id": "402",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 10.0,
-                  "pointDifferential": -10.0,
-                  "points": 17.0,
-                  "ties": 8.0,
-                  "wins": 3.0,
-                  "rank": 24.0,
-                  "overall": null
-                }
+            "time": {
+              "utcTime": "2027-03-26T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/barnet-vs-newport-county/2t78ji#5838291",
+            "league": {
+              "name": "League Two",
+              "id": "109",
+              "pageUrl": "/leagues/109/overview/league-two"
+            },
+            "home": {
+              "name": "Barnet",
+              "id": "8175"
+            },
+            "status": {
+              "utcTime": "2027-03-26T15:00:00.000Z",
+              "timezone": "UTC",
+              "started": false,
+              "cancelled": false,
+              "finished": false
+            },
+            "finished": false,
+            "away": {
+              "name": "Newport County",
+              "id": "10262"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2026-03-14T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/barnet-vs-newport-county/2t78ji#4826577",
+            "league": {
+              "name": "League Two",
+              "id": "109",
+              "pageUrl": "/leagues/109/overview/league-two"
+            },
+            "home": {
+              "name": "Barnet",
+              "id": "8175"
+            },
+            "status": {
+              "utcTime": "2026-03-14T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
               }
-            ]
+            },
+            "finished": false,
+            "away": {
+              "name": "Newport County",
+              "id": "10262"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-12-26T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/barnet-vs-newport-county/2t78ji#4826405",
+            "league": {
+              "name": "League Two",
+              "id": "109",
+              "pageUrl": "/leagues/109/overview/league-two"
+            },
+            "home": {
+              "name": "Newport County",
+              "id": "10262"
+            },
+            "status": {
+              "utcTime": "2025-12-26T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Barnet",
+              "id": "8175"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-07-29T18:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/barnet-vs-newport-county/2t78ji#4828246",
+            "league": {
+              "name": "EFL Cup Qualification",
+              "id": "12889",
+              "pageUrl": "/leagues/12889/overview/efl-cup-qualification"
+            },
+            "home": {
+              "name": "Barnet",
+              "id": "8175"
+            },
+            "status": {
+              "utcTime": "2025-07-29T18:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 2",
+              "reason": {
+                "short": "Pen",
+                "shortKey": "penalties_short",
+                "long": "Pen 2 - 4",
+                "longKey": "afterpenalties",
+                "penalties": [
+                  "2",
+                  "4"
+                ]
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Newport County",
+              "id": "10262"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2023-12-12T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/barnet-vs-newport-county/2t78ji#4374871",
+            "league": {
+              "name": "FA Cup",
+              "id": "132",
+              "pageUrl": "/leagues/132/overview/fa-cup"
+            },
+            "home": {
+              "name": "Barnet",
+              "id": "8175"
+            },
+            "status": {
+              "utcTime": "2023-12-12T19:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 4",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Newport County",
+              "id": "10262"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2023-12-02T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/barnet-vs-newport-county/2t78ji#4358418",
+            "league": {
+              "name": "FA Cup",
+              "id": "132",
+              "pageUrl": "/leagues/132/overview/fa-cup"
+            },
+            "home": {
+              "name": "Newport County",
+              "id": "10262"
+            },
+            "status": {
+              "utcTime": "2023-12-02T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Barnet",
+              "id": "8175"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2018-04-21T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/barnet-vs-newport-county/2t78ji#2530806",
+            "league": {
+              "name": "League Two",
+              "id": "109",
+              "pageUrl": "/leagues/109/overview/league-two"
+            },
+            "home": {
+              "name": "Barnet",
+              "id": "8175"
+            },
+            "status": {
+              "utcTime": "2018-04-21T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Newport County",
+              "id": "10262"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2017-11-21T19:50:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/barnet-vs-newport-county/2t78ji#2530514",
+            "league": {
+              "name": "League Two",
+              "id": "109",
+              "pageUrl": "/leagues/109/overview/league-two"
+            },
+            "home": {
+              "name": "Newport County",
+              "id": "10262"
+            },
+            "status": {
+              "utcTime": "2017-11-21T19:50:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Barnet",
+              "id": "8175"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2017-01-21T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/barnet-vs-newport-county/2t78ji#2260701",
+            "league": {
+              "name": "League Two",
+              "id": "109",
+              "pageUrl": "/leagues/109/overview/league-two"
+            },
+            "home": {
+              "name": "Barnet",
+              "id": "8175"
+            },
+            "status": {
+              "utcTime": "2017-01-21T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Newport County",
+              "id": "10262"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2016-10-25T18:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/barnet-vs-newport-county/2t78ji#2374601",
+            "league": {
+              "name": "League Two",
+              "id": "109",
+              "pageUrl": "/leagues/109/overview/league-two"
+            },
+            "home": {
+              "name": "Newport County",
+              "id": "10262"
+            },
+            "status": {
+              "utcTime": "2016-10-25T18:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Barnet",
+              "id": "8175"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2016-09-03T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/barnet-vs-newport-county/2t78ji#2260454",
+            "league": {
+              "name": "League Two",
+              "id": "109",
+              "pageUrl": "/leagues/109/overview/league-two"
+            },
+            "home": {
+              "name": "Newport County",
+              "id": "10262"
+            },
+            "status": {
+              "utcTime": "2016-09-03T14:00:00.000Z",
+              "timezone": "UTC",
+              "cancelled": true,
+              "started": true,
+              "finished": true,
+              "reason": {
+                "short": "Ab",
+                "shortKey": "aborted_short",
+                "long": "Abandoned",
+                "longKey": "aborted"
+              },
+              "scoreStr": "0 - 1"
+            },
+            "finished": false,
+            "away": {
+              "name": "Barnet",
+              "id": "8175"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2016-03-08T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/barnet-vs-newport-county/2t78ji#1988530",
+            "league": {
+              "name": "League Two",
+              "id": "109",
+              "pageUrl": "/leagues/109/overview/league-two"
+            },
+            "home": {
+              "name": "Newport County",
+              "id": "10262"
+            },
+            "status": {
+              "utcTime": "2016-03-08T19:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 3",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Barnet",
+              "id": "8175"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2015-12-26T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/barnet-vs-newport-county/2t78ji#1988443",
+            "league": {
+              "name": "League Two",
+              "id": "109",
+              "pageUrl": "/leagues/109/overview/league-two"
+            },
+            "home": {
+              "name": "Barnet",
+              "id": "8175"
+            },
+            "status": {
+              "utcTime": "2015-12-26T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Newport County",
+              "id": "10262"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2015-12-05T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/barnet-vs-newport-county/2t78ji#2136400",
+            "league": {
+              "name": "FA Cup",
+              "id": "132",
+              "pageUrl": "/leagues/132/overview/fa-cup"
+            },
+            "home": {
+              "name": "Barnet",
+              "id": "8175"
+            },
+            "status": {
+              "utcTime": "2015-12-05T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Newport County",
+              "id": "10262"
+            }
           }
         ]
       },
-      "form": [
-        {
-          "team": "Newport County",
-          "events": [
-            {
-              "id": "401933798",
-              "date": "2026-12-05T15:00Z",
-              "opponent": "Rochdale",
-              "score": "3-2",
-              "result": "W"
+      "table": {
+        "leagueId": "109",
+        "url": "https://data.fotmob.com/historic/109/season/1000000505/table.fot.gz",
+        "teams": [
+          10262,
+          8175
+        ],
+        "tournamentNameForUrl": "League Two",
+        "parentLeagueId": 109,
+        "countryCode": "ENG"
+      },
+      "top_players": {
+        "homeTopPlayers": [],
+        "awayTopPlayers": []
+      },
+      "team_form": [
+        [
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8493.png",
+            "linkToMatch": "/matches/rochdale-vs-newport-county/2wpztf#6615126",
+            "date": {
+              "utcTime": "2026-12-05T15:00:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401881224",
-              "date": "2026-12-12T15:00Z",
-              "opponent": "Crawley Town",
-              "score": "2-2",
-              "result": "D"
+            "teamPageUrl": "/teams/8493/overview/rochdale",
+            "tooltipText": {
+              "utcTime": "2026-12-05T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Rochdale",
+              "homeTeamId": 8493,
+              "homeScore": "2",
+              "awayTeam": "Newport County",
+              "awayTeamId": 10262,
+              "awayScore": "3"
             },
-            {
-              "id": "401881211",
-              "date": "2026-12-19T15:00Z",
-              "opponent": "Oldham Athletic",
-              "score": "0-0",
-              "result": "D"
+            "score": "2 - 3",
+            "home": {
+              "id": "8493",
+              "name": "Rochdale",
+              "isOurTeam": false
             },
-            {
-              "id": "401880695",
-              "date": "2026-12-26T15:00Z",
-              "opponent": "Exeter City",
-              "score": "2-0",
-              "result": "W"
-            },
-            {
-              "id": "401880683",
-              "date": "2026-12-29T19:45Z",
-              "opponent": "Shrewsbury Town",
-              "score": "0-0",
-              "result": "D"
+            "away": {
+              "id": "10262",
+              "name": "Newport County",
+              "isOurTeam": true
             }
-          ]
-        },
-        {
-          "team": "Barnet",
-          "events": [
-            {
-              "id": "401881228",
-              "date": "2026-12-12T15:00Z",
-              "opponent": "Northampton Town",
-              "score": "1-0",
-              "result": "W"
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8647.png",
+            "linkToMatch": "/matches/crawley-town-vs-newport-county/2yg5qy#5838079",
+            "date": {
+              "utcTime": "2026-12-12T15:00:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401881212",
-              "date": "2026-12-19T15:00Z",
-              "opponent": "Grimsby Town",
-              "score": "1-1",
-              "result": "D"
+            "teamPageUrl": "/teams/8647/overview/crawley-town",
+            "tooltipText": {
+              "utcTime": "2026-12-12T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Crawley Town",
+              "homeTeamId": 8647,
+              "homeScore": "2",
+              "awayTeam": "Newport County",
+              "awayTeamId": 10262,
+              "awayScore": "2"
             },
-            {
-              "id": "401936562",
-              "date": "2026-12-22T19:00Z",
-              "opponent": "Leicester City",
-              "score": "5-1",
-              "result": "L"
+            "score": "2 - 2",
+            "home": {
+              "id": "8647",
+              "name": "Crawley Town",
+              "isOurTeam": false
             },
-            {
-              "id": "401880700",
-              "date": "2026-12-26T15:00Z",
-              "opponent": "Colchester United",
-              "score": "2-0",
-              "result": "W"
-            },
-            {
-              "id": "401880685",
-              "date": "2026-12-29T19:45Z",
-              "opponent": "Gillingham",
-              "score": "3-1",
-              "result": "L"
+            "away": {
+              "id": "10262",
+              "name": "Newport County",
+              "isOurTeam": true
             }
-          ]
-        }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9785.png",
+            "linkToMatch": "/matches/oldham-athletic-vs-newport-county/3bnafl#5838092",
+            "date": {
+              "utcTime": "2026-12-19T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9785/overview/oldham-athletic",
+            "tooltipText": {
+              "utcTime": "2026-12-19T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Newport County",
+              "homeTeamId": 10262,
+              "homeScore": "0",
+              "awayTeam": "Oldham Athletic",
+              "awayTeamId": 9785,
+              "awayScore": "0"
+            },
+            "score": "0 - 0",
+            "home": {
+              "id": "10262",
+              "name": "Newport County",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "9785",
+              "name": "Oldham Athletic",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9833.png",
+            "linkToMatch": "/matches/exeter-city-vs-newport-county/3c7xux#5838104",
+            "date": {
+              "utcTime": "2026-12-26T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9833/overview/exeter-city",
+            "tooltipText": {
+              "utcTime": "2026-12-26T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Exeter City",
+              "homeTeamId": 9833,
+              "homeScore": "0",
+              "awayTeam": "Newport County",
+              "awayTeamId": 10262,
+              "awayScore": "2"
+            },
+            "score": "0 - 2",
+            "home": {
+              "id": "9833",
+              "name": "Exeter City",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "10262",
+              "name": "Newport County",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9896.png",
+            "linkToMatch": "/matches/shrewsbury-town-vs-newport-county/3cz4ax#5838116",
+            "date": {
+              "utcTime": "2026-12-29T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9896/overview/shrewsbury-town",
+            "tooltipText": {
+              "utcTime": "2026-12-29T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Newport County",
+              "homeTeamId": 10262,
+              "homeScore": "0",
+              "awayTeam": "Shrewsbury Town",
+              "awayTeamId": 9896,
+              "awayScore": "0"
+            },
+            "score": "0 - 0",
+            "home": {
+              "id": "10262",
+              "name": "Newport County",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "9896",
+              "name": "Shrewsbury Town",
+              "isOurTeam": false
+            }
+          }
+        ],
+        [
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8651.png",
+            "linkToMatch": "/matches/barnet-vs-northampton-town/2cafcq#5838075",
+            "date": {
+              "utcTime": "2026-12-12T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8651/overview/northampton-town",
+            "tooltipText": {
+              "utcTime": "2026-12-12T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Barnet",
+              "homeTeamId": 8175,
+              "homeScore": "1",
+              "awayTeam": "Northampton Town",
+              "awayTeamId": 8651,
+              "awayScore": "0"
+            },
+            "score": "1 - 0",
+            "home": {
+              "id": "8175",
+              "name": "Barnet",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8651",
+              "name": "Northampton Town",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10005.png",
+            "linkToMatch": "/matches/barnet-vs-grimsby-town/2qedtl#5838091",
+            "date": {
+              "utcTime": "2026-12-19T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/10005/overview/grimsby-town",
+            "tooltipText": {
+              "utcTime": "2026-12-19T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Grimsby Town",
+              "homeTeamId": 10005,
+              "homeScore": "1",
+              "awayTeam": "Barnet",
+              "awayTeamId": 8175,
+              "awayScore": "1"
+            },
+            "score": "1 - 1",
+            "home": {
+              "id": "10005",
+              "name": "Grimsby Town",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8175",
+              "name": "Barnet",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8197.png",
+            "linkToMatch": "/matches/barnet-vs-leicester-city/27sw1z#1000024695",
+            "date": {
+              "utcTime": "2026-12-22T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8197/overview/leicester-city",
+            "tooltipText": {
+              "utcTime": "2026-12-22T19:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Barnet",
+              "homeTeamId": 8175,
+              "homeScore": "1",
+              "awayTeam": "Leicester City",
+              "awayTeamId": 8197,
+              "awayScore": "5"
+            },
+            "score": "1 - 5",
+            "home": {
+              "id": "8175",
+              "name": "Barnet",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8197",
+              "name": "Leicester City",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8416.png",
+            "linkToMatch": "/matches/barnet-vs-colchester-united/29y9dk#5838099",
+            "date": {
+              "utcTime": "2026-12-26T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8416/overview/colchester-united",
+            "tooltipText": {
+              "utcTime": "2026-12-26T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Barnet",
+              "homeTeamId": 8175,
+              "homeScore": "2",
+              "awayTeam": "Colchester United",
+              "awayTeamId": 8416,
+              "awayScore": "0"
+            },
+            "score": "2 - 0",
+            "home": {
+              "id": "8175",
+              "name": "Barnet",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8416",
+              "name": "Colchester United",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10173.png",
+            "linkToMatch": "/matches/barnet-vs-gillingham/2s85fx#5838114",
+            "date": {
+              "utcTime": "2026-12-29T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/10173/overview/gillingham",
+            "tooltipText": {
+              "utcTime": "2026-12-29T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Gillingham",
+              "homeTeamId": 10173,
+              "homeScore": "3",
+              "awayTeam": "Barnet",
+              "awayTeamId": 8175,
+              "awayScore": "1"
+            },
+            "score": "3 - 1",
+            "home": {
+              "id": "10173",
+              "name": "Gillingham",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8175",
+              "name": "Barnet",
+              "isOurTeam": true
+            }
+          }
+        ]
       ],
-      "injuries": null
-    }
-  },
-  "_meta": {
-    "enricher": "v2-365scores-espn-only",
-    "scanned_at": "2026-12-31T03:01:04.360559+00:00",
-    "missing_fields": [
-      "lineup",
-      "score",
-      "injuries"
-    ]
+      "events": {
+        "ongoing": true,
+        "events": [],
+        "eventTypes": [],
+        "penaltyShootoutEvents": null
+      }
+    },
+    "sofascore": null,
+    "scores365": null
   }
 }

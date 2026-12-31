@@ -4,510 +4,1678 @@
   "home": "Toulouse",
   "away": "Angers",
   "sources": {
-    "scores365": null,
-    "espn": {
-      "espn_id": "401876361",
-      "league": "fra.1",
-      "score": null,
-      "lineups": null,
-      "statistics": [
-        {
-          "team": "Toulouse",
-          "homeAway": "home",
-          "statistics": [
+    "fotmob": {
+      "match_id": 5803033,
+      "lineup": {
+        "matchId": 5803033,
+        "lineupType": "predicted",
+        "source": "enetpulse",
+        "availableFilters": [
+          "marketValue",
+          "age",
+          "country"
+        ],
+        "homeTeam": {
+          "id": 9941,
+          "name": "Toulouse",
+          "formation": "4-3-2-1",
+          "starters": [
             {
-              "name": "goalDifference",
-              "displayValue": "0"
+              "id": 1524210,
+              "age": 21,
+              "name": "Guillaume Restes",
+              "positionId": 11,
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "16",
+              "countryName": "France",
+              "countryCode": "FRA",
+              "horizontalLayout": {
+                "x": 0.1,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.1,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 19172345,
+              "firstName": "Guillaume",
+              "lastName": "Restes",
+              "nationalTeamId": 6723,
+              "rankings": null
             },
             {
-              "name": "totalGoals",
-              "displayValue": "20"
+              "id": 1668299,
+              "age": 23,
+              "name": "Ismaïl Diallo",
+              "positionId": 32,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "94",
+              "countryName": "France",
+              "countryCode": "FRA",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 1177992,
+              "firstName": "Ismaïl",
+              "lastName": "Diallo",
+              "nationalTeamId": 6723,
+              "rankings": null
             },
             {
-              "name": "goalAssists",
-              "displayValue": "13"
+              "id": 1791729,
+              "age": 19,
+              "name": "Seny Koumbassa",
+              "positionId": 34,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "5",
+              "countryName": "France",
+              "countryCode": "FRA",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 8385292,
+              "firstName": "Seny",
+              "lastName": "Koumbassa",
+              "nationalTeamId": 6723,
+              "rankings": null
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "20"
+              "id": 924485,
+              "age": 27,
+              "name": "Mark McKenzie",
+              "positionId": 36,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "3",
+              "countryName": "USA",
+              "countryCode": "USA",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 4083758,
+              "firstName": "Mark",
+              "lastName": "McKenzie",
+              "nationalTeamId": 6713,
+              "rankings": null
+            },
+            {
+              "id": 1666482,
+              "age": 20,
+              "name": "Christ Tapé",
+              "positionId": 38,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "12",
+              "countryName": "Ivory Coast",
+              "countryCode": "CIV",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 6078578,
+              "firstName": "Christ",
+              "lastName": "Tapé",
+              "nationalTeamId": 6709,
+              "rankings": null
+            },
+            {
+              "id": 1791727,
+              "age": 18,
+              "name": "Alexis Vossah",
+              "positionId": 63,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "6",
+              "countryName": "France",
+              "countryCode": "FRA",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.79,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.21,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.29
+              },
+              "marketValue": 20314156,
+              "firstName": "Alexis",
+              "lastName": "Vossah",
+              "nationalTeamId": 6723,
+              "rankings": null
+            },
+            {
+              "id": 845943,
+              "age": 26,
+              "name": "Cristian Cásseres",
+              "positionId": 65,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "23",
+              "countryName": "Venezuela",
+              "countryCode": "VEN",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.29
+              },
+              "marketValue": 12194892,
+              "firstName": "Cristian",
+              "lastName": "Cásseres",
+              "nationalTeamId": 5800,
+              "rankings": null
+            },
+            {
+              "id": 1481910,
+              "age": 21,
+              "name": "Thomas Jørgensen",
+              "positionId": 67,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "8",
+              "countryName": "Denmark",
+              "countryCode": "DEN",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.21,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.79,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.29
+              },
+              "marketValue": 5520040,
+              "firstName": "Thomas",
+              "lastName": "Jørgensen",
+              "nationalTeamId": 8238,
+              "rankings": null
+            },
+            {
+              "id": 823293,
+              "age": 28,
+              "name": "Aron Dønnum",
+              "positionId": 84,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "15",
+              "countryName": "Norway",
+              "countryCode": "NOR",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.7,
+                "height": 0.25,
+                "width": 0.193
+              },
+              "verticalLayout": {
+                "x": 0.3,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 2130012,
+              "firstName": "Aron",
+              "lastName": "Dønnum",
+              "nationalTeamId": 8492,
+              "rankings": null
+            },
+            {
+              "id": 1717493,
+              "age": 19,
+              "name": "Sion Oppong",
+              "positionId": 86,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "11",
+              "countryName": "Sweden",
+              "countryCode": "SWE",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.3,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.7,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 7448278,
+              "firstName": "Sion",
+              "lastName": "Oppong",
+              "nationalTeamId": 8520,
+              "rankings": null
+            },
+            {
+              "id": 1102240,
+              "age": 26,
+              "name": "Casper Tengstedt",
+              "positionId": 115,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "20",
+              "countryName": "Denmark",
+              "countryCode": "DEN",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.87,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 4076348,
+              "firstName": "Casper",
+              "lastName": "Tengstedt",
+              "nationalTeamId": 8238,
+              "rankings": null
             }
-          ]
+          ],
+          "coach": {
+            "id": 26831,
+            "age": 44,
+            "name": "Jens Berthel Askou",
+            "countryName": "Denmark",
+            "countryCode": "DEN",
+            "firstName": "Jens Berthel",
+            "lastName": "Askou",
+            "nationalTeamId": 8238,
+            "primaryTeamId": 9941,
+            "primaryTeamName": "Toulouse",
+            "usualPlayingPositionId": null,
+            "isCoach": true
+          },
+          "unavailable": [
+            {
+              "id": 656491,
+              "age": 29,
+              "name": "Rasmus Nicolaisen",
+              "countryName": "Denmark",
+              "countryCode": "DEN",
+              "marketValue": 4236699,
+              "unavailability": {
+                "injuryId": 14,
+                "type": "injury",
+                "expectedReturn": "Late December 2026"
+              },
+              "firstName": "Rasmus",
+              "lastName": "Nicolaisen",
+              "nationalTeamId": 8238
+            }
+          ],
+          "averageStarterAge": 23.2,
+          "totalStarterMarketValue": 90581691
         },
-        {
-          "team": "Angers",
-          "homeAway": "away",
-          "statistics": [
+        "awayTeam": {
+          "id": 8121,
+          "name": "Angers",
+          "formation": "5-3-2",
+          "starters": [
             {
-              "name": "goalDifference",
-              "displayValue": "-17"
+              "id": 167035,
+              "age": 36,
+              "name": "Anthony Lopes",
+              "positionId": 11,
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "1",
+              "countryName": "Portugal",
+              "countryCode": "POR",
+              "horizontalLayout": {
+                "x": 0.1,
+                "y": 0.5,
+                "height": 0.195,
+                "width": 0.2
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.1,
+                "height": 0.2,
+                "width": 1
+              },
+              "marketValue": 999587,
+              "firstName": "Anthony",
+              "lastName": "Lopes",
+              "nationalTeamId": 8361,
+              "rankings": null
             },
             {
-              "name": "totalGoals",
-              "displayValue": "13"
+              "id": 1688980,
+              "age": 19,
+              "name": "Marius Louër",
+              "positionId": 33,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "20",
+              "countryName": "France",
+              "countryCode": "FRA",
+              "horizontalLayout": {
+                "x": 0.357,
+                "y": 0.695,
+                "height": 0.195,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.305,
+                "y": 0.357,
+                "height": 0.2,
+                "width": 0.195
+              },
+              "marketValue": 2244967,
+              "firstName": "Marius",
+              "lastName": "Louër",
+              "nationalTeamId": 6723,
+              "rankings": null
             },
             {
-              "name": "goalAssists",
-              "displayValue": "9"
+              "id": 1178325,
+              "age": 23,
+              "name": "Ousmane Camara",
+              "positionId": 35,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "4",
+              "countryName": "Mali",
+              "countryCode": "MLI",
+              "horizontalLayout": {
+                "x": 0.357,
+                "y": 0.5,
+                "height": 0.195,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.357,
+                "height": 0.2,
+                "width": 0.195
+              },
+              "marketValue": 10236149,
+              "firstName": "Ousmane",
+              "lastName": "Camara",
+              "nationalTeamId": 5815,
+              "rankings": null
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "30"
+              "id": 492116,
+              "age": 33,
+              "name": "Jordan Lefort",
+              "positionId": 37,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "21",
+              "countryName": "Mauritania",
+              "countryCode": "MTN",
+              "horizontalLayout": {
+                "x": 0.357,
+                "y": 0.305,
+                "height": 0.195,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.695,
+                "y": 0.357,
+                "height": 0.2,
+                "width": 0.195
+              },
+              "marketValue": 1157874,
+              "firstName": "Jordan",
+              "lastName": "Lefort",
+              "nationalTeamId": 68374,
+              "rankings": null
+            },
+            {
+              "id": 634110,
+              "age": 30,
+              "name": "Carlens Arcus",
+              "positionId": 51,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "2",
+              "countryName": "Haiti",
+              "countryCode": "HAI",
+              "horizontalLayout": {
+                "x": 0.371,
+                "y": 0.89,
+                "height": 0.195,
+                "width": 0.243
+              },
+              "verticalLayout": {
+                "x": 0.11,
+                "y": 0.371,
+                "height": 0.2,
+                "width": 0.195
+              },
+              "marketValue": 920437,
+              "firstName": "Carlens",
+              "lastName": "Arcus",
+              "nationalTeamId": 5934,
+              "rankings": null
+            },
+            {
+              "id": 1610106,
+              "age": 22,
+              "name": "Joseph Kalulu",
+              "positionId": 59,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "17",
+              "countryName": "France",
+              "countryCode": "FRA",
+              "horizontalLayout": {
+                "x": 0.371,
+                "y": 0.11,
+                "height": 0.195,
+                "width": 0.741
+              },
+              "verticalLayout": {
+                "x": 0.89,
+                "y": 0.371,
+                "height": 0.2,
+                "width": 0.195
+              },
+              "firstName": "Joseph",
+              "lastName": "Kalulu",
+              "nationalTeamId": 6723,
+              "rankings": null
+            },
+            {
+              "id": 1347791,
+              "age": 24,
+              "name": "Yassin Belkhdim",
+              "positionId": 73,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "14",
+              "countryName": "France",
+              "countryCode": "FRA",
+              "horizontalLayout": {
+                "x": 0.613,
+                "y": 0.79,
+                "height": 0.195,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.21,
+                "y": 0.613,
+                "height": 0.2,
+                "width": 0.29
+              },
+              "marketValue": 6987068,
+              "firstName": "Yassin",
+              "lastName": "Belkhdim",
+              "nationalTeamId": 6723,
+              "rankings": null
+            },
+            {
+              "id": 561869,
+              "age": 32,
+              "name": "Haris Belkebla",
+              "positionId": 75,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "93",
+              "countryName": "Algeria",
+              "countryCode": "ALG",
+              "horizontalLayout": {
+                "x": 0.613,
+                "y": 0.5,
+                "height": 0.195,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.613,
+                "height": 0.2,
+                "width": 0.29
+              },
+              "marketValue": 1218342,
+              "firstName": "Haris",
+              "lastName": "Belkebla",
+              "nationalTeamId": 6317,
+              "rankings": null
+            },
+            {
+              "id": 505059,
+              "age": 31,
+              "name": "Branco van den Boomen",
+              "positionId": 77,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "8",
+              "countryName": "Netherlands",
+              "countryCode": "NED",
+              "horizontalLayout": {
+                "x": 0.613,
+                "y": 0.21,
+                "height": 0.195,
+                "width": 0.243
+              },
+              "verticalLayout": {
+                "x": 0.79,
+                "y": 0.613,
+                "height": 0.2,
+                "width": 0.29
+              },
+              "marketValue": 1704480,
+              "firstName": "Branco",
+              "lastName": "van den Boomen",
+              "nationalTeamId": 6708,
+              "rankings": null
+            },
+            {
+              "id": 1242587,
+              "age": 26,
+              "name": "Amine Sbaï",
+              "positionId": 104,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "10",
+              "countryName": "Morocco",
+              "countryCode": "MAR",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.7,
+                "height": 0.195,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.3,
+                "y": 0.87,
+                "height": 0.2,
+                "width": 0.4
+              },
+              "marketValue": 3777380,
+              "firstName": "Amine",
+              "lastName": "Sbaï",
+              "nationalTeamId": 6262,
+              "rankings": null
+            },
+            {
+              "id": 1123505,
+              "age": 25,
+              "name": "Amine El Ouazzani",
+              "positionId": 106,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "19",
+              "countryName": "Morocco",
+              "countryCode": "MAR",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.3,
+                "height": 0.195,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.7,
+                "y": 0.87,
+                "height": 0.2,
+                "width": 0.4
+              },
+              "marketValue": 2414634,
+              "firstName": "Amine",
+              "lastName": "El Ouazzani",
+              "nationalTeamId": 6262,
+              "rankings": null
             }
-          ]
-        }
-      ],
-      "h2h": [
-        {
-          "title": "Toulouse vs. Angers",
-          "summary": "Series tied 2-2-1",
-          "events": [
+          ],
+          "coach": {
+            "id": 1141972,
+            "age": 52,
+            "name": "Stéphane Gilli",
+            "countryName": "France",
+            "countryCode": "FRA",
+            "firstName": "Stéphane",
+            "lastName": "Gilli",
+            "nationalTeamId": 6723,
+            "primaryTeamId": 8121,
+            "primaryTeamName": "Angers",
+            "usualPlayingPositionId": null,
+            "isCoach": true
+          },
+          "unavailable": [
             {
-              "id": "746592",
-              "date": "2026-02-08T16:15:00Z",
-              "competitors": [
-                {
-                  "team": "Angers",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": true
-                },
-                {
-                  "team": "Toulouse",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
+              "id": 1946407,
+              "age": 17,
+              "name": "Maël Gernigon",
+              "countryName": "France",
+              "countryCode": "FRA",
+              "unavailability": {
+                "injuryId": 6,
+                "type": "injury",
+                "expectedReturn": "About 1-2 weeks"
+              },
+              "firstName": "Maël",
+              "lastName": "Gernigon",
+              "nationalTeamId": 6723
             },
             {
-              "id": "401843547",
-              "date": "2026-01-10T14:30:00Z",
-              "competitors": [
-                {
-                  "team": "Angers",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": false
-                },
-                {
-                  "team": "Toulouse",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": true
-                }
-              ]
-            },
-            {
-              "id": "746524",
-              "date": "2025-11-23T16:15:00Z",
-              "competitors": [
-                {
-                  "team": "Toulouse",
-                  "homeAway": "home",
-                  "score": "0",
-                  "winner": false
-                },
-                {
-                  "team": "Angers",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": true
-                }
-              ]
-            },
-            {
-              "id": "706640",
-              "date": "2025-03-02T16:15:00Z",
-              "competitors": [
-                {
-                  "team": "Angers",
-                  "homeAway": "home",
-                  "score": "0",
-                  "winner": false
-                },
-                {
-                  "team": "Toulouse",
-                  "homeAway": "away",
-                  "score": "4",
-                  "winner": true
-                }
-              ]
-            },
-            {
-              "id": "706492",
-              "date": "2024-10-20T15:00:00Z",
-              "competitors": [
-                {
-                  "team": "Toulouse",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": false
-                },
-                {
-                  "team": "Angers",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
+              "id": 1958964,
+              "age": 18,
+              "name": "Bané Diatta",
+              "positionId": 1000,
+              "countryName": "France",
+              "countryCode": "FRA",
+              "marketValue": 1416144,
+              "unavailability": {
+                "injuryId": 30,
+                "type": "injury",
+                "expectedReturn": "Early January 2027"
+              },
+              "firstName": "Bané",
+              "lastName": "Diatta",
+              "nationalTeamId": 6723
             }
-          ]
+          ],
+          "averageStarterAge": 27.9,
+          "totalStarterMarketValue": 31660918
         }
-      ],
-      "table": {
-        "header": "French Ligue 1 Standings",
-        "groups": [
+      },
+      "stats": null,
+      "h2h": {
+        "summary": [
+          7,
+          5,
+          4
+        ],
+        "matches": [
           {
-            "name": null,
-            "entries": [
-              {
-                "team": "Paris Saint-Germain",
-                "id": "160",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 1.0,
-                  "pointDifferential": 19.0,
-                  "points": 35.0,
-                  "ties": 2.0,
-                  "wins": 11.0,
-                  "rank": 1.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Marseille",
-                "id": "176",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 5.0,
-                  "pointDifferential": 11.0,
-                  "points": 27.0,
-                  "ties": 0.0,
-                  "wins": 9.0,
-                  "rank": 2.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Paris FC",
-                "id": "6851",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 4.0,
-                  "pointDifferential": 8.0,
-                  "points": 24.0,
-                  "ties": 3.0,
-                  "wins": 7.0,
-                  "rank": 3.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Lyon",
-                "id": "167",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 5.0,
-                  "pointDifferential": 5.0,
-                  "points": 23.0,
-                  "ties": 2.0,
-                  "wins": 7.0,
-                  "rank": 4.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "AS Monaco",
-                "id": "174",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 3.0,
-                  "pointDifferential": 3.0,
-                  "points": 23.0,
-                  "ties": 5.0,
-                  "wins": 6.0,
-                  "rank": 5.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Stade Rennais",
-                "id": "169",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 5.0,
-                  "pointDifferential": 2.0,
-                  "points": 23.0,
-                  "ties": 2.0,
-                  "wins": 7.0,
-                  "rank": 6.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Lille",
-                "id": "166",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 4.0,
-                  "pointDifferential": 3.0,
-                  "points": 22.0,
-                  "ties": 4.0,
-                  "wins": 6.0,
-                  "rank": 7.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Lorient",
-                "id": "273",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 4.0,
-                  "pointDifferential": 3.0,
-                  "points": 22.0,
-                  "ties": 4.0,
-                  "wins": 6.0,
-                  "rank": 8.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Brest",
-                "id": "6997",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 5.0,
-                  "pointDifferential": 6.0,
-                  "points": 21.0,
-                  "ties": 3.0,
-                  "wins": 6.0,
-                  "rank": 9.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Lens",
-                "id": "175",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 6.0,
-                  "pointDifferential": 5.0,
-                  "points": 20.0,
-                  "ties": 2.0,
-                  "wins": 6.0,
-                  "rank": 10.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Nice",
-                "id": "2502",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 6.0,
-                  "pointDifferential": 3.0,
-                  "points": 20.0,
-                  "ties": 2.0,
-                  "wins": 6.0,
-                  "rank": 11.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Toulouse",
-                "id": "179",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 4.0,
-                  "pointDifferential": 0.0,
-                  "points": 18.0,
-                  "ties": 6.0,
-                  "wins": 4.0,
-                  "rank": 12.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Le Mans",
-                "id": "2697",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 5.0,
-                  "pointDifferential": -7.0,
-                  "points": 15.0,
-                  "ties": 6.0,
-                  "wins": 3.0,
-                  "rank": 13.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Troyes",
-                "id": "170",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 8.0,
-                  "pointDifferential": -11.0,
-                  "points": 14.0,
-                  "ties": 2.0,
-                  "wins": 4.0,
-                  "rank": 14.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Strasbourg",
-                "id": "180",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 9.0,
-                  "pointDifferential": -6.0,
-                  "points": 13.0,
-                  "ties": 1.0,
-                  "wins": 4.0,
-                  "rank": 15.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "AJ Auxerre",
-                "id": "172",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 7.0,
-                  "pointDifferential": -13.0,
-                  "points": 13.0,
-                  "ties": 4.0,
-                  "wins": 3.0,
-                  "rank": 16.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Angers",
-                "id": "7868",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 9.0,
-                  "pointDifferential": -17.0,
-                  "points": 11.0,
-                  "ties": 2.0,
-                  "wins": 3.0,
-                  "rank": 17.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Le Havre AC",
-                "id": "3236",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 10.0,
-                  "pointDifferential": -14.0,
-                  "points": 8.0,
-                  "ties": 2.0,
-                  "wins": 2.0,
-                  "rank": 18.0,
-                  "overall": null
-                }
+            "time": {
+              "utcTime": "2027-05-08T00:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/angers-vs-toulouse/2p4l8e#5803171",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Angers",
+              "id": "8121"
+            },
+            "status": {
+              "utcTime": "2027-05-08T00:00:00.000Z",
+              "timezone": "UTC",
+              "started": false,
+              "cancelled": false,
+              "finished": false
+            },
+            "finished": false,
+            "away": {
+              "name": "Toulouse",
+              "id": "9941"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2026-02-08T16:15:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/angers-vs-toulouse/2p4l8e#4830638",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Angers",
+              "id": "8121"
+            },
+            "status": {
+              "utcTime": "2026-02-08T16:15:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
               }
-            ]
+            },
+            "finished": false,
+            "away": {
+              "name": "Toulouse",
+              "id": "9941"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2026-01-10T14:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/angers-vs-toulouse/2p4l8e#5108149",
+            "league": {
+              "name": "Coupe de France",
+              "id": "134",
+              "pageUrl": "/leagues/134/overview/coupe-de-france"
+            },
+            "home": {
+              "name": "Angers",
+              "id": "8121"
+            },
+            "status": {
+              "utcTime": "2026-01-10T14:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "Pen",
+                "shortKey": "penalties_short",
+                "long": "Pen 5 - 6",
+                "longKey": "afterpenalties",
+                "penalties": [
+                  "5",
+                  "6"
+                ]
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Toulouse",
+              "id": "9941"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-11-23T16:15:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/angers-vs-toulouse/2p4l8e#4830574",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Toulouse",
+              "id": "9941"
+            },
+            "status": {
+              "utcTime": "2025-11-23T16:15:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Angers",
+              "id": "8121"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-03-02T16:15:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/angers-vs-toulouse/2p4l8e#4513939",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Angers",
+              "id": "8121"
+            },
+            "status": {
+              "utcTime": "2025-03-02T16:15:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 4",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Toulouse",
+              "id": "9941"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2024-10-20T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/angers-vs-toulouse/2p4l8e#4513959",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Toulouse",
+              "id": "9941"
+            },
+            "status": {
+              "utcTime": "2024-10-20T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Angers",
+              "id": "8121"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2023-03-12T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/angers-vs-toulouse/2p4l8e#3904544",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Angers",
+              "id": "8121"
+            },
+            "status": {
+              "utcTime": "2023-03-12T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Toulouse",
+              "id": "9941"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2022-10-16T11:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/angers-vs-toulouse/2p4l8e#3904599",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Toulouse",
+              "id": "9941"
+            },
+            "status": {
+              "utcTime": "2022-10-16T11:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Angers",
+              "id": "8121"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2019-09-25T17:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/angers-vs-toulouse/2p4l8e#3057491",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Toulouse",
+              "id": "9941"
+            },
+            "status": {
+              "utcTime": "2019-09-25T17:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Angers",
+              "id": "8121"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2019-01-27T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/angers-vs-toulouse/2p4l8e#2774118",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Toulouse",
+              "id": "9941"
+            },
+            "status": {
+              "utcTime": "2019-01-27T19:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Angers",
+              "id": "8121"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2018-09-22T18:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/angers-vs-toulouse/2p4l8e#2773949",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Angers",
+              "id": "8121"
+            },
+            "status": {
+              "utcTime": "2018-09-22T18:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Toulouse",
+              "id": "9941"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2018-04-21T18:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/angers-vs-toulouse/2p4l8e#2525428",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Toulouse",
+              "id": "9941"
+            },
+            "status": {
+              "utcTime": "2018-04-21T18:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Angers",
+              "id": "8121"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2017-10-21T18:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/angers-vs-toulouse/2p4l8e#2525179",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Angers",
+              "id": "8121"
+            },
+            "status": {
+              "utcTime": "2017-10-21T18:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Toulouse",
+              "id": "9941"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2017-02-05T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/angers-vs-toulouse/2p4l8e#2241552",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Toulouse",
+              "id": "9941"
+            },
+            "status": {
+              "utcTime": "2017-02-05T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "4 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Angers",
+              "id": "8121"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2016-10-22T18:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/angers-vs-toulouse/2p4l8e#2241422",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Angers",
+              "id": "8121"
+            },
+            "status": {
+              "utcTime": "2016-10-22T18:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Toulouse",
+              "id": "9941"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2016-05-14T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/angers-vs-toulouse/2p4l8e#1990100",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Angers",
+              "id": "8121"
+            },
+            "status": {
+              "utcTime": "2016-05-14T19:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 3",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Toulouse",
+              "id": "9941"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2015-10-17T18:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/angers-vs-toulouse/2p4l8e#1989877",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Toulouse",
+              "id": "9941"
+            },
+            "status": {
+              "utcTime": "2015-10-17T18:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Angers",
+              "id": "8121"
+            }
           }
         ]
       },
-      "form": [
-        {
-          "team": "Toulouse",
-          "events": [
-            {
-              "id": "401876403",
-              "date": "2026-11-21T19:45Z",
-              "opponent": "Lens",
-              "score": "1-1",
-              "result": "D"
+      "table": {
+        "leagueId": "53",
+        "url": "https://data.fotmob.com/historic/53/season/1000001834/table.fot.gz",
+        "teams": [
+          9941,
+          8121
+        ],
+        "tournamentNameForUrl": "Ligue 1",
+        "parentLeagueId": 53,
+        "countryCode": "FRA"
+      },
+      "top_players": {
+        "homeTopPlayers": [],
+        "awayTopPlayers": []
+      },
+      "team_form": [
+        [
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8588.png",
+            "linkToMatch": "/matches/lens-vs-toulouse/2u7q06#5802991",
+            "date": {
+              "utcTime": "2026-11-21T19:45:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401876386",
-              "date": "2026-11-29T16:15Z",
-              "opponent": "Stade Rennais",
-              "score": "3-2",
-              "result": "W"
+            "teamPageUrl": "/teams/8588/overview/lens",
+            "tooltipText": {
+              "utcTime": "2026-11-21T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Lens",
+              "homeTeamId": 8588,
+              "homeScore": "1",
+              "awayTeam": "Toulouse",
+              "awayTeamId": 9941,
+              "awayScore": "1"
             },
-            {
-              "id": "401876378",
-              "date": "2026-12-04T19:45Z",
-              "opponent": "Paris Saint-Germain",
-              "score": "2-0",
-              "result": "L"
+            "score": "1 - 1",
+            "home": {
+              "id": "8588",
+              "name": "Lens",
+              "isOurTeam": false
             },
-            {
-              "id": "401876375",
-              "date": "2026-12-11T19:45Z",
-              "opponent": "AJ Auxerre",
-              "score": "1-1",
-              "result": "D"
-            },
-            {
-              "id": "401937565",
-              "date": "2026-12-18T17:00Z",
-              "opponent": "Nice",
-              "score": "3-1",
-              "result": "L"
+            "away": {
+              "id": "9941",
+              "name": "Toulouse",
+              "isOurTeam": true
             }
-          ]
-        },
-        {
-          "team": "Angers",
-          "events": [
-            {
-              "id": "401876397",
-              "date": "2026-11-22T14:00Z",
-              "opponent": "Paris FC",
-              "score": "4-0",
-              "result": "L"
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9851.png",
+            "linkToMatch": "/matches/rennes-vs-toulouse/38mf3x#5803008",
+            "date": {
+              "utcTime": "2026-11-29T16:15:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401876394",
-              "date": "2026-11-28T16:15Z",
-              "opponent": "Lens",
-              "score": "5-2",
-              "result": "L"
+            "teamPageUrl": "/teams/9851/overview/rennes",
+            "tooltipText": {
+              "utcTime": "2026-11-29T16:15:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Toulouse",
+              "homeTeamId": 9941,
+              "homeScore": "3",
+              "awayTeam": "Rennes",
+              "awayTeamId": 9851,
+              "awayScore": "2"
             },
-            {
-              "id": "401876382",
-              "date": "2026-12-05T19:45Z",
-              "opponent": "AS Monaco",
-              "score": "2-1",
-              "result": "L"
+            "score": "3 - 2",
+            "home": {
+              "id": "9941",
+              "name": "Toulouse",
+              "isOurTeam": true
             },
-            {
-              "id": "401876376",
-              "date": "2026-12-12T19:45Z",
-              "opponent": "Strasbourg",
-              "score": "1-0",
-              "result": "W"
-            },
-            {
-              "id": "401937569",
-              "date": "2026-12-18T19:45Z",
-              "opponent": "Bayonne",
-              "score": "3-0",
-              "result": "L"
+            "away": {
+              "id": "9851",
+              "name": "Rennes",
+              "isOurTeam": false
             }
-          ]
-        }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9847.png",
+            "linkToMatch": "/matches/paris-saint-germain-vs-toulouse/38kq0z#5803016",
+            "date": {
+              "utcTime": "2026-12-04T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9847/overview/paris-saint-germain",
+            "tooltipText": {
+              "utcTime": "2026-12-04T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Toulouse",
+              "homeTeamId": 9941,
+              "homeScore": "0",
+              "awayTeam": "Paris Saint-Germain",
+              "awayTeamId": 9847,
+              "awayScore": "2"
+            },
+            "score": "0 - 2",
+            "home": {
+              "id": "9941",
+              "name": "Toulouse",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "9847",
+              "name": "Paris Saint-Germain",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8583.png",
+            "linkToMatch": "/matches/auxerre-vs-toulouse/2u5qiz#5803019",
+            "date": {
+              "utcTime": "2026-12-11T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8583/overview/auxerre",
+            "tooltipText": {
+              "utcTime": "2026-12-11T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Auxerre",
+              "homeTeamId": 8583,
+              "homeScore": "1",
+              "awayTeam": "Toulouse",
+              "awayTeamId": 9941,
+              "awayScore": "1"
+            },
+            "score": "1 - 1",
+            "home": {
+              "id": "8583",
+              "name": "Auxerre",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "9941",
+              "name": "Toulouse",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9831.png",
+            "linkToMatch": "/matches/nice-vs-toulouse/38dxtn#6839081",
+            "date": {
+              "utcTime": "2026-12-18T17:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9831/overview/nice",
+            "tooltipText": {
+              "utcTime": "2026-12-18T17:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Nice",
+              "homeTeamId": 9831,
+              "homeScore": "3",
+              "awayTeam": "Toulouse",
+              "awayTeamId": 9941,
+              "awayScore": "1"
+            },
+            "score": "3 - 1",
+            "home": {
+              "id": "9831",
+              "name": "Nice",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "9941",
+              "name": "Toulouse",
+              "isOurTeam": true
+            }
+          }
+        ],
+        [
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6379.png",
+            "linkToMatch": "/matches/paris-fc-vs-angers/1qlitv#5802997",
+            "date": {
+              "utcTime": "2026-11-22T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/6379/overview/paris-fc",
+            "tooltipText": {
+              "utcTime": "2026-11-22T14:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Paris FC",
+              "homeTeamId": 6379,
+              "homeScore": "4",
+              "awayTeam": "Angers",
+              "awayTeamId": 8121,
+              "awayScore": "0"
+            },
+            "score": "4 - 0",
+            "home": {
+              "id": "6379",
+              "name": "Paris FC",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8121",
+              "name": "Angers",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8588.png",
+            "linkToMatch": "/matches/angers-vs-lens/2b4diz#5803000",
+            "date": {
+              "utcTime": "2026-11-28T16:15:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8588/overview/lens",
+            "tooltipText": {
+              "utcTime": "2026-11-28T16:15:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Angers",
+              "homeTeamId": 8121,
+              "homeScore": "2",
+              "awayTeam": "Lens",
+              "awayTeamId": 8588,
+              "awayScore": "5"
+            },
+            "score": "2 - 5",
+            "home": {
+              "id": "8121",
+              "name": "Angers",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8588",
+              "name": "Lens",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9829.png",
+            "linkToMatch": "/matches/angers-vs-monaco/2nxd12#5803012",
+            "date": {
+              "utcTime": "2026-12-05T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9829/overview/monaco",
+            "tooltipText": {
+              "utcTime": "2026-12-05T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Monaco",
+              "homeTeamId": 9829,
+              "homeScore": "2",
+              "awayTeam": "Angers",
+              "awayTeamId": 8121,
+              "awayScore": "1"
+            },
+            "score": "2 - 1",
+            "home": {
+              "id": "9829",
+              "name": "Monaco",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8121",
+              "name": "Angers",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9848.png",
+            "linkToMatch": "/matches/angers-vs-strasbourg/2o4och#5803018",
+            "date": {
+              "utcTime": "2026-12-12T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9848/overview/strasbourg",
+            "tooltipText": {
+              "utcTime": "2026-12-12T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Angers",
+              "homeTeamId": 8121,
+              "homeScore": "1",
+              "awayTeam": "Strasbourg",
+              "awayTeamId": 9848,
+              "awayScore": "0"
+            },
+            "score": "1 - 0",
+            "home": {
+              "id": "8121",
+              "name": "Angers",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "9848",
+              "name": "Strasbourg",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/4089.png",
+            "linkToMatch": "/matches/aviron-bayonnais-fc-vs-angers/18dzzo#6839089",
+            "date": {
+              "utcTime": "2026-12-18T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/4089/overview/aviron-bayonnais-fc",
+            "tooltipText": {
+              "utcTime": "2026-12-18T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Aviron Bayonnais FC",
+              "homeTeamId": 4089,
+              "homeScore": "3",
+              "awayTeam": "Angers",
+              "awayTeamId": 8121,
+              "awayScore": "0"
+            },
+            "score": "3 - 0",
+            "home": {
+              "id": "4089",
+              "name": "Aviron Bayonnais FC",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8121",
+              "name": "Angers",
+              "isOurTeam": true
+            }
+          }
+        ]
       ],
-      "injuries": null
-    }
-  },
-  "_meta": {
-    "enricher": "v2-365scores-espn-only",
-    "scanned_at": "2026-12-31T03:01:21.783456+00:00",
-    "missing_fields": [
-      "lineup",
-      "score",
-      "injuries"
-    ]
+      "events": {
+        "ongoing": true,
+        "events": [],
+        "eventTypes": [
+          "Injuries"
+        ],
+        "penaltyShootoutEvents": null
+      }
+    },
+    "sofascore": null,
+    "scores365": null
   }
 }

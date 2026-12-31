@@ -4,414 +4,1569 @@
   "home": "Moreirense",
   "away": "Académico de Viseu",
   "sources": {
-    "scores365": null,
-    "espn": {
-      "espn_id": "401885353",
-      "league": "por.1",
-      "score": null,
-      "lineups": null,
-      "statistics": [
-        {
-          "team": "Moreirense",
-          "homeAway": "home",
-          "statistics": [
+    "fotmob": {
+      "match_id": 5887721,
+      "lineup": {
+        "matchId": 5887721,
+        "lineupType": "lastStarting11",
+        "source": "lastStartingLineups",
+        "availableFilters": [
+          "marketValue",
+          "age",
+          "country"
+        ],
+        "homeTeam": {
+          "id": 8348,
+          "name": "Moreirense",
+          "formation": "4-2-3-1",
+          "starters": [
             {
-              "name": "goalDifference",
-              "displayValue": "-9"
+              "id": 540415,
+              "age": 30,
+              "name": "André Ferreira",
+              "positionId": 11,
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "13",
+              "countryName": "Portugal",
+              "countryCode": "POR",
+              "horizontalLayout": {
+                "x": 0.1,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.1,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 502597,
+              "firstName": "André",
+              "lastName": "Ferreira",
+              "nationalTeamId": 8361,
+              "rankings": null
             },
             {
-              "name": "totalGoals",
-              "displayValue": "18"
+              "id": 1325525,
+              "age": 26,
+              "name": "Dinis Pinto",
+              "positionId": 32,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "76",
+              "isCaptain": true,
+              "countryName": "Portugal",
+              "countryCode": "POR",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 1989979,
+              "firstName": "Dinis",
+              "lastName": "Pinto",
+              "nationalTeamId": 8361,
+              "rankings": null
             },
             {
-              "name": "goalAssists",
-              "displayValue": "10"
+              "id": 1807642,
+              "age": 21,
+              "name": "Kevyn Monteiro",
+              "positionId": 34,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "4",
+              "countryName": "Brazil",
+              "countryCode": "BRA",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "firstName": "Kevyn",
+              "lastName": "Monteiro",
+              "nationalTeamId": 8256,
+              "rankings": null
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "27"
+              "id": 938392,
+              "age": 32,
+              "name": "Maracás",
+              "positionId": 36,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "26",
+              "countryName": "Brazil",
+              "countryCode": "BRA",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 526884,
+              "firstName": "",
+              "lastName": "Maracás",
+              "nationalTeamId": 8256,
+              "rankings": null
+            },
+            {
+              "id": 1791693,
+              "age": 24,
+              "name": "Álvaro Martínez",
+              "positionId": 38,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "17",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 540472,
+              "firstName": "Álvaro",
+              "lastName": "Martínez",
+              "nationalTeamId": 6720,
+              "rankings": null
+            },
+            {
+              "id": 1127306,
+              "age": 23,
+              "name": "Nile John",
+              "positionId": 64,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "23",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.7,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.3,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 745698,
+              "firstName": "Nile",
+              "lastName": "John",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1668273,
+              "age": 25,
+              "name": "Guilherme Liberato",
+              "positionId": 66,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "65",
+              "countryName": "Brazil",
+              "countryCode": "BRA",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.3,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.7,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 798581,
+              "firstName": "Guilherme",
+              "lastName": "Liberato",
+              "nationalTeamId": 8256,
+              "rankings": null
+            },
+            {
+              "id": 1558824,
+              "age": 22,
+              "name": "Songa Chipyoka",
+              "positionId": 83,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "28",
+              "countryName": "Zambia",
+              "countryCode": "ZAM",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.837,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.162,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.325
+              },
+              "marketValue": 666239,
+              "firstName": "Songa",
+              "lastName": "Chipyoka",
+              "nationalTeamId": 6277,
+              "rankings": null
+            },
+            {
+              "id": 1395975,
+              "age": 23,
+              "name": "Rodri",
+              "positionId": 85,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "21",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.337
+              },
+              "marketValue": 1759586,
+              "firstName": "",
+              "lastName": "Rodri",
+              "nationalTeamId": 6720,
+              "rankings": null
+            },
+            {
+              "id": 1418639,
+              "age": 21,
+              "name": "Tiago Andrade",
+              "positionId": 87,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "19",
+              "countryName": "Portugal",
+              "countryCode": "POR",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.163,
+                "height": 0.25,
+                "width": 0.193
+              },
+              "verticalLayout": {
+                "x": 0.837,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.325
+              },
+              "marketValue": 1873860,
+              "firstName": "Tiago",
+              "lastName": "Andrade",
+              "nationalTeamId": 8361,
+              "rankings": null
+            },
+            {
+              "id": 1313374,
+              "age": 23,
+              "name": "Leonardo Vonić",
+              "positionId": 115,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "79",
+              "countryName": "Croatia",
+              "countryCode": "CRO",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.87,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 1051864,
+              "firstName": "Leonardo",
+              "lastName": "Vonić",
+              "nationalTeamId": 10155,
+              "rankings": null
             }
-          ]
+          ],
+          "coach": {
+            "id": 1525173,
+            "age": 37,
+            "name": "Vasco Botelho da Costa",
+            "countryName": "Portugal",
+            "countryCode": "POR",
+            "firstName": "Vasco Botelho",
+            "lastName": "da Costa",
+            "nationalTeamId": 8361,
+            "primaryTeamId": 8348,
+            "primaryTeamName": "Moreirense",
+            "usualPlayingPositionId": null,
+            "isCoach": true
+          },
+          "subs": [
+            {
+              "id": 1791824,
+              "age": 21,
+              "name": "Aranha",
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "1",
+              "countryName": "Brazil",
+              "countryCode": "BRA",
+              "firstName": "",
+              "lastName": "Aranha",
+              "nationalTeamId": 8256,
+              "rankings": null
+            },
+            {
+              "id": 2233014,
+              "age": 19,
+              "name": "Francisco Barbosa",
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "12",
+              "countryName": "Portugal",
+              "countryCode": "POR",
+              "firstName": "Francisco",
+              "lastName": "Barbosa",
+              "nationalTeamId": 8361,
+              "rankings": null
+            },
+            {
+              "id": 1413843,
+              "age": 23,
+              "name": "Gilberto Batista",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "66",
+              "countryName": "Guinea-Bissau",
+              "countryCode": "GNB",
+              "marketValue": 1922385,
+              "firstName": "Gilberto",
+              "lastName": "Batista",
+              "nationalTeamId": 230700,
+              "rankings": null
+            },
+            {
+              "id": 1558067,
+              "age": 21,
+              "name": "Leandro Santos",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "2",
+              "countryName": "Portugal",
+              "countryCode": "POR",
+              "marketValue": 1754383,
+              "firstName": "Leandro",
+              "lastName": "Santos",
+              "nationalTeamId": 8361,
+              "rankings": null
+            },
+            {
+              "id": 1367043,
+              "age": 21,
+              "name": "João Veloso",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "20",
+              "countryName": "Portugal",
+              "countryCode": "POR",
+              "marketValue": 1688546,
+              "firstName": "João",
+              "lastName": "Veloso",
+              "nationalTeamId": 8361,
+              "rankings": null
+            },
+            {
+              "id": 1525414,
+              "age": 21,
+              "name": "Manuel Mendonça",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "7",
+              "countryName": "Portugal",
+              "countryCode": "POR",
+              "firstName": "Manuel",
+              "lastName": "Mendonça",
+              "nationalTeamId": 8361,
+              "rankings": null
+            },
+            {
+              "id": 1437856,
+              "age": 22,
+              "name": "Mateja Stjepanović",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "8",
+              "countryName": "Serbia",
+              "countryCode": "SRB",
+              "marketValue": 3640979,
+              "firstName": "Mateja",
+              "lastName": "Stjepanović",
+              "nationalTeamId": 8205,
+              "rankings": null
+            },
+            {
+              "id": 1283074,
+              "age": 23,
+              "name": "Alexandre Duville-Parsemain",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "9",
+              "countryName": "Martinique",
+              "countryCode": "MTQ",
+              "marketValue": 784464,
+              "firstName": "Alexandre",
+              "lastName": "Duville-Parsemain",
+              "nationalTeamId": 5859,
+              "rankings": null
+            },
+            {
+              "id": 1150871,
+              "age": 31,
+              "name": "Kiko Bondoso",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "10",
+              "countryName": "Portugal",
+              "countryCode": "POR",
+              "marketValue": 374734,
+              "firstName": "Kiko",
+              "lastName": "Bondoso",
+              "nationalTeamId": 8361,
+              "rankings": null
+            },
+            {
+              "id": 1797925,
+              "age": 20,
+              "name": "Landerson",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "11",
+              "countryName": "Brazil",
+              "countryCode": "BRA",
+              "marketValue": 1830986,
+              "firstName": "",
+              "lastName": "Landerson",
+              "nationalTeamId": 8256,
+              "rankings": null
+            },
+            {
+              "id": 1613999,
+              "age": 24,
+              "name": "Maranhão",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "99",
+              "countryName": "Brazil",
+              "countryCode": "BRA",
+              "marketValue": 656986,
+              "firstName": "",
+              "lastName": "Maranhão",
+              "nationalTeamId": 8256,
+              "rankings": null
+            }
+          ],
+          "unavailable": [
+            {
+              "id": 1525010,
+              "age": 24,
+              "name": "Kiko",
+              "positionId": 1000,
+              "countryName": "Portugal",
+              "countryCode": "POR",
+              "unavailability": {
+                "injuryId": 87,
+                "type": "injury",
+                "expectedReturn": "Day to day"
+              },
+              "firstName": "",
+              "lastName": "Kiko",
+              "nationalTeamId": 8361
+            }
+          ],
+          "averageStarterAge": 25.1,
+          "totalStarterMarketValue": 10455760,
+          "lastMatch": {
+            "matchId": 5887713,
+            "homeTeamId": 10214,
+            "awayTeamId": 8348,
+            "homeTeamName": "Nacional",
+            "awayTeamName": "Moreirense",
+            "homeScore": 1,
+            "awayScore": 1,
+            "matchDate": "2026-12-20T16:30:00"
+          }
         },
-        {
-          "team": "Académico de Viseu",
-          "homeAway": "away",
-          "statistics": [
+        "awayTeam": {
+          "id": 1786,
+          "name": "Académico Viseu",
+          "formation": "4-2-3-1",
+          "starters": [
             {
-              "name": "goalDifference",
-              "displayValue": "-2"
+              "id": 1282311,
+              "age": 28,
+              "name": "Ewerton",
+              "positionId": 11,
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "98",
+              "countryName": "Brazil",
+              "countryCode": "BRA",
+              "horizontalLayout": {
+                "x": 0.1,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.1,
+                "height": 0.192,
+                "width": 1
+              },
+              "firstName": "",
+              "lastName": "Ewerton",
+              "nationalTeamId": 8256,
+              "rankings": null
             },
             {
-              "name": "totalGoals",
-              "displayValue": "20"
+              "id": 1185177,
+              "age": 27,
+              "name": "Tomás Domingos",
+              "positionId": 32,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "21",
+              "countryName": "Portugal",
+              "countryCode": "POR",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 260940,
+              "firstName": "Tomás",
+              "lastName": "Domingos",
+              "nationalTeamId": 8361,
+              "rankings": null
             },
             {
-              "name": "goalAssists",
-              "displayValue": "15"
+              "id": 958529,
+              "age": 27,
+              "name": "Anthony Correia",
+              "positionId": 34,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "41",
+              "countryName": "France",
+              "countryCode": "FRA",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 883547,
+              "firstName": "Anthony",
+              "lastName": "Correia",
+              "nationalTeamId": 6723,
+              "rankings": null
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "22"
+              "id": 1183735,
+              "age": 25,
+              "name": "Nikolaos Michelis",
+              "positionId": 36,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "2",
+              "countryName": "Greece",
+              "countryCode": "GRE",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 975808,
+              "firstName": "Nikolaos",
+              "lastName": "Michelis",
+              "nationalTeamId": 6383,
+              "rankings": null
+            },
+            {
+              "id": 1712396,
+              "age": 21,
+              "name": "Gu Costa",
+              "positionId": 38,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "57",
+              "countryName": "Portugal",
+              "countryCode": "POR",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 1891220,
+              "firstName": "Gu",
+              "lastName": "Costa",
+              "nationalTeamId": 8361,
+              "rankings": null
+            },
+            {
+              "id": 726551,
+              "age": 28,
+              "name": "Cihan Kahraman",
+              "positionId": 64,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "8",
+              "countryName": "Turkiye",
+              "countryCode": "TUR",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.7,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.3,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 614425,
+              "firstName": "Cihan",
+              "lastName": "Kahraman",
+              "nationalTeamId": 6595,
+              "rankings": null
+            },
+            {
+              "id": 908826,
+              "age": 31,
+              "name": "André Ceitil",
+              "positionId": 66,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "6",
+              "countryName": "Portugal",
+              "countryCode": "POR",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.3,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.7,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 252612,
+              "firstName": "André",
+              "lastName": "Ceitil",
+              "nationalTeamId": 8361,
+              "rankings": null
+            },
+            {
+              "id": 1641845,
+              "age": 26,
+              "name": "João Guilherme",
+              "positionId": 83,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "31",
+              "countryName": "Brazil",
+              "countryCode": "BRA",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.837,
+                "height": 0.25,
+                "width": 0.193
+              },
+              "verticalLayout": {
+                "x": 0.162,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.325
+              },
+              "marketValue": 731079,
+              "firstName": "João",
+              "lastName": "Guilherme",
+              "nationalTeamId": 8256,
+              "rankings": null
+            },
+            {
+              "id": 1274539,
+              "age": 25,
+              "name": "Soufiane Messeguem",
+              "positionId": 85,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "14",
+              "isCaptain": true,
+              "countryName": "Germany",
+              "countryCode": "GER",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.337
+              },
+              "marketValue": 1260823,
+              "firstName": "Soufiane",
+              "lastName": "Messeguem",
+              "nationalTeamId": 8570,
+              "rankings": null
+            },
+            {
+              "id": 1401581,
+              "age": 24,
+              "name": "Álvaro Zamora",
+              "positionId": 87,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "10",
+              "countryName": "Costa Rica",
+              "countryCode": "CRC",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.163,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.837,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.325
+              },
+              "marketValue": 1385101,
+              "firstName": "Álvaro",
+              "lastName": "Zamora",
+              "nationalTeamId": 6705,
+              "rankings": null
+            },
+            {
+              "id": 929680,
+              "age": 29,
+              "name": "André Clóvis",
+              "positionId": 115,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "33",
+              "countryName": "Brazil",
+              "countryCode": "BRA",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.87,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 2352941,
+              "firstName": "André",
+              "lastName": "Clóvis",
+              "nationalTeamId": 8256,
+              "rankings": null
             }
-          ]
+          ],
+          "coach": {
+            "id": 1187769,
+            "age": 50,
+            "name": "Bruno Pinheiro",
+            "countryName": "Portugal",
+            "countryCode": "POR",
+            "firstName": "Bruno",
+            "lastName": "Pinheiro",
+            "nationalTeamId": 8361,
+            "primaryTeamId": 1786,
+            "primaryTeamName": "Académico Viseu",
+            "usualPlayingPositionId": null,
+            "isCoach": true
+          },
+          "subs": [
+            {
+              "id": 582878,
+              "age": 29,
+              "name": "Juan Soriano",
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "12",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "marketValue": 534097,
+              "firstName": "Juan",
+              "lastName": "Soriano",
+              "nationalTeamId": 6720,
+              "rankings": null
+            },
+            {
+              "id": 873853,
+              "age": 30,
+              "name": "Marcos Lavín",
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "1",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "marketValue": 237757,
+              "firstName": "Marcos",
+              "lastName": "Lavín",
+              "nationalTeamId": 6720,
+              "rankings": null
+            },
+            {
+              "id": 1677182,
+              "age": 22,
+              "name": "David Nunes",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "70",
+              "countryName": "Portugal",
+              "countryCode": "POR",
+              "firstName": "David",
+              "lastName": "Nunes",
+              "nationalTeamId": 8361,
+              "rankings": null
+            },
+            {
+              "id": 1228061,
+              "age": 30,
+              "name": "Pedro Barcelos",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "5",
+              "countryName": "Brazil",
+              "countryCode": "BRA",
+              "marketValue": 250980,
+              "firstName": "Pedro",
+              "lastName": "Barcelos",
+              "nationalTeamId": 8256,
+              "rankings": null
+            },
+            {
+              "id": 1030839,
+              "age": 29,
+              "name": "Robinho",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "75",
+              "countryName": "Portugal",
+              "countryCode": "POR",
+              "marketValue": 296850,
+              "firstName": "",
+              "lastName": "Robinho",
+              "nationalTeamId": 8361,
+              "rankings": null
+            },
+            {
+              "id": 1477850,
+              "age": 22,
+              "name": "Alejandro Mestanza",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "45",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "marketValue": 648429,
+              "firstName": "Alejandro",
+              "lastName": "Mestanza",
+              "nationalTeamId": 6720,
+              "rankings": null
+            },
+            {
+              "id": 1428038,
+              "age": 22,
+              "name": "Andro Babić",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "29",
+              "countryName": "Croatia",
+              "countryCode": "CRO",
+              "marketValue": 878547,
+              "firstName": "Andro",
+              "lastName": "Babić",
+              "nationalTeamId": 10155,
+              "rankings": null
+            },
+            {
+              "id": 1739016,
+              "age": 21,
+              "name": "Guilherme Cardoso",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "97",
+              "countryName": "Portugal",
+              "countryCode": "POR",
+              "firstName": "Guilherme",
+              "lastName": "Cardoso",
+              "nationalTeamId": 8361,
+              "rankings": null
+            },
+            {
+              "id": 1695981,
+              "age": 22,
+              "name": "Lorougnon Gohi",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "47",
+              "countryName": "Ivory Coast",
+              "countryCode": "CIV",
+              "marketValue": 624275,
+              "firstName": "Lorougnon",
+              "lastName": "Gohi",
+              "nationalTeamId": 6709,
+              "rankings": null
+            },
+            {
+              "id": 942377,
+              "age": 25,
+              "name": "Nils Mortimer Moreno",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "22",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "marketValue": 524610,
+              "firstName": "Nils Mortimer",
+              "lastName": "Moreno",
+              "nationalTeamId": 6720,
+              "rankings": null
+            },
+            {
+              "id": 1209573,
+              "age": 27,
+              "name": "Paulinho",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "77",
+              "countryName": "Portugal",
+              "countryCode": "POR",
+              "marketValue": 498954,
+              "firstName": "",
+              "lastName": "Paulinho",
+              "nationalTeamId": 8361,
+              "rankings": null
+            },
+            {
+              "id": 977760,
+              "age": 27,
+              "name": "Valery Fernández",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "17",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "marketValue": 309597,
+              "firstName": "Valery",
+              "lastName": "Fernández",
+              "nationalTeamId": 6720,
+              "rankings": null
+            }
+          ],
+          "unavailable": [
+            {
+              "id": 1358582,
+              "age": 25,
+              "name": "Miguel Ángel Brau",
+              "positionId": 1000,
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "marketValue": 1012817,
+              "unavailability": {
+                "injuryId": 6,
+                "type": "injury",
+                "expectedReturn": "Day to day"
+              },
+              "firstName": "Miguel Ángel",
+              "lastName": "Brau",
+              "nationalTeamId": 6720
+            }
+          ],
+          "averageStarterAge": 27,
+          "totalStarterMarketValue": 10608496,
+          "lastMatch": {
+            "matchId": 5887711,
+            "homeTeamId": 10264,
+            "awayTeamId": 1786,
+            "homeTeamName": "Braga",
+            "awayTeamName": "Académico Viseu",
+            "homeScore": 3,
+            "awayScore": 2,
+            "matchDate": "2026-12-22T19:45:00"
+          }
         }
-      ],
-      "h2h": null,
-      "table": {
-        "header": "Portuguese Primeira Liga Standings",
-        "groups": [
+      },
+      "stats": null,
+      "h2h": {
+        "summary": [
+          4,
+          0,
+          0
+        ],
+        "matches": [
           {
-            "name": null,
-            "entries": [
-              {
-                "team": "FC Porto",
-                "id": "437",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 0.0,
-                  "pointDifferential": 28.0,
-                  "points": 46.0,
-                  "ties": 1.0,
-                  "wins": 15.0,
-                  "rank": 1.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Benfica",
-                "id": "1929",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 1.0,
-                  "pointDifferential": 34.0,
-                  "points": 43.0,
-                  "ties": 1.0,
-                  "wins": 14.0,
-                  "rank": 2.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Sporting CP",
-                "id": "2250",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 3.0,
-                  "pointDifferential": 16.0,
-                  "points": 33.0,
-                  "ties": 3.0,
-                  "wins": 10.0,
-                  "rank": 3.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Santa Clara",
-                "id": "12215",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 3.0,
-                  "pointDifferential": 12.0,
-                  "points": 29.0,
-                  "ties": 5.0,
-                  "wins": 8.0,
-                  "rank": 4.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Braga",
-                "id": "2994",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 5.0,
-                  "pointDifferential": 5.0,
-                  "points": 27.0,
-                  "ties": 3.0,
-                  "wins": 8.0,
-                  "rank": 5.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Gil Vicente",
-                "id": "3699",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 5.0,
-                  "pointDifferential": 1.0,
-                  "points": 25.0,
-                  "ties": 4.0,
-                  "wins": 7.0,
-                  "rank": 6.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Arouca",
-                "id": "15784",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 4.0,
-                  "pointDifferential": 4.0,
-                  "points": 24.0,
-                  "ties": 6.0,
-                  "wins": 6.0,
-                  "rank": 7.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Académico de Viseu",
-                "id": "21607",
-                "stats": {
-                  "gamesPlayed": 15.0,
-                  "losses": 6.0,
-                  "pointDifferential": -2.0,
-                  "points": 21.0,
-                  "ties": 3.0,
-                  "wins": 6.0,
-                  "rank": 8.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Alverca",
-                "id": "21613",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 7.0,
-                  "pointDifferential": 0.0,
-                  "points": 19.0,
-                  "ties": 4.0,
-                  "wins": 5.0,
-                  "rank": 9.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "FC Famalicao",
-                "id": "12698",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 6.0,
-                  "pointDifferential": -2.0,
-                  "points": 18.0,
-                  "ties": 6.0,
-                  "wins": 4.0,
-                  "rank": 10.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "C.D. Nacional",
-                "id": "3472",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 9.0,
-                  "pointDifferential": -12.0,
-                  "points": 17.0,
-                  "ties": 2.0,
-                  "wins": 5.0,
-                  "rank": 11.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Moreirense",
-                "id": "3696",
-                "stats": {
-                  "gamesPlayed": 15.0,
-                  "losses": 7.0,
-                  "pointDifferential": -9.0,
-                  "points": 16.0,
-                  "ties": 4.0,
-                  "wins": 4.0,
-                  "rank": 12.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Vitória de Guimaraes",
-                "id": "5309",
-                "stats": {
-                  "gamesPlayed": 15.0,
-                  "losses": 6.0,
-                  "pointDifferential": 0.0,
-                  "points": 15.0,
-                  "ties": 6.0,
-                  "wins": 3.0,
-                  "rank": 13.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Estrela",
-                "id": "21610",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 7.0,
-                  "pointDifferential": -9.0,
-                  "points": 15.0,
-                  "ties": 6.0,
-                  "wins": 3.0,
-                  "rank": 14.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Casa Pia",
-                "id": "21581",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 8.0,
-                  "pointDifferential": -15.0,
-                  "points": 12.0,
-                  "ties": 6.0,
-                  "wins": 2.0,
-                  "rank": 15.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Rio Ave",
-                "id": "3822",
-                "stats": {
-                  "gamesPlayed": 15.0,
-                  "losses": 9.0,
-                  "pointDifferential": -17.0,
-                  "points": 12.0,
-                  "ties": 3.0,
-                  "wins": 3.0,
-                  "rank": 16.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Maritimo",
-                "id": "552",
-                "stats": {
-                  "gamesPlayed": 15.0,
-                  "losses": 10.0,
-                  "pointDifferential": -17.0,
-                  "points": 9.0,
-                  "ties": 3.0,
-                  "wins": 2.0,
-                  "rank": 17.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Estoril",
-                "id": "12216",
-                "stats": {
-                  "gamesPlayed": 15.0,
-                  "losses": 10.0,
-                  "pointDifferential": -17.0,
-                  "points": 7.0,
-                  "ties": 4.0,
-                  "wins": 1.0,
-                  "rank": 18.0,
-                  "overall": null
-                }
+            "time": {
+              "utcTime": "2027-05-09T16:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/academico-viseu-vs-moreirense/ukvh5#5887874",
+            "league": {
+              "name": "Liga Portugal",
+              "id": "61",
+              "pageUrl": "/leagues/61/overview/liga-portugal"
+            },
+            "home": {
+              "name": "Académico Viseu",
+              "id": "1786"
+            },
+            "status": {
+              "utcTime": "2027-05-09T16:00:00.000Z",
+              "timezone": "UTC",
+              "started": false,
+              "cancelled": false,
+              "finished": false
+            },
+            "finished": false,
+            "away": {
+              "name": "Moreirense",
+              "id": "8348"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2023-02-04T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/academico-viseu-vs-moreirense/ukvh5#3937844",
+            "league": {
+              "name": "Liga Portugal 2",
+              "id": "185",
+              "pageUrl": "/leagues/185/overview/liga-portugal-2"
+            },
+            "home": {
+              "name": "Moreirense",
+              "id": "8348"
+            },
+            "status": {
+              "utcTime": "2023-02-04T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
               }
-            ]
+            },
+            "finished": false,
+            "away": {
+              "name": "Académico Viseu",
+              "id": "1786"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2022-08-14T10:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/academico-viseu-vs-moreirense/ukvh5#3937673",
+            "league": {
+              "name": "Liga Portugal 2",
+              "id": "185",
+              "pageUrl": "/leagues/185/overview/liga-portugal-2"
+            },
+            "home": {
+              "name": "Académico Viseu",
+              "id": "1786"
+            },
+            "status": {
+              "utcTime": "2022-08-14T10:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 3",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Moreirense",
+              "id": "8348"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2013-12-22T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/academico-viseu-vs-moreirense/ukvh5#1498610",
+            "league": {
+              "name": "Liga Portugal 2",
+              "id": "185",
+              "pageUrl": "/leagues/185/overview/liga-portugal-2"
+            },
+            "home": {
+              "name": "Académico Viseu",
+              "id": "1786"
+            },
+            "status": {
+              "utcTime": "2013-12-22T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Moreirense",
+              "id": "8348"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2013-08-10T16:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/academico-viseu-vs-moreirense/ukvh5#1497972",
+            "league": {
+              "name": "Liga Portugal 2",
+              "id": "185",
+              "pageUrl": "/leagues/185/overview/liga-portugal-2"
+            },
+            "home": {
+              "name": "Moreirense",
+              "id": "8348"
+            },
+            "status": {
+              "utcTime": "2013-08-10T16:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Académico Viseu",
+              "id": "1786"
+            }
           }
         ]
       },
-      "form": [
-        {
-          "team": "Moreirense",
-          "events": [
-            {
-              "id": "401885395",
-              "date": "2026-11-07T20:30Z",
-              "opponent": "Sporting CP",
-              "score": "1-0",
-              "result": "L"
+      "table": {
+        "leagueId": "61",
+        "url": "https://data.fotmob.com/historic/61/season/40067/table.fot.gz",
+        "teams": [
+          8348,
+          1786
+        ],
+        "tournamentNameForUrl": "Liga Portugal",
+        "parentLeagueId": 61,
+        "countryCode": "POR"
+      },
+      "top_players": {
+        "homeTopPlayers": [],
+        "awayTopPlayers": []
+      },
+      "team_form": [
+        [
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9768.png",
+            "linkToMatch": "/matches/moreirense-vs-sporting-cp/2ppitu#5887679",
+            "date": {
+              "utcTime": "2026-11-07T20:30:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401885388",
-              "date": "2026-11-28T15:30Z",
-              "opponent": "Santa Clara",
-              "score": "2-0",
-              "result": "L"
+            "teamPageUrl": "/teams/9768/overview/sporting-cp",
+            "tooltipText": {
+              "utcTime": "2026-11-07T20:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Sporting CP",
+              "homeTeamId": 9768,
+              "homeScore": "1",
+              "awayTeam": "Moreirense",
+              "awayTeamId": 8348,
+              "awayScore": "0"
             },
-            {
-              "id": "401885384",
-              "date": "2026-12-07T20:15Z",
-              "opponent": "Alverca",
-              "score": "4-2",
-              "result": "L"
+            "score": "1 - 0",
+            "home": {
+              "id": "9768",
+              "name": "Sporting CP",
+              "isOurTeam": false
             },
-            {
-              "id": "401885370",
-              "date": "2026-12-13T15:30Z",
-              "opponent": "FC Famalicao",
-              "score": "2-2",
-              "result": "D"
-            },
-            {
-              "id": "401885361",
-              "date": "2026-12-20T15:30Z",
-              "opponent": "C.D. Nacional",
-              "score": "1-1",
-              "result": "D"
+            "away": {
+              "id": "8348",
+              "name": "Moreirense",
+              "isOurTeam": true
             }
-          ]
-        },
-        {
-          "team": "Académico de Viseu",
-          "events": [
-            {
-              "id": "401885398",
-              "date": "2026-11-08T15:30Z",
-              "opponent": "C.D. Nacional",
-              "score": "1-0",
-              "result": "L"
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1567.png",
+            "linkToMatch": "/matches/santa-clara-vs-moreirense/t9tfq#5887686",
+            "date": {
+              "utcTime": "2026-11-28T15:30:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401885393",
-              "date": "2026-11-28T18:00Z",
-              "opponent": "Alverca",
-              "score": "2-1",
-              "result": "L"
+            "teamPageUrl": "/teams/1567/overview/santa-clara",
+            "tooltipText": {
+              "utcTime": "2026-11-28T15:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Moreirense",
+              "homeTeamId": 8348,
+              "homeScore": "0",
+              "awayTeam": "Santa Clara",
+              "awayTeamId": 1567,
+              "awayScore": "2"
             },
-            {
-              "id": "401885380",
-              "date": "2026-12-06T20:30Z",
-              "opponent": "FC Famalicao",
-              "score": "3-1",
-              "result": "L"
+            "score": "0 - 2",
+            "home": {
+              "id": "8348",
+              "name": "Moreirense",
+              "isOurTeam": true
             },
-            {
-              "id": "401885375",
-              "date": "2026-12-11T20:15Z",
-              "opponent": "Arouca",
-              "score": "1-1",
-              "result": "D"
-            },
-            {
-              "id": "401885363",
-              "date": "2026-12-22T18:45Z",
-              "opponent": "Braga",
-              "score": "3-2",
-              "result": "L"
+            "away": {
+              "id": "1567",
+              "name": "Santa Clara",
+              "isOurTeam": false
             }
-          ]
-        }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9780.png",
+            "linkToMatch": "/matches/moreirense-vs-alverca/2pu6n0#5887690",
+            "date": {
+              "utcTime": "2026-12-07T20:15:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9780/overview/alverca",
+            "tooltipText": {
+              "utcTime": "2026-12-07T20:15:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Alverca",
+              "homeTeamId": 9780,
+              "homeScore": "4",
+              "awayTeam": "Moreirense",
+              "awayTeamId": 8348,
+              "awayScore": "2"
+            },
+            "score": "4 - 2",
+            "home": {
+              "id": "9780",
+              "name": "Alverca",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8348",
+              "name": "Moreirense",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1634.png",
+            "linkToMatch": "/matches/famalicao-vs-moreirense/to3rx#5887704",
+            "date": {
+              "utcTime": "2026-12-13T15:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/1634/overview/famalicao",
+            "tooltipText": {
+              "utcTime": "2026-12-13T15:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Moreirense",
+              "homeTeamId": 8348,
+              "homeScore": "2",
+              "awayTeam": "Famalicão",
+              "awayTeamId": 1634,
+              "awayScore": "2"
+            },
+            "score": "2 - 2",
+            "home": {
+              "id": "8348",
+              "name": "Moreirense",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "1634",
+              "name": "Famalicão",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10214.png",
+            "linkToMatch": "/matches/moreirense-vs-nacional/2ukt0f#5887713",
+            "date": {
+              "utcTime": "2026-12-20T15:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/10214/overview/nacional",
+            "tooltipText": {
+              "utcTime": "2026-12-20T15:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Nacional",
+              "homeTeamId": 10214,
+              "homeScore": "1",
+              "awayTeam": "Moreirense",
+              "awayTeamId": 8348,
+              "awayScore": "1"
+            },
+            "score": "1 - 1",
+            "home": {
+              "id": "10214",
+              "name": "Nacional",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8348",
+              "name": "Moreirense",
+              "isOurTeam": true
+            }
+          }
+        ],
+        [
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10214.png",
+            "linkToMatch": "/matches/academico-viseu-vs-nacional/16vdka#5887676",
+            "date": {
+              "utcTime": "2026-11-08T15:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/10214/overview/nacional",
+            "tooltipText": {
+              "utcTime": "2026-11-08T15:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Nacional",
+              "homeTeamId": 10214,
+              "homeScore": "1",
+              "awayTeam": "Académico Viseu",
+              "awayTeamId": 1786,
+              "awayScore": "0"
+            },
+            "score": "1 - 0",
+            "home": {
+              "id": "10214",
+              "name": "Nacional",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "1786",
+              "name": "Académico Viseu",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9780.png",
+            "linkToMatch": "/matches/academico-viseu-vs-alverca/13txpp#5887681",
+            "date": {
+              "utcTime": "2026-11-28T18:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9780/overview/alverca",
+            "tooltipText": {
+              "utcTime": "2026-11-28T18:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Académico Viseu",
+              "homeTeamId": 1786,
+              "homeScore": "1",
+              "awayTeam": "Alverca",
+              "awayTeamId": 9780,
+              "awayScore": "2"
+            },
+            "score": "1 - 2",
+            "home": {
+              "id": "1786",
+              "name": "Académico Viseu",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "9780",
+              "name": "Alverca",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1634.png",
+            "linkToMatch": "/matches/famalicao-vs-academico-viseu/3hf74#5887694",
+            "date": {
+              "utcTime": "2026-12-06T20:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/1634/overview/famalicao",
+            "tooltipText": {
+              "utcTime": "2026-12-06T20:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Famalicão",
+              "homeTeamId": 1634,
+              "homeScore": "3",
+              "awayTeam": "Académico Viseu",
+              "awayTeamId": 1786,
+              "awayScore": "1"
+            },
+            "score": "3 - 1",
+            "home": {
+              "id": "1634",
+              "name": "Famalicão",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "1786",
+              "name": "Académico Viseu",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/158085.png",
+            "linkToMatch": "/matches/academico-viseu-vs-arouca/5vcjyre#5887699",
+            "date": {
+              "utcTime": "2026-12-11T20:15:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/158085/overview/arouca",
+            "tooltipText": {
+              "utcTime": "2026-12-11T20:15:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Académico Viseu",
+              "homeTeamId": 1786,
+              "homeScore": "1",
+              "awayTeam": "Arouca",
+              "awayTeamId": 158085,
+              "awayScore": "1"
+            },
+            "score": "1 - 1",
+            "home": {
+              "id": "1786",
+              "name": "Académico Viseu",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "158085",
+              "name": "Arouca",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10264.png",
+            "linkToMatch": "/matches/academico-viseu-vs-braga/1789id#5887711",
+            "date": {
+              "utcTime": "2026-12-22T18:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/10264/overview/braga",
+            "tooltipText": {
+              "utcTime": "2026-12-22T18:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Braga",
+              "homeTeamId": 10264,
+              "homeScore": "3",
+              "awayTeam": "Académico Viseu",
+              "awayTeamId": 1786,
+              "awayScore": "2"
+            },
+            "score": "3 - 2",
+            "home": {
+              "id": "10264",
+              "name": "Braga",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "1786",
+              "name": "Académico Viseu",
+              "isOurTeam": true
+            }
+          }
+        ]
       ],
-      "injuries": null
-    }
-  },
-  "_meta": {
-    "enricher": "v2-365scores-espn-only",
-    "scanned_at": "2026-12-31T03:02:00.136246+00:00",
-    "missing_fields": [
-      "lineup",
-      "score",
-      "h2h",
-      "injuries"
-    ]
+      "events": {
+        "ongoing": true,
+        "events": [],
+        "eventTypes": [
+          "Injuries"
+        ],
+        "penaltyShootoutEvents": null
+      }
+    },
+    "sofascore": null,
+    "scores365": null
   }
 }

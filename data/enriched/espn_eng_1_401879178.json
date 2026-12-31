@@ -4,538 +4,2097 @@
   "home": "Sunderland",
   "away": "Hull City",
   "sources": {
-    "scores365": null,
-    "espn": {
-      "espn_id": "401879178",
-      "league": "eng.1",
-      "score": null,
-      "lineups": null,
-      "statistics": [
-        {
-          "team": "Sunderland",
-          "homeAway": "home",
-          "statistics": [
+    "fotmob": {
+      "match_id": 5795604,
+      "lineup": {
+        "matchId": 5795604,
+        "lineupType": "predicted",
+        "source": "enetpulse",
+        "availableFilters": [
+          "marketValue",
+          "age",
+          "country"
+        ],
+        "homeTeam": {
+          "id": 8472,
+          "name": "Sunderland",
+          "formation": "3-4-2-1",
+          "starters": [
             {
-              "name": "goalDifference",
-              "displayValue": "-9"
+              "id": 1125720,
+              "age": 23,
+              "name": "Robin Roefs",
+              "positionId": 11,
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "22",
+              "countryName": "Netherlands",
+              "countryCode": "NED",
+              "horizontalLayout": {
+                "x": 0.1,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.1,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 37845988,
+              "firstName": "Robin",
+              "lastName": "Roefs",
+              "nationalTeamId": 6708,
+              "rankings": null
             },
             {
-              "name": "totalGoals",
-              "displayValue": "16"
+              "id": 602304,
+              "age": 29,
+              "name": "Nordi Mukiele",
+              "positionId": 33,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "20",
+              "countryName": "France",
+              "countryCode": "FRA",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.79,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.21,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.29
+              },
+              "marketValue": 20033359,
+              "firstName": "Nordi",
+              "lastName": "Mukiele",
+              "nationalTeamId": 6723,
+              "rankings": null
             },
             {
-              "name": "goalAssists",
-              "displayValue": "11"
+              "id": 754126,
+              "age": 28,
+              "name": "Kevin Danso",
+              "positionId": 35,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "4",
+              "countryName": "Austria",
+              "countryCode": "AUT",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.29
+              },
+              "marketValue": 23801282,
+              "firstName": "Kevin",
+              "lastName": "Danso",
+              "nationalTeamId": 8255,
+              "rankings": null
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "25"
+              "id": 480253,
+              "age": 32,
+              "name": "Luke O'Nien",
+              "positionId": 37,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "13",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.21,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.79,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.29
+              },
+              "marketValue": 855227,
+              "firstName": "Luke",
+              "lastName": "O'Nien",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1067763,
+              "age": 24,
+              "name": "Trai Hume",
+              "positionId": 62,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "32",
+              "countryName": "Northern Ireland",
+              "countryCode": "NIR",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 25062124,
+              "firstName": "Trai",
+              "lastName": "Hume",
+              "nationalTeamId": 10259,
+              "rankings": null
+            },
+            {
+              "id": 1811265,
+              "age": 20,
+              "name": "Jules Ahoka",
+              "positionId": 64,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "29",
+              "countryName": "DR Congo",
+              "countryCode": "COD",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "firstName": "Jules",
+              "lastName": "Ahoka",
+              "nationalTeamId": 6321,
+              "rankings": null
+            },
+            {
+              "id": 1359649,
+              "age": 22,
+              "name": "Noah Sadiki",
+              "positionId": 66,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "27",
+              "countryName": "DR Congo",
+              "countryCode": "COD",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 51266696,
+              "firstName": "Noah",
+              "lastName": "Sadiki",
+              "nationalTeamId": 6321,
+              "rankings": null
+            },
+            {
+              "id": 600524,
+              "age": 32,
+              "name": "Reinildo",
+              "positionId": 68,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "17",
+              "countryName": "Mozambique",
+              "countryCode": "MOZ",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 2262727,
+              "firstName": "",
+              "lastName": "Reinildo",
+              "nationalTeamId": 5965,
+              "rankings": null
+            },
+            {
+              "id": 1690655,
+              "age": 21,
+              "name": "Jocelin Ta Bi",
+              "positionId": 84,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "37",
+              "countryName": "Ivory Coast",
+              "countryCode": "CIV",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.7,
+                "height": 0.25,
+                "width": 0.193
+              },
+              "verticalLayout": {
+                "x": 0.3,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 4222497,
+              "firstName": "Jocelin Ta",
+              "lastName": "Bi",
+              "nationalTeamId": 6709,
+              "rankings": null
+            },
+            {
+              "id": 1421003,
+              "age": 21,
+              "name": "Timur Tuterov",
+              "positionId": 86,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "57",
+              "countryName": "Ukraine",
+              "countryCode": "UKR",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.3,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.7,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 675315,
+              "firstName": "Timur",
+              "lastName": "Tuterov",
+              "nationalTeamId": 6718,
+              "rankings": null
+            },
+            {
+              "id": 887703,
+              "age": 26,
+              "name": "Wilson Isidor",
+              "positionId": 105,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "18",
+              "countryName": "Haiti",
+              "countryCode": "HAI",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.87,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 21644484,
+              "firstName": "Wilson",
+              "lastName": "Isidor",
+              "nationalTeamId": 5934,
+              "rankings": null
             }
-          ]
+          ],
+          "coach": {
+            "id": 1381583,
+            "age": 51,
+            "name": "Régis Le Bris",
+            "countryName": "France",
+            "countryCode": "FRA",
+            "firstName": "Régis",
+            "lastName": "Le Bris",
+            "nationalTeamId": 6723,
+            "primaryTeamId": 8472,
+            "primaryTeamName": "Sunderland",
+            "usualPlayingPositionId": null,
+            "isCoach": true
+          },
+          "unavailable": [
+            {
+              "id": 1327319,
+              "age": 19,
+              "name": "Chris Rigg",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "unavailability": {
+                "injuryId": 121,
+                "type": "injury",
+                "expectedReturn": "Doubtful"
+              },
+              "firstName": "Chris",
+              "lastName": "Rigg",
+              "nationalTeamId": 8491
+            },
+            {
+              "id": 1123947,
+              "age": 23,
+              "name": "Romaine Mundle",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 7787283,
+              "unavailability": {
+                "injuryId": 14,
+                "type": "injury",
+                "expectedReturn": "Early January 2027"
+              },
+              "firstName": "Romaine",
+              "lastName": "Mundle",
+              "nationalTeamId": 8491
+            },
+            {
+              "id": 277771,
+              "age": 35,
+              "name": "Thomas Meunier",
+              "positionId": 1000,
+              "countryName": "Belgium",
+              "countryCode": "BEL",
+              "marketValue": 1530606,
+              "unavailability": {
+                "injuryId": 87,
+                "type": "injury",
+                "expectedReturn": "Early January 2027"
+              },
+              "firstName": "Thomas",
+              "lastName": "Meunier",
+              "nationalTeamId": 8263
+            },
+            {
+              "id": 434498,
+              "age": 31,
+              "name": "Alan Browne",
+              "positionId": 1000,
+              "countryName": "Ireland",
+              "countryCode": "IRL",
+              "marketValue": 1096845,
+              "unavailability": {
+                "injuryId": 30,
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Alan",
+              "lastName": "Browne",
+              "nationalTeamId": 5791
+            },
+            {
+              "id": 207236,
+              "age": 34,
+              "name": "Granit Xhaka",
+              "positionId": 1000,
+              "countryName": "Switzerland",
+              "countryCode": "SUI",
+              "marketValue": 8156290,
+              "unavailability": {
+                "injuryId": 87,
+                "type": "injury",
+                "expectedReturn": "Early January 2027"
+              },
+              "firstName": "Granit",
+              "lastName": "Xhaka",
+              "nationalTeamId": 6717
+            },
+            {
+              "id": 940446,
+              "age": 24,
+              "name": "Brian Brobbey",
+              "positionId": 1000,
+              "countryName": "Netherlands",
+              "countryCode": "NED",
+              "marketValue": 60682437,
+              "unavailability": {
+                "injuryId": 69,
+                "type": "injury",
+                "expectedReturn": "Late January 2027"
+              },
+              "firstName": "Brian",
+              "lastName": "Brobbey",
+              "nationalTeamId": 6708
+            },
+            {
+              "id": 1368654,
+              "age": 21,
+              "name": "Chemsdine Talbi",
+              "positionId": 1000,
+              "countryName": "Morocco",
+              "countryCode": "MAR",
+              "marketValue": 28735563,
+              "unavailability": {
+                "injuryId": 42,
+                "type": "injury",
+                "expectedReturn": "Late December 2026"
+              },
+              "firstName": "Chemsdine",
+              "lastName": "Talbi",
+              "nationalTeamId": 6262
+            }
+          ],
+          "averageStarterAge": 25.8,
+          "totalStarterMarketValue": 187669699
         },
-        {
-          "team": "Hull City",
-          "homeAway": "away",
-          "statistics": [
+        "awayTeam": {
+          "id": 8667,
+          "name": "Hull City",
+          "formation": "4-2-3-1",
+          "starters": [
             {
-              "name": "goalDifference",
-              "displayValue": "1"
+              "id": 1072068,
+              "age": 24,
+              "name": "Konstantinos Tzolakis",
+              "positionId": 11,
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "19",
+              "countryName": "Greece",
+              "countryCode": "GRE",
+              "horizontalLayout": {
+                "x": 0.1,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.1,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 27899117,
+              "firstName": "Konstantinos",
+              "lastName": "Tzolakis",
+              "nationalTeamId": 6383,
+              "rankings": null
             },
             {
-              "name": "totalGoals",
-              "displayValue": "23"
+              "id": 575780,
+              "age": 31,
+              "name": "Paddy McNair",
+              "positionId": 32,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "17",
+              "countryName": "Northern Ireland",
+              "countryCode": "NIR",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 1138730,
+              "firstName": "Paddy",
+              "lastName": "McNair",
+              "nationalTeamId": 10259,
+              "rankings": null
             },
             {
-              "name": "goalAssists",
-              "displayValue": "13"
+              "id": 410836,
+              "age": 33,
+              "name": "Semi Ajayi",
+              "positionId": 34,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "6",
+              "countryName": "Nigeria",
+              "countryCode": "NGA",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 1062508,
+              "firstName": "Semi",
+              "lastName": "Ajayi",
+              "nationalTeamId": 6346,
+              "rankings": null
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "22"
+              "id": 295062,
+              "age": 34,
+              "name": "John Egan",
+              "positionId": 36,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "15",
+              "countryName": "Ireland",
+              "countryCode": "IRL",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 1501418,
+              "firstName": "John",
+              "lastName": "Egan",
+              "nationalTeamId": 5791,
+              "rankings": null
+            },
+            {
+              "id": 933635,
+              "age": 26,
+              "name": "Ryan Giles",
+              "positionId": 38,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "3",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 15543918,
+              "firstName": "Ryan",
+              "lastName": "Giles",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 807930,
+              "age": 27,
+              "name": "Regan Slater",
+              "positionId": 64,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "27",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.7,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.3,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 12857336,
+              "firstName": "Regan",
+              "lastName": "Slater",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 280507,
+              "age": 32,
+              "name": "Matt Crooks",
+              "positionId": 66,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "25",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.3,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.7,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 1322290,
+              "firstName": "Matt",
+              "lastName": "Crooks",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1231090,
+              "age": 24,
+              "name": "Mohamed Belloumi",
+              "positionId": 83,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "10",
+              "countryName": "Algeria",
+              "countryCode": "ALG",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.837,
+                "height": 0.25,
+                "width": 0.193
+              },
+              "verticalLayout": {
+                "x": 0.162,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.325
+              },
+              "marketValue": 22001269,
+              "firstName": "Mohamed",
+              "lastName": "Belloumi",
+              "nationalTeamId": 6317,
+              "rankings": null
+            },
+            {
+              "id": 956161,
+              "age": 24,
+              "name": "Joe Gelhardt",
+              "positionId": 85,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "11",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.337
+              },
+              "marketValue": 17780768,
+              "firstName": "Joe",
+              "lastName": "Gelhardt",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 812982,
+              "age": 27,
+              "name": "Sorba Thomas",
+              "positionId": 87,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "7",
+              "countryName": "Wales",
+              "countryCode": "WAL",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.163,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.837,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.325
+              },
+              "marketValue": 16231554,
+              "firstName": "Sorba",
+              "lastName": "Thomas",
+              "nationalTeamId": 5790,
+              "rankings": null
+            },
+            {
+              "id": 1515977,
+              "age": 22,
+              "name": "Ilyas Ansah",
+              "positionId": 115,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "28",
+              "countryName": "Germany",
+              "countryCode": "GER",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.87,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 20783863,
+              "firstName": "Ilyas",
+              "lastName": "Ansah",
+              "nationalTeamId": 8570,
+              "rankings": null
             }
-          ]
-        }
-      ],
-      "h2h": [
-        {
-          "title": "Sunderland vs. Hull City",
-          "summary": "SUN leads series 3-2",
-          "events": [
+          ],
+          "coach": {
+            "id": 9012,
+            "age": 50,
+            "name": "Sergej Jakirović",
+            "countryName": "Bosnia and Herzegovina",
+            "countryCode": "BIH",
+            "firstName": "Sergej",
+            "lastName": "Jakirović",
+            "nationalTeamId": 10106,
+            "primaryTeamId": 8667,
+            "primaryTeamName": "Hull City",
+            "usualPlayingPositionId": null,
+            "isCoach": true
+          },
+          "unavailable": [
             {
-              "id": "401914259",
-              "date": "2026-09-08T18:45:00Z",
-              "competitors": [
-                {
-                  "team": "Sunderland",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": true
-                },
-                {
-                  "team": "Hull City",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
+              "id": 1428427,
+              "age": 22,
+              "name": "Nobel Mendy",
+              "countryName": "Senegal",
+              "countryCode": "SEN",
+              "marketValue": 24477308,
+              "unavailability": {
+                "injuryId": 42,
+                "type": "injury",
+                "expectedReturn": "Doubtful"
+              },
+              "firstName": "Nobel",
+              "lastName": "Mendy",
+              "nationalTeamId": 6395
             },
             {
-              "id": "708019",
-              "date": "2025-02-22T12:30:00Z",
-              "competitors": [
-                {
-                  "team": "Sunderland",
-                  "homeAway": "home",
-                  "score": "0",
-                  "winner": false
-                },
-                {
-                  "team": "Hull City",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": true
-                }
-              ]
+              "id": 709148,
+              "age": 31,
+              "name": "Lewie Coyle",
+              "positionId": 1000,
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 3448140,
+              "unavailability": {
+                "injuryId": 9,
+                "type": "injury",
+                "expectedReturn": "Late December 2026"
+              },
+              "firstName": "Lewie",
+              "lastName": "Coyle",
+              "nationalTeamId": 8491
             },
             {
-              "id": "707733",
-              "date": "2024-10-20T14:00:00Z",
-              "competitors": [
-                {
-                  "team": "Hull City",
-                  "homeAway": "home",
-                  "score": "0",
-                  "winner": false
-                },
-                {
-                  "team": "Sunderland",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": true
-                }
-              ]
+              "id": 538112,
+              "age": 31,
+              "name": "Matt Targett",
+              "positionId": 1000,
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 2419898,
+              "unavailability": {
+                "injuryId": 30,
+                "type": "injury",
+                "expectedReturn": "Late December 2026"
+              },
+              "firstName": "Matt",
+              "lastName": "Targett",
+              "nationalTeamId": 8491
             },
             {
-              "id": "673793",
-              "date": "2024-01-19T20:00:00Z",
-              "competitors": [
-                {
-                  "team": "Sunderland",
-                  "homeAway": "home",
-                  "score": "0",
-                  "winner": false
-                },
-                {
-                  "team": "Hull City",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": true
-                }
-              ]
+              "id": 1178514,
+              "age": 24,
+              "name": "Eliot Matazo",
+              "positionId": 1000,
+              "countryName": "Belgium",
+              "countryCode": "BEL",
+              "marketValue": 1702342,
+              "unavailability": {
+                "injuryId": 76,
+                "type": "injury",
+                "expectedReturn": "Late February 2027"
+              },
+              "firstName": "Eliot",
+              "lastName": "Matazo",
+              "nationalTeamId": 8263
             },
             {
-              "id": "673739",
-              "date": "2023-12-26T15:00:00Z",
-              "competitors": [
-                {
-                  "team": "Hull City",
-                  "homeAway": "home",
-                  "score": "0",
-                  "winner": false
-                },
-                {
-                  "team": "Sunderland",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": true
-                }
-              ]
+              "id": 1272349,
+              "age": 24,
+              "name": "Elliot Stroud",
+              "positionId": 1000,
+              "countryName": "Sweden",
+              "countryCode": "SWE",
+              "marketValue": 11271419,
+              "unavailability": {
+                "injuryId": 104,
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Elliot",
+              "lastName": "Stroud",
+              "nationalTeamId": 8520
+            },
+            {
+              "id": 915102,
+              "age": 31,
+              "name": "Hidemasa Morita",
+              "positionId": 1000,
+              "countryName": "Japan",
+              "countryCode": "JPN",
+              "marketValue": 4919003,
+              "unavailability": {
+                "injuryId": 87,
+                "type": "injury",
+                "expectedReturn": "Late December 2026"
+              },
+              "firstName": "Hidemasa",
+              "lastName": "Morita",
+              "nationalTeamId": 6715
+            },
+            {
+              "id": 1203512,
+              "age": 23,
+              "name": "Tim Iroegbunam",
+              "positionId": 1000,
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 19665168,
+              "unavailability": {
+                "injuryId": 42,
+                "type": "injury",
+                "expectedReturn": "Late February 2027"
+              },
+              "firstName": "Tim",
+              "lastName": "Iroegbunam",
+              "nationalTeamId": 8491
+            },
+            {
+              "id": 509151,
+              "age": 30,
+              "name": "Oli McBurnie",
+              "positionId": 1000,
+              "countryName": "Scotland",
+              "countryCode": "SCO",
+              "marketValue": 8880254,
+              "unavailability": {
+                "injuryId": 87,
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Oli",
+              "lastName": "McBurnie",
+              "nationalTeamId": 8498
             }
-          ]
+          ],
+          "averageStarterAge": 28.2,
+          "totalStarterMarketValue": 138122771
         }
-      ],
-      "table": {
-        "header": "English Premier League Standings",
-        "groups": [
+      },
+      "stats": null,
+      "h2h": {
+        "summary": [
+          8,
+          7,
+          7
+        ],
+        "matches": [
           {
-            "name": null,
-            "entries": [
-              {
-                "team": "Arsenal",
-                "id": "359",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 1.0,
-                  "pointDifferential": 15.0,
-                  "points": 41.0,
-                  "ties": 5.0,
-                  "wins": 12.0,
-                  "rank": 1.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Manchester City",
-                "id": "382",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 3.0,
-                  "pointDifferential": 12.0,
-                  "points": 35.0,
-                  "ties": 5.0,
-                  "wins": 10.0,
-                  "rank": 2.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Brighton & Hove Albion",
-                "id": "331",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 4.0,
-                  "pointDifferential": 25.0,
-                  "points": 34.0,
-                  "ties": 4.0,
-                  "wins": 10.0,
-                  "rank": 3.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Liverpool",
-                "id": "364",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 3.0,
-                  "pointDifferential": 10.0,
-                  "points": 33.0,
-                  "ties": 6.0,
-                  "wins": 9.0,
-                  "rank": 4.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Leeds United",
-                "id": "357",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 4.0,
-                  "pointDifferential": 13.0,
-                  "points": 30.0,
-                  "ties": 6.0,
-                  "wins": 8.0,
-                  "rank": 5.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Brentford",
-                "id": "337",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 3.0,
-                  "pointDifferential": 14.0,
-                  "points": 29.0,
-                  "ties": 8.0,
-                  "wins": 7.0,
-                  "rank": 6.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Chelsea",
-                "id": "363",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 7.0,
-                  "pointDifferential": 7.0,
-                  "points": 29.0,
-                  "ties": 2.0,
-                  "wins": 9.0,
-                  "rank": 7.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Aston Villa",
-                "id": "362",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 4.0,
-                  "pointDifferential": 5.0,
-                  "points": 28.0,
-                  "ties": 7.0,
-                  "wins": 7.0,
-                  "rank": 8.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Newcastle United",
-                "id": "361",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 6.0,
-                  "pointDifferential": 3.0,
-                  "points": 26.0,
-                  "ties": 5.0,
-                  "wins": 7.0,
-                  "rank": 9.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "AFC Bournemouth",
-                "id": "349",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 6.0,
-                  "pointDifferential": 1.0,
-                  "points": 26.0,
-                  "ties": 5.0,
-                  "wins": 7.0,
-                  "rank": 10.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Hull City",
-                "id": "306",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 5.0,
-                  "pointDifferential": 1.0,
-                  "points": 25.0,
-                  "ties": 7.0,
-                  "wins": 6.0,
-                  "rank": 11.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Tottenham Hotspur",
-                "id": "367",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 6.0,
-                  "pointDifferential": 1.0,
-                  "points": 24.0,
-                  "ties": 6.0,
-                  "wins": 6.0,
-                  "rank": 12.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Nottingham Forest",
-                "id": "393",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 7.0,
-                  "pointDifferential": -6.0,
-                  "points": 19.0,
-                  "ties": 7.0,
-                  "wins": 4.0,
-                  "rank": 13.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Everton",
-                "id": "368",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 7.0,
-                  "pointDifferential": -7.0,
-                  "points": 19.0,
-                  "ties": 7.0,
-                  "wins": 4.0,
-                  "rank": 14.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Manchester United",
-                "id": "360",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 9.0,
-                  "pointDifferential": -10.0,
-                  "points": 17.0,
-                  "ties": 5.0,
-                  "wins": 4.0,
-                  "rank": 15.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Sunderland",
-                "id": "366",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 9.0,
-                  "pointDifferential": -11.0,
-                  "points": 17.0,
-                  "ties": 5.0,
-                  "wins": 4.0,
-                  "rank": 16.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Coventry City",
-                "id": "388",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 12.0,
-                  "pointDifferential": -21.0,
-                  "points": 16.0,
-                  "ties": 1.0,
-                  "wins": 5.0,
-                  "rank": 17.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Fulham",
-                "id": "370",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 9.0,
-                  "pointDifferential": -13.0,
-                  "points": 13.0,
-                  "ties": 7.0,
-                  "wins": 2.0,
-                  "rank": 18.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Crystal Palace",
-                "id": "384",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 11.0,
-                  "pointDifferential": -18.0,
-                  "points": 13.0,
-                  "ties": 4.0,
-                  "wins": 3.0,
-                  "rank": 19.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Ipswich Town",
-                "id": "373",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 11.0,
-                  "pointDifferential": -21.0,
-                  "points": 13.0,
-                  "ties": 4.0,
-                  "wins": 3.0,
-                  "rank": 20.0,
-                  "overall": null
-                }
+            "time": {
+              "utcTime": "2027-02-09T19:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sunderland-vs-hull-city/2fgcyx#5795660",
+            "league": {
+              "name": "Premier League",
+              "id": "47",
+              "pageUrl": "/leagues/47/overview/premier-league"
+            },
+            "home": {
+              "name": "Hull City",
+              "id": "8667"
+            },
+            "status": {
+              "utcTime": "2027-02-09T19:30:00.000Z",
+              "timezone": "UTC",
+              "started": false,
+              "cancelled": false,
+              "finished": false
+            },
+            "finished": false,
+            "away": {
+              "name": "Sunderland",
+              "id": "8472"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2026-09-08T18:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sunderland-vs-hull-city/2fgcyx#6099331",
+            "league": {
+              "name": "EFL Cup",
+              "id": "133",
+              "pageUrl": "/leagues/133/overview/efl-cup"
+            },
+            "home": {
+              "name": "Sunderland",
+              "id": "8472"
+            },
+            "status": {
+              "utcTime": "2026-09-08T18:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
               }
-            ]
+            },
+            "finished": false,
+            "away": {
+              "name": "Hull City",
+              "id": "8667"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-07-29T18:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sunderland-vs-hull-city/2fgcyx#4809778",
+            "league": {
+              "name": "Club Friendlies",
+              "id": "489",
+              "pageUrl": "/leagues/489/overview/club-friendlies"
+            },
+            "home": {
+              "name": "Hull City",
+              "id": "8667"
+            },
+            "status": {
+              "utcTime": "2025-07-29T18:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Sunderland",
+              "id": "8472"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-02-22T12:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sunderland-vs-hull-city/2fgcyx#4520436",
+            "league": {
+              "name": "Championship",
+              "id": "48",
+              "pageUrl": "/leagues/48/overview/championship"
+            },
+            "home": {
+              "name": "Sunderland",
+              "id": "8472"
+            },
+            "status": {
+              "utcTime": "2025-02-22T12:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Hull City",
+              "id": "8667"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2024-10-20T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sunderland-vs-hull-city/2fgcyx#4519598",
+            "league": {
+              "name": "Championship",
+              "id": "48",
+              "pageUrl": "/leagues/48/overview/championship"
+            },
+            "home": {
+              "name": "Hull City",
+              "id": "8667"
+            },
+            "status": {
+              "utcTime": "2024-10-20T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Sunderland",
+              "id": "8472"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2024-01-19T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sunderland-vs-hull-city/2fgcyx#4202541",
+            "league": {
+              "name": "Championship",
+              "id": "48",
+              "pageUrl": "/leagues/48/overview/championship"
+            },
+            "home": {
+              "name": "Sunderland",
+              "id": "8472"
+            },
+            "status": {
+              "utcTime": "2024-01-19T20:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Hull City",
+              "id": "8667"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2023-12-26T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sunderland-vs-hull-city/2fgcyx#4202487",
+            "league": {
+              "name": "Championship",
+              "id": "48",
+              "pageUrl": "/leagues/48/overview/championship"
+            },
+            "home": {
+              "name": "Hull City",
+              "id": "8667"
+            },
+            "status": {
+              "utcTime": "2023-12-26T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Sunderland",
+              "id": "8472"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2023-04-07T16:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sunderland-vs-hull-city/2fgcyx#3915734",
+            "league": {
+              "name": "Championship",
+              "id": "48",
+              "pageUrl": "/leagues/48/overview/championship"
+            },
+            "home": {
+              "name": "Sunderland",
+              "id": "8472"
+            },
+            "status": {
+              "utcTime": "2023-04-07T16:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "4 - 4",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Hull City",
+              "id": "8667"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2022-12-17T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sunderland-vs-hull-city/2fgcyx#3915526",
+            "league": {
+              "name": "Championship",
+              "id": "48",
+              "pageUrl": "/leagues/48/overview/championship"
+            },
+            "home": {
+              "name": "Hull City",
+              "id": "8667"
+            },
+            "status": {
+              "utcTime": "2022-12-17T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Sunderland",
+              "id": "8472"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2021-07-30T18:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sunderland-vs-hull-city/2fgcyx#3664729",
+            "league": {
+              "name": "Club Friendlies",
+              "id": "489",
+              "pageUrl": "/leagues/489/overview/club-friendlies"
+            },
+            "home": {
+              "name": "Sunderland",
+              "id": "8472"
+            },
+            "status": {
+              "utcTime": "2021-07-30T18:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Hull City",
+              "id": "8667"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2021-04-20T18:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sunderland-vs-hull-city/2fgcyx#3413458",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "Hull City",
+              "id": "8667"
+            },
+            "status": {
+              "utcTime": "2021-04-20T18:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Sunderland",
+              "id": "8472"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2021-01-09T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sunderland-vs-hull-city/2fgcyx#3413187",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "Sunderland",
+              "id": "8472"
+            },
+            "status": {
+              "utcTime": "2021-01-09T19:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Hull City",
+              "id": "8667"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2020-09-05T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sunderland-vs-hull-city/2fgcyx#3410251",
+            "league": {
+              "name": "EFL Cup",
+              "id": "133",
+              "pageUrl": "/leagues/133/overview/efl-cup"
+            },
+            "home": {
+              "name": "Sunderland",
+              "id": "8472"
+            },
+            "status": {
+              "utcTime": "2020-09-05T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 0",
+              "reason": {
+                "short": "Pen",
+                "shortKey": "penalties_short",
+                "long": "Pen 4 - 5",
+                "longKey": "afterpenalties",
+                "penalties": [
+                  "4",
+                  "5"
+                ]
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Hull City",
+              "id": "8667"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2018-01-20T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sunderland-vs-hull-city/2fgcyx#2529519",
+            "league": {
+              "name": "Championship",
+              "id": "48",
+              "pageUrl": "/leagues/48/overview/championship"
+            },
+            "home": {
+              "name": "Sunderland",
+              "id": "8472"
+            },
+            "status": {
+              "utcTime": "2018-01-20T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Hull City",
+              "id": "8667"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2017-09-16T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sunderland-vs-hull-city/2fgcyx#2529275",
+            "league": {
+              "name": "Championship",
+              "id": "48",
+              "pageUrl": "/leagues/48/overview/championship"
+            },
+            "home": {
+              "name": "Hull City",
+              "id": "8667"
+            },
+            "status": {
+              "utcTime": "2017-09-16T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Sunderland",
+              "id": "8472"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2017-05-06T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sunderland-vs-hull-city/2fgcyx#2252536",
+            "league": {
+              "name": "Premier League",
+              "id": "47",
+              "pageUrl": "/leagues/47/overview/premier-league"
+            },
+            "home": {
+              "name": "Hull City",
+              "id": "8667"
+            },
+            "status": {
+              "utcTime": "2017-05-06T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Sunderland",
+              "id": "8472"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2016-11-19T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sunderland-vs-hull-city/2fgcyx#2252298",
+            "league": {
+              "name": "Premier League",
+              "id": "47",
+              "pageUrl": "/leagues/47/overview/premier-league"
+            },
+            "home": {
+              "name": "Sunderland",
+              "id": "8472"
+            },
+            "status": {
+              "utcTime": "2016-11-19T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Hull City",
+              "id": "8667"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2015-03-03T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sunderland-vs-hull-city/2fgcyx#1724253",
+            "league": {
+              "name": "Premier League",
+              "id": "47",
+              "pageUrl": "/leagues/47/overview/premier-league"
+            },
+            "home": {
+              "name": "Hull City",
+              "id": "8667"
+            },
+            "status": {
+              "utcTime": "2015-03-03T19:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Sunderland",
+              "id": "8472"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2014-12-26T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sunderland-vs-hull-city/2fgcyx#1724159",
+            "league": {
+              "name": "Premier League",
+              "id": "47",
+              "pageUrl": "/leagues/47/overview/premier-league"
+            },
+            "home": {
+              "name": "Sunderland",
+              "id": "8472"
+            },
+            "status": {
+              "utcTime": "2014-12-26T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 3",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Hull City",
+              "id": "8667"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2014-03-09T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sunderland-vs-hull-city/2fgcyx#1662012",
+            "league": {
+              "name": "FA Cup",
+              "id": "132",
+              "pageUrl": "/leagues/132/overview/fa-cup"
+            },
+            "home": {
+              "name": "Hull City",
+              "id": "8667"
+            },
+            "status": {
+              "utcTime": "2014-03-09T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Sunderland",
+              "id": "8472"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2014-02-08T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sunderland-vs-hull-city/2fgcyx#1474965",
+            "league": {
+              "name": "Premier League",
+              "id": "47",
+              "pageUrl": "/leagues/47/overview/premier-league"
+            },
+            "home": {
+              "name": "Sunderland",
+              "id": "8472"
+            },
+            "status": {
+              "utcTime": "2014-02-08T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Hull City",
+              "id": "8667"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2013-11-02T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sunderland-vs-hull-city/2fgcyx#1474334",
+            "league": {
+              "name": "Premier League",
+              "id": "47",
+              "pageUrl": "/leagues/47/overview/premier-league"
+            },
+            "home": {
+              "name": "Hull City",
+              "id": "8667"
+            },
+            "status": {
+              "utcTime": "2013-11-02T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Sunderland",
+              "id": "8472"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2010-07-24T19:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sunderland-vs-hull-city/2fgcyx#872176",
+            "league": {
+              "name": "Club Friendlies",
+              "id": "489",
+              "pageUrl": "/leagues/489/overview/club-friendlies"
+            },
+            "home": {
+              "name": "Sunderland",
+              "id": "8472"
+            },
+            "status": {
+              "utcTime": "2010-07-24T19:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "4 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Hull City",
+              "id": "8667"
+            }
           }
         ]
       },
-      "form": [
-        {
-          "team": "Sunderland",
-          "events": [
-            {
-              "id": "401878741",
-              "date": "2026-12-13T14:00Z",
-              "opponent": "Nottingham Forest",
-              "score": "2-2",
-              "result": "D"
+      "table": {
+        "leagueId": "47",
+        "url": "https://data.fotmob.com/historic/47/season/36781/table.fot.gz",
+        "teams": [
+          8472,
+          8667
+        ],
+        "tournamentNameForUrl": "Premier League",
+        "parentLeagueId": 47,
+        "countryCode": "ENG"
+      },
+      "top_players": {
+        "homeTopPlayers": [],
+        "awayTopPlayers": []
+      },
+      "team_form": [
+        [
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10203.png",
+            "linkToMatch": "/matches/sunderland-vs-nottingham-forest/2vtwiu#5795564",
+            "date": {
+              "utcTime": "2026-12-13T14:00:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401932163",
-              "date": "2026-12-16T19:30Z",
-              "opponent": "Crystal Palace",
-              "score": "1-0",
-              "result": "L"
+            "teamPageUrl": "/teams/10203/overview/nottingham-forest",
+            "tooltipText": {
+              "utcTime": "2026-12-13T14:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Sunderland",
+              "homeTeamId": 8472,
+              "homeScore": "2",
+              "awayTeam": "Nottingham Forest",
+              "awayTeamId": 10203,
+              "awayScore": "2"
             },
-            {
-              "id": "401878738",
-              "date": "2026-12-20T14:00Z",
-              "opponent": "Crystal Palace",
-              "score": "2-2",
-              "result": "D"
+            "score": "2 - 2",
+            "home": {
+              "id": "8472",
+              "name": "Sunderland",
+              "isOurTeam": true
             },
-            {
-              "id": "401879197",
-              "date": "2026-12-26T15:00Z",
-              "opponent": "Everton",
-              "score": "2-0",
-              "result": "W"
-            },
-            {
-              "id": "401879188",
-              "date": "2026-12-30T19:30Z",
-              "opponent": "Manchester United",
-              "score": "2-0",
-              "result": "L"
+            "away": {
+              "id": "10203",
+              "name": "Nottingham Forest",
+              "isOurTeam": false
             }
-          ]
-        },
-        {
-          "team": "Hull City",
-          "events": [
-            {
-              "id": "401879216",
-              "date": "2026-12-05T15:00Z",
-              "opponent": "AFC Bournemouth",
-              "score": "2-0",
-              "result": "W"
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9826.png",
+            "linkToMatch": "/matches/sunderland-vs-crystal-palace/2rojsh#6532339",
+            "date": {
+              "utcTime": "2026-12-16T19:30:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401879205",
-              "date": "2026-12-14T20:00Z",
-              "opponent": "Tottenham Hotspur",
-              "score": "2-0",
-              "result": "W"
+            "teamPageUrl": "/teams/9826/overview/crystal-palace",
+            "tooltipText": {
+              "utcTime": "2026-12-16T19:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Crystal Palace",
+              "homeTeamId": 9826,
+              "homeScore": "1",
+              "awayTeam": "Sunderland",
+              "awayTeamId": 8472,
+              "awayScore": "0"
             },
-            {
-              "id": "401879199",
-              "date": "2026-12-19T15:00Z",
-              "opponent": "Manchester City",
-              "score": "2-1",
-              "result": "L"
+            "score": "1 - 0",
+            "home": {
+              "id": "9826",
+              "name": "Crystal Palace",
+              "isOurTeam": false
             },
-            {
-              "id": "401878733",
-              "date": "2026-12-26T17:30Z",
-              "opponent": "Liverpool",
-              "score": "1-1",
-              "result": "D"
-            },
-            {
-              "id": "401879190",
-              "date": "2026-12-29T19:30Z",
-              "opponent": "Leeds United",
-              "score": "5-0",
-              "result": "L"
+            "away": {
+              "id": "8472",
+              "name": "Sunderland",
+              "isOurTeam": true
             }
-          ]
-        }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9826.png",
+            "linkToMatch": "/matches/sunderland-vs-crystal-palace/2rojsh#5795574",
+            "date": {
+              "utcTime": "2026-12-20T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9826/overview/crystal-palace",
+            "tooltipText": {
+              "utcTime": "2026-12-20T14:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Sunderland",
+              "homeTeamId": 8472,
+              "homeScore": "2",
+              "awayTeam": "Crystal Palace",
+              "awayTeamId": 9826,
+              "awayScore": "2"
+            },
+            "score": "2 - 2",
+            "home": {
+              "id": "8472",
+              "name": "Sunderland",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "9826",
+              "name": "Crystal Palace",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8668.png",
+            "linkToMatch": "/matches/sunderland-vs-everton/2fgq72#5795578",
+            "date": {
+              "utcTime": "2026-12-26T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8668/overview/everton",
+            "tooltipText": {
+              "utcTime": "2026-12-26T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Everton",
+              "homeTeamId": 8668,
+              "homeScore": "0",
+              "awayTeam": "Sunderland",
+              "awayTeamId": 8472,
+              "awayScore": "2"
+            },
+            "score": "0 - 2",
+            "home": {
+              "id": "8668",
+              "name": "Everton",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8472",
+              "name": "Sunderland",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10260.png",
+            "linkToMatch": "/matches/sunderland-vs-manchester-united/2wgr5i#5795592",
+            "date": {
+              "utcTime": "2026-12-30T19:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/10260/overview/manchester-united",
+            "tooltipText": {
+              "utcTime": "2026-12-30T19:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Manchester United",
+              "homeTeamId": 10260,
+              "homeScore": "2",
+              "awayTeam": "Sunderland",
+              "awayTeamId": 8472,
+              "awayScore": "0"
+            },
+            "score": "2 - 0",
+            "home": {
+              "id": "10260",
+              "name": "Manchester United",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8472",
+              "name": "Sunderland",
+              "isOurTeam": true
+            }
+          }
+        ],
+        [
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8678.png",
+            "linkToMatch": "/matches/hull-city-vs-afc-bournemouth/2hkhon#5795545",
+            "date": {
+              "utcTime": "2026-12-05T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8678/overview/afc-bournemouth",
+            "tooltipText": {
+              "utcTime": "2026-12-05T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "AFC Bournemouth",
+              "homeTeamId": 8678,
+              "homeScore": "0",
+              "awayTeam": "Hull City",
+              "awayTeamId": 8667,
+              "awayScore": "2"
+            },
+            "score": "0 - 2",
+            "home": {
+              "id": "8678",
+              "name": "AFC Bournemouth",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8667",
+              "name": "Hull City",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8586.png",
+            "linkToMatch": "/matches/tottenham-hotspur-vs-hull-city/2gmdmi#5795560",
+            "date": {
+              "utcTime": "2026-12-14T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8586/overview/tottenham-hotspur",
+            "tooltipText": {
+              "utcTime": "2026-12-14T20:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Hull City",
+              "homeTeamId": 8667,
+              "homeScore": "2",
+              "awayTeam": "Tottenham Hotspur",
+              "awayTeamId": 8586,
+              "awayScore": "0"
+            },
+            "score": "2 - 0",
+            "home": {
+              "id": "8667",
+              "name": "Hull City",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8586",
+              "name": "Tottenham Hotspur",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8456.png",
+            "linkToMatch": "/matches/manchester-city-vs-hull-city/2fahgx#5795572",
+            "date": {
+              "utcTime": "2026-12-19T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8456/overview/manchester-city",
+            "tooltipText": {
+              "utcTime": "2026-12-19T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Manchester City",
+              "homeTeamId": 8456,
+              "homeScore": "2",
+              "awayTeam": "Hull City",
+              "awayTeamId": 8667,
+              "awayScore": "1"
+            },
+            "score": "2 - 1",
+            "home": {
+              "id": "8456",
+              "name": "Manchester City",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8667",
+              "name": "Hull City",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8650.png",
+            "linkToMatch": "/matches/liverpool-vs-hull-city/2ha38a#5795580",
+            "date": {
+              "utcTime": "2026-12-26T17:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8650/overview/liverpool",
+            "tooltipText": {
+              "utcTime": "2026-12-26T17:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Hull City",
+              "homeTeamId": 8667,
+              "homeScore": "1",
+              "awayTeam": "Liverpool",
+              "awayTeamId": 8650,
+              "awayScore": "1"
+            },
+            "score": "1 - 1",
+            "home": {
+              "id": "8667",
+              "name": "Hull City",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8650",
+              "name": "Liverpool",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8463.png",
+            "linkToMatch": "/matches/leeds-united-vs-hull-city/2fd1z6#5795590",
+            "date": {
+              "utcTime": "2026-12-29T19:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8463/overview/leeds-united",
+            "tooltipText": {
+              "utcTime": "2026-12-29T19:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Hull City",
+              "homeTeamId": 8667,
+              "homeScore": "0",
+              "awayTeam": "Leeds United",
+              "awayTeamId": 8463,
+              "awayScore": "5"
+            },
+            "score": "0 - 5",
+            "home": {
+              "id": "8667",
+              "name": "Hull City",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8463",
+              "name": "Leeds United",
+              "isOurTeam": false
+            }
+          }
+        ]
       ],
-      "injuries": null
-    }
-  },
-  "_meta": {
-    "enricher": "v2-365scores-espn-only",
-    "scanned_at": "2026-12-31T03:01:14.197711+00:00",
-    "missing_fields": [
-      "lineup",
-      "score",
-      "injuries"
-    ]
+      "events": {
+        "ongoing": true,
+        "events": [],
+        "eventTypes": [
+          "Injuries"
+        ],
+        "penaltyShootoutEvents": null
+      }
+    },
+    "sofascore": null,
+    "scores365": null
   }
 }

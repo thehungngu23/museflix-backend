@@ -4,594 +4,1444 @@
   "home": "Gillingham",
   "away": "Exeter City",
   "sources": {
-    "scores365": null,
-    "espn": {
-      "espn_id": "401880673",
-      "league": "eng.4",
-      "score": null,
-      "lineups": null,
-      "statistics": [
-        {
-          "team": "Gillingham",
-          "homeAway": "home",
-          "statistics": [
+    "fotmob": {
+      "match_id": 5838126,
+      "lineup": {
+        "matchId": 5838126,
+        "lineupType": "lastStarting11",
+        "source": "lastStartingLineups",
+        "availableFilters": [
+          "marketValue",
+          "age",
+          "country"
+        ],
+        "homeTeam": {
+          "id": 10173,
+          "name": "Gillingham",
+          "formation": "4-3-3",
+          "starters": [
             {
-              "name": "goalDifference",
-              "displayValue": "2"
+              "id": 1089768,
+              "age": 24,
+              "optaId": "430270",
+              "name": "Oliver Wright",
+              "positionId": 11,
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "1",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.1,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.2
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.1,
+                "height": 0.2,
+                "width": 1
+              },
+              "marketValue": 270382,
+              "firstName": "Oliver",
+              "lastName": "Wright",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "name": "totalGoals",
-              "displayValue": "33"
+              "id": 1132145,
+              "age": 25,
+              "optaId": "491731",
+              "name": "Andrew Smith",
+              "positionId": 32,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "5",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.357,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.357,
+                "height": 0.2,
+                "width": 0.25
+              },
+              "firstName": "Andrew",
+              "lastName": "Smith",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "name": "goalAssists",
-              "displayValue": "17"
+              "id": 184476,
+              "age": 35,
+              "optaId": "78612",
+              "name": "Omar Beckles",
+              "positionId": 34,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "19",
+              "isCaptain": true,
+              "countryName": "Grenada",
+              "countryCode": "GRN",
+              "horizontalLayout": {
+                "x": 0.357,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.357,
+                "height": 0.2,
+                "width": 0.25
+              },
+              "marketValue": 107841,
+              "firstName": "Omar",
+              "lastName": "Beckles",
+              "nationalTeamId": 6548,
+              "rankings": null
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "31"
+              "id": 1797377,
+              "age": 20,
+              "optaId": "703276",
+              "name": "Jack Daley",
+              "positionId": 36,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "20",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.357,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.357,
+                "height": 0.2,
+                "width": 0.25
+              },
+              "firstName": "Jack",
+              "lastName": "Daley",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1388761,
+              "age": 22,
+              "optaId": "587433",
+              "name": "Conor McManus",
+              "positionId": 38,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "3",
+              "countryName": "Republic of Ireland",
+              "countryCode": "IRL",
+              "horizontalLayout": {
+                "x": 0.357,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.357,
+                "height": 0.2,
+                "width": 0.25
+              },
+              "marketValue": 184863,
+              "firstName": "Conor",
+              "lastName": "McManus",
+              "nationalTeamId": 5791,
+              "rankings": null
+            },
+            {
+              "id": 1557282,
+              "age": 20,
+              "optaId": "518650",
+              "name": "Zane Albarus",
+              "positionId": 73,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "15",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.613,
+                "y": 0.79,
+                "height": 0.25,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.21,
+                "y": 0.613,
+                "height": 0.2,
+                "width": 0.29
+              },
+              "firstName": "Zane",
+              "lastName": "Albarus",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 664514,
+              "age": 32,
+              "optaId": "214392",
+              "name": "James Brophy",
+              "positionId": 75,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "16",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.613,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.613,
+                "height": 0.2,
+                "width": 0.29
+              },
+              "marketValue": 190352,
+              "firstName": "James",
+              "lastName": "Brophy",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 770125,
+              "age": 31,
+              "optaId": "149443",
+              "name": "Nick Freeman",
+              "positionId": 77,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "22",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.613,
+                "y": 0.21,
+                "height": 0.25,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.79,
+                "y": 0.613,
+                "height": 0.2,
+                "width": 0.29
+              },
+              "marketValue": 107921,
+              "firstName": "Nick",
+              "lastName": "Freeman",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 115980,
+              "age": 39,
+              "optaId": "49949",
+              "name": "Garath McCleary",
+              "positionId": 103,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "12",
+              "countryName": "Jamaica",
+              "countryCode": "JAM",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.79,
+                "height": 0.25,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.21,
+                "y": 0.87,
+                "height": 0.2,
+                "width": 0.29
+              },
+              "marketValue": 103394,
+              "firstName": "Garath",
+              "lastName": "McCleary",
+              "nationalTeamId": 5806,
+              "rankings": null
+            },
+            {
+              "id": 1125870,
+              "age": 24,
+              "optaId": "517110",
+              "name": "Will Goodwin",
+              "positionId": 105,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "9",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.87,
+                "height": 0.2,
+                "width": 0.29
+              },
+              "marketValue": 240335,
+              "firstName": "Will",
+              "lastName": "Goodwin",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 923169,
+              "age": 28,
+              "optaId": "220334",
+              "name": "Ronan Hale",
+              "positionId": 107,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "10",
+              "countryName": "Northern Ireland",
+              "countryCode": "NIR",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.21,
+                "height": 0.25,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.79,
+                "y": 0.87,
+                "height": 0.2,
+                "width": 0.29
+              },
+              "marketValue": 291595,
+              "firstName": "Ronan",
+              "lastName": "Hale",
+              "nationalTeamId": 10259,
+              "rankings": null
             }
-          ]
+          ],
+          "coach": {
+            "id": 23208,
+            "age": 53,
+            "optaId": "37",
+            "name": "Gareth Ainsworth",
+            "countryName": "England",
+            "countryCode": "ENG",
+            "firstName": "Gareth",
+            "lastName": "Ainsworth",
+            "nationalTeamId": 8491,
+            "primaryTeamId": 10173,
+            "primaryTeamName": "Gillingham",
+            "usualPlayingPositionId": null,
+            "isCoach": true
+          },
+          "subs": [
+            {
+              "id": 1355147,
+              "age": 24,
+              "optaId": "461391",
+              "name": "Rohan Luthra",
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "40",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 108434,
+              "firstName": "Rohan",
+              "lastName": "Luthra",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1808727,
+              "age": 20,
+              "optaId": "602896",
+              "name": "Logan Dobbs",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "26",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "firstName": "Logan",
+              "lastName": "Dobbs",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 363352,
+              "age": 33,
+              "optaId": "124982",
+              "name": "Bradley Dack",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "23",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 76481,
+              "firstName": "Bradley",
+              "lastName": "Dack",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1086697,
+              "age": 26,
+              "optaId": "221700",
+              "name": "Ethan Coleman",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "6",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 146939,
+              "firstName": "Ethan",
+              "lastName": "Coleman",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1669607,
+              "age": 20,
+              "optaId": "665299",
+              "name": "Harry Waldock",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "24",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "firstName": "Harry",
+              "lastName": "Waldock",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 874605,
+              "age": 28,
+              "optaId": "221266",
+              "name": "Robbie McKenzie",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "14",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 114724,
+              "firstName": "Robbie",
+              "lastName": "McKenzie",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 193210,
+              "age": 34,
+              "optaId": "79287",
+              "name": "Tom Eaves",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "39",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 121213,
+              "firstName": "Tom",
+              "lastName": "Eaves",
+              "nationalTeamId": 8491,
+              "rankings": null
+            }
+          ],
+          "averageStarterAge": 27.7,
+          "lastMatch": {
+            "matchId": 5838114,
+            "homeTeamId": 10173,
+            "awayTeamId": 8175,
+            "homeTeamName": "Gillingham",
+            "awayTeamName": "Barnet",
+            "homeScore": 3,
+            "awayScore": 1,
+            "matchDate": "2026-12-29T20:45:00"
+          }
         },
-        {
-          "team": "Exeter City",
-          "homeAway": "away",
-          "statistics": [
+        "awayTeam": {
+          "id": 9833,
+          "name": "Exeter City",
+          "formation": "4-1-4-1",
+          "starters": [
             {
-              "name": "goalDifference",
-              "displayValue": "2"
+              "id": 1089761,
+              "age": 25,
+              "optaId": "233462",
+              "name": "Jack Bycroft",
+              "positionId": 11,
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "1",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.1,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.1,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 186568,
+              "firstName": "Jack",
+              "lastName": "Bycroft",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "name": "totalGoals",
-              "displayValue": "19"
+              "id": 1426978,
+              "age": 20,
+              "optaId": "516248",
+              "name": "Lakyle Samuel",
+              "positionId": 32,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "2",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 438227,
+              "firstName": "Lakyle",
+              "lastName": "Samuel",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "name": "goalAssists",
-              "displayValue": "14"
+              "id": 1412671,
+              "age": 22,
+              "optaId": "597744",
+              "name": "Edward James",
+              "positionId": 34,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "40",
+              "countryName": "Wales",
+              "countryCode": "WAL",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 224860,
+              "firstName": "Edward",
+              "lastName": "James",
+              "nationalTeamId": 5790,
+              "rankings": null
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "17"
+              "id": 1188024,
+              "age": 24,
+              "optaId": "448496",
+              "name": "Ed Turns",
+              "positionId": 36,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "4",
+              "countryName": "Wales",
+              "countryCode": "WAL",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 168030,
+              "firstName": "Ed",
+              "lastName": "Turns",
+              "nationalTeamId": 5790,
+              "rankings": null
+            },
+            {
+              "id": 1520214,
+              "age": 22,
+              "optaId": "517217",
+              "name": "Luca Woodhouse",
+              "positionId": 38,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "3",
+              "isCaptain": true,
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 185790,
+              "firstName": "Luca",
+              "lastName": "Woodhouse",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 877760,
+              "age": 26,
+              "optaId": "434129",
+              "name": "Harry Kite",
+              "positionId": 65,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "14",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 159013,
+              "firstName": "Harry",
+              "lastName": "Kite",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1787195,
+              "age": 20,
+              "optaId": "666331",
+              "name": "George Birch",
+              "positionId": 82,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "20",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 381634,
+              "firstName": "George",
+              "lastName": "Birch",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 962008,
+              "age": 25,
+              "optaId": "232361",
+              "name": "Taylor Perry",
+              "positionId": 84,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "8",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.193
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 266500,
+              "firstName": "Taylor",
+              "lastName": "Perry",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1665584,
+              "age": 21,
+              "optaId": "647059",
+              "name": "Charlie Cummins",
+              "positionId": 86,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "16",
+              "countryName": "Republic of Ireland",
+              "countryCode": "IRL",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 245050,
+              "firstName": "Charlie",
+              "lastName": "Cummins",
+              "nationalTeamId": 5791,
+              "rankings": null
+            },
+            {
+              "id": 1081056,
+              "age": 26,
+              "optaId": "489255",
+              "name": "Vincent Harper",
+              "positionId": 88,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "24",
+              "countryName": "Kenya",
+              "countryCode": "KEN",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 165844,
+              "firstName": "Vincent",
+              "lastName": "Harper",
+              "nationalTeamId": 5884,
+              "rankings": null
+            },
+            {
+              "id": 711340,
+              "age": 32,
+              "optaId": "249931",
+              "name": "Josh Gordon",
+              "positionId": 115,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "10",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.89,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.212
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.89,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 125174,
+              "firstName": "Josh",
+              "lastName": "Gordon",
+              "nationalTeamId": 8491,
+              "rankings": null
             }
-          ]
-        }
-      ],
-      "h2h": [
-        {
-          "title": "Gillingham vs. Exeter City",
-          "summary": "EXE leads series 2-1-2",
-          "events": [
+          ],
+          "coach": {
+            "id": 95495,
+            "age": 44,
+            "optaId": "14",
+            "name": "Matt Taylor",
+            "countryName": "England",
+            "countryCode": "ENG",
+            "firstName": "Matt",
+            "lastName": "Taylor",
+            "nationalTeamId": 8491,
+            "primaryTeamId": 9833,
+            "primaryTeamName": "Exeter City",
+            "usualPlayingPositionId": null,
+            "isCoach": true
+          },
+          "subs": [
             {
-              "id": "651397",
-              "date": "2022-08-23T18:45:00Z",
-              "competitors": [
-                {
-                  "team": "Gillingham",
-                  "homeAway": "home",
-                  "score": "0",
-                  "winner": true
-                },
-                {
-                  "team": "Exeter City",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
+              "id": 1751609,
+              "age": 20,
+              "optaId": "666407",
+              "name": "Frankie Phillips",
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "22",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "firstName": "Frankie",
+              "lastName": "Phillips",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "id": "588548",
-              "date": "2020-11-28T13:00:00Z",
-              "competitors": [
-                {
-                  "team": "Gillingham",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": false
-                },
-                {
-                  "team": "Exeter City",
-                  "homeAway": "away",
-                  "score": "3",
-                  "winner": true
-                }
-              ]
+              "id": 1538227,
+              "age": 20,
+              "optaId": "589121",
+              "name": "Ethan Sutherland",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "23",
+              "countryName": "Scotland",
+              "countryCode": "SCO",
+              "marketValue": 266067,
+              "firstName": "Ethan",
+              "lastName": "Sutherland",
+              "nationalTeamId": 8498,
+              "rankings": null
             },
             {
-              "id": "345424",
-              "date": "2013-03-12T19:45:00Z",
-              "competitors": [
-                {
-                  "team": "Exeter City",
-                  "homeAway": "home",
-                  "score": "0",
-                  "winner": false
-                },
-                {
-                  "team": "Gillingham",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
+              "id": 1612628,
+              "age": 21,
+              "optaId": "663615",
+              "name": "Jack Taylor",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "6",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "firstName": "Jack",
+              "lastName": "Taylor",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "id": "345197",
-              "date": "2012-11-20T19:45:00Z",
-              "competitors": [
-                {
-                  "team": "Gillingham",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": false
-                },
-                {
-                  "team": "Exeter City",
-                  "homeAway": "away",
-                  "score": "3",
-                  "winner": true
-                }
-              ]
+              "id": 743471,
+              "age": 28,
+              "optaId": "221363",
+              "name": "Reece Cole",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "12",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 93117,
+              "firstName": "Reece",
+              "lastName": "Cole",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "id": "268931",
-              "date": "2009-12-28T15:00:00Z",
-              "competitors": [
-                {
-                  "team": "Exeter City",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": false
-                },
-                {
-                  "team": "Gillingham",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
+              "id": 1187261,
+              "age": 22,
+              "optaId": "504609",
+              "name": "Sonny Cox",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "19",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 293166,
+              "firstName": "Sonny",
+              "lastName": "Cox",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 261807,
+              "age": 33,
+              "optaId": "96783",
+              "name": "Danny Rose",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "32",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "firstName": "Danny",
+              "lastName": "Rose",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 654097,
+              "age": 27,
+              "optaId": "202901",
+              "name": "Anthony Scully",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "25",
+              "countryName": "Republic of Ireland",
+              "countryCode": "IRL",
+              "marketValue": 108622,
+              "firstName": "Anthony",
+              "lastName": "Scully",
+              "nationalTeamId": 5791,
+              "rankings": null
             }
-          ]
+          ],
+          "averageStarterAge": 24.3,
+          "totalStarterMarketValue": 2546690,
+          "lastMatch": {
+            "matchId": 5838120,
+            "homeTeamId": 9795,
+            "awayTeamId": 9833,
+            "homeTeamName": "Swindon Town",
+            "awayTeamName": "Exeter City",
+            "homeScore": 0,
+            "awayScore": 1,
+            "matchDate": "2026-12-29T20:45:00"
+          }
         }
-      ],
-      "table": {
-        "header": "English League Two Standings",
-        "groups": [
+      },
+      "stats": null,
+      "h2h": {
+        "summary": [
+          0,
+          2,
+          2
+        ],
+        "matches": [
           {
-            "name": null,
-            "entries": [
-              {
-                "team": "Barnet",
-                "id": "280",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 3.0,
-                  "pointDifferential": 14.0,
-                  "points": 40.0,
-                  "ties": 7.0,
-                  "wins": 11.0,
-                  "rank": 1.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Salford City",
-                "id": "4703",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 5.0,
-                  "pointDifferential": 9.0,
-                  "points": 39.0,
-                  "ties": 6.0,
-                  "wins": 11.0,
-                  "rank": 2.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Chesterfield",
-                "id": "343",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 7.0,
-                  "pointDifferential": 12.0,
-                  "points": 37.0,
-                  "ties": 4.0,
-                  "wins": 11.0,
-                  "rank": 3.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Walsall",
-                "id": "401",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 3.0,
-                  "pointDifferential": 13.0,
-                  "points": 36.0,
-                  "ties": 9.0,
-                  "wins": 9.0,
-                  "rank": 4.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Grimsby Town",
-                "id": "386",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 5.0,
-                  "pointDifferential": 11.0,
-                  "points": 35.0,
-                  "ties": 8.0,
-                  "wins": 9.0,
-                  "rank": 5.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Tranmere Rovers",
-                "id": "345",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 5.0,
-                  "pointDifferential": 9.0,
-                  "points": 35.0,
-                  "ties": 8.0,
-                  "wins": 9.0,
-                  "rank": 6.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Port Vale",
-                "id": "348",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 7.0,
-                  "pointDifferential": 4.0,
-                  "points": 35.0,
-                  "ties": 5.0,
-                  "wins": 10.0,
-                  "rank": 7.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Gillingham",
-                "id": "389",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 6.0,
-                  "pointDifferential": 2.0,
-                  "points": 34.0,
-                  "ties": 7.0,
-                  "wins": 9.0,
-                  "rank": 8.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Fleetwood Town",
-                "id": "3891",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 6.0,
-                  "pointDifferential": 4.0,
-                  "points": 32.0,
-                  "ties": 8.0,
-                  "wins": 8.0,
-                  "rank": 9.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Crewe Alexandra",
-                "id": "396",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 4.0,
-                  "pointDifferential": 0.0,
-                  "points": 32.0,
-                  "ties": 11.0,
-                  "wins": 7.0,
-                  "rank": 10.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "York City",
-                "id": "315",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 7.0,
-                  "pointDifferential": 3.0,
-                  "points": 31.0,
-                  "ties": 7.0,
-                  "wins": 8.0,
-                  "rank": 11.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Exeter City",
-                "id": "324",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 7.0,
-                  "pointDifferential": 2.0,
-                  "points": 31.0,
-                  "ties": 7.0,
-                  "wins": 8.0,
-                  "rank": 12.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Newport County",
-                "id": "635",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 5.0,
-                  "pointDifferential": 6.0,
-                  "points": 29.0,
-                  "ties": 11.0,
-                  "wins": 6.0,
-                  "rank": 13.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Accrington Stanley",
-                "id": "2731",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 6.0,
-                  "pointDifferential": 3.0,
-                  "points": 28.0,
-                  "ties": 10.0,
-                  "wins": 6.0,
-                  "rank": 14.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Cheltenham Town",
-                "id": "320",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 10.0,
-                  "pointDifferential": -5.0,
-                  "points": 28.0,
-                  "ties": 4.0,
-                  "wins": 8.0,
-                  "rank": 15.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Rochdale",
-                "id": "303",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 10.0,
-                  "pointDifferential": -8.0,
-                  "points": 28.0,
-                  "ties": 4.0,
-                  "wins": 8.0,
-                  "rank": 16.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Shrewsbury Town",
-                "id": "302",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 11.0,
-                  "pointDifferential": -13.0,
-                  "points": 25.0,
-                  "ties": 4.0,
-                  "wins": 7.0,
-                  "rank": 17.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Oldham Athletic",
-                "id": "332",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 10.0,
-                  "pointDifferential": -5.0,
-                  "points": 24.0,
-                  "ties": 6.0,
-                  "wins": 6.0,
-                  "rank": 18.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Colchester United",
-                "id": "339",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 10.0,
-                  "pointDifferential": -6.0,
-                  "points": 24.0,
-                  "ties": 6.0,
-                  "wins": 6.0,
-                  "rank": 19.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Northampton Town",
-                "id": "353",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 9.0,
-                  "pointDifferential": -7.0,
-                  "points": 23.0,
-                  "ties": 8.0,
-                  "wins": 5.0,
-                  "rank": 20.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Swindon Town",
-                "id": "341",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 11.0,
-                  "pointDifferential": -12.0,
-                  "points": 23.0,
-                  "ties": 5.0,
-                  "wins": 6.0,
-                  "rank": 21.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Bristol Rovers",
-                "id": "308",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 14.0,
-                  "pointDifferential": -12.0,
-                  "points": 20.0,
-                  "ties": 2.0,
-                  "wins": 6.0,
-                  "rank": 22.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Crawley Town",
-                "id": "2594",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 10.0,
-                  "pointDifferential": -14.0,
-                  "points": 19.0,
-                  "ties": 7.0,
-                  "wins": 4.0,
-                  "rank": 23.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Rotherham United",
-                "id": "402",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 10.0,
-                  "pointDifferential": -10.0,
-                  "points": 17.0,
-                  "ties": 8.0,
-                  "wins": 3.0,
-                  "rank": 24.0,
-                  "overall": null
-                }
+            "time": {
+              "utcTime": "2027-03-26T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/exeter-city-vs-gillingham/3b5owe#5838296",
+            "league": {
+              "name": "League Two",
+              "id": "109",
+              "pageUrl": "/leagues/109/overview/league-two"
+            },
+            "home": {
+              "name": "Exeter City",
+              "id": "9833"
+            },
+            "status": {
+              "utcTime": "2027-03-26T15:00:00.000Z",
+              "timezone": "UTC",
+              "started": false,
+              "cancelled": false,
+              "finished": false
+            },
+            "finished": false,
+            "away": {
+              "name": "Gillingham",
+              "id": "10173"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2022-08-23T18:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/exeter-city-vs-gillingham/3b5owe#3992757",
+            "league": {
+              "name": "EFL Cup",
+              "id": "133",
+              "pageUrl": "/leagues/133/overview/efl-cup"
+            },
+            "home": {
+              "name": "Gillingham",
+              "id": "10173"
+            },
+            "status": {
+              "utcTime": "2022-08-23T18:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 0",
+              "reason": {
+                "short": "Pen",
+                "shortKey": "penalties_short",
+                "long": "Pen 6 - 5",
+                "longKey": "afterpenalties",
+                "penalties": [
+                  "6",
+                  "5"
+                ]
               }
-            ]
+            },
+            "finished": false,
+            "away": {
+              "name": "Exeter City",
+              "id": "9833"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2020-11-28T13:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/exeter-city-vs-gillingham/3b5owe#3480205",
+            "league": {
+              "name": "FA Cup",
+              "id": "132",
+              "pageUrl": "/leagues/132/overview/fa-cup"
+            },
+            "home": {
+              "name": "Gillingham",
+              "id": "10173"
+            },
+            "status": {
+              "utcTime": "2020-11-28T13:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 3",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Exeter City",
+              "id": "9833"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2013-03-12T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/exeter-city-vs-gillingham/3b5owe#1231030",
+            "league": {
+              "name": "League Two",
+              "id": "109",
+              "pageUrl": "/leagues/109/overview/league-two"
+            },
+            "home": {
+              "name": "Exeter City",
+              "id": "9833"
+            },
+            "status": {
+              "utcTime": "2013-03-12T19:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Gillingham",
+              "id": "10173"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2012-11-20T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/exeter-city-vs-gillingham/3b5owe#1230784",
+            "league": {
+              "name": "League Two",
+              "id": "109",
+              "pageUrl": "/leagues/109/overview/league-two"
+            },
+            "home": {
+              "name": "Gillingham",
+              "id": "10173"
+            },
+            "status": {
+              "utcTime": "2012-11-20T19:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 3",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Exeter City",
+              "id": "9833"
+            }
           }
         ]
       },
-      "form": [
-        {
-          "team": "Gillingham",
-          "events": [
-            {
-              "id": "401936574",
-              "date": "2026-12-08T19:00Z",
-              "opponent": "Stevenage",
-              "score": "4-2",
-              "result": "L"
+      "table": {
+        "leagueId": "109",
+        "url": "https://data.fotmob.com/historic/109/season/1000000505/table.fot.gz",
+        "teams": [
+          10173,
+          9833
+        ],
+        "tournamentNameForUrl": "League Two",
+        "parentLeagueId": 109,
+        "countryCode": "ENG"
+      },
+      "top_players": {
+        "homeTopPlayers": [],
+        "awayTopPlayers": []
+      },
+      "team_form": [
+        [
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10253.png",
+            "linkToMatch": "/matches/gillingham-vs-stevenage/3g7ov8#1000024707",
+            "date": {
+              "utcTime": "2026-12-08T19:00:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401881221",
-              "date": "2026-12-12T15:00Z",
-              "opponent": "Oldham Athletic",
-              "score": "3-1",
-              "result": "L"
+            "teamPageUrl": "/teams/10253/overview/stevenage",
+            "tooltipText": {
+              "utcTime": "2026-12-08T19:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Stevenage",
+              "homeTeamId": 10253,
+              "homeScore": "4",
+              "awayTeam": "Gillingham",
+              "awayTeamId": 10173,
+              "awayScore": "2"
             },
-            {
-              "id": "401881213",
-              "date": "2026-12-19T15:00Z",
-              "opponent": "Cheltenham Town",
-              "score": "1-0",
-              "result": "W"
+            "score": "4 - 2",
+            "home": {
+              "id": "10253",
+              "name": "Stevenage",
+              "isOurTeam": false
             },
-            {
-              "id": "401880696",
-              "date": "2026-12-26T15:00Z",
-              "opponent": "Crawley Town",
-              "score": "2-2",
-              "result": "D"
-            },
-            {
-              "id": "401880685",
-              "date": "2026-12-29T19:45Z",
-              "opponent": "Barnet",
-              "score": "3-1",
-              "result": "W"
+            "away": {
+              "id": "10173",
+              "name": "Gillingham",
+              "isOurTeam": true
             }
-          ]
-        },
-        {
-          "team": "Exeter City",
-          "events": [
-            {
-              "id": "401936578",
-              "date": "2026-12-08T19:00Z",
-              "opponent": "Cambridge United",
-              "score": "1-0",
-              "result": "L"
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9785.png",
+            "linkToMatch": "/matches/oldham-athletic-vs-gillingham/3al4rq#5838082",
+            "date": {
+              "utcTime": "2026-12-12T15:00:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401881223",
-              "date": "2026-12-12T15:00Z",
-              "opponent": "Rochdale",
-              "score": "3-2",
-              "result": "W"
+            "teamPageUrl": "/teams/9785/overview/oldham-athletic",
+            "tooltipText": {
+              "utcTime": "2026-12-12T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Oldham Athletic",
+              "homeTeamId": 9785,
+              "homeScore": "3",
+              "awayTeam": "Gillingham",
+              "awayTeamId": 10173,
+              "awayScore": "1"
             },
-            {
-              "id": "401881210",
-              "date": "2026-12-19T12:30Z",
-              "opponent": "Northampton Town",
-              "score": "2-2",
-              "result": "D"
+            "score": "3 - 1",
+            "home": {
+              "id": "9785",
+              "name": "Oldham Athletic",
+              "isOurTeam": false
             },
-            {
-              "id": "401880695",
-              "date": "2026-12-26T15:00Z",
-              "opponent": "Newport County",
-              "score": "2-0",
-              "result": "L"
-            },
-            {
-              "id": "401880679",
-              "date": "2026-12-29T19:45Z",
-              "opponent": "Swindon Town",
-              "score": "1-0",
-              "result": "W"
+            "away": {
+              "id": "10173",
+              "name": "Gillingham",
+              "isOurTeam": true
             }
-          ]
-        }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8680.png",
+            "linkToMatch": "/matches/cheltenham-town-vs-gillingham/2xthwn#5838090",
+            "date": {
+              "utcTime": "2026-12-19T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8680/overview/cheltenham-town",
+            "tooltipText": {
+              "utcTime": "2026-12-19T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Gillingham",
+              "homeTeamId": 10173,
+              "homeScore": "1",
+              "awayTeam": "Cheltenham Town",
+              "awayTeamId": 8680,
+              "awayScore": "0"
+            },
+            "score": "1 - 0",
+            "home": {
+              "id": "10173",
+              "name": "Gillingham",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8680",
+              "name": "Cheltenham Town",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8647.png",
+            "linkToMatch": "/matches/crawley-town-vs-gillingham/2xg68h#5838103",
+            "date": {
+              "utcTime": "2026-12-26T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8647/overview/crawley-town",
+            "tooltipText": {
+              "utcTime": "2026-12-26T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Crawley Town",
+              "homeTeamId": 8647,
+              "homeScore": "2",
+              "awayTeam": "Gillingham",
+              "awayTeamId": 10173,
+              "awayScore": "2"
+            },
+            "score": "2 - 2",
+            "home": {
+              "id": "8647",
+              "name": "Crawley Town",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "10173",
+              "name": "Gillingham",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8175.png",
+            "linkToMatch": "/matches/barnet-vs-gillingham/2s85fx#5838114",
+            "date": {
+              "utcTime": "2026-12-29T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8175/overview/barnet",
+            "tooltipText": {
+              "utcTime": "2026-12-29T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Gillingham",
+              "homeTeamId": 10173,
+              "homeScore": "3",
+              "awayTeam": "Barnet",
+              "awayTeamId": 8175,
+              "awayScore": "1"
+            },
+            "score": "3 - 1",
+            "home": {
+              "id": "10173",
+              "name": "Gillingham",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8175",
+              "name": "Barnet",
+              "isOurTeam": false
+            }
+          }
+        ],
+        [
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9834.png",
+            "linkToMatch": "/matches/exeter-city-vs-cambridge-united/375k20#1000024698",
+            "date": {
+              "utcTime": "2026-12-08T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9834/overview/cambridge-united",
+            "tooltipText": {
+              "utcTime": "2026-12-08T19:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Cambridge United",
+              "homeTeamId": 9834,
+              "homeScore": "1",
+              "awayTeam": "Exeter City",
+              "awayTeamId": 9833,
+              "awayScore": "0"
+            },
+            "score": "1 - 0",
+            "home": {
+              "id": "9834",
+              "name": "Cambridge United",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "9833",
+              "name": "Exeter City",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8493.png",
+            "linkToMatch": "/matches/rochdale-vs-exeter-city/2rzjfq#5838080",
+            "date": {
+              "utcTime": "2026-12-12T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8493/overview/rochdale",
+            "tooltipText": {
+              "utcTime": "2026-12-12T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Exeter City",
+              "homeTeamId": 9833,
+              "homeScore": "3",
+              "awayTeam": "Rochdale",
+              "awayTeamId": 8493,
+              "awayScore": "2"
+            },
+            "score": "3 - 2",
+            "home": {
+              "id": "9833",
+              "name": "Exeter City",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8493",
+              "name": "Rochdale",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8651.png",
+            "linkToMatch": "/matches/northampton-town-vs-exeter-city/2tpvbf#5838093",
+            "date": {
+              "utcTime": "2026-12-19T12:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8651/overview/northampton-town",
+            "tooltipText": {
+              "utcTime": "2026-12-19T12:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Northampton Town",
+              "homeTeamId": 8651,
+              "homeScore": "2",
+              "awayTeam": "Exeter City",
+              "awayTeamId": 9833,
+              "awayScore": "2"
+            },
+            "score": "2 - 2",
+            "home": {
+              "id": "8651",
+              "name": "Northampton Town",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "9833",
+              "name": "Exeter City",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10262.png",
+            "linkToMatch": "/matches/exeter-city-vs-newport-county/3c7xux#5838104",
+            "date": {
+              "utcTime": "2026-12-26T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/10262/overview/newport-county",
+            "tooltipText": {
+              "utcTime": "2026-12-26T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Exeter City",
+              "homeTeamId": 9833,
+              "homeScore": "0",
+              "awayTeam": "Newport County",
+              "awayTeamId": 10262,
+              "awayScore": "2"
+            },
+            "score": "0 - 2",
+            "home": {
+              "id": "9833",
+              "name": "Exeter City",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "10262",
+              "name": "Newport County",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9795.png",
+            "linkToMatch": "/matches/swindon-town-vs-exeter-city/36p4sn#5838120",
+            "date": {
+              "utcTime": "2026-12-29T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9795/overview/swindon-town",
+            "tooltipText": {
+              "utcTime": "2026-12-29T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Swindon Town",
+              "homeTeamId": 9795,
+              "homeScore": "0",
+              "awayTeam": "Exeter City",
+              "awayTeamId": 9833,
+              "awayScore": "1"
+            },
+            "score": "0 - 1",
+            "home": {
+              "id": "9795",
+              "name": "Swindon Town",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "9833",
+              "name": "Exeter City",
+              "isOurTeam": true
+            }
+          }
+        ]
       ],
-      "injuries": null
-    }
-  },
-  "_meta": {
-    "enricher": "v2-365scores-espn-only",
-    "scanned_at": "2026-12-31T03:01:17.793183+00:00",
-    "missing_fields": [
-      "lineup",
-      "score",
-      "injuries"
-    ]
+      "events": {
+        "ongoing": true,
+        "events": [],
+        "eventTypes": [],
+        "penaltyShootoutEvents": null
+      }
+    },
+    "sofascore": null,
+    "scores365": null
   }
 }

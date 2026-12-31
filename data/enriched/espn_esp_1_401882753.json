@@ -4,538 +4,2195 @@
   "home": "Levante",
   "away": "Valencia",
   "sources": {
-    "scores365": null,
-    "espn": {
-      "espn_id": "401882753",
-      "league": "esp.1",
-      "score": null,
-      "lineups": null,
-      "statistics": [
-        {
-          "team": "Levante",
-          "homeAway": "home",
-          "statistics": [
+    "fotmob": {
+      "match_id": 5868184,
+      "lineup": {
+        "matchId": 5868184,
+        "lineupType": "predicted",
+        "source": "enetpulse",
+        "availableFilters": [
+          "marketValue",
+          "age",
+          "country"
+        ],
+        "homeTeam": {
+          "id": 8581,
+          "name": "Levante",
+          "formation": "4-1-4-1",
+          "starters": [
             {
-              "name": "goalDifference",
-              "displayValue": "-9"
+              "id": 185644,
+              "age": 34,
+              "name": "Mathew Ryan",
+              "positionId": 11,
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "13",
+              "countryName": "Australia",
+              "countryCode": "AUS",
+              "horizontalLayout": {
+                "x": 0.1,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.1,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 1130450,
+              "firstName": "Mathew",
+              "lastName": "Ryan",
+              "nationalTeamId": 6716,
+              "rankings": null
             },
             {
-              "name": "totalGoals",
-              "displayValue": "22"
+              "id": 443966,
+              "age": 32,
+              "name": "Jeremy Toljan",
+              "positionId": 32,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "22",
+              "countryName": "Germany",
+              "countryCode": "GER",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 1339168,
+              "firstName": "Jeremy",
+              "lastName": "Toljan",
+              "nationalTeamId": 8570,
+              "rankings": null
             },
             {
-              "name": "goalAssists",
-              "displayValue": "13"
+              "id": 210683,
+              "age": 35,
+              "name": "Aïssa Mandi",
+              "positionId": 34,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "2",
+              "countryName": "Algeria",
+              "countryCode": "ALG",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 1291930,
+              "firstName": "Aïssa",
+              "lastName": "Mandi",
+              "nationalTeamId": 6317,
+              "rankings": null
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "31"
+              "id": 952528,
+              "age": 27,
+              "name": "Adrián De La Fuente",
+              "positionId": 36,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "4",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 2264127,
+              "firstName": "Adrián",
+              "lastName": "De La Fuente",
+              "nationalTeamId": 6720,
+              "rankings": null
+            },
+            {
+              "id": 2141146,
+              "age": 16,
+              "name": "Marc Santos",
+              "positionId": 38,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "33",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "firstName": "Marc",
+              "lastName": "Santos",
+              "nationalTeamId": 6720,
+              "rankings": null
+            },
+            {
+              "id": 1131957,
+              "age": 26,
+              "name": "Jon Olasagasti",
+              "positionId": 65,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "8",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 2209974,
+              "firstName": "Jon",
+              "lastName": "Olasagasti",
+              "nationalTeamId": 6720,
+              "rankings": null
+            },
+            {
+              "id": 1286471,
+              "age": 30,
+              "name": "Roger Brugué",
+              "positionId": 82,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "7",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 2031730,
+              "firstName": "Roger",
+              "lastName": "Brugué",
+              "nationalTeamId": 6720,
+              "rankings": null
+            },
+            {
+              "id": 1254218,
+              "age": 23,
+              "name": "Hugo Sotelo",
+              "positionId": 84,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "5",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 5734828,
+              "firstName": "Hugo",
+              "lastName": "Sotelo",
+              "nationalTeamId": 6720,
+              "rankings": null
+            },
+            {
+              "id": 1332540,
+              "age": 25,
+              "name": "Enzo Bardeli",
+              "positionId": 86,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "18",
+              "countryName": "France",
+              "countryCode": "FRA",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.193
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 6294294,
+              "firstName": "Enzo",
+              "lastName": "Bardeli",
+              "nationalTeamId": 6723,
+              "rankings": null
+            },
+            {
+              "id": 1209441,
+              "age": 25,
+              "name": "Iván Romero",
+              "positionId": 88,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "9",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 8869905,
+              "firstName": "Iván",
+              "lastName": "Romero",
+              "nationalTeamId": 6720,
+              "rankings": null
+            },
+            {
+              "id": 1302821,
+              "age": 23,
+              "name": "Petar Ratkov",
+              "positionId": 115,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "10",
+              "countryName": "Serbia",
+              "countryCode": "SRB",
+              "horizontalLayout": {
+                "x": 0.89,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.212
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.89,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 11388885,
+              "firstName": "Petar",
+              "lastName": "Ratkov",
+              "nationalTeamId": 8205,
+              "rankings": null
             }
-          ]
+          ],
+          "coach": {
+            "id": 1085380,
+            "age": 46,
+            "name": "Luís Castro",
+            "countryName": "Portugal",
+            "countryCode": "POR",
+            "firstName": "Luís",
+            "lastName": "Castro",
+            "nationalTeamId": 8361,
+            "primaryTeamId": 8581,
+            "primaryTeamName": "Levante",
+            "usualPlayingPositionId": null,
+            "isCoach": true
+          },
+          "unavailable": [
+            {
+              "id": 914401,
+              "age": 28,
+              "name": "Oriol Rey",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "marketValue": 1018861,
+              "unavailability": {
+                "injuryId": 87,
+                "type": "injury",
+                "expectedReturn": "Doubtful"
+              },
+              "firstName": "Oriol",
+              "lastName": "Rey",
+              "nationalTeamId": 6720
+            },
+            {
+              "id": 1052330,
+              "age": 26,
+              "name": "Manuel Sánchez",
+              "positionId": 1000,
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "marketValue": 5866675,
+              "unavailability": {
+                "injuryId": 76,
+                "type": "injury",
+                "expectedReturn": "Out for season"
+              },
+              "firstName": "Manuel",
+              "lastName": "Sánchez",
+              "nationalTeamId": 6720
+            },
+            {
+              "id": 1800611,
+              "age": 18,
+              "name": "Nacho Pérez",
+              "positionId": 1100,
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "marketValue": 5014336,
+              "unavailability": {
+                "type": "suspension",
+                "expectedReturn": "Early January 2027",
+                "expectedReturnDate": "2027-01-02T16:15:00Z"
+              },
+              "firstName": "Nacho",
+              "lastName": "Pérez",
+              "nationalTeamId": 6720
+            }
+          ],
+          "averageStarterAge": 27.3,
+          "totalStarterMarketValue": 42555291
         },
-        {
-          "team": "Valencia",
-          "homeAway": "away",
-          "statistics": [
+        "awayTeam": {
+          "id": 10267,
+          "name": "Valencia",
+          "formation": "4-2-3-1",
+          "starters": [
             {
-              "name": "goalDifference",
-              "displayValue": "-10"
+              "id": 254241,
+              "age": 33,
+              "name": "Stole Dimitrievski",
+              "positionId": 11,
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "1",
+              "countryName": "North Macedonia",
+              "countryCode": "MKD",
+              "horizontalLayout": {
+                "x": 0.1,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.1,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 1725057,
+              "firstName": "Stole",
+              "lastName": "Dimitrievski",
+              "nationalTeamId": 8260,
+              "rankings": null
             },
             {
-              "name": "totalGoals",
-              "displayValue": "15"
+              "id": 1194892,
+              "age": 23,
+              "name": "Arnau Martínez",
+              "positionId": 32,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "22",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 13959482,
+              "firstName": "Arnau",
+              "lastName": "Martínez",
+              "nationalTeamId": 6720,
+              "rankings": null
             },
             {
-              "name": "goalAssists",
-              "displayValue": "10"
+              "id": 1311985,
+              "age": 24,
+              "name": "César Tárrega",
+              "positionId": 34,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "5",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 11873073,
+              "firstName": "César",
+              "lastName": "Tárrega",
+              "nationalTeamId": 6720,
+              "rankings": null
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "25"
+              "id": 896402,
+              "age": 27,
+              "name": "José Copete",
+              "positionId": 36,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "3",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 4645180,
+              "firstName": "José",
+              "lastName": "Copete",
+              "nationalTeamId": 6720,
+              "rankings": null
+            },
+            {
+              "id": 391058,
+              "age": 31,
+              "name": "José Gayà",
+              "positionId": 38,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "14",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 2088344,
+              "firstName": "José",
+              "lastName": "Gayà",
+              "nationalTeamId": 6720,
+              "rankings": null
+            },
+            {
+              "id": 800615,
+              "age": 27,
+              "name": "Filip Ugrinic",
+              "positionId": 64,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "23",
+              "countryName": "Switzerland",
+              "countryCode": "SUI",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.7,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.3,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 5649630,
+              "firstName": "Filip",
+              "lastName": "Ugrinic",
+              "nationalTeamId": 6717,
+              "rankings": null
+            },
+            {
+              "id": 586768,
+              "age": 32,
+              "name": "Guido Rodríguez",
+              "positionId": 66,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "2",
+              "countryName": "Argentina",
+              "countryCode": "ARG",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.3,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.7,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 2470125,
+              "firstName": "Guido",
+              "lastName": "Rodríguez",
+              "nationalTeamId": 6706,
+              "rankings": null
+            },
+            {
+              "id": 673356,
+              "age": 29,
+              "name": "Pablo Maffeo",
+              "positionId": 83,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "24",
+              "countryName": "Argentina",
+              "countryCode": "ARG",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.837,
+                "height": 0.25,
+                "width": 0.193
+              },
+              "verticalLayout": {
+                "x": 0.162,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.325
+              },
+              "marketValue": 1987506,
+              "firstName": "Pablo",
+              "lastName": "Maffeo",
+              "nationalTeamId": 6706,
+              "rankings": null
+            },
+            {
+              "id": 1284429,
+              "age": 23,
+              "name": "Javier Guerra",
+              "positionId": 85,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "8",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.337
+              },
+              "marketValue": 26058277,
+              "firstName": "Javier",
+              "lastName": "Guerra",
+              "nationalTeamId": 6720,
+              "rankings": null
+            },
+            {
+              "id": 638070,
+              "age": 33,
+              "name": "Luis Rioja",
+              "positionId": 87,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "11",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.163,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.837,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.325
+              },
+              "marketValue": 830796,
+              "firstName": "Luis",
+              "lastName": "Rioja",
+              "nationalTeamId": 6720,
+              "rankings": null
+            },
+            {
+              "id": 590494,
+              "age": 29,
+              "name": "Umar Sadiq",
+              "positionId": 115,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "6",
+              "countryName": "Nigeria",
+              "countryCode": "NGA",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.87,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 2447045,
+              "firstName": "Umar",
+              "lastName": "Sadiq",
+              "nationalTeamId": 6346,
+              "rankings": null
             }
-          ]
-        }
-      ],
-      "h2h": [
-        {
-          "title": "Levante vs. Valencia",
-          "summary": "VAL leads series 3-1-1",
-          "events": [
+          ],
+          "coach": {
+            "id": 78642,
+            "age": 68,
+            "name": "Javier Aguirre",
+            "countryName": "Mexico",
+            "countryCode": "MEX",
+            "firstName": "Javier",
+            "lastName": "Aguirre",
+            "nationalTeamId": 6710,
+            "primaryTeamId": 10267,
+            "primaryTeamName": "Valencia",
+            "usualPlayingPositionId": null,
+            "isCoach": true
+          },
+          "unavailable": [
             {
-              "id": "748380",
-              "date": "2026-02-15T17:30:00Z",
-              "competitors": [
-                {
-                  "team": "Levante",
-                  "homeAway": "home",
-                  "score": "0",
-                  "winner": false
-                },
-                {
-                  "team": "Valencia",
-                  "homeAway": "away",
-                  "score": "2",
-                  "winner": true
-                }
-              ]
+              "id": 1220187,
+              "age": 24,
+              "name": "Jesús Vázquez",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "marketValue": 4203642,
+              "unavailability": {
+                "injuryId": 69,
+                "type": "injury",
+                "expectedReturn": "Late January 2027"
+              },
+              "firstName": "Jesús",
+              "lastName": "Vázquez",
+              "nationalTeamId": 6720
             },
             {
-              "id": "748270",
-              "date": "2025-11-21T20:00:00Z",
-              "competitors": [
-                {
-                  "team": "Valencia",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": true
-                },
-                {
-                  "team": "Levante",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
+              "id": 723148,
+              "age": 29,
+              "name": "Aliou Dieng",
+              "positionId": 1000,
+              "countryName": "Mali",
+              "countryCode": "MLI",
+              "marketValue": 1950674,
+              "unavailability": {
+                "injuryId": 42,
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Aliou",
+              "lastName": "Dieng",
+              "nationalTeamId": 5815
             },
             {
-              "id": "610434",
-              "date": "2022-04-30T16:30:00Z",
-              "competitors": [
-                {
-                  "team": "Valencia",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": false
-                },
-                {
-                  "team": "Levante",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "610598",
-              "date": "2021-12-20T20:00:00Z",
-              "competitors": [
-                {
-                  "team": "Levante",
-                  "homeAway": "home",
-                  "score": "3",
-                  "winner": false
-                },
-                {
-                  "team": "Valencia",
-                  "homeAway": "away",
-                  "score": "4",
-                  "winner": true
-                }
-              ]
-            },
-            {
-              "id": "581941",
-              "date": "2021-03-12T20:00:00Z",
-              "competitors": [
-                {
-                  "team": "Levante",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": true
-                },
-                {
-                  "team": "Valencia",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
+              "id": 1284434,
+              "age": 24,
+              "name": "Diego López",
+              "positionId": 1000,
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "marketValue": 10847753,
+              "unavailability": {
+                "injuryId": 76,
+                "type": "injury",
+                "expectedReturn": "Mid February 2027"
+              },
+              "firstName": "Diego",
+              "lastName": "López",
+              "nationalTeamId": 6720
             }
-          ]
+          ],
+          "averageStarterAge": 28.9,
+          "totalStarterMarketValue": 73734515
         }
-      ],
-      "table": {
-        "header": "Spanish LALIGA Standings",
-        "groups": [
+      },
+      "stats": null,
+      "h2h": {
+        "summary": [
+          5,
+          9,
+          15
+        ],
+        "matches": [
           {
-            "name": null,
-            "entries": [
-              {
-                "team": "Barcelona",
-                "id": "83",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 1.0,
-                  "pointDifferential": 53.0,
-                  "points": 51.0,
-                  "ties": 0.0,
-                  "wins": 17.0,
-                  "rank": 1.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Real Madrid",
-                "id": "86",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 3.0,
-                  "pointDifferential": 33.0,
-                  "points": 43.0,
-                  "ties": 1.0,
-                  "wins": 14.0,
-                  "rank": 2.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Atlético Madrid",
-                "id": "1068",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 4.0,
-                  "pointDifferential": 17.0,
-                  "points": 38.0,
-                  "ties": 2.0,
-                  "wins": 12.0,
-                  "rank": 3.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Real Betis",
-                "id": "244",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 4.0,
-                  "pointDifferential": 4.0,
-                  "points": 31.0,
-                  "ties": 4.0,
-                  "wins": 9.0,
-                  "rank": 4.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Sevilla",
-                "id": "243",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 4.0,
-                  "pointDifferential": 9.0,
-                  "points": 29.0,
-                  "ties": 5.0,
-                  "wins": 8.0,
-                  "rank": 5.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Athletic Club",
-                "id": "93",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 4.0,
-                  "pointDifferential": 10.0,
-                  "points": 27.0,
-                  "ties": 6.0,
-                  "wins": 7.0,
-                  "rank": 6.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Villarreal",
-                "id": "102",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 6.0,
-                  "pointDifferential": 8.0,
-                  "points": 27.0,
-                  "ties": 3.0,
-                  "wins": 8.0,
-                  "rank": 7.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Real Sociedad",
-                "id": "89",
-                "stats": {
-                  "gamesPlayed": 18.0,
-                  "losses": 9.0,
-                  "pointDifferential": -9.0,
-                  "points": 25.0,
-                  "ties": 1.0,
-                  "wins": 8.0,
-                  "rank": 8.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Alavés",
-                "id": "96",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 5.0,
-                  "pointDifferential": 3.0,
-                  "points": 24.0,
-                  "ties": 6.0,
-                  "wins": 6.0,
-                  "rank": 9.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Espanyol",
-                "id": "88",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 6.0,
-                  "pointDifferential": 2.0,
-                  "points": 21.0,
-                  "ties": 6.0,
-                  "wins": 5.0,
-                  "rank": 10.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Rayo Vallecano",
-                "id": "101",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 8.0,
-                  "pointDifferential": -11.0,
-                  "points": 21.0,
-                  "ties": 3.0,
-                  "wins": 6.0,
-                  "rank": 11.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Racing Santander",
-                "id": "87",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 8.0,
-                  "pointDifferential": -15.0,
-                  "points": 21.0,
-                  "ties": 3.0,
-                  "wins": 6.0,
-                  "rank": 12.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Deportivo",
-                "id": "90",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 6.0,
-                  "pointDifferential": -7.0,
-                  "points": 19.0,
-                  "ties": 7.0,
-                  "wins": 4.0,
-                  "rank": 13.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Osasuna",
-                "id": "97",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 8.0,
-                  "pointDifferential": -15.0,
-                  "points": 19.0,
-                  "ties": 4.0,
-                  "wins": 5.0,
-                  "rank": 14.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Valencia",
-                "id": "94",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 8.0,
-                  "pointDifferential": -10.0,
-                  "points": 17.0,
-                  "ties": 5.0,
-                  "wins": 4.0,
-                  "rank": 15.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Getafe",
-                "id": "2922",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 9.0,
-                  "pointDifferential": -17.0,
-                  "points": 16.0,
-                  "ties": 4.0,
-                  "wins": 4.0,
-                  "rank": 16.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Celta Vigo",
-                "id": "85",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 7.0,
-                  "pointDifferential": -7.0,
-                  "points": 14.0,
-                  "ties": 8.0,
-                  "wins": 2.0,
-                  "rank": 17.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Levante",
-                "id": "1538",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 8.0,
-                  "pointDifferential": -9.0,
-                  "points": 13.0,
-                  "ties": 7.0,
-                  "wins": 2.0,
-                  "rank": 18.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Elche",
-                "id": "3751",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 9.0,
-                  "pointDifferential": -11.0,
-                  "points": 12.0,
-                  "ties": 6.0,
-                  "wins": 2.0,
-                  "rank": 19.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Málaga",
-                "id": "99",
-                "stats": {
-                  "gamesPlayed": 17.0,
-                  "losses": 12.0,
-                  "pointDifferential": -28.0,
-                  "points": 5.0,
-                  "ties": 5.0,
-                  "wins": 0.0,
-                  "rank": 20.0,
-                  "overall": null
-                }
+            "time": {
+              "utcTime": "2027-03-07T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/levante-vs-valencia/2xrh3p#5868279",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Valencia",
+              "id": "10267"
+            },
+            "status": {
+              "utcTime": "2027-03-07T14:00:00.000Z",
+              "timezone": "UTC",
+              "started": false,
+              "cancelled": false,
+              "finished": false
+            },
+            "finished": false,
+            "away": {
+              "name": "Levante",
+              "id": "8581"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2026-02-15T17:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/levante-vs-valencia/2xrh3p#4837342",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Levante",
+              "id": "8581"
+            },
+            "status": {
+              "utcTime": "2026-02-15T17:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
               }
-            ]
+            },
+            "finished": false,
+            "away": {
+              "name": "Valencia",
+              "id": "10267"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-11-21T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/levante-vs-valencia/2xrh3p#4837238",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Valencia",
+              "id": "10267"
+            },
+            "status": {
+              "utcTime": "2025-11-21T20:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Levante",
+              "id": "8581"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2024-07-31T17:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/levante-vs-valencia/2xrh3p#4571114",
+            "league": {
+              "name": "Club Friendlies",
+              "id": "489",
+              "pageUrl": "/leagues/489/overview/club-friendlies"
+            },
+            "home": {
+              "name": "Valencia",
+              "id": "10267"
+            },
+            "status": {
+              "utcTime": "2024-07-31T17:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Levante",
+              "id": "8581"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2022-04-30T16:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/levante-vs-valencia/2xrh3p#3629431",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Valencia",
+              "id": "10267"
+            },
+            "status": {
+              "utcTime": "2022-04-30T16:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Levante",
+              "id": "8581"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2021-12-20T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/levante-vs-valencia/2xrh3p#3629269",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Levante",
+              "id": "8581"
+            },
+            "status": {
+              "utcTime": "2021-12-20T20:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 4",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Valencia",
+              "id": "10267"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2021-07-30T17:03:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/levante-vs-valencia/2xrh3p#3625818",
+            "league": {
+              "name": "Club Friendlies",
+              "id": "489",
+              "pageUrl": "/leagues/489/overview/club-friendlies"
+            },
+            "home": {
+              "name": "Valencia",
+              "id": "10267"
+            },
+            "status": {
+              "utcTime": "2021-07-30T17:03:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Levante",
+              "id": "8581"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2021-03-12T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/levante-vs-valencia/2xrh3p#3424304",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Levante",
+              "id": "8581"
+            },
+            "status": {
+              "utcTime": "2021-03-12T20:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Valencia",
+              "id": "10267"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2020-09-13T19:05:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/levante-vs-valencia/2xrh3p#3424045",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Valencia",
+              "id": "10267"
+            },
+            "status": {
+              "utcTime": "2020-09-13T19:05:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "4 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Levante",
+              "id": "8581"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2020-08-29T17:05:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/levante-vs-valencia/2xrh3p#3420101",
+            "league": {
+              "name": "Club Friendlies",
+              "id": "489",
+              "pageUrl": "/leagues/489/overview/club-friendlies"
+            },
+            "home": {
+              "name": "Levante",
+              "id": "8581"
+            },
+            "status": {
+              "utcTime": "2020-08-29T17:05:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Valencia",
+              "id": "10267"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2020-06-12T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/levante-vs-valencia/2xrh3p#3093543",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Valencia",
+              "id": "10267"
+            },
+            "status": {
+              "utcTime": "2020-06-12T20:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Levante",
+              "id": "8581"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2019-12-07T17:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/levante-vs-valencia/2xrh3p#3093419",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Levante",
+              "id": "8581"
+            },
+            "status": {
+              "utcTime": "2019-12-07T17:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 4",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Valencia",
+              "id": "10267"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2019-04-14T18:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/levante-vs-valencia/2xrh3p#2844894",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Valencia",
+              "id": "10267"
+            },
+            "status": {
+              "utcTime": "2019-04-14T18:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Levante",
+              "id": "8581"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2018-09-02T10:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/levante-vs-valencia/2xrh3p#2844478",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Levante",
+              "id": "8581"
+            },
+            "status": {
+              "utcTime": "2018-09-02T10:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Valencia",
+              "id": "10267"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2018-02-11T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/levante-vs-valencia/2xrh3p#2580760",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Valencia",
+              "id": "10267"
+            },
+            "status": {
+              "utcTime": "2018-02-11T19:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Levante",
+              "id": "8581"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2017-09-16T11:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/levante-vs-valencia/2xrh3p#2580570",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Levante",
+              "id": "8581"
+            },
+            "status": {
+              "utcTime": "2017-09-16T11:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Valencia",
+              "id": "10267"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2016-03-13T11:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/levante-vs-valencia/2xrh3p#2030443",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Levante",
+              "id": "8581"
+            },
+            "status": {
+              "utcTime": "2016-03-13T11:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Valencia",
+              "id": "10267"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2015-10-31T17:15:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/levante-vs-valencia/2xrh3p#2030177",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Valencia",
+              "id": "10267"
+            },
+            "status": {
+              "utcTime": "2015-10-31T17:15:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Levante",
+              "id": "8581"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2015-04-13T18:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/levante-vs-valencia/2xrh3p#1778339",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Valencia",
+              "id": "10267"
+            },
+            "status": {
+              "utcTime": "2015-04-13T18:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Levante",
+              "id": "8581"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2014-11-23T16:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/levante-vs-valencia/2xrh3p#1778149",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Levante",
+              "id": "8581"
+            },
+            "status": {
+              "utcTime": "2014-11-23T16:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Valencia",
+              "id": "10267"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2014-05-10T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/levante-vs-valencia/2xrh3p#1506172",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Levante",
+              "id": "8581"
+            },
+            "status": {
+              "utcTime": "2014-05-10T20:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Valencia",
+              "id": "10267"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2014-01-04T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/levante-vs-valencia/2xrh3p#1505982",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Valencia",
+              "id": "10267"
+            },
+            "status": {
+              "utcTime": "2014-01-04T19:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Levante",
+              "id": "8581"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2013-03-02T21:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/levante-vs-valencia/2xrh3p#1260103",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Valencia",
+              "id": "10267"
+            },
+            "status": {
+              "utcTime": "2013-03-02T21:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Levante",
+              "id": "8581"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2012-10-07T10:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/levante-vs-valencia/2xrh3p#1260073",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Levante",
+              "id": "8581"
+            },
+            "status": {
+              "utcTime": "2012-10-07T10:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Valencia",
+              "id": "10267"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2012-04-01T16:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/levante-vs-valencia/2xrh3p#1051944",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Valencia",
+              "id": "10267"
+            },
+            "status": {
+              "utcTime": "2012-04-01T16:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Levante",
+              "id": "8581"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2012-01-26T20:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/levante-vs-valencia/2xrh3p#1148433",
+            "league": {
+              "name": "Copa del Rey",
+              "id": "138",
+              "pageUrl": "/leagues/138/overview/copa-del-rey"
+            },
+            "home": {
+              "name": "Levante",
+              "id": "8581"
+            },
+            "status": {
+              "utcTime": "2012-01-26T20:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 3",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Valencia",
+              "id": "10267"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2012-01-19T20:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/levante-vs-valencia/2xrh3p#1148430",
+            "league": {
+              "name": "Copa del Rey",
+              "id": "138",
+              "pageUrl": "/leagues/138/overview/copa-del-rey"
+            },
+            "home": {
+              "name": "Valencia",
+              "id": "10267"
+            },
+            "status": {
+              "utcTime": "2012-01-19T20:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "4 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Levante",
+              "id": "8581"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2011-11-05T21:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/levante-vs-valencia/2xrh3p#1051764",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Levante",
+              "id": "8581"
+            },
+            "status": {
+              "utcTime": "2011-11-05T21:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Valencia",
+              "id": "10267"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2011-05-15T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/levante-vs-valencia/2xrh3p#875481",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Valencia",
+              "id": "10267"
+            },
+            "status": {
+              "utcTime": "2011-05-15T19:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Levante",
+              "id": "8581"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2011-01-09T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/levante-vs-valencia/2xrh3p#875794",
+            "league": {
+              "name": "LaLiga",
+              "id": "87",
+              "pageUrl": "/leagues/87/overview/laliga"
+            },
+            "home": {
+              "name": "Levante",
+              "id": "8581"
+            },
+            "status": {
+              "utcTime": "2011-01-09T20:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Valencia",
+              "id": "10267"
+            }
           }
         ]
       },
-      "form": [
-        {
-          "team": "Levante",
-          "events": [
-            {
-              "id": "401882791",
-              "date": "2026-11-27T20:00Z",
-              "opponent": "Racing Santander",
-              "score": "3-1",
-              "result": "L"
+      "table": {
+        "leagueId": "87",
+        "url": "https://data.fotmob.com/historic/87/season/38843/table.fot.gz",
+        "teams": [
+          8581,
+          10267
+        ],
+        "tournamentNameForUrl": "LaLiga",
+        "parentLeagueId": 87,
+        "countryCode": "ESP"
+      },
+      "top_players": {
+        "homeTopPlayers": [],
+        "awayTopPlayers": []
+      },
+      "team_form": [
+        [
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8696.png",
+            "linkToMatch": "/matches/levante-vs-racing-santander/2gv9dn#5868146",
+            "date": {
+              "utcTime": "2026-11-27T20:00:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401936411",
-              "date": "2026-12-01T18:00Z",
-              "opponent": "Antequera CF",
-              "score": "2-0",
-              "result": "L"
+            "teamPageUrl": "/teams/8696/overview/racing-santander",
+            "tooltipText": {
+              "utcTime": "2026-11-27T20:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Levante",
+              "homeTeamId": 8581,
+              "homeScore": "1",
+              "awayTeam": "Racing Santander",
+              "awayTeamId": 8696,
+              "awayScore": "3"
             },
-            {
-              "id": "401882779",
-              "date": "2026-12-05T15:15Z",
-              "opponent": "Rayo Vallecano",
-              "score": "2-1",
-              "result": "L"
+            "score": "1 - 3",
+            "home": {
+              "id": "8581",
+              "name": "Levante",
+              "isOurTeam": true
             },
-            {
-              "id": "401882771",
-              "date": "2026-12-12T13:00Z",
-              "opponent": "Alavés",
-              "score": "3-3",
-              "result": "D"
-            },
-            {
-              "id": "401882761",
-              "date": "2026-12-20T17:30Z",
-              "opponent": "Getafe",
-              "score": "1-0",
-              "result": "L"
+            "away": {
+              "id": "8696",
+              "name": "Racing Santander",
+              "isOurTeam": false
             }
-          ]
-        },
-        {
-          "team": "Valencia",
-          "events": [
-            {
-              "id": "401936410",
-              "date": "2026-12-03T20:00Z",
-              "opponent": "Real Jaen CF",
-              "score": "2-0",
-              "result": "W"
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/161849.png",
+            "linkToMatch": "/matches/levante-vs-antequera/6o6sfdy#1000024658",
+            "date": {
+              "utcTime": "2026-12-01T18:00:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401882782",
-              "date": "2026-12-06T17:30Z",
-              "opponent": "Getafe",
-              "score": "3-0",
-              "result": "W"
+            "teamPageUrl": "/teams/161849/overview/antequera",
+            "tooltipText": {
+              "utcTime": "2026-12-01T18:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Antequera",
+              "homeTeamId": 161849,
+              "homeScore": "2",
+              "awayTeam": "Levante",
+              "awayTeamId": 8581,
+              "awayScore": "0"
             },
-            {
-              "id": "401882776",
-              "date": "2026-12-13T13:00Z",
-              "opponent": "Atlético Madrid",
-              "score": "2-2",
-              "result": "D"
+            "score": "2 - 0",
+            "home": {
+              "id": "161849",
+              "name": "Antequera",
+              "isOurTeam": false
             },
-            {
-              "id": "401938069",
-              "date": "2026-12-16T20:00Z",
-              "opponent": "Sant Andreu",
-              "score": "2-1",
-              "result": "W"
-            },
-            {
-              "id": "401882757",
-              "date": "2026-12-19T15:15Z",
-              "opponent": "Espanyol",
-              "score": "2-0",
-              "result": "L"
+            "away": {
+              "id": "8581",
+              "name": "Levante",
+              "isOurTeam": true
             }
-          ]
-        }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8370.png",
+            "linkToMatch": "/matches/rayo-vallecano-vs-levante/2djo95#5868158",
+            "date": {
+              "utcTime": "2026-12-05T15:15:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8370/overview/rayo-vallecano",
+            "tooltipText": {
+              "utcTime": "2026-12-05T15:15:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Rayo Vallecano",
+              "homeTeamId": 8370,
+              "homeScore": "2",
+              "awayTeam": "Levante",
+              "awayTeamId": 8581,
+              "awayScore": "1"
+            },
+            "score": "2 - 1",
+            "home": {
+              "id": "8370",
+              "name": "Rayo Vallecano",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8581",
+              "name": "Levante",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9866.png",
+            "linkToMatch": "/matches/levante-vs-deportivo-alaves/2tb85e#5868166",
+            "date": {
+              "utcTime": "2026-12-12T13:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9866/overview/deportivo-alaves",
+            "tooltipText": {
+              "utcTime": "2026-12-12T13:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Levante",
+              "homeTeamId": 8581,
+              "homeScore": "3",
+              "awayTeam": "Deportivo Alavés",
+              "awayTeamId": 9866,
+              "awayScore": "3"
+            },
+            "score": "3 - 3",
+            "home": {
+              "id": "8581",
+              "name": "Levante",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "9866",
+              "name": "Deportivo Alavés",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8305.png",
+            "linkToMatch": "/matches/getafe-vs-levante/2cw3oy#5868176",
+            "date": {
+              "utcTime": "2026-12-20T17:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8305/overview/getafe",
+            "tooltipText": {
+              "utcTime": "2026-12-20T17:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Getafe",
+              "homeTeamId": 8305,
+              "homeScore": "1",
+              "awayTeam": "Levante",
+              "awayTeamId": 8581,
+              "awayScore": "0"
+            },
+            "score": "1 - 0",
+            "home": {
+              "id": "8305",
+              "name": "Getafe",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8581",
+              "name": "Levante",
+              "isOurTeam": true
+            }
+          }
+        ],
+        [
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7799.png",
+            "linkToMatch": "/matches/real-jaen-vs-valencia/2p63c2#1000024659",
+            "date": {
+              "utcTime": "2026-12-03T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/7799/overview/real-jaen",
+            "tooltipText": {
+              "utcTime": "2026-12-03T20:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Real Jaén",
+              "homeTeamId": 7799,
+              "homeScore": "0",
+              "awayTeam": "Valencia",
+              "awayTeamId": 10267,
+              "awayScore": "2"
+            },
+            "score": "0 - 2",
+            "home": {
+              "id": "7799",
+              "name": "Real Jaén",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "10267",
+              "name": "Valencia",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8305.png",
+            "linkToMatch": "/matches/getafe-vs-valencia/2uos8v#5868155",
+            "date": {
+              "utcTime": "2026-12-06T17:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8305/overview/getafe",
+            "tooltipText": {
+              "utcTime": "2026-12-06T17:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Getafe",
+              "homeTeamId": 8305,
+              "homeScore": "0",
+              "awayTeam": "Valencia",
+              "awayTeamId": 10267,
+              "awayScore": "3"
+            },
+            "score": "0 - 3",
+            "home": {
+              "id": "8305",
+              "name": "Getafe",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "10267",
+              "name": "Valencia",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9906.png",
+            "linkToMatch": "/matches/atletico-madrid-vs-valencia/3d5lpp#5868161",
+            "date": {
+              "utcTime": "2026-12-13T13:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9906/overview/atletico-madrid",
+            "tooltipText": {
+              "utcTime": "2026-12-13T13:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Atlético Madrid",
+              "homeTeamId": 9906,
+              "homeScore": "2",
+              "awayTeam": "Valencia",
+              "awayTeamId": 10267,
+              "awayScore": "2"
+            },
+            "score": "2 - 2",
+            "home": {
+              "id": "9906",
+              "name": "Atlético Madrid",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "10267",
+              "name": "Valencia",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8229.png",
+            "linkToMatch": "/matches/sant-andreu-vs-valencia/2tulad#1000025102",
+            "date": {
+              "utcTime": "2026-12-16T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8229/overview/sant-andreu",
+            "tooltipText": {
+              "utcTime": "2026-12-16T20:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Sant Andreu",
+              "homeTeamId": 8229,
+              "homeScore": "1",
+              "awayTeam": "Valencia",
+              "awayTeamId": 10267,
+              "awayScore": "2"
+            },
+            "score": "1 - 2",
+            "home": {
+              "id": "8229",
+              "name": "Sant Andreu",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "10267",
+              "name": "Valencia",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8558.png",
+            "linkToMatch": "/matches/espanyol-vs-valencia/2xi6sb#5868180",
+            "date": {
+              "utcTime": "2026-12-19T15:15:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8558/overview/espanyol",
+            "tooltipText": {
+              "utcTime": "2026-12-19T15:15:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Valencia",
+              "homeTeamId": 10267,
+              "homeScore": "0",
+              "awayTeam": "Espanyol",
+              "awayTeamId": 8558,
+              "awayScore": "2"
+            },
+            "score": "0 - 2",
+            "home": {
+              "id": "10267",
+              "name": "Valencia",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8558",
+              "name": "Espanyol",
+              "isOurTeam": false
+            }
+          }
+        ]
       ],
-      "injuries": null
-    }
-  },
-  "_meta": {
-    "enricher": "v2-365scores-espn-only",
-    "scanned_at": "2026-12-31T03:01:18.952570+00:00",
-    "missing_fields": [
-      "lineup",
-      "score",
-      "injuries"
-    ]
+      "events": {
+        "ongoing": true,
+        "events": [],
+        "eventTypes": [
+          "Injuries",
+          "InternationalDuty"
+        ],
+        "penaltyShootoutEvents": null
+      }
+    },
+    "sofascore": null,
+    "scores365": null
   }
 }

@@ -4,541 +4,2498 @@
   "home": "Al Ittihad",
   "away": "Al Taawoun",
   "sources": {
-    "scores365": {
-      "game_id": 4789390,
-      "competition": "Saudi Arabia, Saudi League",
-      "status": "Scheduled",
-      "scores": {
-        "home": -1.0,
-        "away": -1.0,
-        "stages": [
-          {
-            "id": 7,
-            "name": "Halftime",
-            "shortName": "HT",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+    "fotmob": {
+      "match_id": 1000021506,
+      "lineup": {
+        "matchId": 1000021506,
+        "lineupType": "lastStarting11",
+        "source": "lastStartingLineups",
+        "availableFilters": [
+          "season",
+          "marketValue",
+          "age",
+          "country"
+        ],
+        "homeTeam": {
+          "id": 8577,
+          "name": "Al Ittihad",
+          "formation": "4-2-3-1",
+          "starters": [
+            {
+              "id": 435614,
+              "age": 31,
+              "optaId": "104407",
+              "name": "Predrag Rajković",
+              "positionId": 11,
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "1",
+              "countryName": "Serbia",
+              "countryCode": "SRB",
+              "horizontalLayout": {
+                "x": 0.1,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.1,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 4732080,
+              "performance": {
+                "seasonRating": 7.15
+              },
+              "firstName": "Predrag",
+              "lastName": "Rajković",
+              "nationalTeamId": 8205,
+              "rankings": null
+            },
+            {
+              "id": 873530,
+              "age": 27,
+              "optaId": "433493",
+              "name": "Muhannad Al Shanqiti",
+              "positionId": 32,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "13",
+              "countryName": "Saudi Arabia",
+              "countryCode": "KSA",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 698140,
+              "performance": {
+                "seasonAssists": 2,
+                "seasonRating": 6.89
+              },
+              "firstName": "Muhannad",
+              "lastName": "Al Shanqiti",
+              "nationalTeamId": 7795,
+              "rankings": null
+            },
+            {
+              "id": 240235,
+              "age": 35,
+              "optaId": "87668",
+              "name": "Danilo Pereira",
+              "positionId": 34,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "2",
+              "isCaptain": true,
+              "countryName": "Portugal",
+              "countryCode": "POR",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 1658779,
+              "performance": {
+                "seasonRating": 7.03
+              },
+              "firstName": "Danilo",
+              "lastName": "Pereira",
+              "nationalTeamId": 8361,
+              "rankings": null
+            },
+            {
+              "id": 528303,
+              "age": 32,
+              "optaId": "178255",
+              "name": "Ahmed Sharahili",
+              "positionId": 36,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "20",
+              "countryName": "Saudi Arabia",
+              "countryCode": "KSA",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 253871,
+              "performance": {
+                "seasonRating": 6.77
+              },
+              "firstName": "Ahmed",
+              "lastName": "Sharahili",
+              "nationalTeamId": 7795,
+              "rankings": null
+            },
+            {
+              "id": 1078013,
+              "age": 27,
+              "optaId": "424698",
+              "name": "Faris Abdi",
+              "positionId": 38,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "25",
+              "countryName": "Saudi Arabia",
+              "countryCode": "KSA",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 374020,
+              "performance": {
+                "seasonRating": 7.21
+              },
+              "firstName": "Faris",
+              "lastName": "Abdi",
+              "nationalTeamId": 7795,
+              "rankings": null
+            },
+            {
+              "id": 1174630,
+              "age": 26,
+              "optaId": "501534",
+              "name": "Richard Ríos",
+              "positionId": 64,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "5",
+              "countryName": "Colombia",
+              "countryCode": "COL",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.7,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.3,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 22509323,
+              "performance": {
+                "seasonAssists": 2,
+                "seasonRating": 7.37
+              },
+              "firstName": "Richard",
+              "lastName": "Ríos",
+              "nationalTeamId": 8258,
+              "rankings": null
+            },
+            {
+              "id": 759808,
+              "age": 29,
+              "optaId": "171159",
+              "name": "Mukhtar Ali",
+              "positionId": 66,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "8",
+              "countryName": "Saudi Arabia",
+              "countryCode": "KSA",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.3,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.7,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 431635,
+              "performance": {
+                "seasonRating": 7.33
+              },
+              "firstName": "Mukhtar",
+              "lastName": "Ali",
+              "nationalTeamId": 7795,
+              "rankings": null
+            },
+            {
+              "id": 1399713,
+              "age": 22,
+              "optaId": "588773",
+              "name": "Marwan Al Sahafi",
+              "positionId": 83,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "22",
+              "countryName": "Saudi Arabia",
+              "countryCode": "KSA",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.837,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.162,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.325
+              },
+              "marketValue": 1201336,
+              "performance": {
+                "seasonAssists": 2,
+                "seasonRating": 6.67
+              },
+              "firstName": "Marwan",
+              "lastName": "Al Sahafi",
+              "nationalTeamId": 7795,
+              "rankings": null
+            },
+            {
+              "id": 776299,
+              "age": 28,
+              "optaId": "231961",
+              "name": "Houssem Aouar",
+              "positionId": 85,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "10",
+              "countryName": "Algeria",
+              "countryCode": "ALG",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.337
+              },
+              "marketValue": 6481570,
+              "performance": {
+                "seasonGoals": 2,
+                "seasonAssists": 3,
+                "seasonRating": 7.47
+              },
+              "firstName": "Houssem",
+              "lastName": "Aouar",
+              "nationalTeamId": 6317,
+              "rankings": null
+            },
+            {
+              "id": 564818,
+              "age": 29,
+              "optaId": "194252",
+              "name": "Steven Bergwijn",
+              "positionId": 87,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "34",
+              "countryName": "Netherlands",
+              "countryCode": "NED",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.163,
+                "height": 0.25,
+                "width": 0.193
+              },
+              "verticalLayout": {
+                "x": 0.837,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.325
+              },
+              "marketValue": 5787641,
+              "performance": {
+                "seasonGoals": 7,
+                "seasonAssists": 3,
+                "seasonRating": 7.7
+              },
+              "firstName": "Steven",
+              "lastName": "Bergwijn",
+              "nationalTeamId": 6708,
+              "rankings": null
+            },
+            {
+              "id": 788555,
+              "age": 29,
+              "optaId": "234991",
+              "name": "Youssef En-Nesyri",
+              "positionId": 115,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "21",
+              "countryName": "Morocco",
+              "countryCode": "MAR",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.87,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 11508364,
+              "performance": {
+                "seasonGoals": 13,
+                "seasonRating": 7.4
+              },
+              "firstName": "Youssef",
+              "lastName": "En-Nesyri",
+              "nationalTeamId": 6262,
+              "rankings": null
+            }
+          ],
+          "coach": {
+            "id": 212813,
+            "age": 38,
+            "optaId": "31",
+            "name": "Jens Wissing",
+            "countryName": "Germany",
+            "countryCode": "GER",
+            "firstName": "Jens",
+            "lastName": "Wissing",
+            "nationalTeamId": 8570,
+            "primaryTeamId": 8577,
+            "primaryTeamName": "Al Ittihad",
+            "usualPlayingPositionId": null,
+            "isCoach": true
           },
-          {
-            "id": 9,
-            "name": "End of 90 Minutes",
-            "shortName": "90 Min.",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
-          },
-          {
-            "id": 1,
-            "name": "Current",
-            "shortName": "Current",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0,
-            "isCurrent": true
+          "subs": [
+            {
+              "id": 1331716,
+              "age": 24,
+              "optaId": "564430",
+              "name": "Mohammed Al Absi",
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "50",
+              "countryName": "Saudi Arabia",
+              "countryCode": "KSA",
+              "performance": {
+                "seasonRating": 7.48
+              },
+              "firstName": "Mohammed",
+              "lastName": "Al Absi",
+              "nationalTeamId": 7795,
+              "rankings": null
+            },
+            {
+              "id": 1459705,
+              "age": 22,
+              "optaId": "613248",
+              "name": "Ahmed Al Julaydan",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "32",
+              "countryName": "Saudi Arabia",
+              "countryCode": "KSA",
+              "marketValue": 532541,
+              "performance": {
+                "seasonAssists": 1,
+                "seasonRating": 6.77
+              },
+              "firstName": "Ahmed",
+              "lastName": "Al Julaydan",
+              "nationalTeamId": 7795,
+              "rankings": null
+            },
+            {
+              "id": 1429005,
+              "age": 24,
+              "optaId": "606801",
+              "name": "Muath Fagihy",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "42",
+              "countryName": "Saudi Arabia",
+              "countryCode": "KSA",
+              "marketValue": 352286,
+              "performance": {
+                "seasonRating": 6.37
+              },
+              "firstName": "Muath",
+              "lastName": "Fagihy",
+              "nationalTeamId": 7795,
+              "rankings": null
+            },
+            {
+              "id": 1369420,
+              "age": 21,
+              "optaId": "516957",
+              "name": "Jan-Carlo Šimić",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "4",
+              "countryName": "Serbia",
+              "countryCode": "SRB",
+              "marketValue": 14886363,
+              "performance": {
+                "seasonRating": 7.07
+              },
+              "firstName": "Jan-Carlo",
+              "lastName": "Šimić",
+              "nationalTeamId": 8205,
+              "rankings": null
+            },
+            {
+              "id": 1327115,
+              "age": 24,
+              "optaId": "565381",
+              "name": "Rakan Kaabi",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "60",
+              "countryName": "Saudi Arabia",
+              "countryCode": "KSA",
+              "marketValue": 506789,
+              "performance": {
+                "seasonRating": 6.36
+              },
+              "firstName": "Rakan",
+              "lastName": "Kaabi",
+              "nationalTeamId": 7795,
+              "rankings": null
+            },
+            {
+              "id": 2425608,
+              "age": 19,
+              "optaId": "708152",
+              "name": "Suhaib Al Hawsawi",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "38",
+              "countryName": "Saudi Arabia",
+              "countryCode": "KSA",
+              "performance": {
+                "seasonRating": 5.9
+              },
+              "firstName": "Suhaib",
+              "lastName": "Al Hawsawi",
+              "nationalTeamId": 7795,
+              "rankings": null
+            },
+            {
+              "id": 1431516,
+              "age": 20,
+              "optaId": "608176",
+              "name": "George Ilenikhena",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "9",
+              "countryName": "Nigeria",
+              "countryCode": "NGA",
+              "marketValue": 11985745,
+              "performance": {
+                "seasonGoals": 7,
+                "seasonAssists": 4,
+                "seasonRating": 7.23
+              },
+              "firstName": "George",
+              "lastName": "Ilenikhena",
+              "nationalTeamId": 6346,
+              "rankings": null
+            },
+            {
+              "id": 384407,
+              "age": 33,
+              "optaId": "124932",
+              "name": "Saleh Al Shehri",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "11",
+              "countryName": "Saudi Arabia",
+              "countryCode": "KSA",
+              "marketValue": 191630,
+              "performance": {
+                "seasonGoals": 1,
+                "seasonRating": 6.33
+              },
+              "firstName": "Saleh",
+              "lastName": "Al Shehri",
+              "nationalTeamId": 7795,
+              "rankings": null
+            },
+            {
+              "id": 1066583,
+              "age": 25,
+              "optaId": "483639",
+              "name": "Ahmed Al Ghamdi",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "27",
+              "countryName": "Saudi Arabia",
+              "countryCode": "KSA",
+              "marketValue": 307308,
+              "performance": {
+                "seasonAssists": 3,
+                "seasonRating": 7.12
+              },
+              "firstName": "Ahmed",
+              "lastName": "Al Ghamdi",
+              "nationalTeamId": 7795,
+              "rankings": null
+            }
+          ],
+          "unavailable": [
+            {
+              "id": 431215,
+              "age": 34,
+              "name": "Hassan Kadish",
+              "countryName": "Saudi Arabia",
+              "countryCode": "KSA",
+              "marketValue": 268459,
+              "unavailability": {
+                "injuryId": 130,
+                "type": "injury",
+                "expectedReturn": "Doubtful"
+              },
+              "performance": {
+                "seasonRating": 7
+              },
+              "firstName": "Hassan",
+              "lastName": "Kadish",
+              "nationalTeamId": 7795
+            },
+            {
+              "id": 904317,
+              "age": 27,
+              "name": "Hamed Al Ghamdi",
+              "countryName": "Saudi Arabia",
+              "countryCode": "KSA",
+              "marketValue": 247452,
+              "unavailability": {
+                "injuryId": 76,
+                "type": "injury",
+                "expectedReturn": "Mid April 2027"
+              },
+              "firstName": "Hamed",
+              "lastName": "Al Ghamdi",
+              "nationalTeamId": 7795
+            }
+          ],
+          "averageStarterAge": 29.1,
+          "totalStarterMarketValue": 55636759,
+          "lastMatch": {
+            "matchId": 5970157,
+            "homeTeamId": 8577,
+            "awayTeamId": 101916,
+            "homeTeamName": "Al Ittihad",
+            "awayTeamName": "Al Shabab",
+            "homeScore": 4,
+            "awayScore": 4,
+            "matchDate": "2026-12-21T18:00:00"
           }
-        ]
-      }
-    },
-    "espn": {
-      "espn_id": "401900843",
-      "league": "ksa.1",
-      "score": null,
-      "lineups": null,
-      "statistics": [
-        {
-          "team": "Al Ittihad",
-          "homeAway": "home",
-          "statistics": [
-            {
-              "name": "goalDifference",
-              "displayValue": "13"
-            },
-            {
-              "name": "totalGoals",
-              "displayValue": "31"
-            },
-            {
-              "name": "goalAssists",
-              "displayValue": "21"
-            },
-            {
-              "name": "goalsConceded",
-              "displayValue": "18"
-            }
-          ]
         },
-        {
-          "team": "Al Taawoun",
-          "homeAway": "away",
-          "statistics": [
+        "awayTeam": {
+          "id": 205686,
+          "name": "Al-Taawoun",
+          "formation": "4-3-3",
+          "starters": [
             {
-              "name": "goalDifference",
-              "displayValue": "-13"
+              "id": 844530,
+              "age": 30,
+              "optaId": "425632",
+              "name": "Mailson",
+              "positionId": 11,
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "1",
+              "countryName": "Brazil",
+              "countryCode": "BRA",
+              "horizontalLayout": {
+                "x": 0.1,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.2
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.1,
+                "height": 0.2,
+                "width": 1
+              },
+              "marketValue": 2110608,
+              "performance": {
+                "seasonRating": 6.93
+              },
+              "firstName": "",
+              "lastName": "Mailson",
+              "nationalTeamId": 8256,
+              "rankings": null
             },
             {
-              "name": "totalGoals",
-              "displayValue": "11"
+              "id": 1197390,
+              "age": 26,
+              "optaId": "518172",
+              "name": "Bassam Al Hurayji",
+              "positionId": 32,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "6",
+              "countryName": "Saudi Arabia",
+              "countryCode": "KSA",
+              "horizontalLayout": {
+                "x": 0.357,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.357,
+                "height": 0.2,
+                "width": 0.25
+              },
+              "marketValue": 313335,
+              "performance": {
+                "seasonGoals": 1,
+                "seasonRating": 6.65
+              },
+              "firstName": "Bassam",
+              "lastName": "Al Hurayji",
+              "nationalTeamId": 7795,
+              "rankings": null
             },
             {
-              "name": "goalAssists",
-              "displayValue": "5"
+              "id": 1118823,
+              "age": 27,
+              "optaId": "475972",
+              "name": "Zineddine Belaïd",
+              "positionId": 34,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "5",
+              "countryName": "Algeria",
+              "countryCode": "ALG",
+              "horizontalLayout": {
+                "x": 0.357,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.357,
+                "height": 0.2,
+                "width": 0.25
+              },
+              "marketValue": 1115940,
+              "performance": {
+                "seasonRating": 6.62
+              },
+              "firstName": "Zineddine",
+              "lastName": "Belaïd",
+              "nationalTeamId": 6317,
+              "rankings": null
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "24"
+              "id": 911246,
+              "age": 27,
+              "optaId": "442535",
+              "name": "Ibrahim Mahnashi",
+              "positionId": 36,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "40",
+              "countryName": "Saudi Arabia",
+              "countryCode": "KSA",
+              "horizontalLayout": {
+                "x": 0.357,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.357,
+                "height": 0.2,
+                "width": 0.25
+              },
+              "marketValue": 293460,
+              "performance": {
+                "seasonRating": 6.54
+              },
+              "firstName": "Ibrahim",
+              "lastName": "Mahnashi",
+              "nationalTeamId": 7795,
+              "rankings": null
+            },
+            {
+              "id": 909889,
+              "age": 30,
+              "optaId": "230777",
+              "name": "Muteb Al Mufarrij",
+              "positionId": 38,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "32",
+              "countryName": "Saudi Arabia",
+              "countryCode": "KSA",
+              "horizontalLayout": {
+                "x": 0.357,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.357,
+                "height": 0.2,
+                "width": 0.25
+              },
+              "marketValue": 223089,
+              "performance": {
+                "seasonRating": 6.81
+              },
+              "firstName": "Muteb",
+              "lastName": "Al Mufarrij",
+              "nationalTeamId": 7795,
+              "rankings": null
+            },
+            {
+              "id": 1559682,
+              "age": 23,
+              "optaId": "635177",
+              "name": "Faris Al Ghamdi",
+              "positionId": 73,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "16",
+              "countryName": "Saudi Arabia",
+              "countryCode": "KSA",
+              "horizontalLayout": {
+                "x": 0.613,
+                "y": 0.79,
+                "height": 0.25,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.21,
+                "y": 0.613,
+                "height": 0.2,
+                "width": 0.29
+              },
+              "marketValue": 356675,
+              "performance": {
+                "seasonAssists": 1,
+                "seasonRating": 6.93
+              },
+              "firstName": "Faris",
+              "lastName": "Al Ghamdi",
+              "nationalTeamId": 7795,
+              "rankings": null
+            },
+            {
+              "id": 613251,
+              "age": 30,
+              "optaId": "215707",
+              "name": "Aschraf El Mahdioui",
+              "positionId": 75,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "18",
+              "isCaptain": true,
+              "countryName": "Morocco",
+              "countryCode": "MAR",
+              "horizontalLayout": {
+                "x": 0.613,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.613,
+                "height": 0.2,
+                "width": 0.29
+              },
+              "marketValue": 1833911,
+              "performance": {
+                "seasonGoals": 1,
+                "seasonRating": 7.22
+              },
+              "firstName": "Aschraf",
+              "lastName": "El Mahdioui",
+              "nationalTeamId": 6262,
+              "rankings": null
+            },
+            {
+              "id": 1186770,
+              "age": 25,
+              "optaId": "424042",
+              "name": "Parfait Guiagon",
+              "positionId": 77,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "8",
+              "countryName": "Côte d'Ivoire",
+              "countryCode": "CIV",
+              "horizontalLayout": {
+                "x": 0.613,
+                "y": 0.21,
+                "height": 0.25,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.79,
+                "y": 0.613,
+                "height": 0.2,
+                "width": 0.29
+              },
+              "marketValue": 4964847,
+              "performance": {
+                "seasonRating": 6.48
+              },
+              "firstName": "Parfait",
+              "lastName": "Guiagon",
+              "nationalTeamId": 6709,
+              "rankings": null
+            },
+            {
+              "id": 618398,
+              "age": 32,
+              "optaId": "191758",
+              "name": "Mohammed Al Kuwaykibi",
+              "positionId": 103,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "7",
+              "countryName": "Saudi Arabia",
+              "countryCode": "KSA",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.79,
+                "height": 0.25,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.21,
+                "y": 0.87,
+                "height": 0.2,
+                "width": 0.29
+              },
+              "marketValue": 171145,
+              "performance": {
+                "seasonAssists": 2,
+                "seasonRating": 6.74
+              },
+              "firstName": "Mohammed",
+              "lastName": "Al Kuwaykibi",
+              "nationalTeamId": 7795,
+              "rankings": null
+            },
+            {
+              "id": 422288,
+              "age": 36,
+              "optaId": "149859",
+              "name": "Abderrazak Hamdallah",
+              "positionId": 105,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "9",
+              "countryName": "Morocco",
+              "countryCode": "MAR",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.87,
+                "height": 0.2,
+                "width": 0.29
+              },
+              "marketValue": 645053,
+              "performance": {
+                "seasonGoals": 5,
+                "seasonAssists": 1,
+                "seasonRating": 7.06
+              },
+              "firstName": "Abderrazak",
+              "lastName": "Hamdallah",
+              "nationalTeamId": 6262,
+              "rankings": null
+            },
+            {
+              "id": 1810430,
+              "age": 21,
+              "optaId": "708689",
+              "name": "Younes El Bahraoui",
+              "positionId": 107,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "47",
+              "countryName": "Morocco",
+              "countryCode": "MAR",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.21,
+                "height": 0.25,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.79,
+                "y": 0.87,
+                "height": 0.2,
+                "width": 0.29
+              },
+              "marketValue": 631084,
+              "performance": {
+                "seasonGoals": 2,
+                "seasonAssists": 1,
+                "seasonRating": 6.49
+              },
+              "firstName": "Younes",
+              "lastName": "El Bahraoui",
+              "nationalTeamId": 6262,
+              "rankings": null
             }
-          ]
-        }
-      ],
-      "h2h": [
-        {
-          "title": "Al Ittihad vs. Al Taawoun",
-          "summary": "ITT leads series 4-0-1",
-          "events": [
+          ],
+          "coach": {
+            "id": 463541,
+            "age": 53,
+            "optaId": "16",
+            "name": "Vuk Rašović",
+            "countryName": "Serbia",
+            "countryCode": "SRB",
+            "firstName": "Vuk",
+            "lastName": "Rašović",
+            "nationalTeamId": 8205,
+            "primaryTeamId": 205686,
+            "primaryTeamName": "Al-Taawoun",
+            "usualPlayingPositionId": null,
+            "isCoach": true
+          },
+          "subs": [
             {
-              "id": "756170",
-              "date": "2026-04-29T16:10:00Z",
-              "competitors": [
-                {
-                  "team": "Al Taawoun",
-                  "homeAway": "home",
-                  "score": "0",
-                  "winner": false
-                },
-                {
-                  "team": "Al Ittihad",
-                  "homeAway": "away",
-                  "score": "2",
-                  "winner": true
-                }
-              ]
+              "id": 619314,
+              "age": 35,
+              "optaId": "109739",
+              "name": "Abdullah Al Jadani",
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "30",
+              "countryName": "Saudi Arabia",
+              "countryCode": "KSA",
+              "marketValue": 204170,
+              "firstName": "Abdullah",
+              "lastName": "Al Jadani",
+              "nationalTeamId": 7795,
+              "rankings": null
             },
             {
-              "id": "756013",
-              "date": "2026-01-03T17:30:00Z",
-              "competitors": [
-                {
-                  "team": "Al Ittihad",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": true
-                },
-                {
-                  "team": "Al Taawoun",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
+              "id": 848596,
+              "age": 28,
+              "optaId": "423617",
+              "name": "Awn Al Saluli",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "93",
+              "countryName": "Saudi Arabia",
+              "countryCode": "KSA",
+              "marketValue": 162714,
+              "performance": {
+                "seasonRating": 6.3
+              },
+              "firstName": "Awn",
+              "lastName": "Al Saluli",
+              "nationalTeamId": 7795,
+              "rankings": null
             },
             {
-              "id": "716084",
-              "date": "2025-02-06T17:00:00Z",
-              "competitors": [
-                {
-                  "team": "Al Taawoun",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": false
-                },
-                {
-                  "team": "Al Ittihad",
-                  "homeAway": "away",
-                  "score": "2",
-                  "winner": true
-                }
-              ]
+              "id": 1761075,
+              "age": 21,
+              "optaId": "669108",
+              "name": "Ali Sharahili",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "87",
+              "countryName": "Saudi Arabia",
+              "countryCode": "KSA",
+              "firstName": "Ali",
+              "lastName": "Sharahili",
+              "nationalTeamId": 7795,
+              "rankings": null
             },
             {
-              "id": "715938",
-              "date": "2024-08-29T18:00:00Z",
-              "competitors": [
-                {
-                  "team": "Al Ittihad",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": true
-                },
-                {
-                  "team": "Al Taawoun",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
+              "id": 1806465,
+              "age": 26,
+              "optaId": "635619",
+              "name": "Nasser Al Haleel",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "4",
+              "countryName": "Saudi Arabia",
+              "countryCode": "KSA",
+              "marketValue": 316499,
+              "performance": {
+                "seasonRating": 6.45
+              },
+              "firstName": "Nasser",
+              "lastName": "Al Haleel",
+              "nationalTeamId": 7795,
+              "rankings": null
             },
             {
-              "id": "682311",
-              "date": "2024-04-05T19:00:00Z",
-              "competitors": [
-                {
-                  "team": "Al Ittihad",
-                  "homeAway": "home",
-                  "score": "0",
-                  "winner": false
-                },
-                {
-                  "team": "Al Taawoun",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
+              "id": 1806698,
+              "age": 21,
+              "optaId": "615805",
+              "name": "Mohammed Al Saedi",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "45",
+              "countryName": "Saudi Arabia",
+              "countryCode": "KSA",
+              "marketValue": 325452,
+              "performance": {
+                "seasonRating": 6.36
+              },
+              "firstName": "Mohammed",
+              "lastName": "Al Saedi",
+              "nationalTeamId": 7795,
+              "rankings": null
+            },
+            {
+              "id": 822794,
+              "age": 27,
+              "optaId": "204674",
+              "name": "Nedim Bajrami",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "10",
+              "countryName": "Albania",
+              "countryCode": "ALB",
+              "marketValue": 1594113,
+              "performance": {
+                "seasonGoals": 2,
+                "seasonRating": 6.59
+              },
+              "firstName": "Nedim",
+              "lastName": "Bajrami",
+              "nationalTeamId": 10024,
+              "rankings": null
+            },
+            {
+              "id": 1354479,
+              "age": 24,
+              "optaId": "573273",
+              "name": "Rakan Al Tulayhi",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "23",
+              "countryName": "Saudi Arabia",
+              "countryCode": "KSA",
+              "marketValue": 234678,
+              "performance": {
+                "seasonRating": 6.32
+              },
+              "firstName": "Rakan",
+              "lastName": "Al Tulayhi",
+              "nationalTeamId": 7795,
+              "rankings": null
+            },
+            {
+              "id": 1287860,
+              "age": 26,
+              "optaId": "543027",
+              "name": "Mohammed Al Aqel",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "17",
+              "countryName": "Saudi Arabia",
+              "countryCode": "KSA",
+              "marketValue": 217293,
+              "performance": {
+                "seasonRating": 6.17
+              },
+              "firstName": "Mohammed",
+              "lastName": "Al Aqel",
+              "nationalTeamId": 7795,
+              "rankings": null
+            },
+            {
+              "id": 1054476,
+              "age": 23,
+              "optaId": "510890",
+              "name": "Marin Petkov",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "88",
+              "countryName": "Bulgaria",
+              "countryCode": "BUL",
+              "marketValue": 2257776,
+              "performance": {
+                "seasonAssists": 1,
+                "seasonRating": 7.03
+              },
+              "firstName": "Marin",
+              "lastName": "Petkov",
+              "nationalTeamId": 10150,
+              "rankings": null
             }
-          ]
+          ],
+          "unavailable": [
+            {
+              "id": 1197390,
+              "age": 26,
+              "name": "Bassam Al Hurayji",
+              "countryName": "Saudi Arabia",
+              "countryCode": "KSA",
+              "marketValue": 313335,
+              "unavailability": {
+                "type": "suspension",
+                "expectedReturn": "Late December 2026",
+                "expectedReturnDate": "2026-12-31T18:30:00Z"
+              },
+              "performance": {
+                "seasonGoals": 1,
+                "seasonRating": 6.65
+              },
+              "firstName": "Bassam",
+              "lastName": "Al Hurayji",
+              "nationalTeamId": 7795
+            }
+          ],
+          "averageStarterAge": 28.4,
+          "totalStarterMarketValue": 12659147,
+          "lastMatch": {
+            "matchId": 1000021503,
+            "homeTeamId": 205686,
+            "awayTeamId": 205687,
+            "homeTeamName": "Al-Taawoun",
+            "awayTeamName": "Al-Faisaly",
+            "homeScore": 2,
+            "awayScore": 0,
+            "matchDate": "2026-12-18T15:45:00"
+          }
         }
-      ],
-      "table": {
-        "header": "Saudi Pro League Standings",
-        "groups": [
+      },
+      "stats": null,
+      "h2h": {
+        "summary": [
+          14,
+          6,
+          6
+        ],
+        "matches": [
           {
-            "name": null,
-            "entries": [
-              {
-                "team": "Al Hilal",
-                "id": "929",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 1.0,
-                  "pointDifferential": 33.0,
-                  "points": 43.0,
-                  "ties": 1.0,
-                  "wins": 14.0,
-                  "rank": 1.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Al Nassr",
-                "id": "817",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 2.0,
-                  "pointDifferential": 20.0,
-                  "points": 40.0,
-                  "ties": 1.0,
-                  "wins": 13.0,
-                  "rank": 2.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Al Qadsiah",
-                "id": "22022",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 3.0,
-                  "pointDifferential": 27.0,
-                  "points": 37.0,
-                  "ties": 1.0,
-                  "wins": 12.0,
-                  "rank": 3.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Al Ahli",
-                "id": "8346",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 4.0,
-                  "pointDifferential": 16.0,
-                  "points": 34.0,
-                  "ties": 1.0,
-                  "wins": 11.0,
-                  "rank": 4.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Al Ittihad",
-                "id": "2276",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 1.0,
-                  "pointDifferential": 13.0,
-                  "points": 33.0,
-                  "ties": 6.0,
-                  "wins": 9.0,
-                  "rank": 5.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Al Shabab",
-                "id": "793",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 4.0,
-                  "pointDifferential": 8.0,
-                  "points": 24.0,
-                  "ties": 6.0,
-                  "wins": 6.0,
-                  "rank": 6.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Neom SC",
-                "id": "130899",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 7.0,
-                  "pointDifferential": 3.0,
-                  "points": 23.0,
-                  "ties": 2.0,
-                  "wins": 7.0,
-                  "rank": 7.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Al Kholood",
-                "id": "22028",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 5.0,
-                  "pointDifferential": -5.0,
-                  "points": 23.0,
-                  "ties": 5.0,
-                  "wins": 6.0,
-                  "rank": 8.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Al Ettifaq",
-                "id": "8363",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 6.0,
-                  "pointDifferential": -3.0,
-                  "points": 22.0,
-                  "ties": 4.0,
-                  "wins": 6.0,
-                  "rank": 9.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Al Diriyah",
-                "id": "131746",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 6.0,
-                  "pointDifferential": -2.0,
-                  "points": 20.0,
-                  "ties": 5.0,
-                  "wins": 5.0,
-                  "rank": 10.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Al Khaleej",
-                "id": "21829",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 6.0,
-                  "pointDifferential": -12.0,
-                  "points": 16.0,
-                  "ties": 7.0,
-                  "wins": 3.0,
-                  "rank": 11.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Al Fayha",
-                "id": "21827",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 7.0,
-                  "pointDifferential": -6.0,
-                  "points": 15.0,
-                  "ties": 6.0,
-                  "wins": 3.0,
-                  "rank": 12.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Al Faisaly",
-                "id": "21446",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 8.0,
-                  "pointDifferential": -12.0,
-                  "points": 14.0,
-                  "ties": 5.0,
-                  "wins": 3.0,
-                  "rank": 13.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Al Hazem",
-                "id": "21964",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 9.0,
-                  "pointDifferential": -9.0,
-                  "points": 13.0,
-                  "ties": 4.0,
-                  "wins": 3.0,
-                  "rank": 14.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Al Riyadh",
-                "id": "21965",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 9.0,
-                  "pointDifferential": -25.0,
-                  "points": 13.0,
-                  "ties": 4.0,
-                  "wins": 3.0,
-                  "rank": 15.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Al Taawoun",
-                "id": "18459",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 8.0,
-                  "pointDifferential": -13.0,
-                  "points": 12.0,
-                  "ties": 6.0,
-                  "wins": 2.0,
-                  "rank": 16.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Al Fateh",
-                "id": "13033",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 11.0,
-                  "pointDifferential": -18.0,
-                  "points": 9.0,
-                  "ties": 3.0,
-                  "wins": 2.0,
-                  "rank": 17.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Abha",
-                "id": "21833",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 11.0,
-                  "pointDifferential": -15.0,
-                  "points": 5.0,
-                  "ties": 5.0,
-                  "wins": 0.0,
-                  "rank": 18.0,
-                  "overall": null
-                }
+            "time": {
+              "utcTime": "2027-05-28T00:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/al-ittihad-vs-al-taawoun/ajmh5b9#1000021665",
+            "league": {
+              "name": "Saudi Pro League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-pro-league"
+            },
+            "home": {
+              "name": "Al-Taawoun",
+              "id": "205686"
+            },
+            "status": {
+              "utcTime": "2027-05-28T00:00:00.000Z",
+              "timezone": "UTC",
+              "started": false,
+              "cancelled": false,
+              "finished": false
+            },
+            "finished": false,
+            "away": {
+              "name": "Al Ittihad",
+              "id": "8577"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2026-04-29T16:10:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/al-ittihad-vs-al-taawoun/ajmh5b9#4927574",
+            "league": {
+              "name": "Saudi Pro League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-pro-league"
+            },
+            "home": {
+              "name": "Al-Taawoun",
+              "id": "205686"
+            },
+            "status": {
+              "utcTime": "2026-04-29T16:10:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
               }
-            ]
+            },
+            "finished": false,
+            "away": {
+              "name": "Al Ittihad",
+              "id": "8577"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2026-01-03T17:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/al-ittihad-vs-al-taawoun/ajmh5b9#4927419",
+            "league": {
+              "name": "Saudi Pro League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-pro-league"
+            },
+            "home": {
+              "name": "Al Ittihad",
+              "id": "8577"
+            },
+            "status": {
+              "utcTime": "2026-01-03T17:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Al-Taawoun",
+              "id": "205686"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-02-06T17:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/al-ittihad-vs-al-taawoun/ajmh5b9#4564073",
+            "league": {
+              "name": "Saudi Pro League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-pro-league"
+            },
+            "home": {
+              "name": "Al-Taawoun",
+              "id": "205686"
+            },
+            "status": {
+              "utcTime": "2025-02-06T17:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Al Ittihad",
+              "id": "8577"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2024-08-29T18:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/al-ittihad-vs-al-taawoun/ajmh5b9#4563927",
+            "league": {
+              "name": "Saudi Pro League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-pro-league"
+            },
+            "home": {
+              "name": "Al Ittihad",
+              "id": "8577"
+            },
+            "status": {
+              "utcTime": "2024-08-29T18:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Al-Taawoun",
+              "id": "205686"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2024-04-05T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/al-ittihad-vs-al-taawoun/ajmh5b9#4256144",
+            "league": {
+              "name": "Saudi Pro League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-pro-league"
+            },
+            "home": {
+              "name": "Al Ittihad",
+              "id": "8577"
+            },
+            "status": {
+              "utcTime": "2024-04-05T19:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Al-Taawoun",
+              "id": "205686"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2023-10-20T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/al-ittihad-vs-al-taawoun/ajmh5b9#4256268",
+            "league": {
+              "name": "Saudi Pro League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-pro-league"
+            },
+            "home": {
+              "name": "Al-Taawoun",
+              "id": "205686"
+            },
+            "status": {
+              "utcTime": "2023-10-20T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Al Ittihad",
+              "id": "8577"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2023-05-03T16:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/al-ittihad-vs-al-taawoun/ajmh5b9#4063788",
+            "league": {
+              "name": "Saudi Professional League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-professional-league"
+            },
+            "home": {
+              "name": "Al-Taawoun",
+              "id": "205686"
+            },
+            "status": {
+              "utcTime": "2023-05-03T16:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Al Ittihad",
+              "id": "8577"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2022-12-26T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/al-ittihad-vs-al-taawoun/ajmh5b9#3993339",
+            "league": {
+              "name": "Saudi Professional League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-professional-league"
+            },
+            "home": {
+              "name": "Al Ittihad",
+              "id": "8577"
+            },
+            "status": {
+              "utcTime": "2022-12-26T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Al-Taawoun",
+              "id": "205686"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2022-02-21T13:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/al-ittihad-vs-al-taawoun/ajmh5b9#3795220",
+            "league": {
+              "name": "King's Cup",
+              "id": "9942",
+              "pageUrl": "/leagues/9942/overview/kings-cup"
+            },
+            "home": {
+              "name": "Al-Taawoun",
+              "id": "205686"
+            },
+            "status": {
+              "utcTime": "2022-02-21T13:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Al Ittihad",
+              "id": "8577"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2022-02-17T15:35:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/al-ittihad-vs-al-taawoun/ajmh5b9#3804438",
+            "league": {
+              "name": "Saudi Professional League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-professional-league"
+            },
+            "home": {
+              "name": "Al-Taawoun",
+              "id": "205686"
+            },
+            "status": {
+              "utcTime": "2022-02-17T15:35:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Al Ittihad",
+              "id": "8577"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2021-09-24T17:25:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/al-ittihad-vs-al-taawoun/ajmh5b9#3667459",
+            "league": {
+              "name": "Saudi Professional League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-professional-league"
+            },
+            "home": {
+              "name": "Al Ittihad",
+              "id": "8577"
+            },
+            "status": {
+              "utcTime": "2021-09-24T17:25:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Al-Taawoun",
+              "id": "205686"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2021-02-18T12:55:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/al-ittihad-vs-al-taawoun/ajmh5b9#3514954",
+            "league": {
+              "name": "Saudi Professional League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-professional-league"
+            },
+            "home": {
+              "name": "Al-Taawoun",
+              "id": "205686"
+            },
+            "status": {
+              "utcTime": "2021-02-18T12:55:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Al Ittihad",
+              "id": "8577"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2020-11-06T16:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/al-ittihad-vs-al-taawoun/ajmh5b9#3463035",
+            "league": {
+              "name": "Saudi Professional League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-professional-league"
+            },
+            "home": {
+              "name": "Al Ittihad",
+              "id": "8577"
+            },
+            "status": {
+              "utcTime": "2020-11-06T16:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Al-Taawoun",
+              "id": "205686"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2020-02-05T15:25:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/al-ittihad-vs-al-taawoun/ajmh5b9#3248786",
+            "league": {
+              "name": "Saudi Professional League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-professional-league"
+            },
+            "home": {
+              "name": "Al-Taawoun",
+              "id": "205686"
+            },
+            "status": {
+              "utcTime": "2020-02-05T15:25:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Al Ittihad",
+              "id": "8577"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2019-10-01T17:10:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/al-ittihad-vs-al-taawoun/ajmh5b9#3124996",
+            "league": {
+              "name": "Saudi Professional League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-professional-league"
+            },
+            "home": {
+              "name": "Al Ittihad",
+              "id": "8577"
+            },
+            "status": {
+              "utcTime": "2019-10-01T17:10:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Al-Taawoun",
+              "id": "205686"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2019-05-02T17:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/al-ittihad-vs-al-taawoun/ajmh5b9#3031329",
+            "league": {
+              "name": "King's Cup",
+              "id": "9942",
+              "pageUrl": "/leagues/9942/overview/kings-cup"
+            },
+            "home": {
+              "name": "Al-Taawoun",
+              "id": "205686"
+            },
+            "status": {
+              "utcTime": "2019-05-02T17:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Al Ittihad",
+              "id": "8577"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2019-02-09T17:15:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/al-ittihad-vs-al-taawoun/ajmh5b9#2781451",
+            "league": {
+              "name": "Saudi Professional League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-professional-league"
+            },
+            "home": {
+              "name": "Al Ittihad",
+              "id": "8577"
+            },
+            "status": {
+              "utcTime": "2019-02-09T17:15:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Al-Taawoun",
+              "id": "205686"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2018-09-20T15:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/al-ittihad-vs-al-taawoun/ajmh5b9#2781297",
+            "league": {
+              "name": "Saudi Professional League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-professional-league"
+            },
+            "home": {
+              "name": "Al-Taawoun",
+              "id": "205686"
+            },
+            "status": {
+              "utcTime": "2018-09-20T15:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "5 - 3",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Al Ittihad",
+              "id": "8577"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2018-03-05T17:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/al-ittihad-vs-al-taawoun/ajmh5b9#2668921",
+            "league": {
+              "name": "Saudi Professional League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-professional-league"
+            },
+            "home": {
+              "name": "Al Ittihad",
+              "id": "8577"
+            },
+            "status": {
+              "utcTime": "2018-03-05T17:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 5",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Al-Taawoun",
+              "id": "205686"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2017-09-28T17:15:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/al-ittihad-vs-al-taawoun/ajmh5b9#2533834",
+            "league": {
+              "name": "Saudi Professional League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-professional-league"
+            },
+            "home": {
+              "name": "Al-Taawoun",
+              "id": "205686"
+            },
+            "status": {
+              "utcTime": "2017-09-28T17:15:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Al Ittihad",
+              "id": "8577"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2017-02-11T17:15:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/al-ittihad-vs-al-taawoun/ajmh5b9#2440057",
+            "league": {
+              "name": "Saudi Professional League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-professional-league"
+            },
+            "home": {
+              "name": "Al-Taawoun",
+              "id": "205686"
+            },
+            "status": {
+              "utcTime": "2017-02-11T17:15:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Al Ittihad",
+              "id": "8577"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2016-10-14T17:15:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/al-ittihad-vs-al-taawoun/ajmh5b9#2272196",
+            "league": {
+              "name": "Saudi Professional League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-professional-league"
+            },
+            "home": {
+              "name": "Al Ittihad",
+              "id": "8577"
+            },
+            "status": {
+              "utcTime": "2016-10-14T17:15:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Al-Taawoun",
+              "id": "205686"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2016-05-13T18:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/al-ittihad-vs-al-taawoun/ajmh5b9#2162918",
+            "league": {
+              "name": "Saudi Professional League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-professional-league"
+            },
+            "home": {
+              "name": "Al-Taawoun",
+              "id": "205686"
+            },
+            "status": {
+              "utcTime": "2016-05-13T18:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Al Ittihad",
+              "id": "8577"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2015-12-20T17:15:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/al-ittihad-vs-al-taawoun/ajmh5b9#2021463",
+            "league": {
+              "name": "Saudi Professional League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-professional-league"
+            },
+            "home": {
+              "name": "Al Ittihad",
+              "id": "8577"
+            },
+            "status": {
+              "utcTime": "2015-12-20T17:15:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "4 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Al-Taawoun",
+              "id": "205686"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2015-04-27T18:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/al-ittihad-vs-al-taawoun/ajmh5b9#1891204",
+            "league": {
+              "name": "Saudi Professional League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-professional-league"
+            },
+            "home": {
+              "name": "Al Ittihad",
+              "id": "8577"
+            },
+            "status": {
+              "utcTime": "2015-04-27T18:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "4 - 3",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Al-Taawoun",
+              "id": "205686"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2014-12-05T12:20:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/al-ittihad-vs-al-taawoun/ajmh5b9#1729717",
+            "league": {
+              "name": "Saudi Professional League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-professional-league"
+            },
+            "home": {
+              "name": "Al-Taawoun",
+              "id": "205686"
+            },
+            "status": {
+              "utcTime": "2014-12-05T12:20:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "4 - 3",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Al Ittihad",
+              "id": "8577"
+            }
           }
         ]
       },
-      "form": [
-        {
-          "team": "Al Ittihad",
-          "events": [
-            {
-              "id": "401900866",
-              "date": "2026-12-04T12:55Z",
-              "opponent": "Al Khaleej",
-              "score": "2-2",
-              "result": "D"
+      "table": {
+        "leagueId": "536",
+        "url": "https://data.fotmob.com/historic/536/season/1000000494/table.fot.gz",
+        "teams": [
+          8577,
+          205686
+        ],
+        "tournamentNameForUrl": "Saudi Pro League",
+        "parentLeagueId": 536,
+        "countryCode": "KSA"
+      },
+      "top_players": {
+        "homeTopPlayers": [],
+        "awayTopPlayers": []
+      },
+      "team_form": [
+        [
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/550433.png",
+            "linkToMatch": "/matches/al-ittihad-vs-al-khaleej/1zs124yc#1000021480",
+            "date": {
+              "utcTime": "2026-12-04T12:55:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401912579",
-              "date": "2026-12-07T16:00Z",
-              "opponent": "Al Wasl",
-              "score": "4-2",
-              "result": "L"
+            "teamPageUrl": "/teams/550433/overview/al-khaleej",
+            "tooltipText": {
+              "utcTime": "2026-12-04T12:55:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Al Khaleej",
+              "homeTeamId": 550433,
+              "homeScore": "2",
+              "awayTeam": "Al Ittihad",
+              "awayTeamId": 8577,
+              "awayScore": "2"
             },
-            {
-              "id": "401900860",
-              "date": "2026-12-11T17:30Z",
-              "opponent": "Al Ahli",
-              "score": "1-1",
-              "result": "D"
+            "score": "2 - 2",
+            "home": {
+              "id": "550433",
+              "name": "Al Khaleej",
+              "isOurTeam": false
             },
-            {
-              "id": "401900848",
-              "date": "2026-12-17T14:45Z",
-              "opponent": "Al Riyadh",
-              "score": "2-0",
-              "result": "W"
-            },
-            {
-              "id": "401900903",
-              "date": "2026-12-21T17:00Z",
-              "opponent": "Al Shabab",
-              "score": "4-4",
-              "result": "D"
+            "away": {
+              "id": "8577",
+              "name": "Al Ittihad",
+              "isOurTeam": true
             }
-          ]
-        },
-        {
-          "team": "Al Taawoun",
-          "events": [
-            {
-              "id": "401900876",
-              "date": "2026-11-28T17:30Z",
-              "opponent": "Al Ahli",
-              "score": "3-1",
-              "result": "L"
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/102111.png",
+            "linkToMatch": "/matches/al-ittihad-vs-al-wasl/2tb90vl#6050106",
+            "date": {
+              "utcTime": "2026-12-07T16:00:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401900864",
-              "date": "2026-12-03T14:45Z",
-              "opponent": "Abha",
-              "score": "2-1",
-              "result": "W"
+            "teamPageUrl": "/teams/102111/overview/al-wasl",
+            "tooltipText": {
+              "utcTime": "2026-12-07T16:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Al-Wasl",
+              "homeTeamId": 102111,
+              "homeScore": "4",
+              "awayTeam": "Al Ittihad",
+              "awayTeamId": 8577,
+              "awayScore": "2"
             },
-            {
-              "id": "401912684",
-              "date": "2026-12-09T16:00Z",
-              "opponent": "Al-Rayyan SC",
-              "score": "3-1",
-              "result": "W"
+            "score": "4 - 2",
+            "home": {
+              "id": "102111",
+              "name": "Al-Wasl",
+              "isOurTeam": false
             },
-            {
-              "id": "401900855",
-              "date": "2026-12-12T12:40Z",
-              "opponent": "Neom SC",
-              "score": "0-0",
-              "result": "D"
-            },
-            {
-              "id": "401900846",
-              "date": "2026-12-18T14:45Z",
-              "opponent": "Al Faisaly",
-              "score": "2-0",
-              "result": "W"
+            "away": {
+              "id": "8577",
+              "name": "Al Ittihad",
+              "isOurTeam": true
             }
-          ]
-        }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/2530.png",
+            "linkToMatch": "/matches/al-ahli-vs-al-ittihad/10qdlj#1000021488",
+            "date": {
+              "utcTime": "2026-12-11T17:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/2530/overview/al-ahli",
+            "tooltipText": {
+              "utcTime": "2026-12-11T17:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Al Ittihad",
+              "homeTeamId": 8577,
+              "homeScore": "1",
+              "awayTeam": "Al Ahli",
+              "awayTeamId": 2530,
+              "awayScore": "1"
+            },
+            "score": "1 - 1",
+            "home": {
+              "id": "8577",
+              "name": "Al Ittihad",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "2530",
+              "name": "Al Ahli",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/582739.png",
+            "linkToMatch": "/matches/al-ittihad-vs-al-riyadh/28bbufcj#1000021501",
+            "date": {
+              "utcTime": "2026-12-17T14:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/582739/overview/al-riyadh",
+            "tooltipText": {
+              "utcTime": "2026-12-17T14:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Al Riyadh",
+              "homeTeamId": 582739,
+              "homeScore": "0",
+              "awayTeam": "Al Ittihad",
+              "awayTeamId": 8577,
+              "awayScore": "2"
+            },
+            "score": "0 - 2",
+            "home": {
+              "id": "582739",
+              "name": "Al Riyadh",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8577",
+              "name": "Al Ittihad",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/101916.png",
+            "linkToMatch": "/matches/al-ittihad-vs-al-shabab/2syet10#5970157",
+            "date": {
+              "utcTime": "2026-12-21T17:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/101916/overview/al-shabab",
+            "tooltipText": {
+              "utcTime": "2026-12-21T17:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Al Ittihad",
+              "homeTeamId": 8577,
+              "homeScore": "4",
+              "awayTeam": "Al Shabab",
+              "awayTeamId": 101916,
+              "awayScore": "4"
+            },
+            "score": "4 - 4",
+            "home": {
+              "id": "8577",
+              "name": "Al Ittihad",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "101916",
+              "name": "Al Shabab",
+              "isOurTeam": false
+            }
+          }
+        ],
+        [
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/2530.png",
+            "linkToMatch": "/matches/al-ahli-vs-al-taawoun/9yhykz2#1000021468",
+            "date": {
+              "utcTime": "2026-11-28T17:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/2530/overview/al-ahli",
+            "tooltipText": {
+              "utcTime": "2026-11-28T17:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Al Ahli",
+              "homeTeamId": 2530,
+              "homeScore": "3",
+              "awayTeam": "Al-Taawoun",
+              "awayTeamId": 205686,
+              "awayScore": "1"
+            },
+            "score": "3 - 1",
+            "home": {
+              "id": "2530",
+              "name": "Al Ahli",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "205686",
+              "name": "Al-Taawoun",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/150414.png",
+            "linkToMatch": "/matches/abha-vs-al-taawoun/t4l3itc#1000021484",
+            "date": {
+              "utcTime": "2026-12-03T14:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/150414/overview/abha",
+            "tooltipText": {
+              "utcTime": "2026-12-03T14:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Al-Taawoun",
+              "homeTeamId": 205686,
+              "homeScore": "2",
+              "awayTeam": "Abha",
+              "awayTeamId": 150414,
+              "awayScore": "1"
+            },
+            "score": "2 - 1",
+            "home": {
+              "id": "205686",
+              "name": "Al-Taawoun",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "150414",
+              "name": "Abha",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/101898.png",
+            "linkToMatch": "/matches/al-rayyan-vs-al-taawoun/lqbrpdi#6054504",
+            "date": {
+              "utcTime": "2026-12-09T16:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/101898/overview/al-rayyan",
+            "tooltipText": {
+              "utcTime": "2026-12-09T16:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Al-Rayyan",
+              "homeTeamId": 101898,
+              "homeScore": "1",
+              "awayTeam": "Al-Taawoun",
+              "awayTeamId": 205686,
+              "awayScore": "3"
+            },
+            "score": "1 - 3",
+            "home": {
+              "id": "101898",
+              "name": "Al-Rayyan",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "205686",
+              "name": "Al-Taawoun",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1699505.png",
+            "linkToMatch": "/matches/al-taawoun-vs-neom-sc/n5qr81oi#1000021494",
+            "date": {
+              "utcTime": "2026-12-12T12:40:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/1699505/overview/neom-sc",
+            "tooltipText": {
+              "utcTime": "2026-12-12T12:40:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Neom SC",
+              "homeTeamId": 1699505,
+              "homeScore": "0",
+              "awayTeam": "Al-Taawoun",
+              "awayTeamId": 205686,
+              "awayScore": "0"
+            },
+            "score": "0 - 0",
+            "home": {
+              "id": "1699505",
+              "name": "Neom SC",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "205686",
+              "name": "Al-Taawoun",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/205687.png",
+            "linkToMatch": "/matches/al-taawoun-vs-al-faisaly/12vd5rc2#1000021503",
+            "date": {
+              "utcTime": "2026-12-18T14:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/205687/overview/al-faisaly",
+            "tooltipText": {
+              "utcTime": "2026-12-18T14:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Al-Taawoun",
+              "homeTeamId": 205686,
+              "homeScore": "2",
+              "awayTeam": "Al-Faisaly",
+              "awayTeamId": 205687,
+              "awayScore": "0"
+            },
+            "score": "2 - 0",
+            "home": {
+              "id": "205686",
+              "name": "Al-Taawoun",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "205687",
+              "name": "Al-Faisaly",
+              "isOurTeam": false
+            }
+          }
+        ]
       ],
-      "injuries": null
-    }
-  },
-  "_meta": {
-    "enricher": "v2-365scores-espn-only",
-    "scanned_at": "2026-12-31T03:00:39.776252+00:00",
-    "missing_fields": [
-      "lineup",
-      "injuries"
-    ]
+      "events": {
+        "ongoing": true,
+        "events": [],
+        "eventTypes": [
+          "Injuries",
+          "InternationalDuty"
+        ],
+        "penaltyShootoutEvents": null
+      }
+    },
+    "sofascore": null,
+    "scores365": null
   }
 }

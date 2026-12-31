@@ -4,566 +4,1499 @@
   "home": "Las Palmas",
   "away": "Tenerife",
   "sources": {
-    "scores365": null,
-    "espn": {
-      "espn_id": "401883073",
-      "league": "esp.2",
-      "score": null,
-      "lineups": null,
-      "statistics": [
-        {
-          "team": "Las Palmas",
-          "homeAway": "home",
-          "statistics": [
+    "fotmob": {
+      "match_id": 5868609,
+      "lineup": {
+        "matchId": 5868609,
+        "lineupType": "standard",
+        "availableFilters": [
+          "match"
+        ],
+        "homeTeam": {
+          "id": 8306,
+          "name": "Las Palmas",
+          "unavailable": [
             {
-              "name": "goalDifference",
-              "displayValue": "-2"
+              "id": 1609840,
+              "name": "Jeremía Recoba",
+              "unavailability": {
+                "lastUpdated": "0001-01-01T00:00:00",
+                "type": "suspension"
+              },
+              "firstName": "Jeremía",
+              "lastName": "Recoba"
             },
             {
-              "name": "totalGoals",
-              "displayValue": "28"
+              "id": 783699,
+              "name": "José Antonio Caro",
+              "unavailability": {
+                "injuryId": 87,
+                "lastUpdated": "2026-12-29T16:05:49Z",
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "José Antonio",
+              "lastName": "Caro"
             },
             {
-              "name": "goalAssists",
-              "displayValue": "22"
+              "id": 887705,
+              "name": "Taisei Miyashiro",
+              "unavailability": {
+                "injuryId": 87,
+                "lastUpdated": "2026-12-29T16:01:53Z",
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Taisei",
+              "lastName": "Miyashiro"
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "30"
+              "id": 1541926,
+              "name": "Edward Cedeño",
+              "unavailability": {
+                "injuryId": 87,
+                "lastUpdated": "2026-12-29T16:05:57Z",
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Edward",
+              "lastName": "Cedeño"
+            },
+            {
+              "id": 954187,
+              "name": "Enrique Clemente",
+              "unavailability": {
+                "injuryId": 70,
+                "lastUpdated": "2026-12-29T16:06:42Z",
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Enrique",
+              "lastName": "Clemente"
+            },
+            {
+              "id": 753724,
+              "name": "Viti",
+              "unavailability": {
+                "injuryId": 70,
+                "lastUpdated": "2026-12-29T16:06:51Z",
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "",
+              "lastName": "Viti"
             }
           ]
         },
-        {
-          "team": "Tenerife",
-          "homeAway": "away",
-          "statistics": [
+        "awayTeam": {
+          "id": 9867,
+          "name": "Tenerife",
+          "unavailable": [
             {
-              "name": "goalDifference",
-              "displayValue": "-3"
+              "id": 1426166,
+              "name": "Neal Viereck",
+              "unavailability": {
+                "injuryId": 87,
+                "lastUpdated": "2026-12-25T11:50:17Z",
+                "type": "injury",
+                "expectedReturn": "Doubtful"
+              },
+              "firstName": "Neal",
+              "lastName": "Viereck"
             },
             {
-              "name": "totalGoals",
-              "displayValue": "21"
+              "id": 174529,
+              "name": "Marc Mateu",
+              "unavailability": {
+                "injuryId": 87,
+                "lastUpdated": "2026-12-25T11:50:08Z",
+                "type": "injury",
+                "expectedReturn": "Doubtful"
+              },
+              "firstName": "Marc",
+              "lastName": "Mateu"
             },
             {
-              "name": "goalAssists",
-              "displayValue": "12"
+              "id": 670416,
+              "name": "Gerard Valentín",
+              "unavailability": {
+                "injuryId": 87,
+                "lastUpdated": "2026-12-25T11:50:00Z",
+                "type": "injury",
+                "expectedReturn": "Doubtful"
+              },
+              "firstName": "Gerard",
+              "lastName": "Valentín"
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "24"
+              "id": 543315,
+              "name": "José León",
+              "unavailability": {
+                "injuryId": 87,
+                "lastUpdated": "2026-12-25T11:49:51Z",
+                "type": "injury",
+                "expectedReturn": "Doubtful"
+              },
+              "firstName": "José",
+              "lastName": "León"
+            },
+            {
+              "id": 1526620,
+              "name": "Víctor Moreno",
+              "unavailability": {
+                "injuryId": 87,
+                "lastUpdated": "2026-12-25T11:49:41Z",
+                "type": "injury",
+                "expectedReturn": "Doubtful"
+              },
+              "firstName": "Víctor",
+              "lastName": "Moreno"
+            },
+            {
+              "id": 1072743,
+              "name": "Roko Jureškin",
+              "unavailability": {
+                "injuryId": 87,
+                "lastUpdated": "2026-12-29T15:58:08Z",
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Roko",
+              "lastName": "Jureškin"
             }
           ]
         }
-      ],
-      "h2h": [
-        {
-          "title": "Las Palmas vs. Tenerife",
-          "summary": "TEN leads series 4-1",
-          "events": [
-            {
-              "id": "690912",
-              "date": "2024-01-07T21:00:00Z",
-              "competitors": [
-                {
-                  "team": "Tenerife",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": true
-                },
-                {
-                  "team": "Las Palmas",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "644500",
-              "date": "2023-03-18T17:30:00Z",
-              "competitors": [
-                {
-                  "team": "Tenerife",
-                  "homeAway": "home",
-                  "score": "4",
-                  "winner": true
-                },
-                {
-                  "team": "Las Palmas",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "644331",
-              "date": "2022-11-26T21:00:00Z",
-              "competitors": [
-                {
-                  "team": "Las Palmas",
-                  "homeAway": "home",
-                  "score": "3",
-                  "winner": true
-                },
-                {
-                  "team": "Tenerife",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "635989",
-              "date": "2022-06-04T19:00:00Z",
-              "competitors": [
-                {
-                  "team": "Las Palmas",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": false
-                },
-                {
-                  "team": "Tenerife",
-                  "homeAway": "away",
-                  "score": "2",
-                  "winner": true
-                }
-              ]
-            },
-            {
-              "id": "635866",
-              "date": "2022-06-01T19:00:00Z",
-              "competitors": [
-                {
-                  "team": "Tenerife",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": true
-                },
-                {
-                  "team": "Las Palmas",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "table": {
-        "header": "Spanish LALIGA 2 Standings",
-        "groups": [
+      },
+      "stats": null,
+      "h2h": {
+        "summary": [
+          8,
+          8,
+          10
+        ],
+        "matches": [
           {
-            "name": null,
-            "entries": [
-              {
-                "team": "Castellón",
-                "id": "4438",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 1.0,
-                  "pointDifferential": 29.0,
-                  "points": 46.0,
-                  "ties": 4.0,
-                  "wins": 14.0,
-                  "rank": 1.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Almería",
-                "id": "6832",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 4.0,
-                  "pointDifferential": 13.0,
-                  "points": 39.0,
-                  "ties": 3.0,
-                  "wins": 12.0,
-                  "rank": 2.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Burgos",
-                "id": "12597",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 6.0,
-                  "pointDifferential": 3.0,
-                  "points": 33.0,
-                  "ties": 3.0,
-                  "wins": 10.0,
-                  "rank": 3.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Eibar",
-                "id": "3752",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 5.0,
-                  "pointDifferential": 9.0,
-                  "points": 32.0,
-                  "ties": 5.0,
-                  "wins": 9.0,
-                  "rank": 4.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Mallorca",
-                "id": "84",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 3.0,
-                  "pointDifferential": 9.0,
-                  "points": 32.0,
-                  "ties": 8.0,
-                  "wins": 8.0,
-                  "rank": 5.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Granada",
-                "id": "3747",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 5.0,
-                  "pointDifferential": 6.0,
-                  "points": 32.0,
-                  "ties": 5.0,
-                  "wins": 9.0,
-                  "rank": 6.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Girona",
-                "id": "9812",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 6.0,
-                  "pointDifferential": 11.0,
-                  "points": 31.0,
-                  "ties": 4.0,
-                  "wins": 9.0,
-                  "rank": 7.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Córdoba",
-                "id": "8447",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 7.0,
-                  "pointDifferential": 5.0,
-                  "points": 30.0,
-                  "ties": 3.0,
-                  "wins": 9.0,
-                  "rank": 8.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Real Valladolid",
-                "id": "95",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 7.0,
-                  "pointDifferential": 4.0,
-                  "points": 28.0,
-                  "ties": 4.0,
-                  "wins": 8.0,
-                  "rank": 9.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Sporting Gijón",
-                "id": "3788",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 7.0,
-                  "pointDifferential": -1.0,
-                  "points": 28.0,
-                  "ties": 4.0,
-                  "wins": 8.0,
-                  "rank": 10.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Las Palmas",
-                "id": "98",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 8.0,
-                  "pointDifferential": -2.0,
-                  "points": 27.0,
-                  "ties": 3.0,
-                  "wins": 8.0,
-                  "rank": 11.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Real Oviedo",
-                "id": "92",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 7.0,
-                  "pointDifferential": -1.0,
-                  "points": 26.0,
-                  "ties": 5.0,
-                  "wins": 7.0,
-                  "rank": 12.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "CD Sabadell",
-                "id": "11487",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 4.0,
-                  "pointDifferential": 0.0,
-                  "points": 25.0,
-                  "ties": 10.0,
-                  "wins": 5.0,
-                  "rank": 13.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Tenerife",
-                "id": "245",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 5.0,
-                  "pointDifferential": -3.0,
-                  "points": 24.0,
-                  "ties": 9.0,
-                  "wins": 5.0,
-                  "rank": 14.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Eldense",
-                "id": "7320",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 9.0,
-                  "pointDifferential": -4.0,
-                  "points": 24.0,
-                  "ties": 3.0,
-                  "wins": 7.0,
-                  "rank": 15.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "FC Andorra",
-                "id": "20179",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 10.0,
-                  "pointDifferential": -7.0,
-                  "points": 23.0,
-                  "ties": 2.0,
-                  "wins": 7.0,
-                  "rank": 16.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Leganés",
-                "id": "17534",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 9.0,
-                  "pointDifferential": -13.0,
-                  "points": 20.0,
-                  "ties": 5.0,
-                  "wins": 5.0,
-                  "rank": 17.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Albacete",
-                "id": "2737",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 10.0,
-                  "pointDifferential": -7.0,
-                  "points": 19.0,
-                  "ties": 4.0,
-                  "wins": 5.0,
-                  "rank": 18.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Real Sociedad II",
-                "id": "20983",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 10.0,
-                  "pointDifferential": -11.0,
-                  "points": 17.0,
-                  "ties": 5.0,
-                  "wins": 4.0,
-                  "rank": 19.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "RC Celta Fortuna",
-                "id": "131858",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 9.0,
-                  "pointDifferential": -10.0,
-                  "points": 16.0,
-                  "ties": 7.0,
-                  "wins": 3.0,
-                  "rank": 20.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Cádiz",
-                "id": "3842",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 10.0,
-                  "pointDifferential": -3.0,
-                  "points": 15.0,
-                  "ties": 6.0,
-                  "wins": 3.0,
-                  "rank": 21.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Ceuta",
-                "id": "5404",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 14.0,
-                  "pointDifferential": -27.0,
-                  "points": 7.0,
-                  "ties": 4.0,
-                  "wins": 1.0,
-                  "rank": 22.0,
-                  "overall": null
-                }
+            "time": {
+              "utcTime": "2027-03-28T00:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/las-palmas-vs-tenerife/2qboy6#5868744",
+            "league": {
+              "name": "LaLiga2",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/laliga2"
+            },
+            "home": {
+              "name": "Tenerife",
+              "id": "9867"
+            },
+            "status": {
+              "utcTime": "2027-03-28T00:00:00.000Z",
+              "timezone": "UTC",
+              "started": false,
+              "cancelled": false,
+              "finished": false
+            },
+            "finished": false,
+            "away": {
+              "name": "Las Palmas",
+              "id": "8306"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2024-01-07T21:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/las-palmas-vs-tenerife/2qboy6#4379057",
+            "league": {
+              "name": "Copa del Rey",
+              "id": "138",
+              "pageUrl": "/leagues/138/overview/copa-del-rey"
+            },
+            "home": {
+              "name": "Tenerife",
+              "id": "9867"
+            },
+            "status": {
+              "utcTime": "2024-01-07T21:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
               }
-            ]
+            },
+            "finished": false,
+            "away": {
+              "name": "Las Palmas",
+              "id": "8306"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2023-03-18T17:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/las-palmas-vs-tenerife/2qboy6#3918699",
+            "league": {
+              "name": "LaLiga2",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/laliga2"
+            },
+            "home": {
+              "name": "Tenerife",
+              "id": "9867"
+            },
+            "status": {
+              "utcTime": "2023-03-18T17:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "4 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Las Palmas",
+              "id": "8306"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2022-11-26T21:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/las-palmas-vs-tenerife/2qboy6#3918482",
+            "league": {
+              "name": "LaLiga2",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/laliga2"
+            },
+            "home": {
+              "name": "Las Palmas",
+              "id": "8306"
+            },
+            "status": {
+              "utcTime": "2022-11-26T21:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Tenerife",
+              "id": "9867"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2022-06-04T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/las-palmas-vs-tenerife/2qboy6#3886771",
+            "league": {
+              "name": "LaLiga2 Playoff",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/laliga2-playoff"
+            },
+            "home": {
+              "name": "Las Palmas",
+              "id": "8306"
+            },
+            "status": {
+              "utcTime": "2022-06-04T19:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Tenerife",
+              "id": "9867"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2022-06-01T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/las-palmas-vs-tenerife/2qboy6#3886769",
+            "league": {
+              "name": "LaLiga2 Playoff",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/laliga2-playoff"
+            },
+            "home": {
+              "name": "Tenerife",
+              "id": "9867"
+            },
+            "status": {
+              "utcTime": "2022-06-01T19:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Las Palmas",
+              "id": "8306"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2022-01-02T20:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/las-palmas-vs-tenerife/2qboy6#3631346",
+            "league": {
+              "name": "LaLiga2",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/laliga2"
+            },
+            "home": {
+              "name": "Tenerife",
+              "id": "9867"
+            },
+            "status": {
+              "utcTime": "2022-01-02T20:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Las Palmas",
+              "id": "8306"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2021-10-16T16:15:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/las-palmas-vs-tenerife/2qboy6#3631211",
+            "league": {
+              "name": "LaLiga2",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/laliga2"
+            },
+            "home": {
+              "name": "Las Palmas",
+              "id": "8306"
+            },
+            "status": {
+              "utcTime": "2021-10-16T16:15:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Tenerife",
+              "id": "9867"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2021-03-28T19:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/las-palmas-vs-tenerife/2qboy6#3424770",
+            "league": {
+              "name": "LaLiga2",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/laliga2"
+            },
+            "home": {
+              "name": "Tenerife",
+              "id": "9867"
+            },
+            "status": {
+              "utcTime": "2021-03-28T19:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Las Palmas",
+              "id": "8306"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2020-11-15T21:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/las-palmas-vs-tenerife/2qboy6#3424557",
+            "league": {
+              "name": "LaLiga2",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/laliga2"
+            },
+            "home": {
+              "name": "Las Palmas",
+              "id": "8306"
+            },
+            "status": {
+              "utcTime": "2020-11-15T21:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Tenerife",
+              "id": "9867"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2020-01-25T17:15:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/las-palmas-vs-tenerife/2qboy6#3094515",
+            "league": {
+              "name": "LaLiga2",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/laliga2"
+            },
+            "home": {
+              "name": "Las Palmas",
+              "id": "8306"
+            },
+            "status": {
+              "utcTime": "2020-01-25T17:15:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Tenerife",
+              "id": "9867"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2019-09-07T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/las-palmas-vs-tenerife/2qboy6#3094288",
+            "league": {
+              "name": "LaLiga2",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/laliga2"
+            },
+            "home": {
+              "name": "Tenerife",
+              "id": "9867"
+            },
+            "status": {
+              "utcTime": "2019-09-07T19:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Las Palmas",
+              "id": "8306"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2019-05-04T18:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/las-palmas-vs-tenerife/2qboy6#2845795",
+            "league": {
+              "name": "LaLiga2",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/laliga2"
+            },
+            "home": {
+              "name": "Tenerife",
+              "id": "9867"
+            },
+            "status": {
+              "utcTime": "2019-05-04T18:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Las Palmas",
+              "id": "8306"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2018-12-16T17:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/las-palmas-vs-tenerife/2qboy6#2845582",
+            "league": {
+              "name": "LaLiga2",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/laliga2"
+            },
+            "home": {
+              "name": "Las Palmas",
+              "id": "8306"
+            },
+            "status": {
+              "utcTime": "2018-12-16T17:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Tenerife",
+              "id": "9867"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2017-08-08T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/las-palmas-vs-tenerife/2qboy6#2579556",
+            "league": {
+              "name": "Club Friendlies",
+              "id": "489",
+              "pageUrl": "/leagues/489/overview/club-friendlies"
+            },
+            "home": {
+              "name": "Las Palmas",
+              "id": "8306"
+            },
+            "status": {
+              "utcTime": "2017-08-08T20:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Tenerife",
+              "id": "9867"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2017-08-02T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/las-palmas-vs-tenerife/2qboy6#2579555",
+            "league": {
+              "name": "Club Friendlies",
+              "id": "489",
+              "pageUrl": "/leagues/489/overview/club-friendlies"
+            },
+            "home": {
+              "name": "Tenerife",
+              "id": "9867"
+            },
+            "status": {
+              "utcTime": "2017-08-02T19:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Las Palmas",
+              "id": "8306"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2016-08-10T19:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/las-palmas-vs-tenerife/2qboy6#2294818",
+            "league": {
+              "name": "Club Friendlies",
+              "id": "489",
+              "pageUrl": "/leagues/489/overview/club-friendlies"
+            },
+            "home": {
+              "name": "Tenerife",
+              "id": "9867"
+            },
+            "status": {
+              "utcTime": "2016-08-10T19:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "Pen",
+                "shortKey": "penalties_short",
+                "long": "Pen 4 - 1",
+                "longKey": "afterpenalties",
+                "penalties": [
+                  "4",
+                  "1"
+                ]
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Las Palmas",
+              "id": "8306"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2016-07-26T19:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/las-palmas-vs-tenerife/2qboy6#2294816",
+            "league": {
+              "name": "Club Friendlies",
+              "id": "489",
+              "pageUrl": "/leagues/489/overview/club-friendlies"
+            },
+            "home": {
+              "name": "Las Palmas",
+              "id": "8306"
+            },
+            "status": {
+              "utcTime": "2016-07-26T19:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Tenerife",
+              "id": "9867"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2015-08-12T20:05:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/las-palmas-vs-tenerife/2qboy6#2052994",
+            "league": {
+              "name": "Club Friendlies",
+              "id": "489",
+              "pageUrl": "/leagues/489/overview/club-friendlies"
+            },
+            "home": {
+              "name": "Las Palmas",
+              "id": "8306"
+            },
+            "status": {
+              "utcTime": "2015-08-12T20:05:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Tenerife",
+              "id": "9867"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2015-08-01T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/las-palmas-vs-tenerife/2qboy6#2032884",
+            "league": {
+              "name": "Club Friendlies",
+              "id": "489",
+              "pageUrl": "/leagues/489/overview/club-friendlies"
+            },
+            "home": {
+              "name": "Tenerife",
+              "id": "9867"
+            },
+            "status": {
+              "utcTime": "2015-08-01T20:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Las Palmas",
+              "id": "8306"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2015-03-01T12:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/las-palmas-vs-tenerife/2qboy6#1780865",
+            "league": {
+              "name": "Segunda Division",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/segunda-division"
+            },
+            "home": {
+              "name": "Las Palmas",
+              "id": "8306"
+            },
+            "status": {
+              "utcTime": "2015-03-01T12:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Tenerife",
+              "id": "9867"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2014-09-28T10:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/las-palmas-vs-tenerife/2qboy6#1780631",
+            "league": {
+              "name": "Segunda Division",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/segunda-division"
+            },
+            "home": {
+              "name": "Tenerife",
+              "id": "9867"
+            },
+            "status": {
+              "utcTime": "2014-09-28T10:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Las Palmas",
+              "id": "8306"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2014-05-10T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/las-palmas-vs-tenerife/2qboy6#1506690",
+            "league": {
+              "name": "Segunda Division",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/segunda-division"
+            },
+            "home": {
+              "name": "Las Palmas",
+              "id": "8306"
+            },
+            "status": {
+              "utcTime": "2014-05-10T20:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Tenerife",
+              "id": "9867"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2013-12-04T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/las-palmas-vs-tenerife/2qboy6#1506477",
+            "league": {
+              "name": "Segunda Division",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/segunda-division"
+            },
+            "home": {
+              "name": "Tenerife",
+              "id": "9867"
+            },
+            "status": {
+              "utcTime": "2013-12-04T20:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Las Palmas",
+              "id": "8306"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2013-07-31T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/las-palmas-vs-tenerife/2qboy6#1535398",
+            "league": {
+              "name": "Club Friendlies",
+              "id": "489",
+              "pageUrl": "/leagues/489/overview/club-friendlies"
+            },
+            "home": {
+              "name": "Las Palmas",
+              "id": "8306"
+            },
+            "status": {
+              "utcTime": "2013-07-31T20:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Tenerife",
+              "id": "9867"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2011-06-04T16:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/las-palmas-vs-tenerife/2qboy6#876384",
+            "league": {
+              "name": "Segunda Division",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/segunda-division"
+            },
+            "home": {
+              "name": "Las Palmas",
+              "id": "8306"
+            },
+            "status": {
+              "utcTime": "2011-06-04T16:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Tenerife",
+              "id": "9867"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2011-01-23T11:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/las-palmas-vs-tenerife/2qboy6#876150",
+            "league": {
+              "name": "Segunda Division",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/segunda-division"
+            },
+            "home": {
+              "name": "Tenerife",
+              "id": "9867"
+            },
+            "status": {
+              "utcTime": "2011-01-23T11:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Las Palmas",
+              "id": "8306"
+            }
           }
         ]
       },
-      "form": [
-        {
-          "team": "Las Palmas",
-          "events": [
-            {
-              "id": "401883101",
-              "date": "2026-11-28T13:00Z",
-              "opponent": "FC Andorra",
-              "score": "4-1",
-              "result": "W"
+      "table": {
+        "leagueId": "140",
+        "url": "https://data.fotmob.com/historic/140/season/1000002232/table.fot.gz",
+        "teams": [
+          8306,
+          9867
+        ],
+        "tournamentNameForUrl": "LaLiga2",
+        "parentLeagueId": 140,
+        "countryCode": "ESP"
+      },
+      "top_players": {
+        "homeTopPlayers": [],
+        "awayTopPlayers": []
+      },
+      "team_form": [
+        [
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/494050.png",
+            "linkToMatch": "/matches/las-palmas-vs-fc-andorra/1lysxhlw#5868565",
+            "date": {
+              "utcTime": "2026-11-28T13:00:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401936424",
-              "date": "2026-12-01T19:00Z",
-              "opponent": "Albacete",
-              "score": "2-1",
-              "result": "L"
+            "teamPageUrl": "/teams/494050/overview/fc-andorra",
+            "tooltipText": {
+              "utcTime": "2026-11-28T13:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Las Palmas",
+              "homeTeamId": 8306,
+              "homeScore": "4",
+              "awayTeam": "FC Andorra",
+              "awayTeamId": 494050,
+              "awayScore": "1"
             },
-            {
-              "id": "401883098",
-              "date": "2026-12-07T17:30Z",
-              "opponent": "Córdoba",
-              "score": "4-1",
-              "result": "L"
+            "score": "4 - 1",
+            "home": {
+              "id": "8306",
+              "name": "Las Palmas",
+              "isOurTeam": true
             },
-            {
-              "id": "401883301",
-              "date": "2026-12-12T20:00Z",
-              "opponent": "RC Celta Fortuna",
-              "score": "1-1",
-              "result": "D"
-            },
-            {
-              "id": "401883082",
-              "date": "2026-12-19T13:00Z",
-              "opponent": "CD Sabadell",
-              "score": "2-1",
-              "result": "L"
+            "away": {
+              "id": "494050",
+              "name": "FC Andorra",
+              "isOurTeam": false
             }
-          ]
-        },
-        {
-          "team": "Tenerife",
-          "events": [
-            {
-              "id": "401883095",
-              "date": "2026-12-05T20:00Z",
-              "opponent": "Eldense",
-              "score": "1-1",
-              "result": "D"
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8393.png",
+            "linkToMatch": "/matches/las-palmas-vs-albacete/2b0shf#1000024661",
+            "date": {
+              "utcTime": "2026-12-01T19:00:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401883142",
-              "date": "2026-12-09T20:00Z",
-              "opponent": "Granada",
-              "score": "2-0",
-              "result": "W"
+            "teamPageUrl": "/teams/8393/overview/albacete",
+            "tooltipText": {
+              "utcTime": "2026-12-01T19:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Albacete",
+              "homeTeamId": 8393,
+              "homeScore": "2",
+              "awayTeam": "Las Palmas",
+              "awayTeamId": 8306,
+              "awayScore": "1"
             },
-            {
-              "id": "401883087",
-              "date": "2026-12-13T20:00Z",
-              "opponent": "Real Valladolid",
-              "score": "2-1",
-              "result": "L"
+            "score": "2 - 1",
+            "home": {
+              "id": "8393",
+              "name": "Albacete",
+              "isOurTeam": false
             },
-            {
-              "id": "401938073",
-              "date": "2026-12-17T18:00Z",
-              "opponent": "FC Andorra",
-              "score": "1-1",
-              "result": "W"
-            },
-            {
-              "id": "401883080",
-              "date": "2026-12-20T15:15Z",
-              "opponent": "Real Oviedo",
-              "score": "0-0",
-              "result": "D"
+            "away": {
+              "id": "8306",
+              "name": "Las Palmas",
+              "isOurTeam": true
             }
-          ]
-        }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7869.png",
+            "linkToMatch": "/matches/cordoba-vs-las-palmas/25w6e2#5868574",
+            "date": {
+              "utcTime": "2026-12-07T17:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/7869/overview/cordoba",
+            "tooltipText": {
+              "utcTime": "2026-12-07T17:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Córdoba",
+              "homeTeamId": 7869,
+              "homeScore": "4",
+              "awayTeam": "Las Palmas",
+              "awayTeamId": 8306,
+              "awayScore": "1"
+            },
+            "score": "4 - 1",
+            "home": {
+              "id": "7869",
+              "name": "Córdoba",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8306",
+              "name": "Las Palmas",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/161743.png",
+            "linkToMatch": "/matches/las-palmas-vs-celta-fortuna/6n467rn#5868587",
+            "date": {
+              "utcTime": "2026-12-12T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/161743/overview/celta-fortuna",
+            "tooltipText": {
+              "utcTime": "2026-12-12T20:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Las Palmas",
+              "homeTeamId": 8306,
+              "homeScore": "1",
+              "awayTeam": "Celta Fortuna",
+              "awayTeamId": 161743,
+              "awayScore": "1"
+            },
+            "score": "1 - 1",
+            "home": {
+              "id": "8306",
+              "name": "Las Palmas",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "161743",
+              "name": "Celta Fortuna",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/4033.png",
+            "linkToMatch": "/matches/sabadell-vs-las-palmas/19bxy8#5868599",
+            "date": {
+              "utcTime": "2026-12-19T13:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/4033/overview/sabadell",
+            "tooltipText": {
+              "utcTime": "2026-12-19T13:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Sabadell",
+              "homeTeamId": 4033,
+              "homeScore": "2",
+              "awayTeam": "Las Palmas",
+              "awayTeamId": 8306,
+              "awayScore": "1"
+            },
+            "score": "2 - 1",
+            "home": {
+              "id": "4033",
+              "name": "Sabadell",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8306",
+              "name": "Las Palmas",
+              "isOurTeam": true
+            }
+          }
+        ],
+        [
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8288.png",
+            "linkToMatch": "/matches/eldense-vs-tenerife/2q4onx#5868579",
+            "date": {
+              "utcTime": "2026-12-05T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8288/overview/eldense",
+            "tooltipText": {
+              "utcTime": "2026-12-05T20:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Tenerife",
+              "homeTeamId": 9867,
+              "homeScore": "1",
+              "awayTeam": "Eldense",
+              "awayTeamId": 8288,
+              "awayScore": "1"
+            },
+            "score": "1 - 1",
+            "home": {
+              "id": "9867",
+              "name": "Tenerife",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8288",
+              "name": "Eldense",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7878.png",
+            "linkToMatch": "/matches/granada-vs-tenerife/2lqxvo#5868531",
+            "date": {
+              "utcTime": "2026-12-09T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/7878/overview/granada",
+            "tooltipText": {
+              "utcTime": "2026-12-09T20:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Granada",
+              "homeTeamId": 7878,
+              "homeScore": "0",
+              "awayTeam": "Tenerife",
+              "awayTeamId": 9867,
+              "awayScore": "2"
+            },
+            "score": "0 - 2",
+            "home": {
+              "id": "7878",
+              "name": "Granada",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "9867",
+              "name": "Tenerife",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10281.png",
+            "linkToMatch": "/matches/tenerife-vs-real-valladolid/3cusrx#5868590",
+            "date": {
+              "utcTime": "2026-12-13T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/10281/overview/real-valladolid",
+            "tooltipText": {
+              "utcTime": "2026-12-13T20:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Real Valladolid",
+              "homeTeamId": 10281,
+              "homeScore": "2",
+              "awayTeam": "Tenerife",
+              "awayTeamId": 9867,
+              "awayScore": "1"
+            },
+            "score": "2 - 1",
+            "home": {
+              "id": "10281",
+              "name": "Real Valladolid",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "9867",
+              "name": "Tenerife",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/494050.png",
+            "linkToMatch": "/matches/tenerife-vs-fc-andorra/1mbsjawm#1000025106",
+            "date": {
+              "utcTime": "2026-12-17T18:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/494050/overview/fc-andorra",
+            "tooltipText": {
+              "utcTime": "2026-12-17T18:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "FC Andorra",
+              "homeTeamId": 494050,
+              "homeScore": "1",
+              "awayTeam": "Tenerife",
+              "awayTeamId": 9867,
+              "awayScore": "1"
+            },
+            "score": "1 - 1",
+            "home": {
+              "id": "494050",
+              "name": "FC Andorra",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "9867",
+              "name": "Tenerife",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8670.png",
+            "linkToMatch": "/matches/real-oviedo-vs-tenerife/2uawco#5868601",
+            "date": {
+              "utcTime": "2026-12-20T15:15:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8670/overview/real-oviedo",
+            "tooltipText": {
+              "utcTime": "2026-12-20T15:15:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Tenerife",
+              "homeTeamId": 9867,
+              "homeScore": "0",
+              "awayTeam": "Real Oviedo",
+              "awayTeamId": 8670,
+              "awayScore": "0"
+            },
+            "score": "0 - 0",
+            "home": {
+              "id": "9867",
+              "name": "Tenerife",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8670",
+              "name": "Real Oviedo",
+              "isOurTeam": false
+            }
+          }
+        ]
       ],
-      "injuries": null
-    }
-  },
-  "_meta": {
-    "enricher": "v2-365scores-espn-only",
-    "scanned_at": "2026-12-31T03:01:39.526271+00:00",
-    "missing_fields": [
-      "lineup",
-      "score",
-      "injuries"
-    ]
+      "events": {
+        "ongoing": true,
+        "events": [],
+        "eventTypes": [
+          "Injuries",
+          "InternationalDuty"
+        ],
+        "penaltyShootoutEvents": null
+      }
+    },
+    "sofascore": null,
+    "scores365": null
   }
 }

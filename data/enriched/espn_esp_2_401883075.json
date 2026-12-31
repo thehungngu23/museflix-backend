@@ -4,566 +4,927 @@
   "home": "Girona",
   "away": "CD Sabadell",
   "sources": {
-    "scores365": null,
-    "espn": {
-      "espn_id": "401883075",
-      "league": "esp.2",
-      "score": null,
-      "lineups": null,
-      "statistics": [
-        {
-          "team": "Girona",
-          "homeAway": "home",
-          "statistics": [
+    "fotmob": {
+      "match_id": 5868606,
+      "lineup": {
+        "matchId": 5868606,
+        "lineupType": "standard",
+        "availableFilters": [
+          "match"
+        ],
+        "homeTeam": {
+          "id": 7732,
+          "name": "Girona",
+          "unavailable": [
             {
-              "name": "goalDifference",
-              "displayValue": "11"
+              "id": 785511,
+              "name": "Fran Beltrán",
+              "unavailability": {
+                "lastUpdated": "0001-01-01T00:00:00",
+                "type": "suspension"
+              },
+              "firstName": "Fran",
+              "lastName": "Beltrán"
             },
             {
-              "name": "totalGoals",
-              "displayValue": "31"
+              "id": 278285,
+              "name": "Paulo Gazzaniga",
+              "unavailability": {
+                "lastUpdated": "0001-01-01T00:00:00",
+                "type": "suspension"
+              },
+              "firstName": "Paulo",
+              "lastName": "Gazzaniga"
             },
             {
-              "name": "goalAssists",
-              "displayValue": "20"
+              "id": 58294,
+              "name": "Cristhian Stuani",
+              "unavailability": {
+                "injuryId": 69,
+                "lastUpdated": "2026-12-29T16:11:15Z",
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Cristhian",
+              "lastName": "Stuani"
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "20"
+              "id": 612836,
+              "name": "Donny van de Beek",
+              "unavailability": {
+                "injuryId": 42,
+                "lastUpdated": "2026-12-09T15:10:16Z",
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Donny",
+              "lastName": "van de Beek"
+            },
+            {
+              "id": 1843148,
+              "name": "Mauro Furtado",
+              "unavailability": {
+                "injuryId": 76,
+                "lastUpdated": "2026-12-11T13:46:08Z",
+                "type": "injury",
+                "expectedReturn": "Out for season"
+              },
+              "firstName": "Mauro",
+              "lastName": "Furtado"
+            },
+            {
+              "id": 1554143,
+              "name": "Jastin García",
+              "unavailability": {
+                "injuryId": 87,
+                "lastUpdated": "2026-12-11T13:46:17Z",
+                "type": "injury",
+                "expectedReturn": "Unknown"
+              },
+              "firstName": "Jastin",
+              "lastName": "García"
             }
           ]
         },
-        {
-          "team": "CD Sabadell",
-          "homeAway": "away",
-          "statistics": [
+        "awayTeam": {
+          "id": 4033,
+          "name": "Sabadell",
+          "unavailable": [
             {
-              "name": "goalDifference",
-              "displayValue": "0"
+              "id": 1633615,
+              "name": "Ferran Costa",
+              "unavailability": {
+                "lastUpdated": "0001-01-01T00:00:00",
+                "type": "suspension"
+              },
+              "firstName": "Ferran",
+              "lastName": "Costa"
             },
             {
-              "name": "totalGoals",
-              "displayValue": "17"
+              "id": 1136413,
+              "name": "Peque",
+              "unavailability": {
+                "injuryId": 76,
+                "lastUpdated": "2026-12-22T16:44:27Z",
+                "type": "injury",
+                "expectedReturn": "Out for season"
+              },
+              "firstName": "",
+              "lastName": "Peque"
             },
             {
-              "name": "goalAssists",
-              "displayValue": "15"
+              "id": 1197497,
+              "name": "Arthur",
+              "unavailability": {
+                "injuryId": 87,
+                "lastUpdated": "2026-12-29T16:02:03Z",
+                "type": "injury",
+                "expectedReturn": "Doubtful"
+              },
+              "firstName": "",
+              "lastName": "Arthur"
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "17"
+              "id": 1099663,
+              "name": "Nicholas Gioacchini",
+              "unavailability": {
+                "injuryId": 76,
+                "lastUpdated": "2026-12-11T13:36:40Z",
+                "type": "injury",
+                "expectedReturn": "Out for season"
+              },
+              "firstName": "Nicholas",
+              "lastName": "Gioacchini"
             }
           ]
         }
-      ],
-      "h2h": [
-        {
-          "title": "Girona vs. CD Sabadell",
-          "summary": "GIR leads series 1-0-4",
-          "events": [
-            {
-              "id": "401906323",
-              "date": "2026-08-07T16:30:00Z",
-              "competitors": [
-                {
-                  "team": "Girona",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": false
-                },
-                {
-                  "team": "CD Sabadell",
-                  "homeAway": "away",
-                  "score": "2",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "582549",
-              "date": "2021-03-31T17:00:00Z",
-              "competitors": [
-                {
-                  "team": "CD Sabadell",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": false
-                },
-                {
-                  "team": "Girona",
-                  "homeAway": "away",
-                  "score": "2",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "582422",
-              "date": "2021-01-04T17:30:00Z",
-              "competitors": [
-                {
-                  "team": "Girona",
-                  "homeAway": "home",
-                  "score": "0",
-                  "winner": false
-                },
-                {
-                  "team": "CD Sabadell",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "403122",
-              "date": "2015-03-22T16:00:00Z",
-              "competitors": [
-                {
-                  "team": "Girona",
-                  "homeAway": "home",
-                  "score": "0",
-                  "winner": false
-                },
-                {
-                  "team": "CD Sabadell",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "403353",
-              "date": "2014-10-18T18:00:00Z",
-              "competitors": [
-                {
-                  "team": "CD Sabadell",
-                  "homeAway": "home",
-                  "score": "0",
-                  "winner": false
-                },
-                {
-                  "team": "Girona",
-                  "homeAway": "away",
-                  "score": "2",
-                  "winner": true
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "table": {
-        "header": "Spanish LALIGA 2 Standings",
-        "groups": [
+      },
+      "stats": null,
+      "h2h": {
+        "summary": [
+          3,
+          6,
+          2
+        ],
+        "matches": [
           {
-            "name": null,
-            "entries": [
-              {
-                "team": "Castellón",
-                "id": "4438",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 1.0,
-                  "pointDifferential": 29.0,
-                  "points": 46.0,
-                  "ties": 4.0,
-                  "wins": 14.0,
-                  "rank": 1.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Almería",
-                "id": "6832",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 4.0,
-                  "pointDifferential": 13.0,
-                  "points": 39.0,
-                  "ties": 3.0,
-                  "wins": 12.0,
-                  "rank": 2.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Burgos",
-                "id": "12597",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 6.0,
-                  "pointDifferential": 3.0,
-                  "points": 33.0,
-                  "ties": 3.0,
-                  "wins": 10.0,
-                  "rank": 3.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Eibar",
-                "id": "3752",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 5.0,
-                  "pointDifferential": 9.0,
-                  "points": 32.0,
-                  "ties": 5.0,
-                  "wins": 9.0,
-                  "rank": 4.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Mallorca",
-                "id": "84",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 3.0,
-                  "pointDifferential": 9.0,
-                  "points": 32.0,
-                  "ties": 8.0,
-                  "wins": 8.0,
-                  "rank": 5.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Granada",
-                "id": "3747",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 5.0,
-                  "pointDifferential": 6.0,
-                  "points": 32.0,
-                  "ties": 5.0,
-                  "wins": 9.0,
-                  "rank": 6.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Girona",
-                "id": "9812",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 6.0,
-                  "pointDifferential": 11.0,
-                  "points": 31.0,
-                  "ties": 4.0,
-                  "wins": 9.0,
-                  "rank": 7.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Córdoba",
-                "id": "8447",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 7.0,
-                  "pointDifferential": 5.0,
-                  "points": 30.0,
-                  "ties": 3.0,
-                  "wins": 9.0,
-                  "rank": 8.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Real Valladolid",
-                "id": "95",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 7.0,
-                  "pointDifferential": 4.0,
-                  "points": 28.0,
-                  "ties": 4.0,
-                  "wins": 8.0,
-                  "rank": 9.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Sporting Gijón",
-                "id": "3788",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 7.0,
-                  "pointDifferential": -1.0,
-                  "points": 28.0,
-                  "ties": 4.0,
-                  "wins": 8.0,
-                  "rank": 10.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Las Palmas",
-                "id": "98",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 8.0,
-                  "pointDifferential": -2.0,
-                  "points": 27.0,
-                  "ties": 3.0,
-                  "wins": 8.0,
-                  "rank": 11.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Real Oviedo",
-                "id": "92",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 7.0,
-                  "pointDifferential": -1.0,
-                  "points": 26.0,
-                  "ties": 5.0,
-                  "wins": 7.0,
-                  "rank": 12.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "CD Sabadell",
-                "id": "11487",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 4.0,
-                  "pointDifferential": 0.0,
-                  "points": 25.0,
-                  "ties": 10.0,
-                  "wins": 5.0,
-                  "rank": 13.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Tenerife",
-                "id": "245",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 5.0,
-                  "pointDifferential": -3.0,
-                  "points": 24.0,
-                  "ties": 9.0,
-                  "wins": 5.0,
-                  "rank": 14.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Eldense",
-                "id": "7320",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 9.0,
-                  "pointDifferential": -4.0,
-                  "points": 24.0,
-                  "ties": 3.0,
-                  "wins": 7.0,
-                  "rank": 15.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "FC Andorra",
-                "id": "20179",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 10.0,
-                  "pointDifferential": -7.0,
-                  "points": 23.0,
-                  "ties": 2.0,
-                  "wins": 7.0,
-                  "rank": 16.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Leganés",
-                "id": "17534",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 9.0,
-                  "pointDifferential": -13.0,
-                  "points": 20.0,
-                  "ties": 5.0,
-                  "wins": 5.0,
-                  "rank": 17.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Albacete",
-                "id": "2737",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 10.0,
-                  "pointDifferential": -7.0,
-                  "points": 19.0,
-                  "ties": 4.0,
-                  "wins": 5.0,
-                  "rank": 18.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Real Sociedad II",
-                "id": "20983",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 10.0,
-                  "pointDifferential": -11.0,
-                  "points": 17.0,
-                  "ties": 5.0,
-                  "wins": 4.0,
-                  "rank": 19.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "RC Celta Fortuna",
-                "id": "131858",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 9.0,
-                  "pointDifferential": -10.0,
-                  "points": 16.0,
-                  "ties": 7.0,
-                  "wins": 3.0,
-                  "rank": 20.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Cádiz",
-                "id": "3842",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 10.0,
-                  "pointDifferential": -3.0,
-                  "points": 15.0,
-                  "ties": 6.0,
-                  "wins": 3.0,
-                  "rank": 21.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Ceuta",
-                "id": "5404",
-                "stats": {
-                  "gamesPlayed": 19.0,
-                  "losses": 14.0,
-                  "pointDifferential": -27.0,
-                  "points": 7.0,
-                  "ties": 4.0,
-                  "wins": 1.0,
-                  "rank": 22.0,
-                  "overall": null
-                }
+            "time": {
+              "utcTime": "2027-05-02T00:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sabadell-vs-girona/157nfv#5868797",
+            "league": {
+              "name": "LaLiga2",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/laliga2"
+            },
+            "home": {
+              "name": "Sabadell",
+              "id": "4033"
+            },
+            "status": {
+              "utcTime": "2027-05-02T00:00:00.000Z",
+              "timezone": "UTC",
+              "started": false,
+              "cancelled": false,
+              "finished": false
+            },
+            "finished": false,
+            "away": {
+              "name": "Girona",
+              "id": "7732"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2021-03-31T17:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sabadell-vs-girona/157nfv#3424789",
+            "league": {
+              "name": "LaLiga2",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/laliga2"
+            },
+            "home": {
+              "name": "Sabadell",
+              "id": "4033"
+            },
+            "status": {
+              "utcTime": "2021-03-31T17:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
               }
-            ]
+            },
+            "finished": false,
+            "away": {
+              "name": "Girona",
+              "id": "7732"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2021-01-04T17:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sabadell-vs-girona/157nfv#3424642",
+            "league": {
+              "name": "LaLiga2",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/laliga2"
+            },
+            "home": {
+              "name": "Girona",
+              "id": "7732"
+            },
+            "status": {
+              "utcTime": "2021-01-04T17:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Sabadell",
+              "id": "4033"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2018-08-02T18:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sabadell-vs-girona/157nfv#2842563",
+            "league": {
+              "name": "Club Friendlies",
+              "id": "489",
+              "pageUrl": "/leagues/489/overview/club-friendlies"
+            },
+            "home": {
+              "name": "Sabadell",
+              "id": "4033"
+            },
+            "status": {
+              "utcTime": "2018-08-02T18:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Girona",
+              "id": "7732"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2015-03-22T16:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sabadell-vs-girona/157nfv#1780899",
+            "league": {
+              "name": "Segunda Division",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/segunda-division"
+            },
+            "home": {
+              "name": "Girona",
+              "id": "7732"
+            },
+            "status": {
+              "utcTime": "2015-03-22T16:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Sabadell",
+              "id": "4033"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2014-10-18T18:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sabadell-vs-girona/157nfv#1780668",
+            "league": {
+              "name": "Segunda Division",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/segunda-division"
+            },
+            "home": {
+              "name": "Sabadell",
+              "id": "4033"
+            },
+            "status": {
+              "utcTime": "2014-10-18T18:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Girona",
+              "id": "7732"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2014-03-08T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sabadell-vs-girona/157nfv#1506601",
+            "league": {
+              "name": "Segunda Division",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/segunda-division"
+            },
+            "home": {
+              "name": "Sabadell",
+              "id": "4033"
+            },
+            "status": {
+              "utcTime": "2014-03-08T19:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "4 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Girona",
+              "id": "7732"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2013-10-06T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sabadell-vs-girona/157nfv#1506390",
+            "league": {
+              "name": "Segunda Division",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/segunda-division"
+            },
+            "home": {
+              "name": "Girona",
+              "id": "7732"
+            },
+            "status": {
+              "utcTime": "2013-10-06T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Sabadell",
+              "id": "4033"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2013-01-19T17:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sabadell-vs-girona/157nfv#1260609",
+            "league": {
+              "name": "Segunda Division",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/segunda-division"
+            },
+            "home": {
+              "name": "Sabadell",
+              "id": "4033"
+            },
+            "status": {
+              "utcTime": "2013-01-19T17:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "4 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Girona",
+              "id": "7732"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2012-08-18T17:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sabadell-vs-girona/157nfv#1260344",
+            "league": {
+              "name": "Segunda Division",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/segunda-division"
+            },
+            "home": {
+              "name": "Girona",
+              "id": "7732"
+            },
+            "status": {
+              "utcTime": "2012-08-18T17:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Sabadell",
+              "id": "4033"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2012-04-21T16:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sabadell-vs-girona/157nfv#1052620",
+            "league": {
+              "name": "Segunda Division",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/segunda-division"
+            },
+            "home": {
+              "name": "Sabadell",
+              "id": "4033"
+            },
+            "status": {
+              "utcTime": "2012-04-21T16:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 3",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Girona",
+              "id": "7732"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2011-11-19T17:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/sabadell-vs-girona/157nfv#1052257",
+            "league": {
+              "name": "Segunda Division",
+              "id": "140",
+              "pageUrl": "/leagues/140/overview/segunda-division"
+            },
+            "home": {
+              "name": "Girona",
+              "id": "7732"
+            },
+            "status": {
+              "utcTime": "2011-11-19T17:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Sabadell",
+              "id": "4033"
+            }
           }
         ]
       },
-      "form": [
-        {
-          "team": "Girona",
-          "events": [
-            {
-              "id": "401936417",
-              "date": "2026-12-01T18:30Z",
-              "opponent": "Huesca",
-              "score": "3-2",
-              "result": "W"
+      "table": {
+        "leagueId": "140",
+        "url": "https://data.fotmob.com/historic/140/season/1000002232/table.fot.gz",
+        "teams": [
+          7732,
+          4033
+        ],
+        "tournamentNameForUrl": "LaLiga2",
+        "parentLeagueId": 140,
+        "countryCode": "ESP"
+      },
+      "top_players": {
+        "homeTopPlayers": [],
+        "awayTopPlayers": []
+      },
+      "team_form": [
+        [
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/96925.png",
+            "linkToMatch": "/matches/girona-vs-sd-huesca/2ikojfa#1000024657",
+            "date": {
+              "utcTime": "2026-12-01T18:30:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401883097",
-              "date": "2026-12-06T20:00Z",
-              "opponent": "Real Valladolid",
-              "score": "2-0",
-              "result": "W"
+            "teamPageUrl": "/teams/96925/overview/sd-huesca",
+            "tooltipText": {
+              "utcTime": "2026-12-01T18:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "SD Huesca",
+              "homeTeamId": 96925,
+              "homeScore": "2",
+              "awayTeam": "Girona",
+              "awayTeamId": 7732,
+              "awayScore": "3"
             },
-            {
-              "id": "401883090",
-              "date": "2026-12-13T15:15Z",
-              "opponent": "Granada",
-              "score": "0-0",
-              "result": "D"
+            "score": "2 - 3",
+            "home": {
+              "id": "96925",
+              "name": "SD Huesca",
+              "isOurTeam": false
             },
-            {
-              "id": "401938085",
-              "date": "2026-12-16T18:00Z",
-              "opponent": "Alavés",
-              "score": "3-0",
-              "result": "L"
-            },
-            {
-              "id": "401883084",
-              "date": "2026-12-19T17:30Z",
-              "opponent": "Burgos",
-              "score": "3-1",
-              "result": "L"
+            "away": {
+              "id": "7732",
+              "name": "Girona",
+              "isOurTeam": true
             }
-          ]
-        },
-        {
-          "team": "CD Sabadell",
-          "events": [
-            {
-              "id": "401883102",
-              "date": "2026-11-27T19:30Z",
-              "opponent": "Leganés",
-              "score": "0-0",
-              "result": "D"
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10281.png",
+            "linkToMatch": "/matches/girona-vs-real-valladolid/2olljb#5868575",
+            "date": {
+              "utcTime": "2026-12-06T20:00:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401936402",
-              "date": "2026-12-02T19:00Z",
-              "opponent": "Sporting Gijón",
-              "score": "3-0",
-              "result": "L"
+            "teamPageUrl": "/teams/10281/overview/real-valladolid",
+            "tooltipText": {
+              "utcTime": "2026-12-06T20:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Girona",
+              "homeTeamId": 7732,
+              "homeScore": "2",
+              "awayTeam": "Real Valladolid",
+              "awayTeamId": 10281,
+              "awayScore": "0"
             },
-            {
-              "id": "401882291",
-              "date": "2026-12-05T15:15Z",
-              "opponent": "Eibar",
-              "score": "0-0",
-              "result": "D"
+            "score": "2 - 0",
+            "home": {
+              "id": "7732",
+              "name": "Girona",
+              "isOurTeam": true
             },
-            {
-              "id": "401883093",
-              "date": "2026-12-12T15:15Z",
-              "opponent": "Cádiz",
-              "score": "2-2",
-              "result": "D"
-            },
-            {
-              "id": "401883082",
-              "date": "2026-12-19T13:00Z",
-              "opponent": "Las Palmas",
-              "score": "2-1",
-              "result": "W"
+            "away": {
+              "id": "10281",
+              "name": "Real Valladolid",
+              "isOurTeam": false
             }
-          ]
-        }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7878.png",
+            "linkToMatch": "/matches/girona-vs-granada/20jped#5868585",
+            "date": {
+              "utcTime": "2026-12-13T15:15:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/7878/overview/granada",
+            "tooltipText": {
+              "utcTime": "2026-12-13T15:15:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Granada",
+              "homeTeamId": 7878,
+              "homeScore": "0",
+              "awayTeam": "Girona",
+              "awayTeamId": 7732,
+              "awayScore": "0"
+            },
+            "score": "0 - 0",
+            "home": {
+              "id": "7878",
+              "name": "Granada",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "7732",
+              "name": "Girona",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9866.png",
+            "linkToMatch": "/matches/girona-vs-deportivo-alaves/2k79ez#1000025110",
+            "date": {
+              "utcTime": "2026-12-16T18:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9866/overview/deportivo-alaves",
+            "tooltipText": {
+              "utcTime": "2026-12-16T18:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Girona",
+              "homeTeamId": 7732,
+              "homeScore": "0",
+              "awayTeam": "Deportivo Alavés",
+              "awayTeamId": 9866,
+              "awayScore": "3"
+            },
+            "score": "0 - 3",
+            "home": {
+              "id": "7732",
+              "name": "Girona",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "9866",
+              "name": "Deportivo Alavés",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7876.png",
+            "linkToMatch": "/matches/girona-vs-burgos-cf/20j1b4#5868594",
+            "date": {
+              "utcTime": "2026-12-19T17:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/7876/overview/burgos-cf",
+            "tooltipText": {
+              "utcTime": "2026-12-19T17:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Burgos CF",
+              "homeTeamId": 7876,
+              "homeScore": "3",
+              "awayTeam": "Girona",
+              "awayTeamId": 7732,
+              "awayScore": "1"
+            },
+            "score": "3 - 1",
+            "home": {
+              "id": "7876",
+              "name": "Burgos CF",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "7732",
+              "name": "Girona",
+              "isOurTeam": true
+            }
+          }
+        ],
+        [
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7854.png",
+            "linkToMatch": "/matches/sabadell-vs-leganes/162kty#5868564",
+            "date": {
+              "utcTime": "2026-11-27T19:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/7854/overview/leganes",
+            "tooltipText": {
+              "utcTime": "2026-11-27T19:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Leganés",
+              "homeTeamId": 7854,
+              "homeScore": "0",
+              "awayTeam": "Sabadell",
+              "awayTeamId": 4033,
+              "awayScore": "0"
+            },
+            "score": "0 - 0",
+            "home": {
+              "id": "7854",
+              "name": "Leganés",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "4033",
+              "name": "Sabadell",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9869.png",
+            "linkToMatch": "/matches/sabadell-vs-sporting-gijon/1ljjbq#1000024656",
+            "date": {
+              "utcTime": "2026-12-02T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9869/overview/sporting-gijon",
+            "tooltipText": {
+              "utcTime": "2026-12-02T19:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Sabadell",
+              "homeTeamId": 4033,
+              "homeScore": "0",
+              "awayTeam": "Sporting Gijón",
+              "awayTeamId": 9869,
+              "awayScore": "3"
+            },
+            "score": "0 - 3",
+            "home": {
+              "id": "4033",
+              "name": "Sabadell",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "9869",
+              "name": "Sporting Gijón",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8372.png",
+            "linkToMatch": "/matches/sabadell-vs-eibar/19tg2z#5868577",
+            "date": {
+              "utcTime": "2026-12-05T15:15:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8372/overview/eibar",
+            "tooltipText": {
+              "utcTime": "2026-12-05T15:15:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Sabadell",
+              "homeTeamId": 4033,
+              "homeScore": "0",
+              "awayTeam": "Eibar",
+              "awayTeamId": 8372,
+              "awayScore": "0"
+            },
+            "score": "0 - 0",
+            "home": {
+              "id": "4033",
+              "name": "Sabadell",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8372",
+              "name": "Eibar",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8385.png",
+            "linkToMatch": "/matches/sabadell-vs-cadiz/19wwlg#5868581",
+            "date": {
+              "utcTime": "2026-12-12T15:15:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8385/overview/cadiz",
+            "tooltipText": {
+              "utcTime": "2026-12-12T15:15:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Cádiz",
+              "homeTeamId": 8385,
+              "homeScore": "2",
+              "awayTeam": "Sabadell",
+              "awayTeamId": 4033,
+              "awayScore": "2"
+            },
+            "score": "2 - 2",
+            "home": {
+              "id": "8385",
+              "name": "Cádiz",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "4033",
+              "name": "Sabadell",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8306.png",
+            "linkToMatch": "/matches/sabadell-vs-las-palmas/19bxy8#5868599",
+            "date": {
+              "utcTime": "2026-12-19T13:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8306/overview/las-palmas",
+            "tooltipText": {
+              "utcTime": "2026-12-19T13:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Sabadell",
+              "homeTeamId": 4033,
+              "homeScore": "2",
+              "awayTeam": "Las Palmas",
+              "awayTeamId": 8306,
+              "awayScore": "1"
+            },
+            "score": "2 - 1",
+            "home": {
+              "id": "4033",
+              "name": "Sabadell",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8306",
+              "name": "Las Palmas",
+              "isOurTeam": false
+            }
+          }
+        ]
       ],
-      "injuries": null
-    }
-  },
-  "_meta": {
-    "enricher": "v2-365scores-espn-only",
-    "scanned_at": "2026-12-31T03:01:20.605091+00:00",
-    "missing_fields": [
-      "lineup",
-      "score",
-      "injuries"
-    ]
+      "events": {
+        "ongoing": true,
+        "events": [],
+        "eventTypes": [
+          "Injuries",
+          "InternationalDuty"
+        ],
+        "penaltyShootoutEvents": null
+      }
+    },
+    "sofascore": null,
+    "scores365": null
   }
 }

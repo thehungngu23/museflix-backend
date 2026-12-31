@@ -4,594 +4,223 @@
   "home": "Barnsley",
   "away": "Notts County",
   "sources": {
-    "scores365": null,
-    "espn": {
-      "espn_id": "401880024",
-      "league": "eng.3",
-      "score": null,
-      "lineups": null,
-      "statistics": [
-        {
-          "team": "Barnsley",
-          "homeAway": "home",
-          "statistics": [
-            {
-              "name": "goalDifference",
-              "displayValue": "-13"
-            },
-            {
-              "name": "totalGoals",
-              "displayValue": "27"
-            },
-            {
-              "name": "goalAssists",
-              "displayValue": "17"
-            },
-            {
-              "name": "goalsConceded",
-              "displayValue": "40"
-            }
-          ]
-        },
-        {
-          "team": "Notts County",
-          "homeAway": "away",
-          "statistics": [
-            {
-              "name": "goalDifference",
-              "displayValue": "5"
-            },
-            {
-              "name": "totalGoals",
-              "displayValue": "23"
-            },
-            {
-              "name": "goalAssists",
-              "displayValue": "16"
-            },
-            {
-              "name": "goalsConceded",
-              "displayValue": "18"
-            }
-          ]
-        }
-      ],
-      "h2h": [
-        {
-          "title": "Barnsley vs. Notts County",
-          "summary": "NCO leads series 2-1-2",
-          "events": [
-            {
-              "id": "755808",
-              "date": "2025-09-30T18:00:00Z",
-              "competitors": [
-                {
-                  "team": "Notts County",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": true
-                },
-                {
-                  "team": "Barnsley",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "527969",
-              "date": "2018-11-10T15:00:00Z",
-              "competitors": [
-                {
-                  "team": "Barnsley",
-                  "homeAway": "home",
-                  "score": "4",
-                  "winner": true
-                },
-                {
-                  "team": "Notts County",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "394271",
-              "date": "2015-04-14T18:45:00Z",
-              "competitors": [
-                {
-                  "team": "Notts County",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": false
-                },
-                {
-                  "team": "Barnsley",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "393918",
-              "date": "2014-10-21T18:45:00Z",
-              "competitors": [
-                {
-                  "team": "Barnsley",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": false
-                },
-                {
-                  "team": "Notts County",
-                  "homeAway": "away",
-                  "score": "3",
-                  "winner": true
-                }
-              ]
-            },
-            {
-              "id": "108889",
-              "date": "2004-01-31T15:00:00Z",
-              "competitors": [
-                {
-                  "team": "Notts County",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": false
-                },
-                {
-                  "team": "Barnsley",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "table": {
-        "header": "English League One Standings",
-        "groups": [
+    "fotmob": {
+      "match_id": 5837812,
+      "lineup": null,
+      "stats": null,
+      "h2h": {
+        "summary": [
+          0,
+          2,
+          3
+        ],
+        "matches": [
           {
-            "name": null,
-            "entries": [
-              {
-                "team": "Stockport County",
-                "id": "400",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 5.0,
-                  "pointDifferential": 22.0,
-                  "points": 43.0,
-                  "ties": 4.0,
-                  "wins": 13.0,
-                  "rank": 1.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Huddersfield Town",
-                "id": "335",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 2.0,
-                  "pointDifferential": 19.0,
-                  "points": 43.0,
-                  "ties": 7.0,
-                  "wins": 12.0,
-                  "rank": 2.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Oxford United",
-                "id": "311",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 4.0,
-                  "pointDifferential": 12.0,
-                  "points": 40.0,
-                  "ties": 7.0,
-                  "wins": 11.0,
-                  "rank": 3.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Luton Town",
-                "id": "301",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 5.0,
-                  "pointDifferential": 14.0,
-                  "points": 38.0,
-                  "ties": 5.0,
-                  "wins": 11.0,
-                  "rank": 4.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Bradford City",
-                "id": "387",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 4.0,
-                  "pointDifferential": 8.0,
-                  "points": 37.0,
-                  "ties": 7.0,
-                  "wins": 10.0,
-                  "rank": 5.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Reading",
-                "id": "338",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 8.0,
-                  "pointDifferential": 15.0,
-                  "points": 34.0,
-                  "ties": 4.0,
-                  "wins": 10.0,
-                  "rank": 6.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Milton Keynes Dons",
-                "id": "390",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 4.0,
-                  "pointDifferential": 10.0,
-                  "points": 34.0,
-                  "ties": 10.0,
-                  "wins": 8.0,
-                  "rank": 7.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Leicester City",
-                "id": "375",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 6.0,
-                  "pointDifferential": 6.0,
-                  "points": 33.0,
-                  "ties": 6.0,
-                  "wins": 9.0,
-                  "rank": 8.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Cambridge United",
-                "id": "351",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 6.0,
-                  "pointDifferential": -2.0,
-                  "points": 33.0,
-                  "ties": 6.0,
-                  "wins": 9.0,
-                  "rank": 9.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Sheffield Wednesday",
-                "id": "399",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 6.0,
-                  "pointDifferential": 11.0,
-                  "points": 32.0,
-                  "ties": 8.0,
-                  "wins": 8.0,
-                  "rank": 10.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Notts County",
-                "id": "340",
-                "stats": {
-                  "gamesPlayed": 20.0,
-                  "losses": 5.0,
-                  "pointDifferential": 5.0,
-                  "points": 29.0,
-                  "ties": 8.0,
-                  "wins": 7.0,
-                  "rank": 11.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Plymouth Argyle",
-                "id": "307",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 9.0,
-                  "pointDifferential": -3.0,
-                  "points": 29.0,
-                  "ties": 5.0,
-                  "wins": 8.0,
-                  "rank": 12.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Leyton Orient",
-                "id": "309",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 9.0,
-                  "pointDifferential": 6.0,
-                  "points": 28.0,
-                  "ties": 4.0,
-                  "wins": 8.0,
-                  "rank": 13.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Wycombe Wanderers",
-                "id": "344",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 6.0,
-                  "pointDifferential": 0.0,
-                  "points": 27.0,
-                  "ties": 9.0,
-                  "wins": 6.0,
-                  "rank": 14.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Doncaster Rovers",
-                "id": "279",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 9.0,
-                  "pointDifferential": -5.0,
-                  "points": 26.0,
-                  "ties": 5.0,
-                  "wins": 7.0,
-                  "rank": 15.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Burton Albion",
-                "id": "2567",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 9.0,
-                  "pointDifferential": -10.0,
-                  "points": 25.0,
-                  "ties": 7.0,
-                  "wins": 6.0,
-                  "rank": 16.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Wigan Athletic",
-                "id": "350",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 10.0,
-                  "pointDifferential": -9.0,
-                  "points": 24.0,
-                  "ties": 6.0,
-                  "wins": 6.0,
-                  "rank": 17.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Stevenage",
-                "id": "285",
-                "stats": {
-                  "gamesPlayed": 20.0,
-                  "losses": 8.0,
-                  "pointDifferential": -4.0,
-                  "points": 22.0,
-                  "ties": 7.0,
-                  "wins": 5.0,
-                  "rank": 18.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Mansfield Town",
-                "id": "304",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 9.0,
-                  "pointDifferential": -9.0,
-                  "points": 22.0,
-                  "ties": 7.0,
-                  "wins": 5.0,
-                  "rank": 19.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Peterborough United",
-                "id": "342",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 10.0,
-                  "pointDifferential": -13.0,
-                  "points": 22.0,
-                  "ties": 7.0,
-                  "wins": 5.0,
-                  "rank": 20.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "AFC Wimbledon",
-                "id": "3802",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 11.0,
-                  "pointDifferential": -19.0,
-                  "points": 20.0,
-                  "ties": 5.0,
-                  "wins": 5.0,
-                  "rank": 21.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Barnsley",
-                "id": "397",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 12.0,
-                  "pointDifferential": -13.0,
-                  "points": 18.0,
-                  "ties": 6.0,
-                  "wins": 4.0,
-                  "rank": 22.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Bromley",
-                "id": "3129",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 11.0,
-                  "pointDifferential": -27.0,
-                  "points": 18.0,
-                  "ties": 6.0,
-                  "wins": 4.0,
-                  "rank": 23.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Blackpool",
-                "id": "346",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 12.0,
-                  "pointDifferential": -14.0,
-                  "points": 15.0,
-                  "ties": 6.0,
-                  "wins": 3.0,
-                  "rank": 24.0,
-                  "overall": null
-                }
+            "time": {
+              "utcTime": "2026-10-10T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/barnsley-vs-stockport-county/2rldo6#5837205",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "Stockport County",
+              "id": "10007"
+            },
+            "status": {
+              "utcTime": "2026-10-10T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
               }
-            ]
+            },
+            "finished": false,
+            "away": {
+              "name": "Barnsley",
+              "id": "8283"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2026-05-02T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/barnsley-vs-stockport-county/2rldo6#4826118",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "Barnsley",
+              "id": "8283"
+            },
+            "status": {
+              "utcTime": "2026-05-02T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 3",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Stockport County",
+              "id": "10007"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-11-29T12:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/barnsley-vs-stockport-county/2rldo6#4825790",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "Stockport County",
+              "id": "10007"
+            },
+            "status": {
+              "utcTime": "2025-11-29T12:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Barnsley",
+              "id": "8283"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-02-08T12:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/barnsley-vs-stockport-county/2rldo6#4520150",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "Stockport County",
+              "id": "10007"
+            },
+            "status": {
+              "utcTime": "2025-02-08T12:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Barnsley",
+              "id": "8283"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2024-09-28T18:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/barnsley-vs-stockport-county/2rldo6#4519853",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "Barnsley",
+              "id": "8283"
+            },
+            "status": {
+              "utcTime": "2024-09-28T18:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Stockport County",
+              "id": "10007"
+            }
           }
         ]
       },
-      "form": [
-        {
-          "team": "Barnsley",
-          "events": [
-            {
-              "id": "401880063",
-              "date": "2026-12-12T15:00Z",
-              "opponent": "Peterborough United",
-              "score": "0-0",
-              "result": "D"
-            },
-            {
-              "id": "401880825",
-              "date": "2026-12-15T19:45Z",
-              "opponent": "Milton Keynes Dons",
-              "score": "1-1",
-              "result": "D"
-            },
-            {
-              "id": "401880060",
-              "date": "2026-12-19T12:30Z",
-              "opponent": "Huddersfield Town",
-              "score": "4-3",
-              "result": "L"
-            },
-            {
-              "id": "401880043",
-              "date": "2026-12-26T15:00Z",
-              "opponent": "Mansfield Town",
-              "score": "3-1",
-              "result": "W"
-            },
-            {
-              "id": "401880036",
-              "date": "2026-12-29T19:45Z",
-              "opponent": "Burton Albion",
-              "score": "4-1",
-              "result": "W"
-            }
-          ]
-        },
-        {
-          "team": "Notts County",
-          "events": [
-            {
-              "id": "401880818",
-              "date": "2026-12-15T19:45Z",
-              "opponent": "Peterborough United",
-              "score": "4-1",
-              "result": "W"
-            },
-            {
-              "id": "401880056",
-              "date": "2026-12-19T15:00Z",
-              "opponent": "Leyton Orient",
-              "score": "1-0",
-              "result": "W"
-            },
-            {
-              "id": "401936575",
-              "date": "2026-12-22T19:00Z",
-              "opponent": "Blackpool",
-              "score": "2-2",
-              "result": "L"
-            },
-            {
-              "id": "401880041",
-              "date": "2026-12-26T15:00Z",
-              "opponent": "Cambridge United",
-              "score": "2-0",
-              "result": "W"
-            },
-            {
-              "id": "401880028",
-              "date": "2026-12-29T19:45Z",
-              "opponent": "Wigan Athletic",
-              "score": "1-1",
-              "result": "D"
-            }
-          ]
-        }
-      ],
-      "injuries": null
-    }
-  },
-  "_meta": {
-    "enricher": "v2-365scores-espn-only",
-    "scanned_at": "2026-12-31T03:01:01.548837+00:00",
-    "missing_fields": [
-      "lineup",
-      "score",
-      "injuries"
-    ]
+      "table": {
+        "leagueId": "108",
+        "url": "https://data.fotmob.com/historic/108/season/1000000503/table.fot.gz",
+        "teams": [
+          8283,
+          10007
+        ],
+        "tournamentNameForUrl": "League One",
+        "parentLeagueId": 108,
+        "countryCode": "ENG"
+      },
+      "top_players": {
+        "homeTopPlayers": [],
+        "awayTopPlayers": []
+      },
+      "team_form": null,
+      "events": {
+        "ongoing": true,
+        "events": [],
+        "eventTypes": [],
+        "penaltyShootoutEvents": null
+      }
+    },
+    "sofascore": null,
+    "scores365": null
   }
 }

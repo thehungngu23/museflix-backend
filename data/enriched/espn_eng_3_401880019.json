@@ -4,594 +4,1769 @@
   "home": "Plymouth Argyle",
   "away": "Luton Town",
   "sources": {
-    "scores365": null,
-    "espn": {
-      "espn_id": "401880019",
-      "league": "eng.3",
-      "score": null,
-      "lineups": null,
-      "statistics": [
-        {
-          "team": "Plymouth Argyle",
-          "homeAway": "home",
-          "statistics": [
+    "fotmob": {
+      "match_id": 5837357,
+      "lineup": {
+        "matchId": 5837357,
+        "lineupType": "lastStarting11",
+        "source": "lastStartingLineups",
+        "availableFilters": [
+          "marketValue",
+          "age",
+          "country"
+        ],
+        "homeTeam": {
+          "id": 8401,
+          "name": "Plymouth Argyle",
+          "formation": "3-4-1-2",
+          "starters": [
             {
-              "name": "goalDifference",
-              "displayValue": "-3"
+              "id": 1335694,
+              "age": 25,
+              "optaId": "547747",
+              "name": "Murphy Cooper",
+              "positionId": 11,
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "1",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.1,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.1,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 419472,
+              "firstName": "Murphy",
+              "lastName": "Cooper",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "name": "totalGoals",
-              "displayValue": "29"
+              "id": 959774,
+              "age": 25,
+              "optaId": "450331",
+              "name": "Mathias Ross",
+              "positionId": 33,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "2",
+              "isCaptain": true,
+              "countryName": "Denmark",
+              "countryCode": "DEN",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.79,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.21,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.29
+              },
+              "marketValue": 552194,
+              "firstName": "Mathias",
+              "lastName": "Ross",
+              "nationalTeamId": 8238,
+              "rankings": null
             },
             {
-              "name": "goalAssists",
-              "displayValue": "17"
+              "id": 882882,
+              "age": 27,
+              "optaId": "250380",
+              "name": "Alex Hartridge",
+              "positionId": 35,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "22",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.29
+              },
+              "marketValue": 333696,
+              "firstName": "Alex",
+              "lastName": "Hartridge",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "32"
+              "id": 967390,
+              "age": 26,
+              "optaId": "433191",
+              "name": "Jack MacKenzie",
+              "positionId": 37,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "3",
+              "countryName": "Scotland",
+              "countryCode": "SCO",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.21,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.79,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.29
+              },
+              "marketValue": 501167,
+              "firstName": "Jack",
+              "lastName": "MacKenzie",
+              "nationalTeamId": 8498,
+              "rankings": null
+            },
+            {
+              "id": 1075519,
+              "age": 25,
+              "optaId": "232858",
+              "name": "Matthew Sorinola",
+              "positionId": 62,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "29",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 315718,
+              "firstName": "Matthew",
+              "lastName": "Sorinola",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1385467,
+              "age": 24,
+              "optaId": "461377",
+              "name": "Malachi Boateng",
+              "positionId": 64,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "6",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 521645,
+              "firstName": "Malachi",
+              "lastName": "Boateng",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 962026,
+              "age": 25,
+              "optaId": "448791",
+              "name": "Harvey White",
+              "positionId": 66,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "7",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 673281,
+              "firstName": "Harvey",
+              "lastName": "White",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 2336424,
+              "age": 17,
+              "optaId": "695087",
+              "name": "Jared Rendle",
+              "positionId": 68,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "42",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "firstName": "Jared",
+              "lastName": "Rendle",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 748520,
+              "age": 28,
+              "optaId": "226847",
+              "name": "Tyreeq Bakinson",
+              "positionId": 85,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "19",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 274755,
+              "firstName": "Tyreeq",
+              "lastName": "Bakinson",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1370500,
+              "age": 24,
+              "optaId": "490180",
+              "name": "Aribim Pepple",
+              "positionId": 104,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "27",
+              "countryName": "Canada",
+              "countryCode": "CAN",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.7,
+                "height": 0.25,
+                "width": 0.26
+              },
+              "verticalLayout": {
+                "x": 0.3,
+                "y": 0.87,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 507585,
+              "firstName": "Aribim",
+              "lastName": "Pepple",
+              "nationalTeamId": 5810,
+              "rankings": null
+            },
+            {
+              "id": 795404,
+              "age": 29,
+              "optaId": "235649",
+              "name": "Will Evans",
+              "positionId": 106,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "9",
+              "countryName": "Wales",
+              "countryCode": "WAL",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.3,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.7,
+                "y": 0.87,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 498138,
+              "firstName": "Will",
+              "lastName": "Evans",
+              "nationalTeamId": 5790,
+              "rankings": null
             }
-          ]
+          ],
+          "coach": {
+            "id": 1047346,
+            "age": 55,
+            "optaId": "3",
+            "name": "Kevin Nancekivell",
+            "countryName": "England",
+            "countryCode": "ENG",
+            "firstName": "Kevin",
+            "lastName": "Nancekivell",
+            "nationalTeamId": 8491,
+            "primaryTeamId": 8401,
+            "primaryTeamName": "Plymouth Argyle",
+            "usualPlayingPositionId": null,
+            "isCoach": true
+          },
+          "subs": [
+            {
+              "id": 1310631,
+              "age": 22,
+              "optaId": "518504",
+              "name": "James Storer",
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "21",
+              "countryName": "Republic of Ireland",
+              "countryCode": "IRL",
+              "marketValue": 366008,
+              "firstName": "James",
+              "lastName": "Storer",
+              "nationalTeamId": 5791,
+              "rankings": null
+            },
+            {
+              "id": 865934,
+              "age": 30,
+              "optaId": "204137",
+              "name": "Wes Harding",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "45",
+              "countryName": "Jamaica",
+              "countryCode": "JAM",
+              "marketValue": 575122,
+              "firstName": "Wes",
+              "lastName": "Harding",
+              "nationalTeamId": 5806,
+              "rankings": null
+            },
+            {
+              "id": 1330873,
+              "age": 22,
+              "optaId": "535264",
+              "name": "Bradley Ibrahim",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "23",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 658874,
+              "firstName": "Bradley",
+              "lastName": "Ibrahim",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1108610,
+              "age": 24,
+              "optaId": "456966",
+              "name": "Caleb Watts",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "17",
+              "countryName": "Australia",
+              "countryCode": "AUS",
+              "marketValue": 350384,
+              "firstName": "Caleb",
+              "lastName": "Watts",
+              "nationalTeamId": 6716,
+              "rankings": null
+            },
+            {
+              "id": 1798718,
+              "age": 18,
+              "optaId": "695080",
+              "name": "Sebastian Campbell",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "38",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "firstName": "Sebastian",
+              "lastName": "Campbell",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 940605,
+              "age": 25,
+              "optaId": "223339",
+              "name": "Xavier Amaechi",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "10",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 314165,
+              "firstName": "Xavier",
+              "lastName": "Amaechi",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1407205,
+              "age": 20,
+              "optaId": "563935",
+              "name": "Oliver Irow",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "14",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 609085,
+              "firstName": "Oliver",
+              "lastName": "Irow",
+              "nationalTeamId": 8491,
+              "rankings": null
+            }
+          ],
+          "averageStarterAge": 25.5,
+          "totalStarterMarketValue": 4597651,
+          "lastMatch": {
+            "matchId": 5837345,
+            "homeTeamId": 8401,
+            "awayTeamId": 8645,
+            "homeTeamName": "Plymouth Argyle",
+            "awayTeamName": "Milton Keynes Dons",
+            "homeScore": 1,
+            "awayScore": 2,
+            "matchDate": "2026-12-29T20:45:00"
+          }
         },
-        {
-          "team": "Luton Town",
-          "homeAway": "away",
-          "statistics": [
+        "awayTeam": {
+          "id": 8346,
+          "name": "Luton Town",
+          "formation": "4-1-4-1",
+          "starters": [
             {
-              "name": "goalDifference",
-              "displayValue": "14"
+              "id": 239759,
+              "age": 35,
+              "optaId": "77818",
+              "name": "James Shea",
+              "positionId": 11,
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "1",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.1,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.1,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 124847,
+              "firstName": "James",
+              "lastName": "Shea",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "name": "totalGoals",
-              "displayValue": "43"
+              "id": 1118697,
+              "age": 27,
+              "optaId": "490121",
+              "name": "Isaiah Jones",
+              "positionId": 32,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "25",
+              "countryName": "Guyana",
+              "countryCode": "GUY",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 1226199,
+              "firstName": "Isaiah",
+              "lastName": "Jones",
+              "nationalTeamId": 6222,
+              "rankings": null
             },
             {
-              "name": "goalAssists",
-              "displayValue": "23"
+              "id": 630953,
+              "age": 29,
+              "optaId": "208904",
+              "name": "Mads Juel Andersen",
+              "positionId": 34,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "5",
+              "countryName": "Denmark",
+              "countryCode": "DEN",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 1076179,
+              "firstName": "Mads Juel",
+              "lastName": "Andersen",
+              "nationalTeamId": 8238,
+              "rankings": null
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "29"
+              "id": 954622,
+              "age": 28,
+              "optaId": "174944",
+              "name": "George Johnston",
+              "positionId": 36,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "6",
+              "countryName": "Scotland",
+              "countryCode": "SCO",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 440825,
+              "firstName": "George",
+              "lastName": "Johnston",
+              "nationalTeamId": 8498,
+              "rankings": null
+            },
+            {
+              "id": 1437880,
+              "age": 20,
+              "optaId": "611011",
+              "name": "Joseph Johnson",
+              "positionId": 38,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "12",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 518867,
+              "firstName": "Joseph",
+              "lastName": "Johnson",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 716230,
+              "age": 29,
+              "optaId": "180148",
+              "name": "Liam Walsh",
+              "positionId": 65,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "8",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 248732,
+              "firstName": "Liam",
+              "lastName": "Walsh",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1533539,
+              "age": 19,
+              "optaId": "628819",
+              "name": "Jake Richards",
+              "positionId": 82,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "7",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 595373,
+              "firstName": "Jake",
+              "lastName": "Richards",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1292838,
+              "age": 22,
+              "optaId": "504598",
+              "name": "Daniel Gore",
+              "positionId": 84,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "16",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.193
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 1128038,
+              "firstName": "Daniel",
+              "lastName": "Gore",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 259301,
+              "age": 33,
+              "optaId": "96784",
+              "name": "Jordan Clark",
+              "positionId": 86,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "18",
+              "isCaptain": true,
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 154334,
+              "firstName": "Jordan",
+              "lastName": "Clark",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1327325,
+              "age": 22,
+              "optaId": "565431",
+              "name": "Callum Marshall",
+              "positionId": 88,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "9",
+              "countryName": "Northern Ireland",
+              "countryCode": "NIR",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 1512774,
+              "firstName": "Callum",
+              "lastName": "Marshall",
+              "nationalTeamId": 10259,
+              "rankings": null
+            },
+            {
+              "id": 243132,
+              "age": 36,
+              "optaId": "92383",
+              "name": "Nahki Wells",
+              "positionId": 115,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "21",
+              "countryName": "Bermuda",
+              "countryCode": "BER",
+              "horizontalLayout": {
+                "x": 0.89,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.212
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.89,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 221890,
+              "firstName": "Nahki",
+              "lastName": "Wells",
+              "nationalTeamId": 5943,
+              "rankings": null
             }
-          ]
-        }
-      ],
-      "h2h": [
-        {
-          "title": "Plymouth Argyle vs. Luton Town",
-          "summary": "PLY leads series 3-1-1",
-          "events": [
+          ],
+          "coach": {
+            "id": 143793,
+            "age": 35,
+            "optaId": "18",
+            "name": "Jack Wilshere",
+            "countryName": "England",
+            "countryCode": "ENG",
+            "firstName": "Jack",
+            "lastName": "Wilshere",
+            "nationalTeamId": 8491,
+            "primaryTeamId": 8346,
+            "primaryTeamName": "Luton Town",
+            "usualPlayingPositionId": null,
+            "isCoach": true
+          },
+          "subs": [
             {
-              "id": "401856150",
-              "date": "2026-02-24T19:00:00Z",
-              "competitors": [
-                {
-                  "team": "Luton Town",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": true
-                },
-                {
-                  "team": "Plymouth Argyle",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
+              "id": 1881249,
+              "age": 18,
+              "optaId": "647595",
+              "name": "Lucas Thomas",
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "41",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "firstName": "Lucas",
+              "lastName": "Thomas",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "id": "745487",
-              "date": "2026-01-24T12:30:00Z",
-              "competitors": [
-                {
-                  "team": "Plymouth Argyle",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": true
-                },
-                {
-                  "team": "Luton Town",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
+              "id": 1111611,
+              "age": 25,
+              "optaId": "441024",
+              "name": "Harrison Ashby",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "33",
+              "countryName": "Scotland",
+              "countryCode": "SCO",
+              "marketValue": 637571,
+              "firstName": "Harrison",
+              "lastName": "Ashby",
+              "nationalTeamId": 8498,
+              "rankings": null
             },
             {
-              "id": "745242",
-              "date": "2025-09-13T14:00:00Z",
-              "competitors": [
-                {
-                  "team": "Luton Town",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": false
-                },
-                {
-                  "team": "Plymouth Argyle",
-                  "homeAway": "away",
-                  "score": "3",
-                  "winner": true
-                }
-              ]
+              "id": 683364,
+              "age": 28,
+              "optaId": "217583",
+              "name": "Hakeem Odoffin",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "2",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 244258,
+              "firstName": "Hakeem",
+              "lastName": "Odoffin",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "id": "707984",
-              "date": "2025-02-19T19:45:00Z",
-              "competitors": [
-                {
-                  "team": "Luton Town",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": false
-                },
-                {
-                  "team": "Plymouth Argyle",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
+              "id": 740171,
+              "age": 30,
+              "optaId": "160190",
+              "name": "Kasey Palmer",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "45",
+              "countryName": "Jamaica",
+              "countryCode": "JAM",
+              "marketValue": 427826,
+              "firstName": "Kasey",
+              "lastName": "Palmer",
+              "nationalTeamId": 5806,
+              "rankings": null
             },
             {
-              "id": "707702",
-              "date": "2024-09-27T19:00:00Z",
-              "competitors": [
-                {
-                  "team": "Plymouth Argyle",
-                  "homeAway": "home",
-                  "score": "3",
-                  "winner": true
-                },
-                {
-                  "team": "Luton Town",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
+              "id": 1211646,
+              "age": 21,
+              "optaId": "513588",
+              "name": "Jamie Donley",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "10",
+              "countryName": "Northern Ireland",
+              "countryCode": "NIR",
+              "marketValue": 1687145,
+              "firstName": "Jamie",
+              "lastName": "Donley",
+              "nationalTeamId": 10259,
+              "rankings": null
+            },
+            {
+              "id": 1096701,
+              "age": 24,
+              "optaId": "493839",
+              "name": "Shayden Morris",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "14",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "firstName": "Shayden",
+              "lastName": "Morris",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 488205,
+              "age": 31,
+              "optaId": "104532",
+              "name": "Devante Cole",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "44",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 193982,
+              "firstName": "Devante",
+              "lastName": "Cole",
+              "nationalTeamId": 8491,
+              "rankings": null
             }
-          ]
+          ],
+          "averageStarterAge": 27.7,
+          "totalStarterMarketValue": 7248058,
+          "lastMatch": {
+            "matchId": 5837339,
+            "homeTeamId": 158319,
+            "awayTeamId": 8346,
+            "homeTeamName": "AFC Wimbledon",
+            "awayTeamName": "Luton Town",
+            "homeScore": 1,
+            "awayScore": 3,
+            "matchDate": "2026-12-29T20:45:00"
+          }
         }
-      ],
-      "table": {
-        "header": "English League One Standings",
-        "groups": [
+      },
+      "stats": null,
+      "h2h": {
+        "summary": [
+          5,
+          3,
+          5
+        ],
+        "matches": [
           {
-            "name": null,
-            "entries": [
-              {
-                "team": "Stockport County",
-                "id": "400",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 5.0,
-                  "pointDifferential": 22.0,
-                  "points": 43.0,
-                  "ties": 4.0,
-                  "wins": 13.0,
-                  "rank": 1.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Huddersfield Town",
-                "id": "335",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 2.0,
-                  "pointDifferential": 19.0,
-                  "points": 43.0,
-                  "ties": 7.0,
-                  "wins": 12.0,
-                  "rank": 2.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Oxford United",
-                "id": "311",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 4.0,
-                  "pointDifferential": 12.0,
-                  "points": 40.0,
-                  "ties": 7.0,
-                  "wins": 11.0,
-                  "rank": 3.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Luton Town",
-                "id": "301",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 5.0,
-                  "pointDifferential": 14.0,
-                  "points": 38.0,
-                  "ties": 5.0,
-                  "wins": 11.0,
-                  "rank": 4.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Bradford City",
-                "id": "387",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 4.0,
-                  "pointDifferential": 8.0,
-                  "points": 37.0,
-                  "ties": 7.0,
-                  "wins": 10.0,
-                  "rank": 5.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Reading",
-                "id": "338",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 8.0,
-                  "pointDifferential": 15.0,
-                  "points": 34.0,
-                  "ties": 4.0,
-                  "wins": 10.0,
-                  "rank": 6.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Milton Keynes Dons",
-                "id": "390",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 4.0,
-                  "pointDifferential": 10.0,
-                  "points": 34.0,
-                  "ties": 10.0,
-                  "wins": 8.0,
-                  "rank": 7.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Leicester City",
-                "id": "375",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 6.0,
-                  "pointDifferential": 6.0,
-                  "points": 33.0,
-                  "ties": 6.0,
-                  "wins": 9.0,
-                  "rank": 8.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Cambridge United",
-                "id": "351",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 6.0,
-                  "pointDifferential": -2.0,
-                  "points": 33.0,
-                  "ties": 6.0,
-                  "wins": 9.0,
-                  "rank": 9.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Sheffield Wednesday",
-                "id": "399",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 6.0,
-                  "pointDifferential": 11.0,
-                  "points": 32.0,
-                  "ties": 8.0,
-                  "wins": 8.0,
-                  "rank": 10.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Notts County",
-                "id": "340",
-                "stats": {
-                  "gamesPlayed": 20.0,
-                  "losses": 5.0,
-                  "pointDifferential": 5.0,
-                  "points": 29.0,
-                  "ties": 8.0,
-                  "wins": 7.0,
-                  "rank": 11.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Plymouth Argyle",
-                "id": "307",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 9.0,
-                  "pointDifferential": -3.0,
-                  "points": 29.0,
-                  "ties": 5.0,
-                  "wins": 8.0,
-                  "rank": 12.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Leyton Orient",
-                "id": "309",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 9.0,
-                  "pointDifferential": 6.0,
-                  "points": 28.0,
-                  "ties": 4.0,
-                  "wins": 8.0,
-                  "rank": 13.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Wycombe Wanderers",
-                "id": "344",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 6.0,
-                  "pointDifferential": 0.0,
-                  "points": 27.0,
-                  "ties": 9.0,
-                  "wins": 6.0,
-                  "rank": 14.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Doncaster Rovers",
-                "id": "279",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 9.0,
-                  "pointDifferential": -5.0,
-                  "points": 26.0,
-                  "ties": 5.0,
-                  "wins": 7.0,
-                  "rank": 15.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Burton Albion",
-                "id": "2567",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 9.0,
-                  "pointDifferential": -10.0,
-                  "points": 25.0,
-                  "ties": 7.0,
-                  "wins": 6.0,
-                  "rank": 16.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Wigan Athletic",
-                "id": "350",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 10.0,
-                  "pointDifferential": -9.0,
-                  "points": 24.0,
-                  "ties": 6.0,
-                  "wins": 6.0,
-                  "rank": 17.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Stevenage",
-                "id": "285",
-                "stats": {
-                  "gamesPlayed": 20.0,
-                  "losses": 8.0,
-                  "pointDifferential": -4.0,
-                  "points": 22.0,
-                  "ties": 7.0,
-                  "wins": 5.0,
-                  "rank": 18.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Mansfield Town",
-                "id": "304",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 9.0,
-                  "pointDifferential": -9.0,
-                  "points": 22.0,
-                  "ties": 7.0,
-                  "wins": 5.0,
-                  "rank": 19.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Peterborough United",
-                "id": "342",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 10.0,
-                  "pointDifferential": -13.0,
-                  "points": 22.0,
-                  "ties": 7.0,
-                  "wins": 5.0,
-                  "rank": 20.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "AFC Wimbledon",
-                "id": "3802",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 11.0,
-                  "pointDifferential": -19.0,
-                  "points": 20.0,
-                  "ties": 5.0,
-                  "wins": 5.0,
-                  "rank": 21.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Barnsley",
-                "id": "397",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 12.0,
-                  "pointDifferential": -13.0,
-                  "points": 18.0,
-                  "ties": 6.0,
-                  "wins": 4.0,
-                  "rank": 22.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Bromley",
-                "id": "3129",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 11.0,
-                  "pointDifferential": -27.0,
-                  "points": 18.0,
-                  "ties": 6.0,
-                  "wins": 4.0,
-                  "rank": 23.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Blackpool",
-                "id": "346",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 12.0,
-                  "pointDifferential": -14.0,
-                  "points": 15.0,
-                  "ties": 6.0,
-                  "wins": 3.0,
-                  "rank": 24.0,
-                  "overall": null
-                }
+            "time": {
+              "utcTime": "2027-03-26T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/luton-town-vs-plymouth-argyle/2bhzvn#5837744",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "Luton Town",
+              "id": "8346"
+            },
+            "status": {
+              "utcTime": "2027-03-26T15:00:00.000Z",
+              "timezone": "UTC",
+              "started": false,
+              "cancelled": false,
+              "finished": false
+            },
+            "finished": false,
+            "away": {
+              "name": "Plymouth Argyle",
+              "id": "8401"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2026-02-24T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/luton-town-vs-plymouth-argyle/2bhzvn#5142514",
+            "league": {
+              "name": "EFL Trophy",
+              "id": "142",
+              "pageUrl": "/leagues/142/overview/efl-trophy"
+            },
+            "home": {
+              "name": "Luton Town",
+              "id": "8346"
+            },
+            "status": {
+              "utcTime": "2026-02-24T19:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
               }
-            ]
+            },
+            "finished": false,
+            "away": {
+              "name": "Plymouth Argyle",
+              "id": "8401"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2026-01-24T12:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/luton-town-vs-plymouth-argyle/2bhzvn#4825906",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "Plymouth Argyle",
+              "id": "8401"
+            },
+            "status": {
+              "utcTime": "2026-01-24T12:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Luton Town",
+              "id": "8346"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-09-13T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/luton-town-vs-plymouth-argyle/2bhzvn#4825666",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "Luton Town",
+              "id": "8346"
+            },
+            "status": {
+              "utcTime": "2025-09-13T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 3",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Plymouth Argyle",
+              "id": "8401"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-02-19T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/luton-town-vs-plymouth-argyle/2bhzvn#4520423",
+            "league": {
+              "name": "Championship",
+              "id": "48",
+              "pageUrl": "/leagues/48/overview/championship"
+            },
+            "home": {
+              "name": "Luton Town",
+              "id": "8346"
+            },
+            "status": {
+              "utcTime": "2025-02-19T19:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Plymouth Argyle",
+              "id": "8401"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2024-09-27T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/luton-town-vs-plymouth-argyle/2bhzvn#4519554",
+            "league": {
+              "name": "Championship",
+              "id": "48",
+              "pageUrl": "/leagues/48/overview/championship"
+            },
+            "home": {
+              "name": "Plymouth Argyle",
+              "id": "8401"
+            },
+            "status": {
+              "utcTime": "2024-09-27T19:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Luton Town",
+              "id": "8346"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2019-03-09T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/luton-town-vs-plymouth-argyle/2bhzvn#2792855",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "Plymouth Argyle",
+              "id": "8401"
+            },
+            "status": {
+              "utcTime": "2019-03-09T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Luton Town",
+              "id": "8346"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2018-11-17T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/luton-town-vs-plymouth-argyle/2bhzvn#2792637",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "Luton Town",
+              "id": "8346"
+            },
+            "status": {
+              "utcTime": "2018-11-17T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "5 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Plymouth Argyle",
+              "id": "8401"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2017-02-25T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/luton-town-vs-plymouth-argyle/2bhzvn#2260779",
+            "league": {
+              "name": "League Two",
+              "id": "109",
+              "pageUrl": "/leagues/109/overview/league-two"
+            },
+            "home": {
+              "name": "Luton Town",
+              "id": "8346"
+            },
+            "status": {
+              "utcTime": "2017-02-25T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Plymouth Argyle",
+              "id": "8401"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2016-08-06T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/luton-town-vs-plymouth-argyle/2bhzvn#2260396",
+            "league": {
+              "name": "League Two",
+              "id": "109",
+              "pageUrl": "/leagues/109/overview/league-two"
+            },
+            "home": {
+              "name": "Plymouth Argyle",
+              "id": "8401"
+            },
+            "status": {
+              "utcTime": "2016-08-06T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 3",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Luton Town",
+              "id": "8346"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2016-03-19T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/luton-town-vs-plymouth-argyle/2bhzvn#1988619",
+            "league": {
+              "name": "League Two",
+              "id": "109",
+              "pageUrl": "/leagues/109/overview/league-two"
+            },
+            "home": {
+              "name": "Plymouth Argyle",
+              "id": "8401"
+            },
+            "status": {
+              "utcTime": "2016-03-19T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Luton Town",
+              "id": "8346"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2015-10-24T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/luton-town-vs-plymouth-argyle/2bhzvn#1988349",
+            "league": {
+              "name": "League Two",
+              "id": "109",
+              "pageUrl": "/leagues/109/overview/league-two"
+            },
+            "home": {
+              "name": "Luton Town",
+              "id": "8346"
+            },
+            "status": {
+              "utcTime": "2015-10-24T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Plymouth Argyle",
+              "id": "8401"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2015-01-17T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/luton-town-vs-plymouth-argyle/2bhzvn#1725777",
+            "league": {
+              "name": "League Two",
+              "id": "109",
+              "pageUrl": "/leagues/109/overview/league-two"
+            },
+            "home": {
+              "name": "Plymouth Argyle",
+              "id": "8401"
+            },
+            "status": {
+              "utcTime": "2015-01-17T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Luton Town",
+              "id": "8346"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2014-09-06T11:15:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/luton-town-vs-plymouth-argyle/2bhzvn#1725537",
+            "league": {
+              "name": "League Two",
+              "id": "109",
+              "pageUrl": "/leagues/109/overview/league-two"
+            },
+            "home": {
+              "name": "Luton Town",
+              "id": "8346"
+            },
+            "status": {
+              "utcTime": "2014-09-06T11:15:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Plymouth Argyle",
+              "id": "8401"
+            }
           }
         ]
       },
-      "form": [
-        {
-          "team": "Plymouth Argyle",
-          "events": [
-            {
-              "id": "401936579",
-              "date": "2026-12-09T19:00Z",
-              "opponent": "Peterborough United",
-              "score": "3-3",
-              "result": "L"
+      "table": {
+        "leagueId": "108",
+        "url": "https://data.fotmob.com/historic/108/season/1000000503/table.fot.gz",
+        "teams": [
+          8401,
+          8346
+        ],
+        "tournamentNameForUrl": "League One",
+        "parentLeagueId": 108,
+        "countryCode": "ENG"
+      },
+      "top_players": {
+        "homeTopPlayers": [],
+        "awayTopPlayers": []
+      },
+      "team_form": [
+        [
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8677.png",
+            "linkToMatch": "/matches/plymouth-argyle-vs-peterborough-united/2etzoy#1000024697",
+            "date": {
+              "utcTime": "2026-12-09T19:00:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401880065",
-              "date": "2026-12-12T15:00Z",
-              "opponent": "Notts County",
-              "score": "1-0",
-              "result": "L"
+            "teamPageUrl": "/teams/8677/overview/peterborough-united",
+            "tooltipText": {
+              "utcTime": "2026-12-09T19:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Plymouth Argyle",
+              "homeTeamId": 8401,
+              "homeScore": "3",
+              "awayTeam": "Peterborough United",
+              "awayTeamId": 8677,
+              "awayScore": "3"
             },
-            {
-              "id": "401880055",
-              "date": "2026-12-19T15:00Z",
-              "opponent": "Mansfield Town",
-              "score": "2-2",
-              "result": "D"
+            "score": "3 - 3",
+            "home": {
+              "id": "8401",
+              "name": "Plymouth Argyle",
+              "isOurTeam": true
             },
-            {
-              "id": "401880040",
-              "date": "2026-12-26T15:00Z",
-              "opponent": "Oxford United",
-              "score": "2-0",
-              "result": "W"
-            },
-            {
-              "id": "401880031",
-              "date": "2026-12-29T19:45Z",
-              "opponent": "Milton Keynes Dons",
-              "score": "2-1",
-              "result": "L"
+            "away": {
+              "id": "8677",
+              "name": "Peterborough United",
+              "isOurTeam": false
             }
-          ]
-        },
-        {
-          "team": "Luton Town",
-          "events": [
-            {
-              "id": "401880068",
-              "date": "2026-12-12T15:00Z",
-              "opponent": "Wigan Athletic",
-              "score": "3-1",
-              "result": "L"
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9819.png",
+            "linkToMatch": "/matches/plymouth-argyle-vs-notts-county/2qu0u1#5837311",
+            "date": {
+              "utcTime": "2026-12-12T15:00:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401880053",
-              "date": "2026-12-19T12:30Z",
-              "opponent": "Sheffield Wednesday",
-              "score": "1-1",
-              "result": "D"
+            "teamPageUrl": "/teams/9819/overview/notts-county",
+            "tooltipText": {
+              "utcTime": "2026-12-12T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Notts County",
+              "homeTeamId": 9819,
+              "homeScore": "1",
+              "awayTeam": "Plymouth Argyle",
+              "awayTeamId": 8401,
+              "awayScore": "0"
             },
-            {
-              "id": "401936573",
-              "date": "2026-12-22T19:00Z",
-              "opponent": "Crystal Palace U21",
-              "score": "5-1",
-              "result": "W"
+            "score": "1 - 0",
+            "home": {
+              "id": "9819",
+              "name": "Notts County",
+              "isOurTeam": false
             },
-            {
-              "id": "401880044",
-              "date": "2026-12-26T15:00Z",
-              "opponent": "Bromley",
-              "score": "5-0",
-              "result": "W"
-            },
-            {
-              "id": "401880037",
-              "date": "2026-12-29T19:45Z",
-              "opponent": "AFC Wimbledon",
-              "score": "3-1",
-              "result": "W"
+            "away": {
+              "id": "8401",
+              "name": "Plymouth Argyle",
+              "isOurTeam": true
             }
-          ]
-        }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9818.png",
+            "linkToMatch": "/matches/plymouth-argyle-vs-mansfield-town/2qtmrw#5837321",
+            "date": {
+              "utcTime": "2026-12-19T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9818/overview/mansfield-town",
+            "tooltipText": {
+              "utcTime": "2026-12-19T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Plymouth Argyle",
+              "homeTeamId": 8401,
+              "homeScore": "2",
+              "awayTeam": "Mansfield Town",
+              "awayTeamId": 9818,
+              "awayScore": "2"
+            },
+            "score": "2 - 2",
+            "home": {
+              "id": "8401",
+              "name": "Plymouth Argyle",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "9818",
+              "name": "Mansfield Town",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8653.png",
+            "linkToMatch": "/matches/plymouth-argyle-vs-oxford-united/2el7mm#5837336",
+            "date": {
+              "utcTime": "2026-12-26T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8653/overview/oxford-united",
+            "tooltipText": {
+              "utcTime": "2026-12-26T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Oxford United",
+              "homeTeamId": 8653,
+              "homeScore": "0",
+              "awayTeam": "Plymouth Argyle",
+              "awayTeamId": 8401,
+              "awayScore": "2"
+            },
+            "score": "0 - 2",
+            "home": {
+              "id": "8653",
+              "name": "Oxford United",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8401",
+              "name": "Plymouth Argyle",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8645.png",
+            "linkToMatch": "/matches/plymouth-argyle-vs-milton-keynes-dons/2eiade#5837345",
+            "date": {
+              "utcTime": "2026-12-29T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8645/overview/milton-keynes-dons",
+            "tooltipText": {
+              "utcTime": "2026-12-29T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Plymouth Argyle",
+              "homeTeamId": 8401,
+              "homeScore": "1",
+              "awayTeam": "Milton Keynes Dons",
+              "awayTeamId": 8645,
+              "awayScore": "2"
+            },
+            "score": "1 - 2",
+            "home": {
+              "id": "8401",
+              "name": "Plymouth Argyle",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8645",
+              "name": "Milton Keynes Dons",
+              "isOurTeam": false
+            }
+          }
+        ],
+        [
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8528.png",
+            "linkToMatch": "/matches/luton-town-vs-wigan-athletic/2crrcn#5837308",
+            "date": {
+              "utcTime": "2026-12-12T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8528/overview/wigan-athletic",
+            "tooltipText": {
+              "utcTime": "2026-12-12T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Luton Town",
+              "homeTeamId": 8346,
+              "homeScore": "1",
+              "awayTeam": "Wigan Athletic",
+              "awayTeamId": 8528,
+              "awayScore": "3"
+            },
+            "score": "1 - 3",
+            "home": {
+              "id": "8346",
+              "name": "Luton Town",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8528",
+              "name": "Wigan Athletic",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10163.png",
+            "linkToMatch": "/matches/luton-town-vs-sheffield-wednesday/2tzqz9#5837323",
+            "date": {
+              "utcTime": "2026-12-19T12:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/10163/overview/sheffield-wednesday",
+            "tooltipText": {
+              "utcTime": "2026-12-19T12:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Sheffield Wednesday",
+              "homeTeamId": 10163,
+              "homeScore": "1",
+              "awayTeam": "Luton Town",
+              "awayTeamId": 8346,
+              "awayScore": "1"
+            },
+            "score": "1 - 1",
+            "home": {
+              "id": "10163",
+              "name": "Sheffield Wednesday",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8346",
+              "name": "Luton Town",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1267874.png",
+            "linkToMatch": "/matches/luton-town-vs-crystal-palace-u21/ae46ibeo#1000024708",
+            "date": {
+              "utcTime": "2026-12-22T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/1267874/overview/crystal-palace-u21",
+            "tooltipText": {
+              "utcTime": "2026-12-22T19:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Luton Town",
+              "homeTeamId": 8346,
+              "homeScore": "5",
+              "awayTeam": "Crystal Palace U21",
+              "awayTeamId": 1267874,
+              "awayScore": "1"
+            },
+            "score": "5 - 1",
+            "home": {
+              "id": "8346",
+              "name": "Luton Town",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "1267874",
+              "name": "Crystal Palace U21",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/45729.png",
+            "linkToMatch": "/matches/luton-town-vs-bromley/o6hmh0#5837332",
+            "date": {
+              "utcTime": "2026-12-26T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/45729/overview/bromley",
+            "tooltipText": {
+              "utcTime": "2026-12-26T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Luton Town",
+              "homeTeamId": 8346,
+              "homeScore": "5",
+              "awayTeam": "Bromley",
+              "awayTeamId": 45729,
+              "awayScore": "0"
+            },
+            "score": "5 - 0",
+            "home": {
+              "id": "8346",
+              "name": "Luton Town",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "45729",
+              "name": "Bromley",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/158319.png",
+            "linkToMatch": "/matches/luton-town-vs-afc-wimbledon/6doz3nr#5837339",
+            "date": {
+              "utcTime": "2026-12-29T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/158319/overview/afc-wimbledon",
+            "tooltipText": {
+              "utcTime": "2026-12-29T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "AFC Wimbledon",
+              "homeTeamId": 158319,
+              "homeScore": "1",
+              "awayTeam": "Luton Town",
+              "awayTeamId": 8346,
+              "awayScore": "3"
+            },
+            "score": "1 - 3",
+            "home": {
+              "id": "158319",
+              "name": "AFC Wimbledon",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8346",
+              "name": "Luton Town",
+              "isOurTeam": true
+            }
+          }
+        ]
       ],
-      "injuries": null
-    }
-  },
-  "_meta": {
-    "enricher": "v2-365scores-espn-only",
-    "scanned_at": "2026-12-31T03:01:16.532131+00:00",
-    "missing_fields": [
-      "lineup",
-      "score",
-      "injuries"
-    ]
+      "events": {
+        "ongoing": true,
+        "events": [],
+        "eventTypes": [],
+        "penaltyShootoutEvents": null
+      }
+    },
+    "sofascore": null,
+    "scores365": null
   }
 }

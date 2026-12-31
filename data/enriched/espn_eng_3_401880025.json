@@ -4,594 +4,1791 @@
   "home": "AFC Wimbledon",
   "away": "Peterborough United",
   "sources": {
-    "scores365": null,
-    "espn": {
-      "espn_id": "401880025",
-      "league": "eng.3",
-      "score": null,
-      "lineups": null,
-      "statistics": [
-        {
-          "team": "AFC Wimbledon",
-          "homeAway": "home",
-          "statistics": [
+    "fotmob": {
+      "match_id": 5837351,
+      "lineup": {
+        "matchId": 5837351,
+        "lineupType": "lastStarting11",
+        "source": "lastStartingLineups",
+        "availableFilters": [
+          "marketValue",
+          "age",
+          "country"
+        ],
+        "homeTeam": {
+          "id": 158319,
+          "name": "AFC Wimbledon",
+          "formation": "5-3-2",
+          "starters": [
             {
-              "name": "goalDifference",
-              "displayValue": "-19"
+              "id": 839242,
+              "age": 26,
+              "optaId": "247792",
+              "name": "Josef Bursik",
+              "positionId": 11,
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "39",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.1,
+                "y": 0.5,
+                "height": 0.195,
+                "width": 0.2
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.1,
+                "height": 0.2,
+                "width": 1
+              },
+              "marketValue": 392446,
+              "firstName": "Josef",
+              "lastName": "Bursik",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "name": "totalGoals",
-              "displayValue": "17"
+              "id": 1283236,
+              "age": 24,
+              "optaId": "535606",
+              "name": "Isaac Ogundere",
+              "positionId": 33,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "33",
+              "isCaptain": true,
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.357,
+                "y": 0.695,
+                "height": 0.195,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.305,
+                "y": 0.357,
+                "height": 0.2,
+                "width": 0.195
+              },
+              "marketValue": 292008,
+              "firstName": "Isaac",
+              "lastName": "Ogundere",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "name": "goalAssists",
-              "displayValue": "12"
+              "id": 717173,
+              "age": 32,
+              "optaId": "220625",
+              "name": "Dan Sweeney",
+              "positionId": 35,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "26",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.357,
+                "y": 0.5,
+                "height": 0.195,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.357,
+                "height": 0.2,
+                "width": 0.195
+              },
+              "marketValue": 250641,
+              "firstName": "Dan",
+              "lastName": "Sweeney",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "36"
+              "id": 918332,
+              "age": 29,
+              "optaId": "204143",
+              "name": "Steve Seddon",
+              "positionId": 37,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "3",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.357,
+                "y": 0.305,
+                "height": 0.195,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.695,
+                "y": 0.357,
+                "height": 0.2,
+                "width": 0.195
+              },
+              "marketValue": 216476,
+              "firstName": "Steve",
+              "lastName": "Seddon",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1420188,
+              "age": 21,
+              "optaId": "535616",
+              "name": "Aron Sasu",
+              "positionId": 51,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "29",
+              "countryName": "Norway",
+              "countryCode": "NOR",
+              "horizontalLayout": {
+                "x": 0.371,
+                "y": 0.89,
+                "height": 0.195,
+                "width": 0.741
+              },
+              "verticalLayout": {
+                "x": 0.11,
+                "y": 0.371,
+                "height": 0.2,
+                "width": 0.195
+              },
+              "marketValue": 316759,
+              "firstName": "Aron",
+              "lastName": "Sasu",
+              "nationalTeamId": 8492,
+              "rankings": null
+            },
+            {
+              "id": 636392,
+              "age": 28,
+              "optaId": "198873",
+              "name": "James Tilley",
+              "positionId": 59,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "7",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.371,
+                "y": 0.11,
+                "height": 0.195,
+                "width": 0.243
+              },
+              "verticalLayout": {
+                "x": 0.89,
+                "y": 0.371,
+                "height": 0.2,
+                "width": 0.195
+              },
+              "marketValue": 262907,
+              "firstName": "James",
+              "lastName": "Tilley",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1411552,
+              "age": 21,
+              "optaId": "589114",
+              "name": "Zack Nelson",
+              "positionId": 73,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "10",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.613,
+                "y": 0.79,
+                "height": 0.195,
+                "width": 0.243
+              },
+              "verticalLayout": {
+                "x": 0.21,
+                "y": 0.613,
+                "height": 0.2,
+                "width": 0.29
+              },
+              "marketValue": 655679,
+              "firstName": "Zack",
+              "lastName": "Nelson",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1455602,
+              "age": 19,
+              "optaId": "597983",
+              "name": "Ollie Harrison",
+              "positionId": 75,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "5",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.613,
+                "y": 0.5,
+                "height": 0.195,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.613,
+                "height": 0.2,
+                "width": 0.29
+              },
+              "marketValue": 763738,
+              "firstName": "Ollie",
+              "lastName": "Harrison",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 766648,
+              "age": 29,
+              "optaId": "202721",
+              "name": "Callum Maycock",
+              "positionId": 77,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "8",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.613,
+                "y": 0.21,
+                "height": 0.195,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.79,
+                "y": 0.613,
+                "height": 0.2,
+                "width": 0.29
+              },
+              "marketValue": 257674,
+              "firstName": "Callum",
+              "lastName": "Maycock",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 186498,
+              "age": 33,
+              "optaId": "78154",
+              "name": "Jayden Stockley",
+              "positionId": 104,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "9",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.7,
+                "height": 0.195,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.3,
+                "y": 0.87,
+                "height": 0.2,
+                "width": 0.4
+              },
+              "marketValue": 318101,
+              "firstName": "Jayden",
+              "lastName": "Stockley",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1697252,
+              "age": 18,
+              "optaId": "672930",
+              "name": "Harry Hedges",
+              "positionId": 106,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "34",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.3,
+                "height": 0.195,
+                "width": 0.257
+              },
+              "verticalLayout": {
+                "x": 0.7,
+                "y": 0.87,
+                "height": 0.2,
+                "width": 0.4
+              },
+              "marketValue": 473264,
+              "firstName": "Harry",
+              "lastName": "Hedges",
+              "nationalTeamId": 8491,
+              "rankings": null
             }
-          ]
+          ],
+          "coach": {
+            "id": 33691,
+            "age": 44,
+            "optaId": "12",
+            "name": "Johnnie Jackson",
+            "countryName": "England",
+            "countryCode": "ENG",
+            "firstName": "Johnnie",
+            "lastName": "Jackson",
+            "nationalTeamId": 8491,
+            "primaryTeamId": 158319,
+            "primaryTeamName": "AFC Wimbledon",
+            "usualPlayingPositionId": null,
+            "isCoach": true
+          },
+          "subs": [
+            {
+              "id": 577611,
+              "age": 32,
+              "optaId": "121561",
+              "name": "Joe McDonnell",
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "20",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 112006,
+              "firstName": "Joe",
+              "lastName": "McDonnell",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 507303,
+              "age": 30,
+              "optaId": "175315",
+              "name": "Ryan Johnson",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "6",
+              "countryName": "Northern Ireland",
+              "countryCode": "NIR",
+              "marketValue": 157738,
+              "firstName": "Ryan",
+              "lastName": "Johnson",
+              "nationalTeamId": 10259,
+              "rankings": null
+            },
+            {
+              "id": 1602771,
+              "age": 18,
+              "optaId": "604988",
+              "name": "Freddie Simmonds",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "15",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "firstName": "Freddie",
+              "lastName": "Simmonds",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 212441,
+              "age": 35,
+              "optaId": "87408",
+              "name": "Andy Yiadom",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "17",
+              "countryName": "Ghana",
+              "countryCode": "GHA",
+              "marketValue": 146030,
+              "firstName": "Andy",
+              "lastName": "Yiadom",
+              "nationalTeamId": 6714,
+              "rankings": null
+            },
+            {
+              "id": 564531,
+              "age": 32,
+              "optaId": "178023",
+              "name": "Myles Hippolyte",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "21",
+              "countryName": "Grenada",
+              "countryCode": "GRN",
+              "marketValue": 167874,
+              "firstName": "Myles",
+              "lastName": "Hippolyte",
+              "nationalTeamId": 6548,
+              "rankings": null
+            },
+            {
+              "id": 488622,
+              "age": 31,
+              "optaId": "150707",
+              "name": "Harry Cornick",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "23",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 198851,
+              "firstName": "Harry",
+              "lastName": "Cornick",
+              "nationalTeamId": 8491,
+              "rankings": null
+            }
+          ],
+          "averageStarterAge": 25.9,
+          "totalStarterMarketValue": 4199693,
+          "lastMatch": {
+            "matchId": 5837339,
+            "homeTeamId": 158319,
+            "awayTeamId": 8346,
+            "homeTeamName": "AFC Wimbledon",
+            "awayTeamName": "Luton Town",
+            "homeScore": 1,
+            "awayScore": 3,
+            "matchDate": "2026-12-29T20:45:00"
+          }
         },
-        {
-          "team": "Peterborough United",
-          "homeAway": "away",
-          "statistics": [
+        "awayTeam": {
+          "id": 8677,
+          "name": "Peterborough United",
+          "formation": "4-2-3-1",
+          "starters": [
             {
-              "name": "goalDifference",
-              "displayValue": "-13"
+              "id": 568581,
+              "age": 28,
+              "optaId": "194465",
+              "name": "Alex Bass",
+              "positionId": 11,
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "1",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.1,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.1,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 354137,
+              "firstName": "Alex",
+              "lastName": "Bass",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "name": "totalGoals",
-              "displayValue": "22"
+              "id": 1533556,
+              "age": 21,
+              "optaId": "591861",
+              "name": "James Dornelly",
+              "positionId": 32,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "33",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 490955,
+              "firstName": "James",
+              "lastName": "Dornelly",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "name": "goalAssists",
-              "displayValue": "11"
+              "id": 1250240,
+              "age": 21,
+              "optaId": "536110",
+              "name": "Josh Feeney",
+              "positionId": 34,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "12",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 627721,
+              "firstName": "Josh",
+              "lastName": "Feeney",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "35"
+              "id": 1692206,
+              "age": 19,
+              "optaId": "677938",
+              "name": "Lucca Mendonça",
+              "positionId": 36,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "18",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 550559,
+              "firstName": "Lucca",
+              "lastName": "Mendonça",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1533558,
+              "age": 21,
+              "optaId": "619811",
+              "name": "Harley Mills",
+              "positionId": 38,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "14",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 492223,
+              "firstName": "Harley",
+              "lastName": "Mills",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1365245,
+              "age": 22,
+              "optaId": "547410",
+              "name": "Harrison Martin Jones",
+              "positionId": 64,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "7",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.7,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.3,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 585177,
+              "firstName": "Harrison Martin",
+              "lastName": "Jones",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1188048,
+              "age": 24,
+              "optaId": "461521",
+              "name": "Ben Woods",
+              "positionId": 66,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "16",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.3,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.7,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 347332,
+              "firstName": "Ben",
+              "lastName": "Woods",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1748174,
+              "age": 18,
+              "optaId": "695616",
+              "name": "Boluwatife Shofowoke",
+              "positionId": 83,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "19",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.837,
+                "height": 0.25,
+                "width": 0.193
+              },
+              "verticalLayout": {
+                "x": 0.162,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.325
+              },
+              "firstName": "Boluwatife",
+              "lastName": "Shofowoke",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1664013,
+              "age": 20,
+              "optaId": "637626",
+              "name": "Harry Ashfield",
+              "positionId": 85,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "45",
+              "isCaptain": true,
+              "countryName": "Wales",
+              "countryCode": "WAL",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.337
+              },
+              "marketValue": 492967,
+              "firstName": "Harry",
+              "lastName": "Ashfield",
+              "nationalTeamId": 5790,
+              "rankings": null
+            },
+            {
+              "id": 1184220,
+              "age": 25,
+              "optaId": "492085",
+              "name": "Owura Edwards",
+              "positionId": 87,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "11",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.163,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.837,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.325
+              },
+              "marketValue": 343246,
+              "firstName": "Owura",
+              "lastName": "Edwards",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1288285,
+              "age": 23,
+              "optaId": "483371",
+              "name": "Harry Leonard",
+              "positionId": 115,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "9",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.87,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 1552185,
+              "firstName": "Harry",
+              "lastName": "Leonard",
+              "nationalTeamId": 8491,
+              "rankings": null
             }
-          ]
-        }
-      ],
-      "h2h": [
-        {
-          "title": "AFC Wimbledon vs. Peterborough United",
-          "summary": "PET leads series 3-1-1",
-          "events": [
+          ],
+          "coach": {
+            "id": 23920,
+            "age": 52,
+            "optaId": "12",
+            "name": "Robbie Savage",
+            "countryName": "Wales",
+            "countryCode": "WAL",
+            "firstName": "Robbie",
+            "lastName": "Savage",
+            "nationalTeamId": 5790,
+            "primaryTeamId": 8677,
+            "primaryTeamName": "Peterborough United",
+            "usualPlayingPositionId": null,
+            "isCoach": true
+          },
+          "subs": [
             {
-              "id": "745614",
-              "date": "2026-03-21T15:00:00Z",
-              "competitors": [
-                {
-                  "team": "AFC Wimbledon",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": false
-                },
-                {
-                  "team": "Peterborough United",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
+              "id": 1297877,
+              "age": 23,
+              "optaId": "550331",
+              "name": "Collin Ndi",
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "23",
+              "countryName": "Cameroon",
+              "countryCode": "CMR",
+              "firstName": "Collin",
+              "lastName": "Ndi",
+              "nationalTeamId": 6629,
+              "rankings": null
             },
             {
-              "id": "745323",
-              "date": "2025-11-08T15:00:00Z",
-              "competitors": [
-                {
-                  "team": "Peterborough United",
-                  "homeAway": "home",
-                  "score": "5",
-                  "winner": true
-                },
-                {
-                  "team": "AFC Wimbledon",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
+              "id": 1235088,
+              "age": 22,
+              "optaId": "513264",
+              "name": "David Okagbue",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "26",
+              "countryName": "Republic of Ireland",
+              "countryCode": "IRL",
+              "marketValue": 543728,
+              "firstName": "David",
+              "lastName": "Okagbue",
+              "nationalTeamId": 5791,
+              "rankings": null
             },
             {
-              "id": "696021",
-              "date": "2024-01-30T19:30:00Z",
-              "competitors": [
-                {
-                  "team": "Peterborough United",
-                  "homeAway": "home",
-                  "score": "3",
-                  "winner": true
-                },
-                {
-                  "team": "AFC Wimbledon",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
+              "id": 1096703,
+              "age": 24,
+              "optaId": "493838",
+              "name": "Carl Johnston",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "2",
+              "countryName": "Northern Ireland",
+              "countryCode": "NIR",
+              "marketValue": 243017,
+              "firstName": "Carl",
+              "lastName": "Johnston",
+              "nationalTeamId": 10259,
+              "rankings": null
             },
             {
-              "id": "579597",
-              "date": "2021-02-20T15:00:00Z",
-              "competitors": [
-                {
-                  "team": "Peterborough United",
-                  "homeAway": "home",
-                  "score": "3",
-                  "winner": true
-                },
-                {
-                  "team": "AFC Wimbledon",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
+              "id": 662975,
+              "age": 31,
+              "optaId": "154133",
+              "name": "Liam Kelly",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "4",
+              "countryName": "Republic of Ireland",
+              "countryCode": "IRL",
+              "marketValue": 150592,
+              "firstName": "Liam",
+              "lastName": "Kelly",
+              "nationalTeamId": 5791,
+              "rankings": null
             },
             {
-              "id": "579784",
-              "date": "2020-12-02T18:00:00Z",
-              "competitors": [
-                {
-                  "team": "AFC Wimbledon",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": true
-                },
-                {
-                  "team": "Peterborough United",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
+              "id": 1308353,
+              "age": 21,
+              "optaId": "538637",
+              "name": "Brandon Khela",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "8",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 468878,
+              "firstName": "Brandon",
+              "lastName": "Khela",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1672896,
+              "age": 19,
+              "optaId": "666231",
+              "name": "Vernon Masara",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "17",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 483729,
+              "firstName": "Vernon",
+              "lastName": "Masara",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1398547,
+              "age": 21,
+              "optaId": "550970",
+              "name": "Ethan Williams",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "10",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 525863,
+              "firstName": "Ethan",
+              "lastName": "Williams",
+              "nationalTeamId": 8491,
+              "rankings": null
             }
-          ]
+          ],
+          "averageStarterAge": 22.4,
+          "totalStarterMarketValue": 5836502,
+          "lastMatch": {
+            "matchId": 5837350,
+            "homeTeamId": 9798,
+            "awayTeamId": 8677,
+            "homeTeamName": "Reading",
+            "awayTeamName": "Peterborough United",
+            "homeScore": 1,
+            "awayScore": 2,
+            "matchDate": "2026-12-29T21:00:00"
+          }
         }
-      ],
-      "table": {
-        "header": "English League One Standings",
-        "groups": [
+      },
+      "stats": null,
+      "h2h": {
+        "summary": [
+          4,
+          4,
+          6
+        ],
+        "matches": [
           {
-            "name": null,
-            "entries": [
-              {
-                "team": "Stockport County",
-                "id": "400",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 5.0,
-                  "pointDifferential": 22.0,
-                  "points": 43.0,
-                  "ties": 4.0,
-                  "wins": 13.0,
-                  "rank": 1.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Huddersfield Town",
-                "id": "335",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 2.0,
-                  "pointDifferential": 19.0,
-                  "points": 43.0,
-                  "ties": 7.0,
-                  "wins": 12.0,
-                  "rank": 2.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Oxford United",
-                "id": "311",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 4.0,
-                  "pointDifferential": 12.0,
-                  "points": 40.0,
-                  "ties": 7.0,
-                  "wins": 11.0,
-                  "rank": 3.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Luton Town",
-                "id": "301",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 5.0,
-                  "pointDifferential": 14.0,
-                  "points": 38.0,
-                  "ties": 5.0,
-                  "wins": 11.0,
-                  "rank": 4.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Bradford City",
-                "id": "387",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 4.0,
-                  "pointDifferential": 8.0,
-                  "points": 37.0,
-                  "ties": 7.0,
-                  "wins": 10.0,
-                  "rank": 5.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Reading",
-                "id": "338",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 8.0,
-                  "pointDifferential": 15.0,
-                  "points": 34.0,
-                  "ties": 4.0,
-                  "wins": 10.0,
-                  "rank": 6.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Milton Keynes Dons",
-                "id": "390",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 4.0,
-                  "pointDifferential": 10.0,
-                  "points": 34.0,
-                  "ties": 10.0,
-                  "wins": 8.0,
-                  "rank": 7.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Leicester City",
-                "id": "375",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 6.0,
-                  "pointDifferential": 6.0,
-                  "points": 33.0,
-                  "ties": 6.0,
-                  "wins": 9.0,
-                  "rank": 8.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Cambridge United",
-                "id": "351",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 6.0,
-                  "pointDifferential": -2.0,
-                  "points": 33.0,
-                  "ties": 6.0,
-                  "wins": 9.0,
-                  "rank": 9.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Sheffield Wednesday",
-                "id": "399",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 6.0,
-                  "pointDifferential": 11.0,
-                  "points": 32.0,
-                  "ties": 8.0,
-                  "wins": 8.0,
-                  "rank": 10.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Notts County",
-                "id": "340",
-                "stats": {
-                  "gamesPlayed": 20.0,
-                  "losses": 5.0,
-                  "pointDifferential": 5.0,
-                  "points": 29.0,
-                  "ties": 8.0,
-                  "wins": 7.0,
-                  "rank": 11.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Plymouth Argyle",
-                "id": "307",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 9.0,
-                  "pointDifferential": -3.0,
-                  "points": 29.0,
-                  "ties": 5.0,
-                  "wins": 8.0,
-                  "rank": 12.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Leyton Orient",
-                "id": "309",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 9.0,
-                  "pointDifferential": 6.0,
-                  "points": 28.0,
-                  "ties": 4.0,
-                  "wins": 8.0,
-                  "rank": 13.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Wycombe Wanderers",
-                "id": "344",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 6.0,
-                  "pointDifferential": 0.0,
-                  "points": 27.0,
-                  "ties": 9.0,
-                  "wins": 6.0,
-                  "rank": 14.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Doncaster Rovers",
-                "id": "279",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 9.0,
-                  "pointDifferential": -5.0,
-                  "points": 26.0,
-                  "ties": 5.0,
-                  "wins": 7.0,
-                  "rank": 15.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Burton Albion",
-                "id": "2567",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 9.0,
-                  "pointDifferential": -10.0,
-                  "points": 25.0,
-                  "ties": 7.0,
-                  "wins": 6.0,
-                  "rank": 16.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Wigan Athletic",
-                "id": "350",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 10.0,
-                  "pointDifferential": -9.0,
-                  "points": 24.0,
-                  "ties": 6.0,
-                  "wins": 6.0,
-                  "rank": 17.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Stevenage",
-                "id": "285",
-                "stats": {
-                  "gamesPlayed": 20.0,
-                  "losses": 8.0,
-                  "pointDifferential": -4.0,
-                  "points": 22.0,
-                  "ties": 7.0,
-                  "wins": 5.0,
-                  "rank": 18.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Mansfield Town",
-                "id": "304",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 9.0,
-                  "pointDifferential": -9.0,
-                  "points": 22.0,
-                  "ties": 7.0,
-                  "wins": 5.0,
-                  "rank": 19.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Peterborough United",
-                "id": "342",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 10.0,
-                  "pointDifferential": -13.0,
-                  "points": 22.0,
-                  "ties": 7.0,
-                  "wins": 5.0,
-                  "rank": 20.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "AFC Wimbledon",
-                "id": "3802",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 11.0,
-                  "pointDifferential": -19.0,
-                  "points": 20.0,
-                  "ties": 5.0,
-                  "wins": 5.0,
-                  "rank": 21.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Barnsley",
-                "id": "397",
-                "stats": {
-                  "gamesPlayed": 22.0,
-                  "losses": 12.0,
-                  "pointDifferential": -13.0,
-                  "points": 18.0,
-                  "ties": 6.0,
-                  "wins": 4.0,
-                  "rank": 22.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Bromley",
-                "id": "3129",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 11.0,
-                  "pointDifferential": -27.0,
-                  "points": 18.0,
-                  "ties": 6.0,
-                  "wins": 4.0,
-                  "rank": 23.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Blackpool",
-                "id": "346",
-                "stats": {
-                  "gamesPlayed": 21.0,
-                  "losses": 12.0,
-                  "pointDifferential": -14.0,
-                  "points": 15.0,
-                  "ties": 6.0,
-                  "wins": 3.0,
-                  "rank": 24.0,
-                  "overall": null
-                }
+            "time": {
+              "utcTime": "2027-03-26T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/peterborough-united-vs-afc-wimbledon/6eluorb#5837749",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "Peterborough United",
+              "id": "8677"
+            },
+            "status": {
+              "utcTime": "2027-03-26T15:00:00.000Z",
+              "timezone": "UTC",
+              "started": false,
+              "cancelled": false,
+              "finished": false
+            },
+            "finished": false,
+            "away": {
+              "name": "AFC Wimbledon",
+              "id": "158319"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2026-03-21T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/peterborough-united-vs-afc-wimbledon/6eluorb#4826033",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "AFC Wimbledon",
+              "id": "158319"
+            },
+            "status": {
+              "utcTime": "2026-03-21T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
               }
-            ]
+            },
+            "finished": false,
+            "away": {
+              "name": "Peterborough United",
+              "id": "8677"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-11-08T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/peterborough-united-vs-afc-wimbledon/6eluorb#4825751",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "Peterborough United",
+              "id": "8677"
+            },
+            "status": {
+              "utcTime": "2025-11-08T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "5 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "AFC Wimbledon",
+              "id": "158319"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2024-01-30T19:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/peterborough-united-vs-afc-wimbledon/6eluorb#4401035",
+            "league": {
+              "name": "EFL Trophy",
+              "id": "142",
+              "pageUrl": "/leagues/142/overview/efl-trophy"
+            },
+            "home": {
+              "name": "Peterborough United",
+              "id": "8677"
+            },
+            "status": {
+              "utcTime": "2024-01-30T19:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "AFC Wimbledon",
+              "id": "158319"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2021-02-20T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/peterborough-united-vs-afc-wimbledon/6eluorb#3413290",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "Peterborough United",
+              "id": "8677"
+            },
+            "status": {
+              "utcTime": "2021-02-20T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "AFC Wimbledon",
+              "id": "158319"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2020-12-02T18:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/peterborough-united-vs-afc-wimbledon/6eluorb#3413108",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "AFC Wimbledon",
+              "id": "158319"
+            },
+            "status": {
+              "utcTime": "2020-12-02T18:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Peterborough United",
+              "id": "8677"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2020-01-18T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/peterborough-united-vs-afc-wimbledon/6eluorb#3066720",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "AFC Wimbledon",
+              "id": "158319"
+            },
+            "status": {
+              "utcTime": "2020-01-18T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Peterborough United",
+              "id": "8677"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2019-09-28T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/peterborough-united-vs-afc-wimbledon/6eluorb#3066521",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "Peterborough United",
+              "id": "8677"
+            },
+            "status": {
+              "utcTime": "2019-09-28T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "AFC Wimbledon",
+              "id": "158319"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2019-03-12T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/peterborough-united-vs-afc-wimbledon/6eluorb#2792860",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "AFC Wimbledon",
+              "id": "158319"
+            },
+            "status": {
+              "utcTime": "2019-03-12T19:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Peterborough United",
+              "id": "8677"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2018-11-27T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/peterborough-united-vs-afc-wimbledon/6eluorb#2792663",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "Peterborough United",
+              "id": "8677"
+            },
+            "status": {
+              "utcTime": "2018-11-27T19:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "AFC Wimbledon",
+              "id": "158319"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2018-02-24T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/peterborough-united-vs-afc-wimbledon/6eluorb#2530152",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "Peterborough United",
+              "id": "8677"
+            },
+            "status": {
+              "utcTime": "2018-02-24T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "AFC Wimbledon",
+              "id": "158319"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2017-11-12T14:35:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/peterborough-united-vs-afc-wimbledon/6eluorb#2529930",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "AFC Wimbledon",
+              "id": "158319"
+            },
+            "status": {
+              "utcTime": "2017-11-12T14:35:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Peterborough United",
+              "id": "8677"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2017-04-17T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/peterborough-united-vs-afc-wimbledon/6eluorb#2260352",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "AFC Wimbledon",
+              "id": "158319"
+            },
+            "status": {
+              "utcTime": "2017-04-17T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Peterborough United",
+              "id": "8677"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2016-10-22T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/peterborough-united-vs-afc-wimbledon/6eluorb#2260012",
+            "league": {
+              "name": "League One",
+              "id": "108",
+              "pageUrl": "/leagues/108/overview/league-one"
+            },
+            "home": {
+              "name": "Peterborough United",
+              "id": "8677"
+            },
+            "status": {
+              "utcTime": "2016-10-22T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "AFC Wimbledon",
+              "id": "158319"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2016-08-09T18:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/peterborough-united-vs-afc-wimbledon/6eluorb#2260990",
+            "league": {
+              "name": "EFL Cup",
+              "id": "133",
+              "pageUrl": "/leagues/133/overview/efl-cup"
+            },
+            "home": {
+              "name": "Peterborough United",
+              "id": "8677"
+            },
+            "status": {
+              "utcTime": "2016-08-09T18:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "AFC Wimbledon",
+              "id": "158319"
+            }
           }
         ]
       },
-      "form": [
-        {
-          "team": "AFC Wimbledon",
-          "events": [
-            {
-              "id": "401880710",
-              "date": "2026-12-01T19:45Z",
-              "opponent": "Notts County",
-              "score": "1-1",
-              "result": "D"
+      "table": {
+        "leagueId": "108",
+        "url": "https://data.fotmob.com/historic/108/season/1000000503/table.fot.gz",
+        "teams": [
+          158319,
+          8677
+        ],
+        "tournamentNameForUrl": "League One",
+        "parentLeagueId": 108,
+        "countryCode": "ENG"
+      },
+      "top_players": {
+        "homeTopPlayers": [],
+        "awayTopPlayers": []
+      },
+      "team_form": [
+        [
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9819.png",
+            "linkToMatch": "/matches/notts-county-vs-afc-wimbledon/6hrs9ki#5837299",
+            "date": {
+              "utcTime": "2026-12-01T19:45:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401880706",
-              "date": "2026-12-12T15:00Z",
-              "opponent": "Bradford City",
-              "score": "2-1",
-              "result": "L"
+            "teamPageUrl": "/teams/9819/overview/notts-county",
+            "tooltipText": {
+              "utcTime": "2026-12-01T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Notts County",
+              "homeTeamId": 9819,
+              "homeScore": "1",
+              "awayTeam": "AFC Wimbledon",
+              "awayTeamId": 158319,
+              "awayScore": "1"
             },
-            {
-              "id": "401880061",
-              "date": "2026-12-19T15:00Z",
-              "opponent": "Oxford United",
-              "score": "1-0",
-              "result": "L"
+            "score": "1 - 1",
+            "home": {
+              "id": "9819",
+              "name": "Notts County",
+              "isOurTeam": false
             },
-            {
-              "id": "401880045",
-              "date": "2026-12-26T15:00Z",
-              "opponent": "Leicester City",
-              "score": "4-1",
-              "result": "L"
-            },
-            {
-              "id": "401880037",
-              "date": "2026-12-29T19:45Z",
-              "opponent": "Luton Town",
-              "score": "3-1",
-              "result": "L"
+            "away": {
+              "id": "158319",
+              "name": "AFC Wimbledon",
+              "isOurTeam": true
             }
-          ]
-        },
-        {
-          "team": "Peterborough United",
-          "events": [
-            {
-              "id": "401880063",
-              "date": "2026-12-12T15:00Z",
-              "opponent": "Barnsley",
-              "score": "0-0",
-              "result": "D"
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8484.png",
+            "linkToMatch": "/matches/bradford-city-vs-afc-wimbledon/6e2o9wi#5837303",
+            "date": {
+              "utcTime": "2026-12-12T15:00:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401880818",
-              "date": "2026-12-15T19:45Z",
-              "opponent": "Notts County",
-              "score": "4-1",
-              "result": "L"
+            "teamPageUrl": "/teams/8484/overview/bradford-city",
+            "tooltipText": {
+              "utcTime": "2026-12-12T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Bradford City",
+              "homeTeamId": 8484,
+              "homeScore": "2",
+              "awayTeam": "AFC Wimbledon",
+              "awayTeamId": 158319,
+              "awayScore": "1"
             },
-            {
-              "id": "401880051",
-              "date": "2026-12-19T15:00Z",
-              "opponent": "Wigan Athletic",
-              "score": "1-1",
-              "result": "D"
+            "score": "2 - 1",
+            "home": {
+              "id": "8484",
+              "name": "Bradford City",
+              "isOurTeam": false
             },
-            {
-              "id": "401880039",
-              "date": "2026-12-26T15:00Z",
-              "opponent": "Wycombe Wanderers",
-              "score": "2-1",
-              "result": "W"
-            },
-            {
-              "id": "401880026",
-              "date": "2026-12-29T20:00Z",
-              "opponent": "Reading",
-              "score": "2-1",
-              "result": "W"
+            "away": {
+              "id": "158319",
+              "name": "AFC Wimbledon",
+              "isOurTeam": true
             }
-          ]
-        }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8653.png",
+            "linkToMatch": "/matches/oxford-united-vs-afc-wimbledon/6ejgsfn#5837315",
+            "date": {
+              "utcTime": "2026-12-19T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8653/overview/oxford-united",
+            "tooltipText": {
+              "utcTime": "2026-12-19T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "AFC Wimbledon",
+              "homeTeamId": 158319,
+              "homeScore": "0",
+              "awayTeam": "Oxford United",
+              "awayTeamId": 8653,
+              "awayScore": "1"
+            },
+            "score": "0 - 1",
+            "home": {
+              "id": "158319",
+              "name": "AFC Wimbledon",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8653",
+              "name": "Oxford United",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8197.png",
+            "linkToMatch": "/matches/leicester-city-vs-afc-wimbledon/6da72pz#5837331",
+            "date": {
+              "utcTime": "2026-12-26T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8197/overview/leicester-city",
+            "tooltipText": {
+              "utcTime": "2026-12-26T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Leicester City",
+              "homeTeamId": 8197,
+              "homeScore": "4",
+              "awayTeam": "AFC Wimbledon",
+              "awayTeamId": 158319,
+              "awayScore": "1"
+            },
+            "score": "4 - 1",
+            "home": {
+              "id": "8197",
+              "name": "Leicester City",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "158319",
+              "name": "AFC Wimbledon",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8346.png",
+            "linkToMatch": "/matches/luton-town-vs-afc-wimbledon/6doz3nr#5837339",
+            "date": {
+              "utcTime": "2026-12-29T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8346/overview/luton-town",
+            "tooltipText": {
+              "utcTime": "2026-12-29T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "AFC Wimbledon",
+              "homeTeamId": 158319,
+              "homeScore": "1",
+              "awayTeam": "Luton Town",
+              "awayTeamId": 8346,
+              "awayScore": "3"
+            },
+            "score": "1 - 3",
+            "home": {
+              "id": "158319",
+              "name": "AFC Wimbledon",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8346",
+              "name": "Luton Town",
+              "isOurTeam": false
+            }
+          }
+        ],
+        [
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8283.png",
+            "linkToMatch": "/matches/barnsley-vs-peterborough-united/2dmy2t#5837313",
+            "date": {
+              "utcTime": "2026-12-12T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8283/overview/barnsley",
+            "tooltipText": {
+              "utcTime": "2026-12-12T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Peterborough United",
+              "homeTeamId": 8677,
+              "homeScore": "0",
+              "awayTeam": "Barnsley",
+              "awayTeamId": 8283,
+              "awayScore": "0"
+            },
+            "score": "0 - 0",
+            "home": {
+              "id": "8677",
+              "name": "Peterborough United",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8283",
+              "name": "Barnsley",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9819.png",
+            "linkToMatch": "/matches/peterborough-united-vs-notts-county/2tumij#5837191",
+            "date": {
+              "utcTime": "2026-12-15T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9819/overview/notts-county",
+            "tooltipText": {
+              "utcTime": "2026-12-15T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Peterborough United",
+              "homeTeamId": 8677,
+              "homeScore": "1",
+              "awayTeam": "Notts County",
+              "awayTeamId": 9819,
+              "awayScore": "4"
+            },
+            "score": "1 - 4",
+            "home": {
+              "id": "8677",
+              "name": "Peterborough United",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "9819",
+              "name": "Notts County",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8528.png",
+            "linkToMatch": "/matches/wigan-athletic-vs-peterborough-united/2g4ni4#5837325",
+            "date": {
+              "utcTime": "2026-12-19T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8528/overview/wigan-athletic",
+            "tooltipText": {
+              "utcTime": "2026-12-19T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Wigan Athletic",
+              "homeTeamId": 8528,
+              "homeScore": "1",
+              "awayTeam": "Peterborough United",
+              "awayTeamId": 8677,
+              "awayScore": "1"
+            },
+            "score": "1 - 1",
+            "home": {
+              "id": "8528",
+              "name": "Wigan Athletic",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8677",
+              "name": "Peterborough United",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8676.png",
+            "linkToMatch": "/matches/wycombe-wanderers-vs-peterborough-united/2hngs2#5837337",
+            "date": {
+              "utcTime": "2026-12-26T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8676/overview/wycombe-wanderers",
+            "tooltipText": {
+              "utcTime": "2026-12-26T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Peterborough United",
+              "homeTeamId": 8677,
+              "homeScore": "2",
+              "awayTeam": "Wycombe Wanderers",
+              "awayTeamId": 8676,
+              "awayScore": "1"
+            },
+            "score": "2 - 1",
+            "home": {
+              "id": "8677",
+              "name": "Peterborough United",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8676",
+              "name": "Wycombe Wanderers",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9798.png",
+            "linkToMatch": "/matches/peterborough-united-vs-reading/2tmayg#5837350",
+            "date": {
+              "utcTime": "2026-12-29T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9798/overview/reading",
+            "tooltipText": {
+              "utcTime": "2026-12-29T20:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Reading",
+              "homeTeamId": 9798,
+              "homeScore": "1",
+              "awayTeam": "Peterborough United",
+              "awayTeamId": 8677,
+              "awayScore": "2"
+            },
+            "score": "1 - 2",
+            "home": {
+              "id": "9798",
+              "name": "Reading",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8677",
+              "name": "Peterborough United",
+              "isOurTeam": true
+            }
+          }
+        ]
       ],
-      "injuries": null
-    }
-  },
-  "_meta": {
-    "enricher": "v2-365scores-espn-only",
-    "scanned_at": "2026-12-31T03:01:01.928587+00:00",
-    "missing_fields": [
-      "lineup",
-      "score",
-      "injuries"
-    ]
+      "events": {
+        "ongoing": true,
+        "events": [],
+        "eventTypes": [],
+        "penaltyShootoutEvents": null
+      }
+    },
+    "sofascore": null,
+    "scores365": null
   }
 }

@@ -4,510 +4,1787 @@
   "home": "Brest",
   "away": "Marseille",
   "sources": {
-    "scores365": null,
-    "espn": {
-      "espn_id": "401876367",
-      "league": "fra.1",
-      "score": null,
-      "lineups": null,
-      "statistics": [
-        {
-          "team": "Brest",
-          "homeAway": "home",
-          "statistics": [
+    "fotmob": {
+      "match_id": 5803027,
+      "lineup": {
+        "matchId": 5803027,
+        "lineupType": "predicted",
+        "source": "enetpulse",
+        "availableFilters": [
+          "marketValue",
+          "age",
+          "country"
+        ],
+        "homeTeam": {
+          "id": 8521,
+          "name": "Brest",
+          "formation": "4-2-3-1",
+          "starters": [
             {
-              "name": "goalDifference",
-              "displayValue": "6"
+              "id": 631757,
+              "age": 29,
+              "name": "Egil Selvik",
+              "positionId": 11,
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "1",
+              "countryName": "Norway",
+              "countryCode": "NOR",
+              "horizontalLayout": {
+                "x": 0.1,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.1,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 1267381,
+              "firstName": "Egil",
+              "lastName": "Selvik",
+              "nationalTeamId": 8492,
+              "rankings": null
             },
             {
-              "name": "totalGoals",
-              "displayValue": "23"
+              "id": 1592417,
+              "age": 21,
+              "name": "Luck Zogbé",
+              "positionId": 32,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "20",
+              "countryName": "Ivory Coast",
+              "countryCode": "CIV",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 1461557,
+              "firstName": "Luck",
+              "lastName": "Zogbé",
+              "nationalTeamId": 6709,
+              "rankings": null
             },
             {
-              "name": "goalAssists",
-              "displayValue": "16"
+              "id": 612277,
+              "age": 29,
+              "name": "Lucas Tousart",
+              "positionId": 34,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "29",
+              "countryName": "France",
+              "countryCode": "FRA",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 1179936,
+              "firstName": "Lucas",
+              "lastName": "Tousart",
+              "nationalTeamId": 6723,
+              "rankings": null
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "17"
+              "id": 420731,
+              "age": 31,
+              "name": "Gautier Lloris",
+              "positionId": 36,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "4",
+              "countryName": "France",
+              "countryCode": "FRA",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 2256677,
+              "firstName": "Gautier",
+              "lastName": "Lloris",
+              "nationalTeamId": 6723,
+              "rankings": null
+            },
+            {
+              "id": 1285784,
+              "age": 24,
+              "name": "Bradley Locko",
+              "positionId": 38,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "2",
+              "countryName": "France",
+              "countryCode": "FRA",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 6000324,
+              "firstName": "Bradley",
+              "lastName": "Locko",
+              "nationalTeamId": 6723,
+              "rankings": null
+            },
+            {
+              "id": 1079548,
+              "age": 25,
+              "name": "Joris Chotard",
+              "positionId": 64,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "13",
+              "countryName": "France",
+              "countryCode": "FRA",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.7,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.3,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 7409876,
+              "firstName": "Joris",
+              "lastName": "Chotard",
+              "nationalTeamId": 6723,
+              "rankings": null
+            },
+            {
+              "id": 812415,
+              "age": 28,
+              "name": "Hugo Magnetti",
+              "positionId": 66,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "8",
+              "countryName": "France",
+              "countryCode": "FRA",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.3,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.7,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 5662682,
+              "firstName": "Hugo",
+              "lastName": "Magnetti",
+              "nationalTeamId": 6723,
+              "rankings": null
+            },
+            {
+              "id": 1441955,
+              "age": 22,
+              "name": "Giovani Versini",
+              "positionId": 83,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "10",
+              "countryName": "France",
+              "countryCode": "FRA",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.837,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.162,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.325
+              },
+              "marketValue": 6263280,
+              "firstName": "Giovani",
+              "lastName": "Versini",
+              "nationalTeamId": 6723,
+              "rankings": null
+            },
+            {
+              "id": 1427018,
+              "age": 21,
+              "name": "Joseph Boende",
+              "positionId": 85,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "7",
+              "countryName": "Belgium",
+              "countryCode": "BEL",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.337
+              },
+              "marketValue": 1988441,
+              "firstName": "Joseph",
+              "lastName": "Boende",
+              "nationalTeamId": 8263,
+              "rankings": null
+            },
+            {
+              "id": 541933,
+              "age": 31,
+              "name": "Mama Baldé",
+              "positionId": 87,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "17",
+              "countryName": "Guinea-Bissau",
+              "countryCode": "GNB",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.163,
+                "height": 0.25,
+                "width": 0.193
+              },
+              "verticalLayout": {
+                "x": 0.837,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.325
+              },
+              "marketValue": 1633269,
+              "firstName": "Mama",
+              "lastName": "Baldé",
+              "nationalTeamId": 230700,
+              "rankings": null
+            },
+            {
+              "id": 1703371,
+              "age": 18,
+              "name": "Djylian N'Guessan",
+              "positionId": 115,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "39",
+              "countryName": "France",
+              "countryCode": "FRA",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.87,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 8968863,
+              "firstName": "Djylian",
+              "lastName": "N'Guessan",
+              "nationalTeamId": 6723,
+              "rankings": null
             }
-          ]
+          ],
+          "coach": {
+            "id": 46250,
+            "age": 50,
+            "name": "Julien Lachuer",
+            "countryName": "France",
+            "countryCode": "FRA",
+            "firstName": "Julien",
+            "lastName": "Lachuer",
+            "nationalTeamId": 6723,
+            "primaryTeamId": 8521,
+            "primaryTeamName": "Brest",
+            "usualPlayingPositionId": null,
+            "isCoach": true
+          },
+          "unavailable": [
+            {
+              "id": 1231909,
+              "age": 24,
+              "name": "Mamady Diambou",
+              "positionId": 1000,
+              "countryName": "Mali",
+              "countryCode": "MLI",
+              "marketValue": 1501323,
+              "unavailability": {
+                "injuryId": 87,
+                "type": "injury",
+                "expectedReturn": "About 1-2 weeks"
+              },
+              "firstName": "Mamady",
+              "lastName": "Diambou",
+              "nationalTeamId": 5815
+            },
+            {
+              "id": 1514456,
+              "age": 23,
+              "name": "Pathé Mboup",
+              "positionId": 1100,
+              "countryName": "Senegal",
+              "countryCode": "SEN",
+              "marketValue": 3446038,
+              "unavailability": {
+                "type": "suspension",
+                "expectedReturn": "Early January 2027",
+                "expectedReturnDate": "2027-01-02T18:00:00Z"
+              },
+              "firstName": "Pathé",
+              "lastName": "Mboup",
+              "nationalTeamId": 6395
+            }
+          ],
+          "averageStarterAge": 25.9,
+          "totalStarterMarketValue": 44092286
         },
-        {
-          "team": "Marseille",
-          "homeAway": "away",
-          "statistics": [
+        "awayTeam": {
+          "id": 8592,
+          "name": "Marseille",
+          "formation": "4-2-3-1",
+          "starters": [
             {
-              "name": "goalDifference",
-              "displayValue": "11"
+              "id": 687868,
+              "age": 28,
+              "name": "Jeffrey De Lange",
+              "positionId": 11,
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "1",
+              "countryName": "Netherlands",
+              "countryCode": "NED",
+              "horizontalLayout": {
+                "x": 0.1,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.1,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 1377795,
+              "firstName": "Jeffrey",
+              "lastName": "De Lange",
+              "nationalTeamId": 6708,
+              "rankings": null
             },
             {
-              "name": "totalGoals",
-              "displayValue": "29"
+              "id": 889536,
+              "age": 26,
+              "name": "Timothy Weah",
+              "positionId": 32,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "22",
+              "countryName": "USA",
+              "countryCode": "USA",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 22320136,
+              "firstName": "Timothy",
+              "lastName": "Weah",
+              "nationalTeamId": 6713,
+              "rankings": null
             },
             {
-              "name": "goalAssists",
-              "displayValue": "16"
+              "id": 1187227,
+              "age": 24,
+              "name": "CJ Egan-Riley",
+              "positionId": 34,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "4",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 11947668,
+              "firstName": "CJ",
+              "lastName": "Egan-Riley",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "18"
+              "id": 617310,
+              "age": 30,
+              "name": "Nayef Aguerd",
+              "positionId": 36,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "21",
+              "countryName": "Morocco",
+              "countryCode": "MAR",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 12630002,
+              "firstName": "Nayef",
+              "lastName": "Aguerd",
+              "nationalTeamId": 6262,
+              "rankings": null
+            },
+            {
+              "id": 267371,
+              "age": 32,
+              "name": "Emerson",
+              "positionId": 38,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "33",
+              "countryName": "Italy",
+              "countryCode": "ITA",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 4069899,
+              "firstName": "",
+              "lastName": "Emerson",
+              "nationalTeamId": 8204,
+              "rankings": null
+            },
+            {
+              "id": 266523,
+              "age": 31,
+              "name": "Pierre-Emile Højbjerg",
+              "positionId": 64,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "23",
+              "countryName": "Denmark",
+              "countryCode": "DEN",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.7,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.3,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 12397822,
+              "firstName": "Pierre-Emile",
+              "lastName": "Højbjerg",
+              "nationalTeamId": 8238,
+              "rankings": null
+            },
+            {
+              "id": 1353104,
+              "age": 23,
+              "name": "Tochukwu Nnadi",
+              "positionId": 66,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "6",
+              "countryName": "Nigeria",
+              "countryCode": "NGA",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.3,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.7,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 5111130,
+              "firstName": "Tochukwu",
+              "lastName": "Nnadi",
+              "nationalTeamId": 6346,
+              "rankings": null
+            },
+            {
+              "id": 780815,
+              "age": 29,
+              "name": "Amine Harit",
+              "positionId": 83,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "77",
+              "countryName": "Morocco",
+              "countryCode": "MAR",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.837,
+                "height": 0.25,
+                "width": 0.193
+              },
+              "verticalLayout": {
+                "x": 0.162,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.325
+              },
+              "marketValue": 2270931,
+              "firstName": "Amine",
+              "lastName": "Harit",
+              "nationalTeamId": 6262,
+              "rankings": null
+            },
+            {
+              "id": 956659,
+              "age": 27,
+              "name": "Himad Abdelli",
+              "positionId": 85,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "8",
+              "countryName": "Algeria",
+              "countryCode": "ALG",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.337
+              },
+              "marketValue": 4880058,
+              "firstName": "Himad",
+              "lastName": "Abdelli",
+              "nationalTeamId": 6317,
+              "rankings": null
+            },
+            {
+              "id": 1265963,
+              "age": 26,
+              "name": "Igor Paixão",
+              "positionId": 87,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "14",
+              "countryName": "Brazil",
+              "countryCode": "BRA",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.163,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.837,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.325
+              },
+              "marketValue": 39298739,
+              "firstName": "Igor",
+              "lastName": "Paixão",
+              "nationalTeamId": 8256,
+              "rankings": null
+            },
+            {
+              "id": 844437,
+              "age": 26,
+              "name": "Amine Gouiri",
+              "positionId": 115,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "9",
+              "countryName": "Algeria",
+              "countryCode": "ALG",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.87,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 32680084,
+              "firstName": "Amine",
+              "lastName": "Gouiri",
+              "nationalTeamId": 6317,
+              "rankings": null
             }
-          ]
-        }
-      ],
-      "h2h": [
-        {
-          "title": "Brest vs. Marseille",
-          "summary": "OLM leads series 3-2",
-          "events": [
+          ],
+          "coach": {
+            "id": 712734,
+            "age": 60,
+            "name": "Bruno Génésio",
+            "countryName": "France",
+            "countryCode": "FRA",
+            "firstName": "Bruno",
+            "lastName": "Génésio",
+            "nationalTeamId": 6723,
+            "primaryTeamId": 8592,
+            "primaryTeamName": "Marseille",
+            "usualPlayingPositionId": null,
+            "isCoach": true
+          },
+          "unavailable": [
             {
-              "id": "746613",
-              "date": "2026-02-20T19:45:00Z",
-              "competitors": [
-                {
-                  "team": "Brest",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": true
-                },
-                {
-                  "team": "Marseille",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "746519",
-              "date": "2025-11-08T16:00:00Z",
-              "competitors": [
-                {
-                  "team": "Marseille",
-                  "homeAway": "home",
-                  "score": "3",
-                  "winner": true
-                },
-                {
-                  "team": "Brest",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "706697",
-              "date": "2025-04-27T18:45:00Z",
-              "competitors": [
-                {
-                  "team": "Marseille",
-                  "homeAway": "home",
-                  "score": "4",
-                  "winner": true
-                },
-                {
-                  "team": "Brest",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "706428",
-              "date": "2024-08-17T15:00:00Z",
-              "competitors": [
-                {
-                  "team": "Brest",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": false
-                },
-                {
-                  "team": "Marseille",
-                  "homeAway": "away",
-                  "score": "5",
-                  "winner": true
-                }
-              ]
-            },
-            {
-              "id": "677449",
-              "date": "2024-02-18T19:45:00Z",
-              "competitors": [
-                {
-                  "team": "Brest",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": true
-                },
-                {
-                  "team": "Marseille",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
+              "id": 847629,
+              "age": 29,
+              "name": "Derek Cornelius",
+              "positionId": 1000,
+              "countryName": "Canada",
+              "countryCode": "CAN",
+              "marketValue": 1670148,
+              "unavailability": {
+                "injuryId": 31,
+                "type": "injury",
+                "expectedReturn": "Early January 2027"
+              },
+              "firstName": "Derek",
+              "lastName": "Cornelius",
+              "nationalTeamId": 5810
             }
-          ]
+          ],
+          "averageStarterAge": 28,
+          "totalStarterMarketValue": 148984264
         }
-      ],
-      "table": {
-        "header": "French Ligue 1 Standings",
-        "groups": [
+      },
+      "stats": null,
+      "h2h": {
+        "summary": [
+          5,
+          3,
+          11
+        ],
+        "matches": [
           {
-            "name": null,
-            "entries": [
-              {
-                "team": "Paris Saint-Germain",
-                "id": "160",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 1.0,
-                  "pointDifferential": 19.0,
-                  "points": 35.0,
-                  "ties": 2.0,
-                  "wins": 11.0,
-                  "rank": 1.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Marseille",
-                "id": "176",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 5.0,
-                  "pointDifferential": 11.0,
-                  "points": 27.0,
-                  "ties": 0.0,
-                  "wins": 9.0,
-                  "rank": 2.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Paris FC",
-                "id": "6851",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 4.0,
-                  "pointDifferential": 8.0,
-                  "points": 24.0,
-                  "ties": 3.0,
-                  "wins": 7.0,
-                  "rank": 3.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Lyon",
-                "id": "167",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 5.0,
-                  "pointDifferential": 5.0,
-                  "points": 23.0,
-                  "ties": 2.0,
-                  "wins": 7.0,
-                  "rank": 4.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "AS Monaco",
-                "id": "174",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 3.0,
-                  "pointDifferential": 3.0,
-                  "points": 23.0,
-                  "ties": 5.0,
-                  "wins": 6.0,
-                  "rank": 5.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Stade Rennais",
-                "id": "169",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 5.0,
-                  "pointDifferential": 2.0,
-                  "points": 23.0,
-                  "ties": 2.0,
-                  "wins": 7.0,
-                  "rank": 6.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Lille",
-                "id": "166",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 4.0,
-                  "pointDifferential": 3.0,
-                  "points": 22.0,
-                  "ties": 4.0,
-                  "wins": 6.0,
-                  "rank": 7.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Lorient",
-                "id": "273",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 4.0,
-                  "pointDifferential": 3.0,
-                  "points": 22.0,
-                  "ties": 4.0,
-                  "wins": 6.0,
-                  "rank": 8.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Brest",
-                "id": "6997",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 5.0,
-                  "pointDifferential": 6.0,
-                  "points": 21.0,
-                  "ties": 3.0,
-                  "wins": 6.0,
-                  "rank": 9.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Lens",
-                "id": "175",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 6.0,
-                  "pointDifferential": 5.0,
-                  "points": 20.0,
-                  "ties": 2.0,
-                  "wins": 6.0,
-                  "rank": 10.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Nice",
-                "id": "2502",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 6.0,
-                  "pointDifferential": 3.0,
-                  "points": 20.0,
-                  "ties": 2.0,
-                  "wins": 6.0,
-                  "rank": 11.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Toulouse",
-                "id": "179",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 4.0,
-                  "pointDifferential": 0.0,
-                  "points": 18.0,
-                  "ties": 6.0,
-                  "wins": 4.0,
-                  "rank": 12.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Le Mans",
-                "id": "2697",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 5.0,
-                  "pointDifferential": -7.0,
-                  "points": 15.0,
-                  "ties": 6.0,
-                  "wins": 3.0,
-                  "rank": 13.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Troyes",
-                "id": "170",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 8.0,
-                  "pointDifferential": -11.0,
-                  "points": 14.0,
-                  "ties": 2.0,
-                  "wins": 4.0,
-                  "rank": 14.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Strasbourg",
-                "id": "180",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 9.0,
-                  "pointDifferential": -6.0,
-                  "points": 13.0,
-                  "ties": 1.0,
-                  "wins": 4.0,
-                  "rank": 15.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "AJ Auxerre",
-                "id": "172",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 7.0,
-                  "pointDifferential": -13.0,
-                  "points": 13.0,
-                  "ties": 4.0,
-                  "wins": 3.0,
-                  "rank": 16.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Angers",
-                "id": "7868",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 9.0,
-                  "pointDifferential": -17.0,
-                  "points": 11.0,
-                  "ties": 2.0,
-                  "wins": 3.0,
-                  "rank": 17.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Le Havre AC",
-                "id": "3236",
-                "stats": {
-                  "gamesPlayed": 14.0,
-                  "losses": 10.0,
-                  "pointDifferential": -14.0,
-                  "points": 8.0,
-                  "ties": 2.0,
-                  "wins": 2.0,
-                  "rank": 18.0,
-                  "overall": null
-                }
+            "time": {
+              "utcTime": "2027-04-10T00:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brest-vs-marseille/2f6tbp#5803139",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Marseille",
+              "id": "8592"
+            },
+            "status": {
+              "utcTime": "2027-04-10T00:00:00.000Z",
+              "timezone": "UTC",
+              "started": false,
+              "cancelled": false,
+              "finished": false
+            },
+            "finished": false,
+            "away": {
+              "name": "Brest",
+              "id": "8521"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2026-02-20T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brest-vs-marseille/2f6tbp#4830658",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Brest",
+              "id": "8521"
+            },
+            "status": {
+              "utcTime": "2026-02-20T19:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
               }
-            ]
+            },
+            "finished": false,
+            "away": {
+              "name": "Marseille",
+              "id": "8592"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-11-08T16:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brest-vs-marseille/2f6tbp#4830561",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Marseille",
+              "id": "8592"
+            },
+            "status": {
+              "utcTime": "2025-11-08T16:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brest",
+              "id": "8521"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-04-27T18:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brest-vs-marseille/2f6tbp#4514135",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Marseille",
+              "id": "8592"
+            },
+            "status": {
+              "utcTime": "2025-04-27T18:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "4 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brest",
+              "id": "8521"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2024-08-17T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brest-vs-marseille/2f6tbp#4513007",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Brest",
+              "id": "8521"
+            },
+            "status": {
+              "utcTime": "2024-08-17T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 5",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Marseille",
+              "id": "8592"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2024-02-18T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brest-vs-marseille/2f6tbp#4219236",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Brest",
+              "id": "8521"
+            },
+            "status": {
+              "utcTime": "2024-02-18T19:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Marseille",
+              "id": "8592"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2023-08-26T17:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brest-vs-marseille/2f6tbp#4219277",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Marseille",
+              "id": "8592"
+            },
+            "status": {
+              "utcTime": "2023-08-26T17:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brest",
+              "id": "8521"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2023-05-27T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brest-vs-marseille/2f6tbp#3904756",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Marseille",
+              "id": "8592"
+            },
+            "status": {
+              "utcTime": "2023-05-27T19:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brest",
+              "id": "8521"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2022-08-14T18:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brest-vs-marseille/2f6tbp#3904406",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Brest",
+              "id": "8521"
+            },
+            "status": {
+              "utcTime": "2022-08-14T18:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Marseille",
+              "id": "8592"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2022-03-13T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brest-vs-marseille/2f6tbp#3626097",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Brest",
+              "id": "8521"
+            },
+            "status": {
+              "utcTime": "2022-03-13T19:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 4",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Marseille",
+              "id": "8592"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2021-12-04T16:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brest-vs-marseille/2f6tbp#3625990",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Marseille",
+              "id": "8592"
+            },
+            "status": {
+              "utcTime": "2021-12-04T16:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brest",
+              "id": "8521"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2021-03-13T16:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brest-vs-marseille/2f6tbp#3361896",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Marseille",
+              "id": "8592"
+            },
+            "status": {
+              "utcTime": "2021-03-13T16:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brest",
+              "id": "8521"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2020-08-30T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brest-vs-marseille/2f6tbp#3361617",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Brest",
+              "id": "8521"
+            },
+            "status": {
+              "utcTime": "2020-08-30T19:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 3",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Marseille",
+              "id": "8592"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2019-11-29T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brest-vs-marseille/2f6tbp#3057410",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Marseille",
+              "id": "8592"
+            },
+            "status": {
+              "utcTime": "2019-11-29T19:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brest",
+              "id": "8521"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2013-04-20T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brest-vs-marseille/2f6tbp#1217132",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Marseille",
+              "id": "8592"
+            },
+            "status": {
+              "utcTime": "2013-04-20T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brest",
+              "id": "8521"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2012-12-02T13:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brest-vs-marseille/2f6tbp#1216953",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Brest",
+              "id": "8521"
+            },
+            "status": {
+              "utcTime": "2012-12-02T13:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Marseille",
+              "id": "8592"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2012-02-26T16:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brest-vs-marseille/2f6tbp#1019936",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Brest",
+              "id": "8521"
+            },
+            "status": {
+              "utcTime": "2012-02-26T16:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Marseille",
+              "id": "8592"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2011-10-02T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brest-vs-marseille/2f6tbp#1019488",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Marseille",
+              "id": "8592"
+            },
+            "status": {
+              "utcTime": "2011-10-02T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brest",
+              "id": "8521"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2011-05-11T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brest-vs-marseille/2f6tbp#830492",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Marseille",
+              "id": "8592"
+            },
+            "status": {
+              "utcTime": "2011-05-11T19:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brest",
+              "id": "8521"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2010-12-22T18:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brest-vs-marseille/2f6tbp#830126",
+            "league": {
+              "name": "Ligue 1",
+              "id": "53",
+              "pageUrl": "/leagues/53/overview/ligue-1"
+            },
+            "home": {
+              "name": "Brest",
+              "id": "8521"
+            },
+            "status": {
+              "utcTime": "2010-12-22T18:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Marseille",
+              "id": "8592"
+            }
           }
         ]
       },
-      "form": [
-        {
-          "team": "Brest",
-          "events": [
-            {
-              "id": "401876396",
-              "date": "2026-11-21T19:45Z",
-              "opponent": "Strasbourg",
-              "score": "1-0",
-              "result": "W"
+      "table": {
+        "leagueId": "53",
+        "url": "https://data.fotmob.com/historic/53/season/1000001834/table.fot.gz",
+        "teams": [
+          8521,
+          8592
+        ],
+        "tournamentNameForUrl": "Ligue 1",
+        "parentLeagueId": 53,
+        "countryCode": "FRA"
+      },
+      "top_players": {
+        "homeTopPlayers": [],
+        "awayTopPlayers": []
+      },
+      "team_form": [
+        [
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9848.png",
+            "linkToMatch": "/matches/brest-vs-strasbourg/2sgg7t#5802998",
+            "date": {
+              "utcTime": "2026-11-21T19:45:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401876392",
-              "date": "2026-11-27T19:45Z",
-              "opponent": "Paris FC",
-              "score": "1-0",
-              "result": "W"
+            "teamPageUrl": "/teams/9848/overview/strasbourg",
+            "tooltipText": {
+              "utcTime": "2026-11-21T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Strasbourg",
+              "homeTeamId": 9848,
+              "homeScore": "0",
+              "awayTeam": "Brest",
+              "awayTeamId": 8521,
+              "awayScore": "1"
             },
-            {
-              "id": "401876380",
-              "date": "2026-12-06T16:15Z",
-              "opponent": "Stade Rennais",
-              "score": "4-3",
-              "result": "L"
+            "score": "0 - 1",
+            "home": {
+              "id": "9848",
+              "name": "Strasbourg",
+              "isOurTeam": false
             },
-            {
-              "id": "401876374",
-              "date": "2026-12-12T19:45Z",
-              "opponent": "Troyes",
-              "score": "1-0",
-              "result": "L"
-            },
-            {
-              "id": "401937572",
-              "date": "2026-12-19T17:00Z",
-              "opponent": "Chateaubriant",
-              "score": "1-0",
-              "result": "W"
+            "away": {
+              "id": "8521",
+              "name": "Brest",
+              "isOurTeam": true
             }
-          ]
-        },
-        {
-          "team": "Marseille",
-          "events": [
-            {
-              "id": "401876393",
-              "date": "2026-11-29T14:00Z",
-              "opponent": "AJ Auxerre",
-              "score": "2-0",
-              "result": "W"
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6379.png",
+            "linkToMatch": "/matches/paris-fc-vs-brest/1u3kbv#5803002",
+            "date": {
+              "utcTime": "2026-11-27T19:45:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401876383",
-              "date": "2026-12-06T19:45Z",
-              "opponent": "Nice",
-              "score": "1-0",
-              "result": "W"
+            "teamPageUrl": "/teams/6379/overview/paris-fc",
+            "tooltipText": {
+              "utcTime": "2026-11-27T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Brest",
+              "homeTeamId": 8521,
+              "homeScore": "1",
+              "awayTeam": "Paris FC",
+              "awayTeamId": 6379,
+              "awayScore": "0"
             },
-            {
-              "id": "401915495",
-              "date": "2026-12-10T17:45Z",
-              "opponent": "Celta Vigo",
-              "score": "1-1",
-              "result": "D"
+            "score": "1 - 0",
+            "home": {
+              "id": "8521",
+              "name": "Brest",
+              "isOurTeam": true
             },
-            {
-              "id": "401876368",
-              "date": "2026-12-13T19:45Z",
-              "opponent": "Lyon",
-              "score": "2-1",
-              "result": "W"
-            },
-            {
-              "id": "401937566",
-              "date": "2026-12-20T13:45Z",
-              "opponent": "Castanet",
-              "score": "5-0",
-              "result": "W"
+            "away": {
+              "id": "6379",
+              "name": "Paris FC",
+              "isOurTeam": false
             }
-          ]
-        }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9851.png",
+            "linkToMatch": "/matches/brest-vs-rennes/2shmqt#5803014",
+            "date": {
+              "utcTime": "2026-12-06T16:15:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9851/overview/rennes",
+            "tooltipText": {
+              "utcTime": "2026-12-06T16:15:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Rennes",
+              "homeTeamId": 9851,
+              "homeScore": "4",
+              "awayTeam": "Brest",
+              "awayTeamId": 8521,
+              "awayScore": "3"
+            },
+            "score": "4 - 3",
+            "home": {
+              "id": "9851",
+              "name": "Rennes",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8521",
+              "name": "Brest",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10242.png",
+            "linkToMatch": "/matches/brest-vs-troyes/2wt7mz#5803020",
+            "date": {
+              "utcTime": "2026-12-12T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/10242/overview/troyes",
+            "tooltipText": {
+              "utcTime": "2026-12-12T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Brest",
+              "homeTeamId": 8521,
+              "homeScore": "0",
+              "awayTeam": "Troyes",
+              "awayTeamId": 10242,
+              "awayScore": "1"
+            },
+            "score": "0 - 1",
+            "home": {
+              "id": "8521",
+              "name": "Brest",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "10242",
+              "name": "Troyes",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/47205.png",
+            "linkToMatch": "/matches/brest-vs-voltigeurs-de-chateaubriant/poge2q#6839085",
+            "date": {
+              "utcTime": "2026-12-19T17:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/47205/overview/voltigeurs-de-chateaubriant",
+            "tooltipText": {
+              "utcTime": "2026-12-19T17:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Voltigeurs de Châteaubriant",
+              "homeTeamId": 47205,
+              "homeScore": "0",
+              "awayTeam": "Brest",
+              "awayTeamId": 8521,
+              "awayScore": "1"
+            },
+            "score": "0 - 1",
+            "home": {
+              "id": "47205",
+              "name": "Voltigeurs de Châteaubriant",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8521",
+              "name": "Brest",
+              "isOurTeam": true
+            }
+          }
+        ],
+        [
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8583.png",
+            "linkToMatch": "/matches/auxerre-vs-marseille/2ftlic#5803001",
+            "date": {
+              "utcTime": "2026-11-29T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8583/overview/auxerre",
+            "tooltipText": {
+              "utcTime": "2026-11-29T14:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Auxerre",
+              "homeTeamId": 8583,
+              "homeScore": "0",
+              "awayTeam": "Marseille",
+              "awayTeamId": 8592,
+              "awayScore": "2"
+            },
+            "score": "0 - 2",
+            "home": {
+              "id": "8583",
+              "name": "Auxerre",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8592",
+              "name": "Marseille",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9831.png",
+            "linkToMatch": "/matches/marseille-vs-nice/2t1qq3#5803011",
+            "date": {
+              "utcTime": "2026-12-06T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9831/overview/nice",
+            "tooltipText": {
+              "utcTime": "2026-12-06T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Marseille",
+              "homeTeamId": 8592,
+              "homeScore": "1",
+              "awayTeam": "Nice",
+              "awayTeamId": 9831,
+              "awayScore": "0"
+            },
+            "score": "1 - 0",
+            "home": {
+              "id": "8592",
+              "name": "Marseille",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "9831",
+              "name": "Nice",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9910.png",
+            "linkToMatch": "/matches/marseille-vs-celta-vigo/2tx08b#6112276",
+            "date": {
+              "utcTime": "2026-12-10T17:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9910/overview/celta-vigo",
+            "tooltipText": {
+              "utcTime": "2026-12-10T17:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Marseille",
+              "homeTeamId": 8592,
+              "homeScore": "1",
+              "awayTeam": "Celta Vigo",
+              "awayTeamId": 9910,
+              "awayScore": "1"
+            },
+            "score": "1 - 1",
+            "home": {
+              "id": "8592",
+              "name": "Marseille",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "9910",
+              "name": "Celta Vigo",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9748.png",
+            "linkToMatch": "/matches/marseille-vs-lyon/2s51f2#5803026",
+            "date": {
+              "utcTime": "2026-12-13T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9748/overview/lyon",
+            "tooltipText": {
+              "utcTime": "2026-12-13T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Lyon",
+              "homeTeamId": 9748,
+              "homeScore": "1",
+              "awayTeam": "Marseille",
+              "awayTeamId": 8592,
+              "awayScore": "2"
+            },
+            "score": "1 - 2",
+            "home": {
+              "id": "9748",
+              "name": "Lyon",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8592",
+              "name": "Marseille",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/293333.png",
+            "linkToMatch": "/matches/marseille-vs-castanet-us/kxsv4tr#6839080",
+            "date": {
+              "utcTime": "2026-12-20T13:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/293333/overview/castanet-us",
+            "tooltipText": {
+              "utcTime": "2026-12-20T13:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Castanet US",
+              "homeTeamId": 293333,
+              "homeScore": "0",
+              "awayTeam": "Marseille",
+              "awayTeamId": 8592,
+              "awayScore": "5"
+            },
+            "score": "0 - 5",
+            "home": {
+              "id": "293333",
+              "name": "Castanet US",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8592",
+              "name": "Marseille",
+              "isOurTeam": true
+            }
+          }
+        ]
       ],
-      "injuries": null
-    }
-  },
-  "_meta": {
-    "enricher": "v2-365scores-espn-only",
-    "scanned_at": "2026-12-31T03:01:22.961692+00:00",
-    "missing_fields": [
-      "lineup",
-      "score",
-      "injuries"
-    ]
+      "events": {
+        "ongoing": true,
+        "events": [],
+        "eventTypes": [
+          "Injuries",
+          "InternationalDuty"
+        ],
+        "penaltyShootoutEvents": null
+      }
+    },
+    "sofascore": null,
+    "scores365": null
   }
 }

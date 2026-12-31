@@ -4,426 +4,1667 @@
   "home": "Sydney FC",
   "away": "Brisbane Roar FC",
   "sources": {
-    "scores365": null,
-    "espn": {
-      "espn_id": "401892106",
-      "league": "aus.1",
-      "score": null,
-      "lineups": null,
-      "statistics": [
-        {
-          "team": "Sydney FC",
-          "homeAway": "home",
-          "statistics": [
-            {
-              "name": "goalDifference",
-              "displayValue": "5"
-            },
-            {
-              "name": "totalGoals",
-              "displayValue": "13"
-            },
-            {
-              "name": "goalAssists",
-              "displayValue": "11"
-            },
-            {
-              "name": "goalsConceded",
-              "displayValue": "8"
-            }
-          ]
-        },
-        {
-          "team": "Brisbane Roar FC",
-          "homeAway": "away",
-          "statistics": [
-            {
-              "name": "goalDifference",
-              "displayValue": "1"
-            },
-            {
-              "name": "totalGoals",
-              "displayValue": "7"
-            },
-            {
-              "name": "goalAssists",
-              "displayValue": "5"
-            },
-            {
-              "name": "goalsConceded",
-              "displayValue": "6"
-            }
-          ]
-        }
-      ],
-      "h2h": [
-        {
-          "title": "Sydney FC vs. Brisbane Roar FC",
-          "summary": "SYD leads series 2-1-2",
-          "events": [
-            {
-              "id": "401892135",
-              "date": "2026-11-21T08:40:00Z",
-              "competitors": [
-                {
-                  "team": "Brisbane Roar FC",
-                  "homeAway": "home",
-                  "score": "0",
-                  "winner": false
-                },
-                {
-                  "team": "Sydney FC",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "758550",
-              "date": "2026-04-02T10:00:00Z",
-              "competitors": [
-                {
-                  "team": "Brisbane Roar FC",
-                  "homeAway": "home",
-                  "score": "0",
-                  "winner": false
-                },
-                {
-                  "team": "Sydney FC",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "758519",
-              "date": "2026-02-21T06:00:00Z",
-              "competitors": [
-                {
-                  "team": "Sydney FC",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": true
-                },
-                {
-                  "team": "Brisbane Roar FC",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "717998",
-              "date": "2025-01-18T06:00:00Z",
-              "competitors": [
-                {
-                  "team": "Sydney FC",
-                  "homeAway": "home",
-                  "score": "3",
-                  "winner": false
-                },
-                {
-                  "team": "Brisbane Roar FC",
-                  "homeAway": "away",
-                  "score": "4",
-                  "winner": true
-                }
-              ]
-            },
-            {
-              "id": "717929",
-              "date": "2024-11-01T08:35:00Z",
-              "competitors": [
-                {
-                  "team": "Brisbane Roar FC",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": false
-                },
-                {
-                  "team": "Sydney FC",
-                  "homeAway": "away",
-                  "score": "3",
-                  "winner": true
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "table": {
-        "header": "Australian A-League Men Standings",
-        "groups": [
+    "fotmob": {
+      "match_id": 1000017664,
+      "lineup": null,
+      "stats": null,
+      "h2h": {
+        "summary": [
+          14,
+          16,
+          15
+        ],
+        "matches": [
           {
-            "name": null,
-            "entries": [
-              {
-                "team": "Wellington Phoenix",
-                "id": "8352",
-                "stats": {
-                  "gamesPlayed": 9.0,
-                  "losses": 2.0,
-                  "pointDifferential": 10.0,
-                  "points": 19.0,
-                  "ties": 1.0,
-                  "wins": 6.0,
-                  "rank": 1.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Western Sydney Wanderers FC",
-                "id": "13696",
-                "stats": {
-                  "gamesPlayed": 9.0,
-                  "losses": 2.0,
-                  "pointDifferential": 5.0,
-                  "points": 17.0,
-                  "ties": 2.0,
-                  "wins": 5.0,
-                  "rank": 2.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Sydney FC",
-                "id": "5327",
-                "stats": {
-                  "gamesPlayed": 9.0,
-                  "losses": 1.0,
-                  "pointDifferential": 5.0,
-                  "points": 16.0,
-                  "ties": 4.0,
-                  "wins": 4.0,
-                  "rank": 3.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Macarthur FC",
-                "id": "19340",
-                "stats": {
-                  "gamesPlayed": 9.0,
-                  "losses": 2.0,
-                  "pointDifferential": 3.0,
-                  "points": 15.0,
-                  "ties": 3.0,
-                  "wins": 4.0,
-                  "rank": 4.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Melbourne City FC",
-                "id": "11143",
-                "stats": {
-                  "gamesPlayed": 8.0,
-                  "losses": 2.0,
-                  "pointDifferential": 2.0,
-                  "points": 14.0,
-                  "ties": 2.0,
-                  "wins": 4.0,
-                  "rank": 5.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Brisbane Roar FC",
-                "id": "5326",
-                "stats": {
-                  "gamesPlayed": 8.0,
-                  "losses": 2.0,
-                  "pointDifferential": -1.0,
-                  "points": 14.0,
-                  "ties": 2.0,
-                  "wins": 4.0,
-                  "rank": 6.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Auckland FC",
-                "id": "22344",
-                "stats": {
-                  "gamesPlayed": 9.0,
-                  "losses": 3.0,
-                  "pointDifferential": -2.0,
-                  "points": 12.0,
-                  "ties": 3.0,
-                  "wins": 3.0,
-                  "rank": 7.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Perth Glory FC",
-                "id": "5322",
-                "stats": {
-                  "gamesPlayed": 9.0,
-                  "losses": 5.0,
-                  "pointDifferential": 2.0,
-                  "points": 10.0,
-                  "ties": 1.0,
-                  "wins": 3.0,
-                  "rank": 8.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Melbourne Victory",
-                "id": "5328",
-                "stats": {
-                  "gamesPlayed": 9.0,
-                  "losses": 2.0,
-                  "pointDifferential": -1.0,
-                  "points": 9.0,
-                  "ties": 6.0,
-                  "wins": 1.0,
-                  "rank": 9.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Central Coast Mariners FC",
-                "id": "5325",
-                "stats": {
-                  "gamesPlayed": 9.0,
-                  "losses": 5.0,
-                  "pointDifferential": -9.0,
-                  "points": 6.0,
-                  "ties": 3.0,
-                  "wins": 1.0,
-                  "rank": 10.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Adelaide United FC",
-                "id": "5321",
-                "stats": {
-                  "gamesPlayed": 9.0,
-                  "losses": 6.0,
-                  "pointDifferential": -7.0,
-                  "points": 5.0,
-                  "ties": 2.0,
-                  "wins": 1.0,
-                  "rank": 11.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Newcastle Jets",
-                "id": "5323",
-                "stats": {
-                  "gamesPlayed": 7.0,
-                  "losses": 4.0,
-                  "pointDifferential": -7.0,
-                  "points": 3.0,
-                  "ties": 3.0,
-                  "wins": 0.0,
-                  "rank": 12.0,
-                  "overall": null
-                }
+            "time": {
+              "utcTime": "2026-12-19T06:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#1000017599",
+            "league": {
+              "name": "A-League",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league"
+            },
+            "home": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            },
+            "status": {
+              "utcTime": "2026-12-19T06:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 3",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
               }
-            ]
+            },
+            "finished": false,
+            "away": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2026-03-13T08:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#4965728",
+            "league": {
+              "name": "A-League Men",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league-men"
+            },
+            "home": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            },
+            "status": {
+              "utcTime": "2026-03-13T08:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-12-13T06:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#4965651",
+            "league": {
+              "name": "A-League Men",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league-men"
+            },
+            "home": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            },
+            "status": {
+              "utcTime": "2025-12-13T06:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-01-31T08:35:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#4587706",
+            "league": {
+              "name": "A-League Men",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league-men"
+            },
+            "home": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            },
+            "status": {
+              "utcTime": "2025-01-31T08:35:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2024-12-14T08:35:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#4587650",
+            "league": {
+              "name": "A-League Men",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league-men"
+            },
+            "home": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            },
+            "status": {
+              "utcTime": "2024-12-14T08:35:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2024-04-05T08:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#4307874",
+            "league": {
+              "name": "A-League Men",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league-men"
+            },
+            "home": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            },
+            "status": {
+              "utcTime": "2024-04-05T08:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2023-12-01T08:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#4307800",
+            "league": {
+              "name": "A-League Men",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league-men"
+            },
+            "home": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            },
+            "status": {
+              "utcTime": "2023-12-01T08:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2023-09-16T07:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#4313344",
+            "league": {
+              "name": "Australia Cup",
+              "id": "9471",
+              "pageUrl": "/leagues/9471/overview/australia-cup"
+            },
+            "home": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            },
+            "status": {
+              "utcTime": "2023-09-16T07:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "4 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2022-12-23T08:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#3978775",
+            "league": {
+              "name": "A-League Men",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league-men"
+            },
+            "home": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            },
+            "status": {
+              "utcTime": "2022-12-23T08:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2022-10-22T06:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#3978748",
+            "league": {
+              "name": "A-League Men",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league-men"
+            },
+            "home": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            },
+            "status": {
+              "utcTime": "2022-10-22T06:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2022-05-13T09:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#3874604",
+            "league": {
+              "name": "Australia Cup",
+              "id": "9471",
+              "pageUrl": "/leagues/9471/overview/australia-cup"
+            },
+            "home": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            },
+            "status": {
+              "utcTime": "2022-05-13T09:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 3",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2022-04-09T07:05:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#3760546",
+            "league": {
+              "name": "A-League Men",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league-men"
+            },
+            "home": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            },
+            "status": {
+              "utcTime": "2022-04-09T07:05:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2022-01-29T08:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#3760500",
+            "league": {
+              "name": "A-League Men",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league-men"
+            },
+            "home": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            },
+            "status": {
+              "utcTime": "2022-01-29T08:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2021-05-30T06:05:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#3488768",
+            "league": {
+              "name": "A-League",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league"
+            },
+            "home": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            },
+            "status": {
+              "utcTime": "2021-05-30T06:05:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2021-04-16T09:05:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#3488810",
+            "league": {
+              "name": "A-League",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league"
+            },
+            "home": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            },
+            "status": {
+              "utcTime": "2021-04-16T09:05:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2021-04-03T08:05:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#3488832",
+            "league": {
+              "name": "A-League",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league"
+            },
+            "home": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            },
+            "status": {
+              "utcTime": "2021-04-03T08:05:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2020-03-06T09:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#3148902",
+            "league": {
+              "name": "A-League",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league"
+            },
+            "home": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            },
+            "status": {
+              "utcTime": "2020-03-06T09:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2020-01-01T08:35:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#3148603",
+            "league": {
+              "name": "A-League",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league"
+            },
+            "home": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            },
+            "status": {
+              "utcTime": "2020-01-01T08:35:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2019-11-02T06:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#3148557",
+            "league": {
+              "name": "A-League",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league"
+            },
+            "home": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            },
+            "status": {
+              "utcTime": "2019-11-02T06:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2019-03-08T08:55:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#2825495",
+            "league": {
+              "name": "A-League",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league"
+            },
+            "home": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            },
+            "status": {
+              "utcTime": "2019-03-08T08:55:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 4",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2019-01-25T08:55:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#2825458",
+            "league": {
+              "name": "A-League",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league"
+            },
+            "home": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            },
+            "status": {
+              "utcTime": "2019-01-25T08:55:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2018-11-10T06:40:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#2825249",
+            "league": {
+              "name": "A-League",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league"
+            },
+            "home": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            },
+            "status": {
+              "utcTime": "2018-11-10T06:40:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2018-04-07T07:40:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#2543798",
+            "league": {
+              "name": "A-League",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league"
+            },
+            "home": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            },
+            "status": {
+              "utcTime": "2018-04-07T07:40:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2018-01-05T08:55:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#2543739",
+            "league": {
+              "name": "A-League",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league"
+            },
+            "home": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            },
+            "status": {
+              "utcTime": "2018-01-05T08:55:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2017-12-02T06:40:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#2543714",
+            "league": {
+              "name": "A-League",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league"
+            },
+            "home": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            },
+            "status": {
+              "utcTime": "2017-12-02T06:40:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2017-04-21T10:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#2489145",
+            "league": {
+              "name": "A-League Playoff",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league-playoff"
+            },
+            "home": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            },
+            "status": {
+              "utcTime": "2017-04-21T10:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "Pen",
+                "shortKey": "penalties_short",
+                "long": "Pen 6 - 5",
+                "longKey": "afterpenalties",
+                "penalties": [
+                  "6",
+                  "5"
+                ]
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2017-01-28T08:55:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#2246555",
+            "league": {
+              "name": "A-League",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league"
+            },
+            "home": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            },
+            "status": {
+              "utcTime": "2017-01-28T08:55:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2016-12-23T08:55:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#2246527",
+            "league": {
+              "name": "A-League",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league"
+            },
+            "home": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            },
+            "status": {
+              "utcTime": "2016-12-23T08:55:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2016-11-25T08:55:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#2246508",
+            "league": {
+              "name": "A-League",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league"
+            },
+            "home": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            },
+            "status": {
+              "utcTime": "2016-11-25T08:55:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2016-04-24T07:05:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#2215742",
+            "league": {
+              "name": "A-League Playoff",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league-playoff"
+            },
+            "home": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            },
+            "status": {
+              "utcTime": "2016-04-24T07:05:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "5 - 4",
+              "reason": {
+                "short": "AET",
+                "shortKey": "afterextratime_short",
+                "long": "After extra time",
+                "longKey": "afterextra"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2016-03-04T09:10:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#2008787",
+            "league": {
+              "name": "A-League",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league"
+            },
+            "home": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            },
+            "status": {
+              "utcTime": "2016-03-04T09:10:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2015-12-05T08:35:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#2008725",
+            "league": {
+              "name": "A-League",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league"
+            },
+            "home": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            },
+            "status": {
+              "utcTime": "2015-12-05T08:35:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2015-10-08T09:05:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#2008682",
+            "league": {
+              "name": "A-League",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league"
+            },
+            "home": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            },
+            "status": {
+              "utcTime": "2015-10-08T09:05:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 3",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2015-08-11T09:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#2007940",
+            "league": {
+              "name": "FFA Cup",
+              "id": "9471",
+              "pageUrl": "/leagues/9471/overview/ffa-cup"
+            },
+            "home": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            },
+            "status": {
+              "utcTime": "2015-08-11T09:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2015-03-25T09:05:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#1728233",
+            "league": {
+              "name": "A-League",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league"
+            },
+            "home": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            },
+            "status": {
+              "utcTime": "2015-03-25T09:05:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 4",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2015-03-08T06:05:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#1728285",
+            "league": {
+              "name": "A-League",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league"
+            },
+            "home": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            },
+            "status": {
+              "utcTime": "2015-03-08T06:05:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2014-12-03T08:40:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#1728198",
+            "league": {
+              "name": "A-League",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league"
+            },
+            "home": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            },
+            "status": {
+              "utcTime": "2014-12-03T08:40:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2014-05-04T06:10:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#1696620",
+            "league": {
+              "name": "A-League Playoff",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league-playoff"
+            },
+            "home": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            },
+            "status": {
+              "utcTime": "2014-05-04T06:10:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "AET",
+                "shortKey": "afterextratime_short",
+                "long": "After extra time",
+                "longKey": "afterextra"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2014-04-05T08:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#1459235",
+            "league": {
+              "name": "A-League",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league"
+            },
+            "home": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            },
+            "status": {
+              "utcTime": "2014-04-05T08:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2014-02-07T08:35:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#1459191",
+            "league": {
+              "name": "A-League",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league"
+            },
+            "home": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            },
+            "status": {
+              "utcTime": "2014-02-07T08:35:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2013-11-22T09:05:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#1459133",
+            "league": {
+              "name": "A-League",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league"
+            },
+            "home": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            },
+            "status": {
+              "utcTime": "2013-11-22T09:05:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2013-04-12T09:35:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#1437325",
+            "league": {
+              "name": "A-League Playoff",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league-playoff"
+            },
+            "home": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            },
+            "status": {
+              "utcTime": "2013-04-12T09:35:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2013-01-20T06:05:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#1231896",
+            "league": {
+              "name": "A-League",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league"
+            },
+            "home": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            },
+            "status": {
+              "utcTime": "2013-01-20T06:05:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2012-12-09T06:05:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#1231924",
+            "league": {
+              "name": "A-League",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league"
+            },
+            "home": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            },
+            "status": {
+              "utcTime": "2012-12-09T06:05:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2012-10-27T08:50:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6#1231869",
+            "league": {
+              "name": "A-League",
+              "id": "113",
+              "pageUrl": "/leagues/113/overview/league"
+            },
+            "home": {
+              "name": "Brisbane Roar FC",
+              "id": "8118"
+            },
+            "status": {
+              "utcTime": "2012-10-27T08:50:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Western Sydney Wanderers FC",
+              "id": "323834"
+            }
           }
         ]
       },
-      "form": [
-        {
-          "team": "Sydney FC",
-          "events": [
-            {
-              "id": "401892135",
-              "date": "2026-11-21T08:40Z",
-              "opponent": "Brisbane Roar FC",
-              "score": "0-0",
-              "result": "D"
-            },
-            {
-              "id": "401892129",
-              "date": "2026-12-06T06:00Z",
-              "opponent": "Melbourne Victory",
-              "score": "2-2",
-              "result": "D"
-            },
-            {
-              "id": "401892126",
-              "date": "2026-12-12T04:00Z",
-              "opponent": "Auckland FC",
-              "score": "1-0",
-              "result": "W"
-            },
-            {
-              "id": "401892122",
-              "date": "2026-12-18T08:40Z",
-              "opponent": "Perth Glory FC",
-              "score": "2-1",
-              "result": "W"
-            },
-            {
-              "id": "401892113",
-              "date": "2026-12-28T08:00Z",
-              "opponent": "Macarthur FC",
-              "score": "1-1",
-              "result": "D"
-            }
-          ]
-        },
-        {
-          "team": "Brisbane Roar FC",
-          "events": [
-            {
-              "id": "401892135",
-              "date": "2026-11-21T08:40Z",
-              "opponent": "Sydney FC",
-              "score": "0-0",
-              "result": "D"
-            },
-            {
-              "id": "401892125",
-              "date": "2026-12-12T06:00Z",
-              "opponent": "Central Coast Mariners FC",
-              "score": "1-0",
-              "result": "W"
-            },
-            {
-              "id": "401892157",
-              "date": "2026-12-15T08:30Z",
-              "opponent": "Adelaide United FC",
-              "score": "1-0",
-              "result": "W"
-            },
-            {
-              "id": "401892120",
-              "date": "2026-12-19T06:00Z",
-              "opponent": "Western Sydney Wanderers FC",
-              "score": "3-0",
-              "result": "L"
-            },
-            {
-              "id": "401892111",
-              "date": "2026-12-30T08:40Z",
-              "opponent": "Perth Glory FC",
-              "score": "3-1",
-              "result": "L"
-            }
-          ]
-        }
-      ],
-      "injuries": null
-    }
-  },
-  "_meta": {
-    "enricher": "v2-365scores-espn-only",
-    "scanned_at": "2026-12-31T03:01:12.521009+00:00",
-    "missing_fields": [
-      "lineup",
-      "score",
-      "injuries"
-    ]
+      "table": {
+        "leagueId": "113",
+        "url": "https://data.fotmob.com/historic/113/season/1000000464/table.fot.gz",
+        "teams": [
+          323834,
+          8118
+        ],
+        "tournamentNameForUrl": "A-League",
+        "parentLeagueId": 113,
+        "countryCode": "AUS"
+      },
+      "top_players": {
+        "homeTopPlayers": [],
+        "awayTopPlayers": []
+      },
+      "team_form": null,
+      "events": {
+        "ongoing": true,
+        "events": [],
+        "eventTypes": [],
+        "penaltyShootoutEvents": null
+      }
+    },
+    "sofascore": null,
+    "scores365": null
   }
 }

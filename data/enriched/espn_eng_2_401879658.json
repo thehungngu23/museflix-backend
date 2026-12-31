@@ -4,594 +4,1862 @@
   "home": "Southampton",
   "away": "Cardiff City",
   "sources": {
-    "scores365": null,
-    "espn": {
-      "espn_id": "401879658",
-      "league": "eng.2",
-      "score": null,
-      "lineups": null,
-      "statistics": [
-        {
-          "team": "Southampton",
-          "homeAway": "home",
-          "statistics": [
+    "fotmob": {
+      "match_id": 5837049,
+      "lineup": {
+        "matchId": 5837049,
+        "lineupType": "lastStarting11",
+        "source": "lastStartingLineups",
+        "availableFilters": [
+          "marketValue",
+          "age",
+          "country"
+        ],
+        "homeTeam": {
+          "id": 8466,
+          "name": "Southampton",
+          "formation": "4-2-3-1",
+          "starters": [
             {
-              "name": "goalDifference",
-              "displayValue": "9"
+              "id": 949321,
+              "age": 26,
+              "optaId": "429571",
+              "name": "Daniel Peretz",
+              "positionId": 11,
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "1",
+              "countryName": "Israel",
+              "countryCode": "ISR",
+              "horizontalLayout": {
+                "x": 0.1,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.1,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 9232096,
+              "firstName": "Daniel",
+              "lastName": "Peretz",
+              "nationalTeamId": 8567,
+              "rankings": null
             },
             {
-              "name": "totalGoals",
-              "displayValue": "41"
+              "id": 1296769,
+              "age": 20,
+              "optaId": "549067",
+              "name": "Zach Abbott",
+              "positionId": 32,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "6",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 5426767,
+              "firstName": "Zach",
+              "lastName": "Abbott",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "name": "goalAssists",
-              "displayValue": "24"
+              "id": 215387,
+              "age": 32,
+              "optaId": "88900",
+              "name": "Jack Stephens",
+              "positionId": 34,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "5",
+              "isCaptain": true,
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 1074287,
+              "firstName": "Jack",
+              "lastName": "Stephens",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "32"
+              "id": 900523,
+              "age": 29,
+              "optaId": "454030",
+              "name": "Keven Schlotterbeck",
+              "positionId": 36,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "13",
+              "countryName": "Germany",
+              "countryCode": "GER",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 4803885,
+              "firstName": "Keven",
+              "lastName": "Schlotterbeck",
+              "nationalTeamId": 8570,
+              "rankings": null
+            },
+            {
+              "id": 435513,
+              "age": 30,
+              "optaId": "204863",
+              "name": "Ryan Manning",
+              "positionId": 38,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "3",
+              "countryName": "Republic of Ireland",
+              "countryCode": "IRL",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 1782203,
+              "firstName": "Ryan",
+              "lastName": "Manning",
+              "nationalTeamId": 5791,
+              "rankings": null
+            },
+            {
+              "id": 279490,
+              "age": 32,
+              "optaId": "101178",
+              "name": "James Ward-Prowse",
+              "positionId": 64,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "30",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.7,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.3,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 1955051,
+              "firstName": "James",
+              "lastName": "Ward-Prowse",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1328857,
+              "age": 23,
+              "optaId": "565813",
+              "name": "Caspar Jander",
+              "positionId": 66,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "8",
+              "countryName": "Germany",
+              "countryCode": "GER",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.3,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.7,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 18181839,
+              "firstName": "Caspar",
+              "lastName": "Jander",
+              "nationalTeamId": 8570,
+              "rankings": null
+            },
+            {
+              "id": 1118483,
+              "age": 23,
+              "optaId": "467125",
+              "name": "Tom Fellows",
+              "positionId": 83,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "18",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.837,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.162,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.325
+              },
+              "marketValue": 10236149,
+              "firstName": "Tom",
+              "lastName": "Fellows",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 883079,
+              "age": 26,
+              "optaId": "232416",
+              "name": "Finn Azaz",
+              "positionId": 85,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "10",
+              "countryName": "Republic of Ireland",
+              "countryCode": "IRL",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.337
+              },
+              "marketValue": 22463850,
+              "firstName": "Finn",
+              "lastName": "Azaz",
+              "nationalTeamId": 5791,
+              "rankings": null
+            },
+            {
+              "id": 1336906,
+              "age": 23,
+              "optaId": "469566",
+              "name": "Kuryu Matsuki",
+              "positionId": 87,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "27",
+              "countryName": "Japan",
+              "countryCode": "JPN",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.163,
+                "height": 0.25,
+                "width": 0.193
+              },
+              "verticalLayout": {
+                "x": 0.837,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.325
+              },
+              "marketValue": 2516968,
+              "firstName": "Kuryu",
+              "lastName": "Matsuki",
+              "nationalTeamId": 6715,
+              "rankings": null
+            },
+            {
+              "id": 544312,
+              "age": 31,
+              "optaId": "185126",
+              "name": "Cyle Larin",
+              "positionId": 115,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "9",
+              "countryName": "Canada",
+              "countryCode": "CAN",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.87,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 2351763,
+              "firstName": "Cyle",
+              "lastName": "Larin",
+              "nationalTeamId": 5810,
+              "rankings": null
             }
-          ]
+          ],
+          "coach": {
+            "id": 1842922,
+            "age": 33,
+            "optaId": "32",
+            "name": "Tonda Eckert",
+            "countryName": "Germany",
+            "countryCode": "GER",
+            "firstName": "Tonda",
+            "lastName": "Eckert",
+            "nationalTeamId": 8570,
+            "primaryTeamId": 8466,
+            "primaryTeamName": "Southampton",
+            "usualPlayingPositionId": null,
+            "isCoach": true
+          },
+          "subs": [
+            {
+              "id": 241996,
+              "age": 33,
+              "optaId": "92505",
+              "name": "George Long",
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "25",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 390584,
+              "firstName": "George",
+              "lastName": "Long",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1398939,
+              "age": 20,
+              "optaId": "586287",
+              "name": "Nathanael Boot",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "55",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "firstName": "Nathanael",
+              "lastName": "Boot",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 803343,
+              "age": 27,
+              "optaId": "226956",
+              "name": "Mads Roerslev",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "2",
+              "countryName": "Denmark",
+              "countryCode": "DEN",
+              "marketValue": 2380139,
+              "firstName": "Mads",
+              "lastName": "Roerslev",
+              "nationalTeamId": 8238,
+              "rankings": null
+            },
+            {
+              "id": 1130774,
+              "age": 23,
+              "optaId": "490503",
+              "name": "Samuel Edozie",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "23",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 2324478,
+              "firstName": "Samuel",
+              "lastName": "Edozie",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1310115,
+              "age": 21,
+              "optaId": "496932",
+              "name": "Cameron Bragg",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "26",
+              "countryName": "Scotland",
+              "countryCode": "SCO",
+              "marketValue": 1725476,
+              "firstName": "Cameron",
+              "lastName": "Bragg",
+              "nationalTeamId": 8498,
+              "rankings": null
+            },
+            {
+              "id": 1202769,
+              "age": 28,
+              "optaId": "584651",
+              "name": "Léo Scienza",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "7",
+              "countryName": "Brazil",
+              "countryCode": "BRA",
+              "marketValue": 14668885,
+              "firstName": "Léo",
+              "lastName": "Scienza",
+              "nationalTeamId": 8256,
+              "rankings": null
+            },
+            {
+              "id": 1813418,
+              "age": 17,
+              "optaId": "666506",
+              "name": "Max Little",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "54",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "firstName": "Max",
+              "lastName": "Little",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1098752,
+              "age": 23,
+              "optaId": "461421",
+              "name": "Lewis Dobbin",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "11",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 12428461,
+              "firstName": "Lewis",
+              "lastName": "Dobbin",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1340634,
+              "age": 21,
+              "optaId": "550137",
+              "name": "Princewill Ehibhatiomhan",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "40",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 494276,
+              "firstName": "Princewill",
+              "lastName": "Ehibhatiomhan",
+              "nationalTeamId": 8491,
+              "rankings": null
+            }
+          ],
+          "unavailable": [
+            {
+              "id": 539939,
+              "age": 29,
+              "name": "James Bree",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 1956571,
+              "unavailability": {
+                "injuryId": 42,
+                "type": "injury",
+                "expectedReturn": "Late January 2027"
+              },
+              "firstName": "James",
+              "lastName": "Bree",
+              "nationalTeamId": 8491
+            },
+            {
+              "id": 1118192,
+              "age": 25,
+              "name": "Welington",
+              "countryName": "Brazil",
+              "countryCode": "BRA",
+              "marketValue": 2274249,
+              "unavailability": {
+                "injuryId": 42,
+                "type": "injury",
+                "expectedReturn": "Late January 2027"
+              },
+              "firstName": "",
+              "lastName": "Welington",
+              "nationalTeamId": 8256
+            },
+            {
+              "id": 844943,
+              "age": 27,
+              "name": "Flynn Downes",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 9965590,
+              "unavailability": {
+                "injuryId": 8,
+                "type": "injury",
+                "expectedReturn": "Mid February 2027"
+              },
+              "firstName": "Flynn",
+              "lastName": "Downes",
+              "nationalTeamId": 8491
+            }
+          ],
+          "averageStarterAge": 27.4,
+          "totalStarterMarketValue": 80024858,
+          "lastMatch": {
+            "matchId": 5837037,
+            "homeTeamId": 8466,
+            "awayTeamId": 8654,
+            "homeTeamName": "Southampton",
+            "awayTeamName": "West Ham United",
+            "homeScore": 0,
+            "awayScore": 3,
+            "matchDate": "2026-12-29T21:15:00"
+          }
         },
-        {
-          "team": "Cardiff City",
-          "homeAway": "away",
-          "statistics": [
+        "awayTeam": {
+          "id": 8344,
+          "name": "Cardiff City",
+          "formation": "4-1-4-1",
+          "starters": [
             {
-              "name": "goalDifference",
-              "displayValue": "-1"
+              "id": 623366,
+              "age": 28,
+              "optaId": "232398",
+              "name": "Nathan Trott",
+              "positionId": 11,
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "1",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.1,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.1,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 1247534,
+              "firstName": "Nathan",
+              "lastName": "Trott",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "name": "totalGoals",
-              "displayValue": "44"
+              "id": 1405022,
+              "age": 22,
+              "optaId": "577966",
+              "name": "Joel Colwill",
+              "positionId": 32,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "27",
+              "countryName": "Wales",
+              "countryCode": "WAL",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 1653702,
+              "firstName": "Joel",
+              "lastName": "Colwill",
+              "nationalTeamId": 5790,
+              "rankings": null
             },
             {
-              "name": "goalAssists",
-              "displayValue": "32"
+              "id": 556952,
+              "age": 28,
+              "optaId": "195482",
+              "name": "Krystian Bielik",
+              "positionId": 34,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "5",
+              "countryName": "Poland",
+              "countryCode": "POL",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 1911898,
+              "firstName": "Krystian",
+              "lastName": "Bielik",
+              "nationalTeamId": 8568,
+              "rankings": null
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "45"
+              "id": 1130978,
+              "age": 25,
+              "optaId": "242507",
+              "name": "Joel Bagan",
+              "positionId": 36,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "3",
+              "countryName": "Republic of Ireland",
+              "countryCode": "IRL",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 1221000,
+              "firstName": "Joel",
+              "lastName": "Bagan",
+              "nationalTeamId": 5791,
+              "rankings": null
+            },
+            {
+              "id": 1355539,
+              "age": 21,
+              "optaId": "519328",
+              "name": "Calum Scanlon",
+              "positionId": 38,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "23",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 736498,
+              "firstName": "Calum",
+              "lastName": "Scanlon",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 750845,
+              "age": 27,
+              "optaId": "200656",
+              "name": "David Turnbull",
+              "positionId": 65,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "14",
+              "countryName": "Scotland",
+              "countryCode": "SCO",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 1106221,
+              "firstName": "David",
+              "lastName": "Turnbull",
+              "nationalTeamId": 8498,
+              "rankings": null
+            },
+            {
+              "id": 1086249,
+              "age": 24,
+              "optaId": "489517",
+              "name": "Ollie Tanner",
+              "positionId": 82,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "11",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 1231532,
+              "firstName": "Ollie",
+              "lastName": "Tanner",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1227324,
+              "age": 24,
+              "optaId": "461128",
+              "name": "Rubin Colwill",
+              "positionId": 84,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "10",
+              "isCaptain": true,
+              "countryName": "Wales",
+              "countryCode": "WAL",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.193
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 1653168,
+              "firstName": "Rubin",
+              "lastName": "Colwill",
+              "nationalTeamId": 5790,
+              "rankings": null
+            },
+            {
+              "id": 1196750,
+              "age": 25,
+              "optaId": "523851",
+              "name": "Jack Moylan",
+              "positionId": 86,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "8",
+              "countryName": "Republic of Ireland",
+              "countryCode": "IRL",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 2244533,
+              "firstName": "Jack",
+              "lastName": "Moylan",
+              "nationalTeamId": 5791,
+              "rankings": null
+            },
+            {
+              "id": 674498,
+              "age": 28,
+              "optaId": "154047",
+              "name": "Chris Willock",
+              "positionId": 88,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "16",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 707868,
+              "firstName": "Chris",
+              "lastName": "Willock",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1183360,
+              "age": 24,
+              "optaId": "543221",
+              "name": "Yousef Salech",
+              "positionId": 115,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "9",
+              "countryName": "Denmark",
+              "countryCode": "DEN",
+              "horizontalLayout": {
+                "x": 0.89,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.212
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.89,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 3861955,
+              "firstName": "Yousef",
+              "lastName": "Salech",
+              "nationalTeamId": 8238,
+              "rankings": null
             }
-          ]
-        }
-      ],
-      "h2h": [
-        {
-          "title": "Southampton vs. Cardiff City",
-          "summary": "CAR leads series 3-2",
-          "events": [
+          ],
+          "coach": {
+            "id": 24074,
+            "age": 48,
+            "optaId": "7",
+            "name": "Brian Barry-Murphy",
+            "countryName": "Republic of Ireland",
+            "countryCode": "IRL",
+            "firstName": "Brian",
+            "lastName": "Barry-Murphy",
+            "nationalTeamId": 5791,
+            "primaryTeamId": 8344,
+            "primaryTeamName": "Cardiff City",
+            "usualPlayingPositionId": null,
+            "isCoach": true
+          },
+          "subs": [
             {
-              "id": "401880098",
-              "date": "2026-12-12T15:00:00Z",
-              "competitors": [
-                {
-                  "team": "Cardiff City",
-                  "homeAway": "home",
-                  "score": "4",
-                  "winner": true
-                },
-                {
-                  "team": "Southampton",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
+              "id": 1086703,
+              "age": 25,
+              "optaId": "447325",
+              "name": "Harry Tyrer",
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "30",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 540743,
+              "firstName": "Harry",
+              "lastName": "Tyrer",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "id": "718799",
-              "date": "2024-08-28T18:45:00Z",
-              "competitors": [
-                {
-                  "team": "Cardiff City",
-                  "homeAway": "home",
-                  "score": "3",
-                  "winner": false
-                },
-                {
-                  "team": "Southampton",
-                  "homeAway": "away",
-                  "score": "5",
-                  "winner": true
-                }
-              ]
+              "id": 1668671,
+              "age": 19,
+              "optaId": "658020",
+              "name": "Ronan Kpakio",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "44",
+              "countryName": "Wales",
+              "countryCode": "WAL",
+              "marketValue": 1947052,
+              "firstName": "Ronan",
+              "lastName": "Kpakio",
+              "nationalTeamId": 5790,
+              "rankings": null
             },
             {
-              "id": "673976",
-              "date": "2024-04-20T14:00:00Z",
-              "competitors": [
-                {
-                  "team": "Cardiff City",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": true
-                },
-                {
-                  "team": "Southampton",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
+              "id": 1963809,
+              "age": 19,
+              "optaId": "658017",
+              "name": "Jac Thomas",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "54",
+              "countryName": "Wales",
+              "countryCode": "WAL",
+              "firstName": "Jac",
+              "lastName": "Thomas",
+              "nationalTeamId": 5790,
+              "rankings": null
             },
             {
-              "id": "673676",
-              "date": "2023-12-02T15:00:00Z",
-              "competitors": [
-                {
-                  "team": "Southampton",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": true
-                },
-                {
-                  "team": "Cardiff City",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
+              "id": 1118910,
+              "age": 23,
+              "optaId": "434043",
+              "name": "Alex Robertson",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "18",
+              "countryName": "Australia",
+              "countryCode": "AUS",
+              "marketValue": 1644198,
+              "firstName": "Alex",
+              "lastName": "Robertson",
+              "nationalTeamId": 6716,
+              "rankings": null
             },
             {
-              "id": "513583",
-              "date": "2019-02-09T15:00:00Z",
-              "competitors": [
-                {
-                  "team": "Southampton",
-                  "homeAway": "home",
-                  "score": "1",
-                  "winner": false
-                },
-                {
-                  "team": "Cardiff City",
-                  "homeAway": "away",
-                  "score": "2",
-                  "winner": true
-                }
-              ]
+              "id": 2023933,
+              "age": 19,
+              "optaId": "658016",
+              "name": "Jake Davies",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "53",
+              "countryName": "Wales",
+              "countryCode": "WAL",
+              "firstName": "Jake",
+              "lastName": "Davies",
+              "nationalTeamId": 5790,
+              "rankings": null
+            },
+            {
+              "id": 1821376,
+              "age": 17,
+              "optaId": "695409",
+              "name": "Rob Tankiewicz",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "33",
+              "countryName": "Wales",
+              "countryCode": "WAL",
+              "firstName": "Rob",
+              "lastName": "Tankiewicz",
+              "nationalTeamId": 5790,
+              "rankings": null
+            },
+            {
+              "id": 1701638,
+              "age": 20,
+              "optaId": "620419",
+              "name": "Troy Perrett",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "52",
+              "countryName": "Wales",
+              "countryCode": "WAL",
+              "firstName": "Troy",
+              "lastName": "Perrett",
+              "nationalTeamId": 5790,
+              "rankings": null
+            },
+            {
+              "id": 1226630,
+              "age": 25,
+              "optaId": "461132",
+              "name": "Isaak Davies",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "39",
+              "countryName": "Wales",
+              "countryCode": "WAL",
+              "marketValue": 1009225,
+              "firstName": "Isaak",
+              "lastName": "Davies",
+              "nationalTeamId": 5790,
+              "rankings": null
+            },
+            {
+              "id": 1533543,
+              "age": 22,
+              "optaId": "550151",
+              "name": "Cian Ashford",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "45",
+              "countryName": "Wales",
+              "countryCode": "WAL",
+              "marketValue": 1586704,
+              "firstName": "Cian",
+              "lastName": "Ashford",
+              "nationalTeamId": 5790,
+              "rankings": null
             }
-          ]
+          ],
+          "unavailable": [
+            {
+              "id": 1183360,
+              "age": 24,
+              "name": "Yousef Salech",
+              "countryName": "Denmark",
+              "countryCode": "DEN",
+              "marketValue": 3861955,
+              "unavailability": {
+                "type": "suspension",
+                "expectedReturn": "Early January 2027",
+                "expectedReturnDate": "2027-01-01T16:00:00Z"
+              },
+              "firstName": "Yousef",
+              "lastName": "Salech",
+              "nationalTeamId": 8238
+            },
+            {
+              "id": 1098785,
+              "age": 23,
+              "name": "William Fish",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 1073111,
+              "unavailability": {
+                "injuryId": 87,
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "William",
+              "lastName": "Fish",
+              "nationalTeamId": 8491
+            },
+            {
+              "id": 563058,
+              "age": 30,
+              "name": "Perry Ng",
+              "countryName": "Singapore",
+              "countryCode": "SIN",
+              "marketValue": 899433,
+              "unavailability": {
+                "injuryId": 87,
+                "type": "injury",
+                "expectedReturn": "Doubtful"
+              },
+              "firstName": "Perry",
+              "lastName": "Ng",
+              "nationalTeamId": 5825
+            },
+            {
+              "id": 1639134,
+              "age": 21,
+              "name": "Dylan Lawlor",
+              "countryName": "Wales",
+              "countryCode": "WAL",
+              "marketValue": 2013799,
+              "unavailability": {
+                "injuryId": 42,
+                "type": "injury",
+                "expectedReturn": "Late February 2027"
+              },
+              "firstName": "Dylan",
+              "lastName": "Lawlor",
+              "nationalTeamId": 5790
+            },
+            {
+              "id": 425255,
+              "age": 31,
+              "name": "Calum Chambers",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 452241,
+              "unavailability": {
+                "injuryId": 14,
+                "type": "injury",
+                "expectedReturn": "Unknown"
+              },
+              "firstName": "Calum",
+              "lastName": "Chambers",
+              "nationalTeamId": 8491
+            }
+          ],
+          "averageStarterAge": 25.7,
+          "totalStarterMarketValue": 17575909,
+          "lastMatch": {
+            "matchId": 5837030,
+            "homeTeamId": 8658,
+            "awayTeamId": 8344,
+            "homeTeamName": "Birmingham City",
+            "awayTeamName": "Cardiff City",
+            "homeScore": 3,
+            "awayScore": 4,
+            "matchDate": "2026-12-29T21:00:00"
+          }
         }
-      ],
-      "table": {
-        "header": "English League Championship Standings",
-        "groups": [
+      },
+      "stats": null,
+      "h2h": {
+        "summary": [
+          4,
+          1,
+          6
+        ],
+        "matches": [
           {
-            "name": null,
-            "entries": [
-              {
-                "team": "Middlesbrough",
-                "id": "369",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 4.0,
-                  "pointDifferential": 17.0,
-                  "points": 48.0,
-                  "ties": 6.0,
-                  "wins": 14.0,
-                  "rank": 1.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Stoke City",
-                "id": "336",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 7.0,
-                  "pointDifferential": 9.0,
-                  "points": 45.0,
-                  "ties": 3.0,
-                  "wins": 14.0,
-                  "rank": 2.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Wolverhampton Wanderers",
-                "id": "380",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 4.0,
-                  "pointDifferential": 14.0,
-                  "points": 44.0,
-                  "ties": 8.0,
-                  "wins": 12.0,
-                  "rank": 3.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "West Bromwich Albion",
-                "id": "383",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 5.0,
-                  "pointDifferential": 8.0,
-                  "points": 43.0,
-                  "ties": 7.0,
-                  "wins": 12.0,
-                  "rank": 4.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Birmingham City",
-                "id": "392",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 7.0,
-                  "pointDifferential": 12.0,
-                  "points": 39.0,
-                  "ties": 6.0,
-                  "wins": 11.0,
-                  "rank": 5.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "West Ham United",
-                "id": "371",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 6.0,
-                  "pointDifferential": 19.0,
-                  "points": 38.0,
-                  "ties": 8.0,
-                  "wins": 10.0,
-                  "rank": 6.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Swansea City",
-                "id": "318",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 7.0,
-                  "pointDifferential": 7.0,
-                  "points": 37.0,
-                  "ties": 7.0,
-                  "wins": 10.0,
-                  "rank": 7.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Norwich City",
-                "id": "381",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 8.0,
-                  "pointDifferential": 12.0,
-                  "points": 36.0,
-                  "ties": 6.0,
-                  "wins": 10.0,
-                  "rank": 8.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Sheffield United",
-                "id": "398",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 6.0,
-                  "pointDifferential": 8.0,
-                  "points": 36.0,
-                  "ties": 9.0,
-                  "wins": 9.0,
-                  "rank": 9.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Southampton",
-                "id": "376",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 7.0,
-                  "pointDifferential": 9.0,
-                  "points": 35.0,
-                  "ties": 6.0,
-                  "wins": 11.0,
-                  "rank": 10.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Wrexham",
-                "id": "352",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 7.0,
-                  "pointDifferential": 2.0,
-                  "points": 35.0,
-                  "ties": 8.0,
-                  "wins": 9.0,
-                  "rank": 11.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Queens Park Rangers",
-                "id": "334",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 6.0,
-                  "pointDifferential": 5.0,
-                  "points": 34.0,
-                  "ties": 10.0,
-                  "wins": 8.0,
-                  "rank": 12.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Bolton Wanderers",
-                "id": "358",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 11.0,
-                  "pointDifferential": -6.0,
-                  "points": 33.0,
-                  "ties": 3.0,
-                  "wins": 10.0,
-                  "rank": 13.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Blackburn Rovers",
-                "id": "365",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 10.0,
-                  "pointDifferential": -4.0,
-                  "points": 32.0,
-                  "ties": 5.0,
-                  "wins": 9.0,
-                  "rank": 14.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Cardiff City",
-                "id": "347",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 9.0,
-                  "pointDifferential": -1.0,
-                  "points": 31.0,
-                  "ties": 7.0,
-                  "wins": 8.0,
-                  "rank": 15.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Millwall",
-                "id": "391",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 10.0,
-                  "pointDifferential": -3.0,
-                  "points": 30.0,
-                  "ties": 6.0,
-                  "wins": 8.0,
-                  "rank": 16.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Portsmouth",
-                "id": "385",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 10.0,
-                  "pointDifferential": -3.0,
-                  "points": 30.0,
-                  "ties": 6.0,
-                  "wins": 8.0,
-                  "rank": 17.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Charlton Athletic",
-                "id": "372",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 10.0,
-                  "pointDifferential": -9.0,
-                  "points": 28.0,
-                  "ties": 7.0,
-                  "wins": 7.0,
-                  "rank": 18.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Watford",
-                "id": "395",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 12.0,
-                  "pointDifferential": -16.0,
-                  "points": 22.0,
-                  "ties": 7.0,
-                  "wins": 5.0,
-                  "rank": 19.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Lincoln City",
-                "id": "314",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 12.0,
-                  "pointDifferential": -16.0,
-                  "points": 22.0,
-                  "ties": 7.0,
-                  "wins": 5.0,
-                  "rank": 20.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Derby County",
-                "id": "374",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 11.0,
-                  "pointDifferential": -17.0,
-                  "points": 21.0,
-                  "ties": 9.0,
-                  "wins": 4.0,
-                  "rank": 21.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Burnley",
-                "id": "379",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 10.0,
-                  "pointDifferential": -13.0,
-                  "points": 20.0,
-                  "ties": 11.0,
-                  "wins": 3.0,
-                  "rank": 22.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Bristol City",
-                "id": "333",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 14.0,
-                  "pointDifferential": -24.0,
-                  "points": 20.0,
-                  "ties": 5.0,
-                  "wins": 5.0,
-                  "rank": 23.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Preston North End",
-                "id": "394",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 13.0,
-                  "pointDifferential": -10.0,
-                  "points": 19.0,
-                  "ties": 7.0,
-                  "wins": 4.0,
-                  "rank": 24.0,
-                  "overall": null
-                }
+            "time": {
+              "utcTime": "2026-12-12T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/cardiff-city-vs-southampton/2c4nkp#5836996",
+            "league": {
+              "name": "Championship",
+              "id": "48",
+              "pageUrl": "/leagues/48/overview/championship"
+            },
+            "home": {
+              "name": "Cardiff City",
+              "id": "8344"
+            },
+            "status": {
+              "utcTime": "2026-12-12T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "4 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
               }
-            ]
+            },
+            "finished": false,
+            "away": {
+              "name": "Southampton",
+              "id": "8466"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2024-08-28T18:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/cardiff-city-vs-southampton/2c4nkp#4606985",
+            "league": {
+              "name": "EFL Cup",
+              "id": "133",
+              "pageUrl": "/leagues/133/overview/efl-cup"
+            },
+            "home": {
+              "name": "Cardiff City",
+              "id": "8344"
+            },
+            "status": {
+              "utcTime": "2024-08-28T18:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 5",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Southampton",
+              "id": "8466"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2024-04-20T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/cardiff-city-vs-southampton/2c4nkp#4202765",
+            "league": {
+              "name": "Championship",
+              "id": "48",
+              "pageUrl": "/leagues/48/overview/championship"
+            },
+            "home": {
+              "name": "Cardiff City",
+              "id": "8344"
+            },
+            "status": {
+              "utcTime": "2024-04-20T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Southampton",
+              "id": "8466"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2023-12-02T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/cardiff-city-vs-southampton/2c4nkp#4202554",
+            "league": {
+              "name": "Championship",
+              "id": "48",
+              "pageUrl": "/leagues/48/overview/championship"
+            },
+            "home": {
+              "name": "Southampton",
+              "id": "8466"
+            },
+            "status": {
+              "utcTime": "2023-12-02T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Cardiff City",
+              "id": "8344"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2021-07-27T18:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/cardiff-city-vs-southampton/2c4nkp#3655571",
+            "league": {
+              "name": "Club Friendlies",
+              "id": "489",
+              "pageUrl": "/leagues/489/overview/club-friendlies"
+            },
+            "home": {
+              "name": "Cardiff City",
+              "id": "8344"
+            },
+            "status": {
+              "utcTime": "2021-07-27T18:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 4",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Southampton",
+              "id": "8466"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2019-02-09T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/cardiff-city-vs-southampton/2c4nkp#2782210",
+            "league": {
+              "name": "Premier League",
+              "id": "47",
+              "pageUrl": "/leagues/47/overview/premier-league"
+            },
+            "home": {
+              "name": "Southampton",
+              "id": "8466"
+            },
+            "status": {
+              "utcTime": "2019-02-09T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Cardiff City",
+              "id": "8344"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2018-12-08T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/cardiff-city-vs-southampton/2c4nkp#2782107",
+            "league": {
+              "name": "Premier League",
+              "id": "47",
+              "pageUrl": "/leagues/47/overview/premier-league"
+            },
+            "home": {
+              "name": "Cardiff City",
+              "id": "8344"
+            },
+            "status": {
+              "utcTime": "2018-12-08T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Southampton",
+              "id": "8466"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2014-04-12T14:07:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/cardiff-city-vs-southampton/2c4nkp#1475068",
+            "league": {
+              "name": "Premier League",
+              "id": "47",
+              "pageUrl": "/leagues/47/overview/premier-league"
+            },
+            "home": {
+              "name": "Southampton",
+              "id": "8466"
+            },
+            "status": {
+              "utcTime": "2014-04-12T14:07:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Cardiff City",
+              "id": "8344"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2013-12-26T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/cardiff-city-vs-southampton/2c4nkp#1474600",
+            "league": {
+              "name": "Premier League",
+              "id": "47",
+              "pageUrl": "/leagues/47/overview/premier-league"
+            },
+            "home": {
+              "name": "Cardiff City",
+              "id": "8344"
+            },
+            "status": {
+              "utcTime": "2013-12-26T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 3",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Southampton",
+              "id": "8466"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2012-01-31T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/cardiff-city-vs-southampton/2c4nkp#1026296",
+            "league": {
+              "name": "Championship",
+              "id": "48",
+              "pageUrl": "/leagues/48/overview/championship"
+            },
+            "home": {
+              "name": "Southampton",
+              "id": "8466"
+            },
+            "status": {
+              "utcTime": "2012-01-31T19:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Cardiff City",
+              "id": "8344"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2011-09-28T18:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/cardiff-city-vs-southampton/2c4nkp#1024842",
+            "league": {
+              "name": "Championship",
+              "id": "48",
+              "pageUrl": "/leagues/48/overview/championship"
+            },
+            "home": {
+              "name": "Cardiff City",
+              "id": "8344"
+            },
+            "status": {
+              "utcTime": "2011-09-28T18:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Southampton",
+              "id": "8466"
+            }
           }
         ]
       },
-      "form": [
-        {
-          "team": "Southampton",
-          "events": [
-            {
-              "id": "401880101",
-              "date": "2026-12-09T20:00Z",
-              "opponent": "Burnley",
-              "score": "1-1",
-              "result": "D"
+      "table": {
+        "leagueId": "48",
+        "url": "https://data.fotmob.com/historic/48/season/1000000498/table.fot.gz",
+        "teams": [
+          8466,
+          8344
+        ],
+        "tournamentNameForUrl": "Championship",
+        "parentLeagueId": 48,
+        "countryCode": "ENG"
+      },
+      "top_players": {
+        "homeTopPlayers": [],
+        "awayTopPlayers": []
+      },
+      "team_form": [
+        [
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8191.png",
+            "linkToMatch": "/matches/burnley-vs-southampton/2als17#5836993",
+            "date": {
+              "utcTime": "2026-12-09T20:00:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401880098",
-              "date": "2026-12-12T15:00Z",
-              "opponent": "Cardiff City",
-              "score": "4-1",
-              "result": "L"
+            "teamPageUrl": "/teams/8191/overview/burnley",
+            "tooltipText": {
+              "utcTime": "2026-12-09T20:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Southampton",
+              "homeTeamId": 8466,
+              "homeScore": "1",
+              "awayTeam": "Burnley",
+              "awayTeamId": 8191,
+              "awayScore": "1"
             },
-            {
-              "id": "401880081",
-              "date": "2026-12-19T15:00Z",
-              "opponent": "Blackburn Rovers",
-              "score": "3-2",
-              "result": "W"
+            "score": "1 - 1",
+            "home": {
+              "id": "8466",
+              "name": "Southampton",
+              "isOurTeam": true
             },
-            {
-              "id": "401880073",
-              "date": "2026-12-26T15:00Z",
-              "opponent": "Charlton Athletic",
-              "score": "2-1",
-              "result": "L"
-            },
-            {
-              "id": "401879670",
-              "date": "2026-12-29T20:15Z",
-              "opponent": "West Ham United",
-              "score": "3-0",
-              "result": "L"
+            "away": {
+              "id": "8191",
+              "name": "Burnley",
+              "isOurTeam": false
             }
-          ]
-        },
-        {
-          "team": "Cardiff City",
-          "events": [
-            {
-              "id": "401880107",
-              "date": "2026-12-08T19:45Z",
-              "opponent": "West Bromwich Albion",
-              "score": "1-1",
-              "result": "D"
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8344.png",
+            "linkToMatch": "/matches/cardiff-city-vs-southampton/2c4nkp#5836996",
+            "date": {
+              "utcTime": "2026-12-12T15:00:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401880098",
-              "date": "2026-12-12T15:00Z",
-              "opponent": "Southampton",
-              "score": "4-1",
-              "result": "W"
+            "teamPageUrl": "/teams/8344/overview/cardiff-city",
+            "tooltipText": {
+              "utcTime": "2026-12-12T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Cardiff City",
+              "homeTeamId": 8344,
+              "homeScore": "4",
+              "awayTeam": "Southampton",
+              "awayTeamId": 8466,
+              "awayScore": "1"
             },
-            {
-              "id": "401880087",
-              "date": "2026-12-19T12:30Z",
-              "opponent": "Bristol City",
-              "score": "4-1",
-              "result": "W"
+            "score": "4 - 1",
+            "home": {
+              "id": "8344",
+              "name": "Cardiff City",
+              "isOurTeam": false
             },
-            {
-              "id": "401880074",
-              "date": "2026-12-26T15:00Z",
-              "opponent": "Millwall",
-              "score": "1-0",
-              "result": "L"
-            },
-            {
-              "id": "401879677",
-              "date": "2026-12-29T20:00Z",
-              "opponent": "Birmingham City",
-              "score": "4-3",
-              "result": "W"
+            "away": {
+              "id": "8466",
+              "name": "Southampton",
+              "isOurTeam": true
             }
-          ]
-        }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8655.png",
+            "linkToMatch": "/matches/southampton-vs-blackburn-rovers/2f9r1c#5837013",
+            "date": {
+              "utcTime": "2026-12-19T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8655/overview/blackburn-rovers",
+            "tooltipText": {
+              "utcTime": "2026-12-19T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Southampton",
+              "homeTeamId": 8466,
+              "homeScore": "3",
+              "awayTeam": "Blackburn Rovers",
+              "awayTeamId": 8655,
+              "awayScore": "2"
+            },
+            "score": "3 - 2",
+            "home": {
+              "id": "8466",
+              "name": "Southampton",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8655",
+              "name": "Blackburn Rovers",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8451.png",
+            "linkToMatch": "/matches/charlton-athletic-vs-southampton/2d7bw9#5837021",
+            "date": {
+              "utcTime": "2026-12-26T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8451/overview/charlton-athletic",
+            "tooltipText": {
+              "utcTime": "2026-12-26T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Charlton Athletic",
+              "homeTeamId": 8451,
+              "homeScore": "2",
+              "awayTeam": "Southampton",
+              "awayTeamId": 8466,
+              "awayScore": "1"
+            },
+            "score": "2 - 1",
+            "home": {
+              "id": "8451",
+              "name": "Charlton Athletic",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8466",
+              "name": "Southampton",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8654.png",
+            "linkToMatch": "/matches/southampton-vs-west-ham-united/2f9dtq#5837037",
+            "date": {
+              "utcTime": "2026-12-29T20:15:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8654/overview/west-ham-united",
+            "tooltipText": {
+              "utcTime": "2026-12-29T20:15:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Southampton",
+              "homeTeamId": 8466,
+              "homeScore": "0",
+              "awayTeam": "West Ham United",
+              "awayTeamId": 8654,
+              "awayScore": "3"
+            },
+            "score": "0 - 3",
+            "home": {
+              "id": "8466",
+              "name": "Southampton",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8654",
+              "name": "West Ham United",
+              "isOurTeam": false
+            }
+          }
+        ],
+        [
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8659.png",
+            "linkToMatch": "/matches/cardiff-city-vs-west-bromwich-albion/2e2lid#5836987",
+            "date": {
+              "utcTime": "2026-12-08T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8659/overview/west-bromwich-albion",
+            "tooltipText": {
+              "utcTime": "2026-12-08T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "West Bromwich Albion",
+              "homeTeamId": 8659,
+              "homeScore": "1",
+              "awayTeam": "Cardiff City",
+              "awayTeamId": 8344,
+              "awayScore": "1"
+            },
+            "score": "1 - 1",
+            "home": {
+              "id": "8659",
+              "name": "West Bromwich Albion",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8344",
+              "name": "Cardiff City",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8466.png",
+            "linkToMatch": "/matches/cardiff-city-vs-southampton/2c4nkp#5836996",
+            "date": {
+              "utcTime": "2026-12-12T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8466/overview/southampton",
+            "tooltipText": {
+              "utcTime": "2026-12-12T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Cardiff City",
+              "homeTeamId": 8344,
+              "homeScore": "4",
+              "awayTeam": "Southampton",
+              "awayTeamId": 8466,
+              "awayScore": "1"
+            },
+            "score": "4 - 1",
+            "home": {
+              "id": "8344",
+              "name": "Cardiff City",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8466",
+              "name": "Southampton",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8427.png",
+            "linkToMatch": "/matches/cardiff-city-vs-bristol-city/2bqm9d#5837007",
+            "date": {
+              "utcTime": "2026-12-19T12:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8427/overview/bristol-city",
+            "tooltipText": {
+              "utcTime": "2026-12-19T12:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Bristol City",
+              "homeTeamId": 8427,
+              "homeScore": "1",
+              "awayTeam": "Cardiff City",
+              "awayTeamId": 8344,
+              "awayScore": "4"
+            },
+            "score": "1 - 4",
+            "home": {
+              "id": "8427",
+              "name": "Bristol City",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8344",
+              "name": "Cardiff City",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10004.png",
+            "linkToMatch": "/matches/cardiff-city-vs-millwall/2s85km#5837020",
+            "date": {
+              "utcTime": "2026-12-26T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/10004/overview/millwall",
+            "tooltipText": {
+              "utcTime": "2026-12-26T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Cardiff City",
+              "homeTeamId": 8344,
+              "homeScore": "0",
+              "awayTeam": "Millwall",
+              "awayTeamId": 10004,
+              "awayScore": "1"
+            },
+            "score": "0 - 1",
+            "home": {
+              "id": "8344",
+              "name": "Cardiff City",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "10004",
+              "name": "Millwall",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8658.png",
+            "linkToMatch": "/matches/cardiff-city-vs-birmingham-city/2e28e1#5837030",
+            "date": {
+              "utcTime": "2026-12-29T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8658/overview/birmingham-city",
+            "tooltipText": {
+              "utcTime": "2026-12-29T20:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Birmingham City",
+              "homeTeamId": 8658,
+              "homeScore": "3",
+              "awayTeam": "Cardiff City",
+              "awayTeamId": 8344,
+              "awayScore": "4"
+            },
+            "score": "3 - 4",
+            "home": {
+              "id": "8658",
+              "name": "Birmingham City",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8344",
+              "name": "Cardiff City",
+              "isOurTeam": true
+            }
+          }
+        ]
       ],
-      "injuries": null
-    }
-  },
-  "_meta": {
-    "enricher": "v2-365scores-espn-only",
-    "scanned_at": "2026-12-31T03:00:53.988096+00:00",
-    "missing_fields": [
-      "lineup",
-      "score",
-      "injuries"
-    ]
+      "events": {
+        "ongoing": true,
+        "events": [],
+        "eventTypes": [
+          "Injuries",
+          "InternationalDuty"
+        ],
+        "penaltyShootoutEvents": null
+      }
+    },
+    "sofascore": null,
+    "scores365": null
   }
 }

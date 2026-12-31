@@ -4,538 +4,1631 @@
   "home": "Monza",
   "away": "AC Milan",
   "sources": {
-    "scores365": null,
-    "espn": {
-      "espn_id": "401874986",
-      "league": "ita.1",
-      "score": null,
-      "lineups": null,
-      "statistics": [
-        {
-          "team": "Monza",
-          "homeAway": "home",
-          "statistics": [
+    "fotmob": {
+      "match_id": 5749806,
+      "lineup": {
+        "matchId": 5749806,
+        "lineupType": "predicted",
+        "source": "enetpulse",
+        "availableFilters": [
+          "marketValue",
+          "age",
+          "country"
+        ],
+        "homeTeam": {
+          "id": 6504,
+          "name": "Monza",
+          "formation": "3-5-1-1",
+          "starters": [
             {
-              "name": "goalDifference",
-              "displayValue": "-5"
+              "id": 955947,
+              "age": 28,
+              "name": "Demba Thiam",
+              "positionId": 11,
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "20",
+              "countryName": "Senegal",
+              "countryCode": "SEN",
+              "horizontalLayout": {
+                "x": 0.1,
+                "y": 0.5,
+                "height": 0.195,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.1,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 1472935,
+              "firstName": "Demba",
+              "lastName": "Thiam",
+              "nationalTeamId": 6395,
+              "rankings": null
             },
             {
-              "name": "totalGoals",
-              "displayValue": "26"
+              "id": 1676901,
+              "age": 20,
+              "name": "Eddy Kouadio",
+              "positionId": 33,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "60",
+              "countryName": "Italy",
+              "countryCode": "ITA",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.79,
+                "height": 0.195,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.21,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.29
+              },
+              "marketValue": 10026600,
+              "firstName": "Eddy",
+              "lastName": "Kouadio",
+              "nationalTeamId": 8204,
+              "rankings": null
             },
             {
-              "name": "goalAssists",
-              "displayValue": "16"
+              "id": 1511063,
+              "age": 21,
+              "name": "Jan Ziólkowski",
+              "positionId": 35,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "4",
+              "countryName": "Poland",
+              "countryCode": "POL",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.5,
+                "height": 0.195,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.29
+              },
+              "marketValue": 15248761,
+              "firstName": "Jan",
+              "lastName": "Ziólkowski",
+              "nationalTeamId": 8568,
+              "rankings": null
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "31"
+              "id": 1123969,
+              "age": 25,
+              "name": "Andrea Carboni",
+              "positionId": 37,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "44",
+              "countryName": "Italy",
+              "countryCode": "ITA",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.21,
+                "height": 0.195,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.79,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.29
+              },
+              "marketValue": 2526209,
+              "firstName": "Andrea",
+              "lastName": "Carboni",
+              "nationalTeamId": 8204,
+              "rankings": null
+            },
+            {
+              "id": 731600,
+              "age": 28,
+              "name": "Idrissa Touré",
+              "positionId": 71,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "27",
+              "countryName": "Germany",
+              "countryCode": "GER",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.89,
+                "height": 0.195,
+                "width": 0.97
+              },
+              "verticalLayout": {
+                "x": 0.11,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.195
+              },
+              "marketValue": 2372011,
+              "firstName": "Idrissa",
+              "lastName": "Touré",
+              "nationalTeamId": 8570,
+              "rankings": null
+            },
+            {
+              "id": 937462,
+              "age": 27,
+              "name": "Andrea Colpani",
+              "positionId": 73,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "28",
+              "countryName": "Italy",
+              "countryCode": "ITA",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.695,
+                "height": 0.195,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.305,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.195
+              },
+              "marketValue": 2410417,
+              "firstName": "Andrea",
+              "lastName": "Colpani",
+              "nationalTeamId": 8204,
+              "rankings": null
+            },
+            {
+              "id": 1415623,
+              "age": 21,
+              "name": "Leonardo Colombo",
+              "positionId": 75,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "21",
+              "countryName": "Italy",
+              "countryCode": "ITA",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.5,
+                "height": 0.195,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.195
+              },
+              "marketValue": 5218062,
+              "firstName": "Leonardo",
+              "lastName": "Colombo",
+              "nationalTeamId": 8204,
+              "rankings": null
+            },
+            {
+              "id": 566654,
+              "age": 29,
+              "name": "Matteo Pessina",
+              "positionId": 77,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "32",
+              "countryName": "Italy",
+              "countryCode": "ITA",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.305,
+                "height": 0.195,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.695,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.195
+              },
+              "marketValue": 2179626,
+              "firstName": "Matteo",
+              "lastName": "Pessina",
+              "nationalTeamId": 8204,
+              "rankings": null
+            },
+            {
+              "id": 824655,
+              "age": 28,
+              "name": "Ricardo Mangas",
+              "positionId": 79,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "7",
+              "countryName": "Portugal",
+              "countryCode": "POR",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.11,
+                "height": 0.195,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.89,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.195
+              },
+              "marketValue": 1546688,
+              "firstName": "Ricardo",
+              "lastName": "Mangas",
+              "nationalTeamId": 8361,
+              "rankings": null
+            },
+            {
+              "id": 1453338,
+              "age": 19,
+              "name": "Jay Robinson",
+              "positionId": 95,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "46",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.5,
+                "height": 0.195,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 11440234,
+              "firstName": "Jay",
+              "lastName": "Robinson",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1585676,
+              "age": 21,
+              "name": "Gustavo Varela",
+              "positionId": 115,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "9",
+              "countryName": "Portugal",
+              "countryCode": "POR",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.5,
+                "height": 0.195,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.87,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 8705391,
+              "firstName": "Gustavo",
+              "lastName": "Varela",
+              "nationalTeamId": 8361,
+              "rankings": null
             }
-          ]
+          ],
+          "coach": {
+            "id": 41757,
+            "age": 51,
+            "name": "Ivan Jurić",
+            "countryName": "Croatia",
+            "countryCode": "CRO",
+            "firstName": "Ivan",
+            "lastName": "Jurić",
+            "nationalTeamId": 10155,
+            "primaryTeamId": 6504,
+            "primaryTeamName": "Monza",
+            "usualPlayingPositionId": null,
+            "isCoach": true
+          },
+          "unavailable": [
+            {
+              "id": 799497,
+              "age": 27,
+              "name": "Samuele Birindelli",
+              "positionId": 1000,
+              "countryName": "Italy",
+              "countryCode": "ITA",
+              "marketValue": 1815946,
+              "unavailability": {
+                "injuryId": 8,
+                "type": "injury",
+                "expectedReturn": "Early March 2027"
+              },
+              "firstName": "Samuele",
+              "lastName": "Birindelli",
+              "nationalTeamId": 8204
+            },
+            {
+              "id": 994403,
+              "age": 26,
+              "name": "Cyril Ngonge",
+              "positionId": 1000,
+              "countryName": "Belgium",
+              "countryCode": "BEL",
+              "marketValue": 6372997,
+              "unavailability": {
+                "injuryId": 121,
+                "type": "injury",
+                "expectedReturn": "Doubtful"
+              },
+              "firstName": "Cyril",
+              "lastName": "Ngonge",
+              "nationalTeamId": 8263
+            }
+          ],
+          "averageStarterAge": 25,
+          "totalStarterMarketValue": 63146934
         },
-        {
-          "team": "AC Milan",
-          "homeAway": "away",
-          "statistics": [
+        "awayTeam": {
+          "id": 8564,
+          "name": "Milan",
+          "formation": "3-4-2-1",
+          "starters": [
             {
-              "name": "goalDifference",
-              "displayValue": "16"
+              "id": 466439,
+              "age": 31,
+              "name": "Mike Maignan",
+              "positionId": 11,
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "16",
+              "countryName": "France",
+              "countryCode": "FRA",
+              "horizontalLayout": {
+                "x": 0.1,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.1,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 20317717,
+              "firstName": "Mike",
+              "lastName": "Maignan",
+              "nationalTeamId": 6723,
+              "rankings": null
             },
             {
-              "name": "totalGoals",
-              "displayValue": "32"
+              "id": 1669433,
+              "age": 20,
+              "name": "Sankhoun Diawara",
+              "positionId": 33,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "13",
+              "countryName": "France",
+              "countryCode": "FRA",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.79,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.21,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.29
+              },
+              "marketValue": 2287886,
+              "firstName": "Sankhoun",
+              "lastName": "Diawara",
+              "nationalTeamId": 6723,
+              "rankings": null
             },
             {
-              "name": "goalAssists",
-              "displayValue": "21"
+              "id": 1200630,
+              "age": 24,
+              "name": "Koni De Winter",
+              "positionId": 35,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "5",
+              "countryName": "Belgium",
+              "countryCode": "BEL",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.29
+              },
+              "marketValue": 25761975,
+              "firstName": "Koni",
+              "lastName": "De Winter",
+              "nationalTeamId": 8263,
+              "rankings": null
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "16"
+              "id": 1048023,
+              "age": 25,
+              "name": "Strahinja Pavlović",
+              "positionId": 37,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "31",
+              "countryName": "Serbia",
+              "countryCode": "SRB",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.21,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.79,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.29
+              },
+              "marketValue": 41052581,
+              "firstName": "Strahinja",
+              "lastName": "Pavlović",
+              "nationalTeamId": 8205,
+              "rankings": null
+            },
+            {
+              "id": 1342754,
+              "age": 22,
+              "name": "Diego Moreira",
+              "positionId": 62,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "22",
+              "countryName": "Belgium",
+              "countryCode": "BEL",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 46752078,
+              "firstName": "Diego",
+              "lastName": "Moreira",
+              "nationalTeamId": 8263,
+              "rankings": null
+            },
+            {
+              "id": 1137272,
+              "age": 24,
+              "name": "Yunus Musah",
+              "positionId": 64,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "80",
+              "countryName": "USA",
+              "countryCode": "USA",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 18015559,
+              "firstName": "Yunus",
+              "lastName": "Musah",
+              "nationalTeamId": 6713,
+              "rankings": null
+            },
+            {
+              "id": 31097,
+              "age": 41,
+              "name": "Luka Modrić",
+              "positionId": 66,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "14",
+              "countryName": "Croatia",
+              "countryCode": "CRO",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 2040641,
+              "firstName": "Luka",
+              "lastName": "Modrić",
+              "nationalTeamId": 10155,
+              "rankings": null
+            },
+            {
+              "id": 1385856,
+              "age": 21,
+              "name": "Davide Bartesaghi",
+              "positionId": 68,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "33",
+              "countryName": "Italy",
+              "countryCode": "ITA",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 28189812,
+              "firstName": "Davide",
+              "lastName": "Bartesaghi",
+              "nationalTeamId": 8204,
+              "rankings": null
+            },
+            {
+              "id": 688295,
+              "age": 28,
+              "name": "Christian Pulisic",
+              "positionId": 84,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "11",
+              "countryName": "USA",
+              "countryCode": "USA",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.7,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.3,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 25259511,
+              "firstName": "Christian",
+              "lastName": "Pulisic",
+              "nationalTeamId": 6713,
+              "rankings": null
+            },
+            {
+              "id": 1445650,
+              "age": 20,
+              "name": "Alphadjo Cissè",
+              "positionId": 86,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "70",
+              "countryName": "Italy",
+              "countryCode": "ITA",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.3,
+                "height": 0.25,
+                "width": 0.193
+              },
+              "verticalLayout": {
+                "x": 0.7,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 24676402,
+              "firstName": "Alphadjo",
+              "lastName": "Cissè",
+              "nationalTeamId": 8204,
+              "rankings": null
+            },
+            {
+              "id": 940087,
+              "age": 25,
+              "name": "Gonçalo Ramos",
+              "positionId": 105,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "9",
+              "countryName": "Portugal",
+              "countryCode": "POR",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.87,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 55819684,
+              "firstName": "Gonçalo",
+              "lastName": "Ramos",
+              "nationalTeamId": 8361,
+              "rankings": null
             }
-          ]
-        }
-      ],
-      "h2h": [
-        {
-          "title": "Monza vs. AC Milan",
-          "summary": "MIL leads series 4-1",
-          "events": [
+          ],
+          "coach": {
+            "id": 11754,
+            "age": 41,
+            "name": "Ruben Amorim",
+            "countryName": "Portugal",
+            "countryCode": "POR",
+            "firstName": "Ruben",
+            "lastName": "Amorim",
+            "nationalTeamId": 8361,
+            "primaryTeamId": 8564,
+            "primaryTeamName": "Milan",
+            "usualPlayingPositionId": null,
+            "isCoach": true
+          },
+          "unavailable": [
             {
-              "id": "712492",
-              "date": "2025-05-24T18:45:00Z",
-              "competitors": [
-                {
-                  "team": "AC Milan",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": true
-                },
-                {
-                  "team": "Monza",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
+              "id": 352879,
+              "age": 31,
+              "name": "Adrien Rabiot",
+              "countryName": "France",
+              "countryCode": "FRA",
+              "marketValue": 11425060,
+              "unavailability": {
+                "injuryId": 42,
+                "type": "injury",
+                "expectedReturn": "Doubtful"
+              },
+              "firstName": "Adrien",
+              "lastName": "Rabiot",
+              "nationalTeamId": 6723
             },
             {
-              "id": "712218",
-              "date": "2024-11-02T19:45:00Z",
-              "competitors": [
-                {
-                  "team": "Monza",
-                  "homeAway": "home",
-                  "score": "0",
-                  "winner": false
-                },
-                {
-                  "team": "AC Milan",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": true
-                }
-              ]
+              "id": 281762,
+              "age": 36,
+              "name": "Pietro Terracciano",
+              "positionId": 1000,
+              "countryName": "Italy",
+              "countryCode": "ITA",
+              "marketValue": 578308,
+              "unavailability": {
+                "injuryId": 32,
+                "type": "injury",
+                "expectedReturn": "Doubtful"
+              },
+              "firstName": "Pietro",
+              "lastName": "Terracciano",
+              "nationalTeamId": 8204
             },
             {
-              "id": "679465",
-              "date": "2024-02-18T19:45:00Z",
-              "competitors": [
-                {
-                  "team": "Monza",
-                  "homeAway": "home",
-                  "score": "4",
-                  "winner": true
-                },
-                {
-                  "team": "AC Milan",
-                  "homeAway": "away",
-                  "score": "2",
-                  "winner": false
-                }
-              ]
+              "id": 1106074,
+              "age": 26,
+              "name": "Mario Gila",
+              "positionId": 1000,
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "marketValue": 32883741,
+              "unavailability": {
+                "injuryId": 140,
+                "type": "injury",
+                "expectedReturn": "Out for season"
+              },
+              "firstName": "Mario",
+              "lastName": "Gila",
+              "nationalTeamId": 6720
             },
             {
-              "id": "679378",
-              "date": "2023-12-17T11:30:00Z",
-              "competitors": [
-                {
-                  "team": "AC Milan",
-                  "homeAway": "home",
-                  "score": "3",
-                  "winner": true
-                },
-                {
-                  "team": "Monza",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
+              "id": 844996,
+              "age": 27,
+              "name": "Matteo Gabbia",
+              "positionId": 1000,
+              "countryName": "Italy",
+              "countryCode": "ITA",
+              "marketValue": 16648271,
+              "unavailability": {
+                "injuryId": 89,
+                "type": "injury",
+                "expectedReturn": "Doubtful"
+              },
+              "firstName": "Matteo",
+              "lastName": "Gabbia",
+              "nationalTeamId": 8204
             },
             {
-              "id": "644845",
-              "date": "2023-02-18T17:00:00Z",
-              "competitors": [
-                {
-                  "team": "Monza",
-                  "homeAway": "home",
-                  "score": "0",
-                  "winner": false
-                },
-                {
-                  "team": "AC Milan",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": true
-                }
-              ]
+              "id": 921341,
+              "age": 27,
+              "name": "Alexis Saelemaekers",
+              "positionId": 1000,
+              "countryName": "Belgium",
+              "countryCode": "BEL",
+              "marketValue": 19728867,
+              "unavailability": {
+                "injuryId": 30,
+                "type": "injury",
+                "expectedReturn": "Doubtful"
+              },
+              "firstName": "Alexis",
+              "lastName": "Saelemaekers",
+              "nationalTeamId": 8263
+            },
+            {
+              "id": 688278,
+              "age": 28,
+              "name": "Pervis Estupiñán",
+              "positionId": 1000,
+              "countryName": "Ecuador",
+              "countryCode": "ECU",
+              "marketValue": 13014893,
+              "unavailability": {
+                "injuryId": 14,
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Pervis",
+              "lastName": "Estupiñán",
+              "nationalTeamId": 6707
+            },
+            {
+              "id": 688300,
+              "age": 27,
+              "name": "Samuel Chukwueze",
+              "positionId": 1000,
+              "countryName": "Nigeria",
+              "countryCode": "NGA",
+              "marketValue": 17857459,
+              "unavailability": {
+                "injuryId": 69,
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Samuel",
+              "lastName": "Chukwueze",
+              "nationalTeamId": 6346
             }
-          ]
+          ],
+          "averageStarterAge": 26,
+          "totalStarterMarketValue": 290173846
         }
-      ],
-      "table": {
-        "header": "Italian Serie A Standings",
-        "groups": [
+      },
+      "stats": null,
+      "h2h": {
+        "summary": [
+          1,
+          1,
+          9
+        ],
+        "matches": [
           {
-            "name": null,
-            "entries": [
-              {
-                "team": "Lazio",
-                "id": "112",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 0.0,
-                  "pointDifferential": 25.0,
-                  "points": 42.0,
-                  "ties": 3.0,
-                  "wins": 13.0,
-                  "rank": 1.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Internazionale",
-                "id": "110",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 1.0,
-                  "pointDifferential": 23.0,
-                  "points": 37.0,
-                  "ties": 4.0,
-                  "wins": 11.0,
-                  "rank": 2.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "AC Milan",
-                "id": "103",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 1.0,
-                  "pointDifferential": 16.0,
-                  "points": 35.0,
-                  "ties": 5.0,
-                  "wins": 10.0,
-                  "rank": 3.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "AS Roma",
-                "id": "104",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 3.0,
-                  "pointDifferential": 24.0,
-                  "points": 33.0,
-                  "ties": 3.0,
-                  "wins": 10.0,
-                  "rank": 4.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Como",
-                "id": "2572",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 3.0,
-                  "pointDifferential": 12.0,
-                  "points": 33.0,
-                  "ties": 3.0,
-                  "wins": 10.0,
-                  "rank": 5.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Juventus",
-                "id": "111",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 5.0,
-                  "pointDifferential": 10.0,
-                  "points": 27.0,
-                  "ties": 3.0,
-                  "wins": 8.0,
-                  "rank": 6.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Frosinone",
-                "id": "4057",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 5.0,
-                  "pointDifferential": 5.0,
-                  "points": 27.0,
-                  "ties": 3.0,
-                  "wins": 8.0,
-                  "rank": 7.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Bologna",
-                "id": "107",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 5.0,
-                  "pointDifferential": 4.0,
-                  "points": 25.0,
-                  "ties": 4.0,
-                  "wins": 7.0,
-                  "rank": 8.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Atalanta",
-                "id": "105",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 5.0,
-                  "pointDifferential": 1.0,
-                  "points": 23.0,
-                  "ties": 5.0,
-                  "wins": 6.0,
-                  "rank": 9.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Napoli",
-                "id": "114",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 5.0,
-                  "pointDifferential": 4.0,
-                  "points": 21.0,
-                  "ties": 6.0,
-                  "wins": 5.0,
-                  "rank": 10.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Torino",
-                "id": "239",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 7.0,
-                  "pointDifferential": -3.0,
-                  "points": 19.0,
-                  "ties": 4.0,
-                  "wins": 5.0,
-                  "rank": 11.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Monza",
-                "id": "4007",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 9.0,
-                  "pointDifferential": -5.0,
-                  "points": 19.0,
-                  "ties": 1.0,
-                  "wins": 6.0,
-                  "rank": 12.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Cagliari",
-                "id": "2925",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 9.0,
-                  "pointDifferential": -11.0,
-                  "points": 17.0,
-                  "ties": 2.0,
-                  "wins": 5.0,
-                  "rank": 13.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Genoa",
-                "id": "3263",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 9.0,
-                  "pointDifferential": -12.0,
-                  "points": 17.0,
-                  "ties": 2.0,
-                  "wins": 5.0,
-                  "rank": 14.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Sassuolo",
-                "id": "3997",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 9.0,
-                  "pointDifferential": -12.0,
-                  "points": 15.0,
-                  "ties": 3.0,
-                  "wins": 4.0,
-                  "rank": 15.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Lecce",
-                "id": "113",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 11.0,
-                  "pointDifferential": -18.0,
-                  "points": 13.0,
-                  "ties": 1.0,
-                  "wins": 4.0,
-                  "rank": 16.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Fiorentina",
-                "id": "109",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 10.0,
-                  "pointDifferential": -13.0,
-                  "points": 12.0,
-                  "ties": 3.0,
-                  "wins": 3.0,
-                  "rank": 17.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Udinese",
-                "id": "118",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 10.0,
-                  "pointDifferential": -15.0,
-                  "points": 12.0,
-                  "ties": 3.0,
-                  "wins": 3.0,
-                  "rank": 18.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Venezia",
-                "id": "17530",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 11.0,
-                  "pointDifferential": -17.0,
-                  "points": 11.0,
-                  "ties": 2.0,
-                  "wins": 3.0,
-                  "rank": 19.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Parma",
-                "id": "115",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 11.0,
-                  "pointDifferential": -18.0,
-                  "points": 11.0,
-                  "ties": 2.0,
-                  "wins": 3.0,
-                  "rank": 20.0,
-                  "overall": null
-                }
+            "time": {
+              "utcTime": "2027-04-04T16:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/monza-vs-milan/1vlisq#5749930",
+            "league": {
+              "name": "Serie A",
+              "id": "55",
+              "pageUrl": "/leagues/55/overview/serie"
+            },
+            "home": {
+              "name": "Milan",
+              "id": "8564"
+            },
+            "status": {
+              "utcTime": "2027-04-04T16:30:00.000Z",
+              "timezone": "UTC",
+              "started": false,
+              "cancelled": false,
+              "finished": false
+            },
+            "finished": false,
+            "away": {
+              "name": "Monza",
+              "id": "6504"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2027-01-13T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/monza-vs-milan/1vlisq#6003677",
+            "league": {
+              "name": "Coppa Italia",
+              "id": "141",
+              "pageUrl": "/leagues/141/overview/coppa-italia"
+            },
+            "home": {
+              "name": "Milan",
+              "id": "8564"
+            },
+            "status": {
+              "utcTime": "2027-01-13T20:00:00.000Z",
+              "timezone": "UTC",
+              "started": false,
+              "cancelled": false,
+              "finished": false
+            },
+            "finished": false,
+            "away": {
+              "name": "Monza",
+              "id": "6504"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-05-24T18:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/monza-vs-milan/1vlisq#4535607",
+            "league": {
+              "name": "Serie A",
+              "id": "55",
+              "pageUrl": "/leagues/55/overview/serie"
+            },
+            "home": {
+              "name": "Milan",
+              "id": "8564"
+            },
+            "status": {
+              "utcTime": "2025-05-24T18:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
               }
-            ]
+            },
+            "finished": false,
+            "away": {
+              "name": "Monza",
+              "id": "6504"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2024-11-02T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/monza-vs-milan/1vlisq#4535375",
+            "league": {
+              "name": "Serie A",
+              "id": "55",
+              "pageUrl": "/leagues/55/overview/serie"
+            },
+            "home": {
+              "name": "Monza",
+              "id": "6504"
+            },
+            "status": {
+              "utcTime": "2024-11-02T19:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Milan",
+              "id": "8564"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2024-08-13T19:05:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/monza-vs-milan/1vlisq#4594273",
+            "league": {
+              "name": "Club Friendlies",
+              "id": "489",
+              "pageUrl": "/leagues/489/overview/club-friendlies"
+            },
+            "home": {
+              "name": "Milan",
+              "id": "8564"
+            },
+            "status": {
+              "utcTime": "2024-08-13T19:05:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Monza",
+              "id": "6504"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2024-02-18T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/monza-vs-milan/1vlisq#4230783",
+            "league": {
+              "name": "Serie A",
+              "id": "55",
+              "pageUrl": "/leagues/55/overview/serie"
+            },
+            "home": {
+              "name": "Monza",
+              "id": "6504"
+            },
+            "status": {
+              "utcTime": "2024-02-18T19:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "4 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Milan",
+              "id": "8564"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2023-12-17T11:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/monza-vs-milan/1vlisq#4230688",
+            "league": {
+              "name": "Serie A",
+              "id": "55",
+              "pageUrl": "/leagues/55/overview/serie"
+            },
+            "home": {
+              "name": "Milan",
+              "id": "8564"
+            },
+            "status": {
+              "utcTime": "2023-12-17T11:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Monza",
+              "id": "6504"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2023-08-08T19:05:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/monza-vs-milan/1vlisq#4287971",
+            "league": {
+              "name": "Club Friendlies",
+              "id": "489",
+              "pageUrl": "/leagues/489/overview/club-friendlies"
+            },
+            "home": {
+              "name": "Monza",
+              "id": "6504"
+            },
+            "status": {
+              "utcTime": "2023-08-08T19:05:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "Pen",
+                "shortKey": "penalties_short",
+                "long": "Pen 5 - 6",
+                "longKey": "afterpenalties",
+                "penalties": [
+                  "5",
+                  "6"
+                ]
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Milan",
+              "id": "8564"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2023-02-18T17:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/monza-vs-milan/1vlisq#3919262",
+            "league": {
+              "name": "Serie A",
+              "id": "55",
+              "pageUrl": "/leagues/55/overview/serie"
+            },
+            "home": {
+              "name": "Monza",
+              "id": "6504"
+            },
+            "status": {
+              "utcTime": "2023-02-18T17:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Milan",
+              "id": "8564"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2022-10-22T16:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/monza-vs-milan/1vlisq#3919134",
+            "league": {
+              "name": "Serie A",
+              "id": "55",
+              "pageUrl": "/leagues/55/overview/serie"
+            },
+            "home": {
+              "name": "Milan",
+              "id": "8564"
+            },
+            "status": {
+              "utcTime": "2022-10-22T16:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "4 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Monza",
+              "id": "6504"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2020-09-05T18:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/monza-vs-milan/1vlisq#3423370",
+            "league": {
+              "name": "Club Friendlies",
+              "id": "489",
+              "pageUrl": "/leagues/489/overview/club-friendlies"
+            },
+            "home": {
+              "name": "Milan",
+              "id": "8564"
+            },
+            "status": {
+              "utcTime": "2020-09-05T18:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "4 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Monza",
+              "id": "6504"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2015-10-08T16:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/monza-vs-milan/1vlisq#2117542",
+            "league": {
+              "name": "Club Friendlies",
+              "id": "489",
+              "pageUrl": "/leagues/489/overview/club-friendlies"
+            },
+            "home": {
+              "name": "Monza",
+              "id": "6504"
+            },
+            "status": {
+              "utcTime": "2015-10-08T16:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 3",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Milan",
+              "id": "8564"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2014-07-20T16:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/monza-vs-milan/1vlisq#1763374",
+            "league": {
+              "name": "Club Friendlies",
+              "id": "489",
+              "pageUrl": "/leagues/489/overview/club-friendlies"
+            },
+            "home": {
+              "name": "Monza",
+              "id": "6504"
+            },
+            "status": {
+              "utcTime": "2014-07-20T16:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Milan",
+              "id": "8564"
+            }
           }
         ]
       },
-      "form": [
-        {
-          "team": "Monza",
-          "events": [
-            {
-              "id": "401875009",
-              "date": "2026-11-23T19:45Z",
-              "opponent": "Fiorentina",
-              "score": "3-0",
-              "result": "W"
+      "table": {
+        "leagueId": "55",
+        "url": "https://data.fotmob.com/historic/55/season/36072/table.fot.gz",
+        "teams": [
+          6504,
+          8564
+        ],
+        "tournamentNameForUrl": "Serie A",
+        "parentLeagueId": 55,
+        "countryCode": "ITA"
+      },
+      "top_players": {
+        "homeTopPlayers": [],
+        "awayTopPlayers": []
+      },
+      "team_form": [
+        [
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8535.png",
+            "linkToMatch": "/matches/monza-vs-fiorentina/1vc5x3#5749756",
+            "date": {
+              "utcTime": "2026-11-23T19:45:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401874769",
-              "date": "2026-11-29T17:00Z",
-              "opponent": "AS Roma",
-              "score": "4-0",
-              "result": "L"
+            "teamPageUrl": "/teams/8535/overview/fiorentina",
+            "tooltipText": {
+              "utcTime": "2026-11-23T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Monza",
+              "homeTeamId": 6504,
+              "homeScore": "3",
+              "awayTeam": "Fiorentina",
+              "awayTeamId": 8535,
+              "awayScore": "0"
             },
-            {
-              "id": "401874975",
-              "date": "2026-12-05T14:00Z",
-              "opponent": "Como",
-              "score": "2-0",
-              "result": "W"
+            "score": "3 - 0",
+            "home": {
+              "id": "6504",
+              "name": "Monza",
+              "isOurTeam": true
             },
-            {
-              "id": "401874783",
-              "date": "2026-12-14T19:45Z",
-              "opponent": "Juventus",
-              "score": "2-1",
-              "result": "W"
-            },
-            {
-              "id": "401875118",
-              "date": "2026-12-20T14:00Z",
-              "opponent": "Venezia",
-              "score": "2-1",
-              "result": "W"
+            "away": {
+              "id": "8535",
+              "name": "Fiorentina",
+              "isOurTeam": false
             }
-          ]
-        },
-        {
-          "team": "AC Milan",
-          "events": [
-            {
-              "id": "401875019",
-              "date": "2026-11-30T19:45Z",
-              "opponent": "Cagliari",
-              "score": "1-0",
-              "result": "W"
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8686.png",
+            "linkToMatch": "/matches/monza-vs-roma/1wp34b#5749760",
+            "date": {
+              "utcTime": "2026-11-29T17:00:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401874995",
-              "date": "2026-12-06T19:45Z",
-              "opponent": "Parma",
-              "score": "1-0",
-              "result": "W"
+            "teamPageUrl": "/teams/8686/overview/roma",
+            "tooltipText": {
+              "utcTime": "2026-11-29T17:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Roma",
+              "homeTeamId": 8686,
+              "homeScore": "4",
+              "awayTeam": "Monza",
+              "awayTeamId": 6504,
+              "awayScore": "0"
             },
-            {
-              "id": "401915493",
-              "date": "2026-12-10T20:00Z",
-              "opponent": "Sunderland",
-              "score": "3-0",
-              "result": "W"
+            "score": "4 - 0",
+            "home": {
+              "id": "8686",
+              "name": "Roma",
+              "isOurTeam": false
             },
-            {
-              "id": "401875028",
-              "date": "2026-12-13T19:45Z",
-              "opponent": "Napoli",
-              "score": "1-1",
-              "result": "D"
-            },
-            {
-              "id": "401875044",
-              "date": "2026-12-19T17:00Z",
-              "opponent": "Como",
-              "score": "1-1",
-              "result": "D"
+            "away": {
+              "id": "6504",
+              "name": "Monza",
+              "isOurTeam": true
             }
-          ]
-        }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10171.png",
+            "linkToMatch": "/matches/monza-vs-como/2as5zy#5749777",
+            "date": {
+              "utcTime": "2026-12-05T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/10171/overview/como",
+            "tooltipText": {
+              "utcTime": "2026-12-05T14:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Monza",
+              "homeTeamId": 6504,
+              "homeScore": "2",
+              "awayTeam": "Como",
+              "awayTeamId": 10171,
+              "awayScore": "0"
+            },
+            "score": "2 - 0",
+            "home": {
+              "id": "6504",
+              "name": "Monza",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "10171",
+              "name": "Como",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9885.png",
+            "linkToMatch": "/matches/monza-vs-juventus/27yw8c#5749784",
+            "date": {
+              "utcTime": "2026-12-14T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9885/overview/juventus",
+            "tooltipText": {
+              "utcTime": "2026-12-14T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Juventus",
+              "homeTeamId": 9885,
+              "homeScore": "1",
+              "awayTeam": "Monza",
+              "awayTeamId": 6504,
+              "awayScore": "2"
+            },
+            "score": "1 - 2",
+            "home": {
+              "id": "9885",
+              "name": "Juventus",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "6504",
+              "name": "Monza",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7881.png",
+            "linkToMatch": "/matches/monza-vs-venezia/1plx1u#5749799",
+            "date": {
+              "utcTime": "2026-12-20T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/7881/overview/venezia",
+            "tooltipText": {
+              "utcTime": "2026-12-20T14:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Venezia",
+              "homeTeamId": 7881,
+              "homeScore": "1",
+              "awayTeam": "Monza",
+              "awayTeamId": 6504,
+              "awayScore": "2"
+            },
+            "score": "1 - 2",
+            "home": {
+              "id": "7881",
+              "name": "Venezia",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "6504",
+              "name": "Monza",
+              "isOurTeam": true
+            }
+          }
+        ],
+        [
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8529.png",
+            "linkToMatch": "/matches/cagliari-vs-milan/2ezhcz#5749761",
+            "date": {
+              "utcTime": "2026-11-30T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8529/overview/cagliari",
+            "tooltipText": {
+              "utcTime": "2026-11-30T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Cagliari",
+              "homeTeamId": 8529,
+              "homeScore": "0",
+              "awayTeam": "Milan",
+              "awayTeamId": 8564,
+              "awayScore": "1"
+            },
+            "score": "0 - 1",
+            "home": {
+              "id": "8529",
+              "name": "Cagliari",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8564",
+              "name": "Milan",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10167.png",
+            "linkToMatch": "/matches/milan-vs-parma/2wgcrq#5749770",
+            "date": {
+              "utcTime": "2026-12-06T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/10167/overview/parma",
+            "tooltipText": {
+              "utcTime": "2026-12-06T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Milan",
+              "homeTeamId": 8564,
+              "homeScore": "1",
+              "awayTeam": "Parma",
+              "awayTeamId": 10167,
+              "awayScore": "0"
+            },
+            "score": "1 - 0",
+            "home": {
+              "id": "8564",
+              "name": "Milan",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "10167",
+              "name": "Parma",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8472.png",
+            "linkToMatch": "/matches/sunderland-vs-milan/2eemte#6112256",
+            "date": {
+              "utcTime": "2026-12-10T20:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8472/overview/sunderland",
+            "tooltipText": {
+              "utcTime": "2026-12-10T20:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Milan",
+              "homeTeamId": 8564,
+              "homeScore": "3",
+              "awayTeam": "Sunderland",
+              "awayTeamId": 8472,
+              "awayScore": "0"
+            },
+            "score": "3 - 0",
+            "home": {
+              "id": "8564",
+              "name": "Milan",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8472",
+              "name": "Sunderland",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9875.png",
+            "linkToMatch": "/matches/milan-vs-napoli/2t82b3#5749787",
+            "date": {
+              "utcTime": "2026-12-13T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9875/overview/napoli",
+            "tooltipText": {
+              "utcTime": "2026-12-13T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Napoli",
+              "homeTeamId": 9875,
+              "homeScore": "1",
+              "awayTeam": "Milan",
+              "awayTeamId": 8564,
+              "awayScore": "1"
+            },
+            "score": "1 - 1",
+            "home": {
+              "id": "9875",
+              "name": "Napoli",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "8564",
+              "name": "Milan",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10171.png",
+            "linkToMatch": "/matches/milan-vs-como/2whyl8#5749790",
+            "date": {
+              "utcTime": "2026-12-19T17:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/10171/overview/como",
+            "tooltipText": {
+              "utcTime": "2026-12-19T17:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Milan",
+              "homeTeamId": 8564,
+              "homeScore": "1",
+              "awayTeam": "Como",
+              "awayTeamId": 10171,
+              "awayScore": "1"
+            },
+            "score": "1 - 1",
+            "home": {
+              "id": "8564",
+              "name": "Milan",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "10171",
+              "name": "Como",
+              "isOurTeam": false
+            }
+          }
+        ]
       ],
-      "injuries": null
-    }
-  },
-  "_meta": {
-    "enricher": "v2-365scores-espn-only",
-    "scanned_at": "2026-12-31T03:01:25.743737+00:00",
-    "missing_fields": [
-      "lineup",
-      "score",
-      "injuries"
-    ]
+      "events": {
+        "ongoing": true,
+        "events": [],
+        "eventTypes": [
+          "Injuries"
+        ],
+        "penaltyShootoutEvents": null
+      }
+    },
+    "sofascore": null,
+    "scores365": null
   }
 }

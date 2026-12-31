@@ -4,492 +4,839 @@
   "home": "Abha",
   "away": "Al Fateh",
   "sources": {
-    "scores365": null,
-    "espn": {
-      "espn_id": "401900845",
-      "league": "ksa.1",
-      "score": null,
-      "lineups": null,
-      "statistics": [
-        {
-          "team": "Abha",
-          "homeAway": "home",
-          "statistics": [
+    "fotmob": {
+      "match_id": 1000021504,
+      "lineup": {
+        "matchId": 1000021504,
+        "lineupType": "standard",
+        "availableFilters": [
+          "match"
+        ],
+        "homeTeam": {
+          "id": 150414,
+          "name": "Abha",
+          "unavailable": [
             {
-              "name": "goalDifference",
-              "displayValue": "-15"
-            },
-            {
-              "name": "totalGoals",
-              "displayValue": "9"
-            },
-            {
-              "name": "goalAssists",
-              "displayValue": "3"
-            },
-            {
-              "name": "goalsConceded",
-              "displayValue": "24"
+              "id": 1251447,
+              "name": "Basil Al Sayyali",
+              "unavailability": {
+                "injuryId": 71,
+                "lastUpdated": "2026-11-02T19:14:22Z",
+                "type": "injury",
+                "expectedReturn": "Early February 2027"
+              },
+              "firstName": "Basil",
+              "lastName": "Al Sayyali"
             }
           ]
         },
-        {
-          "team": "Al Fateh",
-          "homeAway": "away",
-          "statistics": [
+        "awayTeam": {
+          "id": 177356,
+          "name": "Al Fateh FC",
+          "unavailable": [
             {
-              "name": "goalDifference",
-              "displayValue": "-18"
-            },
-            {
-              "name": "totalGoals",
-              "displayValue": "14"
-            },
-            {
-              "name": "goalAssists",
-              "displayValue": "10"
-            },
-            {
-              "name": "goalsConceded",
-              "displayValue": "32"
+              "id": 1325887,
+              "name": "Faisal Al Abdulwahed",
+              "unavailability": {
+                "lastUpdated": "0001-01-01T00:00:00",
+                "type": "suspension"
+              },
+              "firstName": "Faisal",
+              "lastName": "Al Abdulwahed"
             }
           ]
         }
-      ],
-      "h2h": [
-        {
-          "title": "Abha vs. Al Fateh",
-          "summary": "FAT leads series 2-1-1",
-          "events": [
-            {
-              "id": "682312",
-              "date": "2024-04-07T19:00:00Z",
-              "competitors": [
-                {
-                  "team": "Abha",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": true
-                },
-                {
-                  "team": "Al Fateh",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "682165",
-              "date": "2023-10-20T18:00:00Z",
-              "competitors": [
-                {
-                  "team": "Al Fateh",
-                  "homeAway": "home",
-                  "score": "4",
-                  "winner": true
-                },
-                {
-                  "team": "Abha",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "663295",
-              "date": "2023-03-10T13:00:00Z",
-              "competitors": [
-                {
-                  "team": "Abha",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": false
-                },
-                {
-                  "team": "Al Fateh",
-                  "homeAway": "away",
-                  "score": "2",
-                  "winner": false
-                }
-              ]
-            },
-            {
-              "id": "663178",
-              "date": "2022-10-02T18:00:00Z",
-              "competitors": [
-                {
-                  "team": "Al Fateh",
-                  "homeAway": "home",
-                  "score": "3",
-                  "winner": true
-                },
-                {
-                  "team": "Abha",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "table": {
-        "header": "Saudi Pro League Standings",
-        "groups": [
+      },
+      "stats": null,
+      "h2h": {
+        "summary": [
+          5,
+          2,
+          4
+        ],
+        "matches": [
           {
-            "name": null,
-            "entries": [
-              {
-                "team": "Al Hilal",
-                "id": "929",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 1.0,
-                  "pointDifferential": 33.0,
-                  "points": 43.0,
-                  "ties": 1.0,
-                  "wins": 14.0,
-                  "rank": 1.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Al Nassr",
-                "id": "817",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 2.0,
-                  "pointDifferential": 20.0,
-                  "points": 40.0,
-                  "ties": 1.0,
-                  "wins": 13.0,
-                  "rank": 2.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Al Qadsiah",
-                "id": "22022",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 3.0,
-                  "pointDifferential": 27.0,
-                  "points": 37.0,
-                  "ties": 1.0,
-                  "wins": 12.0,
-                  "rank": 3.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Al Ahli",
-                "id": "8346",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 4.0,
-                  "pointDifferential": 16.0,
-                  "points": 34.0,
-                  "ties": 1.0,
-                  "wins": 11.0,
-                  "rank": 4.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Al Ittihad",
-                "id": "2276",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 1.0,
-                  "pointDifferential": 13.0,
-                  "points": 33.0,
-                  "ties": 6.0,
-                  "wins": 9.0,
-                  "rank": 5.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Al Shabab",
-                "id": "793",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 4.0,
-                  "pointDifferential": 8.0,
-                  "points": 24.0,
-                  "ties": 6.0,
-                  "wins": 6.0,
-                  "rank": 6.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Neom SC",
-                "id": "130899",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 7.0,
-                  "pointDifferential": 3.0,
-                  "points": 23.0,
-                  "ties": 2.0,
-                  "wins": 7.0,
-                  "rank": 7.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Al Kholood",
-                "id": "22028",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 5.0,
-                  "pointDifferential": -5.0,
-                  "points": 23.0,
-                  "ties": 5.0,
-                  "wins": 6.0,
-                  "rank": 8.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Al Ettifaq",
-                "id": "8363",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 6.0,
-                  "pointDifferential": -3.0,
-                  "points": 22.0,
-                  "ties": 4.0,
-                  "wins": 6.0,
-                  "rank": 9.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Al Diriyah",
-                "id": "131746",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 6.0,
-                  "pointDifferential": -2.0,
-                  "points": 20.0,
-                  "ties": 5.0,
-                  "wins": 5.0,
-                  "rank": 10.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Al Khaleej",
-                "id": "21829",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 6.0,
-                  "pointDifferential": -12.0,
-                  "points": 16.0,
-                  "ties": 7.0,
-                  "wins": 3.0,
-                  "rank": 11.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Al Fayha",
-                "id": "21827",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 7.0,
-                  "pointDifferential": -6.0,
-                  "points": 15.0,
-                  "ties": 6.0,
-                  "wins": 3.0,
-                  "rank": 12.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Al Faisaly",
-                "id": "21446",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 8.0,
-                  "pointDifferential": -12.0,
-                  "points": 14.0,
-                  "ties": 5.0,
-                  "wins": 3.0,
-                  "rank": 13.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Al Hazem",
-                "id": "21964",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 9.0,
-                  "pointDifferential": -9.0,
-                  "points": 13.0,
-                  "ties": 4.0,
-                  "wins": 3.0,
-                  "rank": 14.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Al Riyadh",
-                "id": "21965",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 9.0,
-                  "pointDifferential": -25.0,
-                  "points": 13.0,
-                  "ties": 4.0,
-                  "wins": 3.0,
-                  "rank": 15.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Al Taawoun",
-                "id": "18459",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 8.0,
-                  "pointDifferential": -13.0,
-                  "points": 12.0,
-                  "ties": 6.0,
-                  "wins": 2.0,
-                  "rank": 16.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Al Fateh",
-                "id": "13033",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 11.0,
-                  "pointDifferential": -18.0,
-                  "points": 9.0,
-                  "ties": 3.0,
-                  "wins": 2.0,
-                  "rank": 17.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Abha",
-                "id": "21833",
-                "stats": {
-                  "gamesPlayed": 16.0,
-                  "losses": 11.0,
-                  "pointDifferential": -15.0,
-                  "points": 5.0,
-                  "ties": 5.0,
-                  "wins": 0.0,
-                  "rank": 18.0,
-                  "overall": null
-                }
+            "time": {
+              "utcTime": "2027-05-28T00:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/abha-vs-al-fateh-fc/oodo6ob#1000021658",
+            "league": {
+              "name": "Saudi Pro League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-pro-league"
+            },
+            "home": {
+              "name": "Al Fateh FC",
+              "id": "177356"
+            },
+            "status": {
+              "utcTime": "2027-05-28T00:00:00.000Z",
+              "timezone": "UTC",
+              "started": false,
+              "cancelled": false,
+              "finished": false
+            },
+            "finished": false,
+            "away": {
+              "name": "Abha",
+              "id": "150414"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2024-04-07T19:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/abha-vs-al-fateh-fc/oodo6ob#4256161",
+            "league": {
+              "name": "Saudi Pro League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-pro-league"
+            },
+            "home": {
+              "name": "Abha",
+              "id": "150414"
+            },
+            "status": {
+              "utcTime": "2024-04-07T19:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
               }
-            ]
+            },
+            "finished": false,
+            "away": {
+              "name": "Al Fateh FC",
+              "id": "177356"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2023-10-20T18:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/abha-vs-al-fateh-fc/oodo6ob#4256267",
+            "league": {
+              "name": "Saudi Pro League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-pro-league"
+            },
+            "home": {
+              "name": "Al Fateh FC",
+              "id": "177356"
+            },
+            "status": {
+              "utcTime": "2023-10-20T18:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "4 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Abha",
+              "id": "150414"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2023-03-10T13:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/abha-vs-al-fateh-fc/oodo6ob#4063749",
+            "league": {
+              "name": "Saudi Professional League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-professional-league"
+            },
+            "home": {
+              "name": "Abha",
+              "id": "150414"
+            },
+            "status": {
+              "utcTime": "2023-03-10T13:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Al Fateh FC",
+              "id": "177356"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2022-10-02T18:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/abha-vs-al-fateh-fc/oodo6ob#3993279",
+            "league": {
+              "name": "Saudi Professional League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-professional-league"
+            },
+            "home": {
+              "name": "Al Fateh FC",
+              "id": "177356"
+            },
+            "status": {
+              "utcTime": "2022-10-02T18:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Abha",
+              "id": "150414"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2022-03-10T15:25:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/abha-vs-al-fateh-fc/oodo6ob#3804457",
+            "league": {
+              "name": "Saudi Professional League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-professional-league"
+            },
+            "home": {
+              "name": "Al Fateh FC",
+              "id": "177356"
+            },
+            "status": {
+              "utcTime": "2022-03-10T15:25:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Abha",
+              "id": "150414"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2021-10-23T15:20:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/abha-vs-al-fateh-fc/oodo6ob#3667483",
+            "league": {
+              "name": "Saudi Professional League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-professional-league"
+            },
+            "home": {
+              "name": "Abha",
+              "id": "150414"
+            },
+            "status": {
+              "utcTime": "2021-10-23T15:20:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Al Fateh FC",
+              "id": "177356"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2021-03-05T13:10:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/abha-vs-al-fateh-fc/oodo6ob#3514978",
+            "league": {
+              "name": "Saudi Professional League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-professional-league"
+            },
+            "home": {
+              "name": "Abha",
+              "id": "150414"
+            },
+            "status": {
+              "utcTime": "2021-03-05T13:10:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Al Fateh FC",
+              "id": "177356"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2020-12-07T14:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/abha-vs-al-fateh-fc/oodo6ob#3463059",
+            "league": {
+              "name": "Saudi Professional League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-professional-league"
+            },
+            "home": {
+              "name": "Al Fateh FC",
+              "id": "177356"
+            },
+            "status": {
+              "utcTime": "2020-12-07T14:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 3",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Abha",
+              "id": "150414"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2020-08-14T15:55:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/abha-vs-al-fateh-fc/oodo6ob#3248870",
+            "league": {
+              "name": "Saudi Professional League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-professional-league"
+            },
+            "home": {
+              "name": "Al Fateh FC",
+              "id": "177356"
+            },
+            "status": {
+              "utcTime": "2020-08-14T15:55:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Abha",
+              "id": "150414"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2020-01-18T12:55:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/abha-vs-al-fateh-fc/oodo6ob#3248474",
+            "league": {
+              "name": "King's Cup",
+              "id": "9942",
+              "pageUrl": "/leagues/9942/overview/kings-cup"
+            },
+            "home": {
+              "name": "Abha",
+              "id": "150414"
+            },
+            "status": {
+              "utcTime": "2020-01-18T12:55:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "Pen",
+                "shortKey": "penalties_short",
+                "long": "Pen 5 - 3",
+                "longKey": "afterpenalties",
+                "penalties": [
+                  "5",
+                  "3"
+                ]
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Al Fateh FC",
+              "id": "177356"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2019-11-22T12:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/abha-vs-al-fateh-fc/oodo6ob#3125096",
+            "league": {
+              "name": "Saudi Professional League",
+              "id": "536",
+              "pageUrl": "/leagues/536/overview/saudi-professional-league"
+            },
+            "home": {
+              "name": "Abha",
+              "id": "150414"
+            },
+            "status": {
+              "utcTime": "2019-11-22T12:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Al Fateh FC",
+              "id": "177356"
+            }
           }
         ]
       },
-      "form": [
-        {
-          "team": "Abha",
-          "events": [
-            {
-              "id": "401900443",
-              "date": "2026-11-26T15:05Z",
-              "opponent": "Al Shabab",
-              "score": "1-0",
-              "result": "L"
+      "table": {
+        "leagueId": "536",
+        "url": "https://data.fotmob.com/historic/536/season/1000000494/table.fot.gz",
+        "teams": [
+          150414,
+          177356
+        ],
+        "tournamentNameForUrl": "Saudi Pro League",
+        "parentLeagueId": 536,
+        "countryCode": "KSA"
+      },
+      "top_players": {
+        "homeTopPlayers": [],
+        "awayTopPlayers": []
+      },
+      "team_form": [
+        [
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/101916.png",
+            "linkToMatch": "/matches/al-shabab-vs-abha/emi1239#1000021469",
+            "date": {
+              "utcTime": "2026-11-26T15:05:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401900864",
-              "date": "2026-12-03T14:45Z",
-              "opponent": "Al Taawoun",
-              "score": "2-1",
-              "result": "L"
+            "teamPageUrl": "/teams/101916/overview/al-shabab",
+            "tooltipText": {
+              "utcTime": "2026-11-26T15:05:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Abha",
+              "homeTeamId": 150414,
+              "homeScore": "0",
+              "awayTeam": "Al Shabab",
+              "awayTeamId": 101916,
+              "awayScore": "1"
             },
-            {
-              "id": "401900898",
-              "date": "2026-12-07T13:40Z",
-              "opponent": "Al Kholood",
-              "score": "1-1",
-              "result": "D"
+            "score": "0 - 1",
+            "home": {
+              "id": "150414",
+              "name": "Abha",
+              "isOurTeam": true
             },
-            {
-              "id": "401900862",
-              "date": "2026-12-10T12:30Z",
-              "opponent": "Al Riyadh",
-              "score": "0-0",
-              "result": "D"
-            },
-            {
-              "id": "401900850",
-              "date": "2026-12-17T16:00Z",
-              "opponent": "Al Hilal",
-              "score": "1-0",
-              "result": "L"
+            "away": {
+              "id": "101916",
+              "name": "Al Shabab",
+              "isOurTeam": false
             }
-          ]
-        },
-        {
-          "team": "Al Fateh",
-          "events": [
-            {
-              "id": "401900883",
-              "date": "2026-10-31T18:00Z",
-              "opponent": "Al Hilal",
-              "score": "2-0",
-              "result": "L"
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/205686.png",
+            "linkToMatch": "/matches/abha-vs-al-taawoun/t4l3itc#1000021484",
+            "date": {
+              "utcTime": "2026-12-03T14:45:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401900874",
-              "date": "2026-11-26T14:25Z",
-              "opponent": "Al Riyadh",
-              "score": "1-0",
-              "result": "W"
+            "teamPageUrl": "/teams/205686/overview/al-taawoun",
+            "tooltipText": {
+              "utcTime": "2026-12-03T14:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Al-Taawoun",
+              "homeTeamId": 205686,
+              "homeScore": "2",
+              "awayTeam": "Abha",
+              "awayTeamId": 150414,
+              "awayScore": "1"
             },
-            {
-              "id": "401900868",
-              "date": "2026-12-05T12:15Z",
-              "opponent": "Al Fayha",
-              "score": "3-1",
-              "result": "L"
+            "score": "2 - 1",
+            "home": {
+              "id": "205686",
+              "name": "Al-Taawoun",
+              "isOurTeam": false
             },
-            {
-              "id": "401900857",
-              "date": "2026-12-11T11:40Z",
-              "opponent": "Al Qadsiah",
-              "score": "2-1",
-              "result": "L"
-            },
-            {
-              "id": "401900853",
-              "date": "2026-12-16T14:30Z",
-              "opponent": "Al Kholood",
-              "score": "2-1",
-              "result": "L"
+            "away": {
+              "id": "150414",
+              "name": "Abha",
+              "isOurTeam": true
             }
-          ]
-        }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1523706.png",
+            "linkToMatch": "/matches/abha-vs-al-kholood/hvrmeb4u#5970162",
+            "date": {
+              "utcTime": "2026-12-07T13:40:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/1523706/overview/al-kholood",
+            "tooltipText": {
+              "utcTime": "2026-12-07T13:40:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Abha",
+              "homeTeamId": 150414,
+              "homeScore": "1",
+              "awayTeam": "Al Kholood",
+              "awayTeamId": 1523706,
+              "awayScore": "1"
+            },
+            "score": "1 - 1",
+            "home": {
+              "id": "150414",
+              "name": "Abha",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "1523706",
+              "name": "Al Kholood",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/582739.png",
+            "linkToMatch": "/matches/abha-vs-al-riyadh/3fgrcb38#1000021486",
+            "date": {
+              "utcTime": "2026-12-10T12:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/582739/overview/al-riyadh",
+            "tooltipText": {
+              "utcTime": "2026-12-10T12:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Abha",
+              "homeTeamId": 150414,
+              "homeScore": "0",
+              "awayTeam": "Al Riyadh",
+              "awayTeamId": 582739,
+              "awayScore": "0"
+            },
+            "score": "0 - 0",
+            "home": {
+              "id": "150414",
+              "name": "Abha",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "582739",
+              "name": "Al Riyadh",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/2529.png",
+            "linkToMatch": "/matches/al-hilal-vs-abha/5dfev1l#1000021499",
+            "date": {
+              "utcTime": "2026-12-17T16:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/2529/overview/al-hilal",
+            "tooltipText": {
+              "utcTime": "2026-12-17T16:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Al Hilal",
+              "homeTeamId": 2529,
+              "homeScore": "1",
+              "awayTeam": "Abha",
+              "awayTeamId": 150414,
+              "awayScore": "0"
+            },
+            "score": "1 - 0",
+            "home": {
+              "id": "2529",
+              "name": "Al Hilal",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "150414",
+              "name": "Abha",
+              "isOurTeam": true
+            }
+          }
+        ],
+        [
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/2529.png",
+            "linkToMatch": "/matches/al-hilal-vs-al-fateh-fc/7fkso8c#5970189",
+            "date": {
+              "utcTime": "2026-10-31T18:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/2529/overview/al-hilal",
+            "tooltipText": {
+              "utcTime": "2026-10-31T18:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Al Hilal",
+              "homeTeamId": 2529,
+              "homeScore": "2",
+              "awayTeam": "Al Fateh FC",
+              "awayTeamId": 177356,
+              "awayScore": "0"
+            },
+            "score": "2 - 0",
+            "home": {
+              "id": "2529",
+              "name": "Al Hilal",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "177356",
+              "name": "Al Fateh FC",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/582739.png",
+            "linkToMatch": "/matches/al-fateh-fc-vs-al-riyadh/3opfmif7#1000021471",
+            "date": {
+              "utcTime": "2026-11-26T14:25:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/582739/overview/al-riyadh",
+            "tooltipText": {
+              "utcTime": "2026-11-26T14:25:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Al Fateh FC",
+              "homeTeamId": 177356,
+              "homeScore": "1",
+              "awayTeam": "Al Riyadh",
+              "awayTeamId": 582739,
+              "awayScore": "0"
+            },
+            "score": "1 - 0",
+            "home": {
+              "id": "177356",
+              "name": "Al Fateh FC",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "582739",
+              "name": "Al Riyadh",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/582749.png",
+            "linkToMatch": "/matches/al-fateh-fc-vs-al-fayha/3opk5fei#1000021478",
+            "date": {
+              "utcTime": "2026-12-05T12:15:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/582749/overview/al-fayha",
+            "tooltipText": {
+              "utcTime": "2026-12-05T12:15:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Al-Fayha",
+              "homeTeamId": 582749,
+              "homeScore": "3",
+              "awayTeam": "Al Fateh FC",
+              "awayTeamId": 177356,
+              "awayScore": "1"
+            },
+            "score": "3 - 1",
+            "home": {
+              "id": "582749",
+              "name": "Al-Fayha",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "177356",
+              "name": "Al Fateh FC",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/101919.png",
+            "linkToMatch": "/matches/al-qadsiah-vs-al-fateh-fc/hwy5h5q#1000021492",
+            "date": {
+              "utcTime": "2026-12-11T11:40:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/101919/overview/al-qadsiah",
+            "tooltipText": {
+              "utcTime": "2026-12-11T11:40:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Al Qadsiah",
+              "homeTeamId": 101919,
+              "homeScore": "2",
+              "awayTeam": "Al Fateh FC",
+              "awayTeamId": 177356,
+              "awayScore": "1"
+            },
+            "score": "2 - 1",
+            "home": {
+              "id": "101919",
+              "name": "Al Qadsiah",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "177356",
+              "name": "Al Fateh FC",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1523706.png",
+            "linkToMatch": "/matches/al-fateh-fc-vs-al-kholood/ignjizlt#1000021496",
+            "date": {
+              "utcTime": "2026-12-16T14:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/1523706/overview/al-kholood",
+            "tooltipText": {
+              "utcTime": "2026-12-16T14:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Al Fateh FC",
+              "homeTeamId": 177356,
+              "homeScore": "1",
+              "awayTeam": "Al Kholood",
+              "awayTeamId": 1523706,
+              "awayScore": "2"
+            },
+            "score": "1 - 2",
+            "home": {
+              "id": "177356",
+              "name": "Al Fateh FC",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "1523706",
+              "name": "Al Kholood",
+              "isOurTeam": false
+            }
+          }
+        ]
       ],
-      "injuries": null
-    }
-  },
-  "_meta": {
-    "enricher": "v2-365scores-espn-only",
-    "scanned_at": "2026-12-31T03:01:07.194451+00:00",
-    "missing_fields": [
-      "lineup",
-      "score",
-      "injuries"
-    ]
+      "events": {
+        "ongoing": true,
+        "events": [],
+        "eventTypes": [
+          "Injuries",
+          "InternationalDuty"
+        ],
+        "penaltyShootoutEvents": null
+      }
+    },
+    "sofascore": null,
+    "scores365": null
   }
 }

@@ -4,594 +4,2197 @@
   "home": "Watford",
   "away": "Queens Park Rangers",
   "sources": {
-    "scores365": null,
-    "espn": {
-      "espn_id": "401880562",
-      "league": "eng.2",
-      "score": null,
-      "lineups": null,
-      "statistics": [
-        {
-          "team": "Watford",
-          "homeAway": "home",
-          "statistics": [
+    "fotmob": {
+      "match_id": 5837051,
+      "lineup": {
+        "matchId": 5837051,
+        "lineupType": "lastStarting11",
+        "source": "lastStartingLineups",
+        "availableFilters": [
+          "marketValue",
+          "age",
+          "country"
+        ],
+        "homeTeam": {
+          "id": 9817,
+          "name": "Watford",
+          "formation": "3-4-2-1",
+          "starters": [
             {
-              "name": "goalDifference",
-              "displayValue": "-16"
+              "id": 793041,
+              "age": 27,
+              "optaId": "235879",
+              "name": "Federico Ravaglia",
+              "positionId": 11,
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "1",
+              "countryName": "Italy",
+              "countryCode": "ITA",
+              "horizontalLayout": {
+                "x": 0.1,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.1,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 4487625,
+              "firstName": "Federico",
+              "lastName": "Ravaglia",
+              "nationalTeamId": 8204,
+              "rankings": null
             },
             {
-              "name": "totalGoals",
-              "displayValue": "26"
+              "id": 968936,
+              "age": 25,
+              "optaId": "467311",
+              "name": "Matthew Pollock",
+              "positionId": 33,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "6",
+              "isCaptain": true,
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.79,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.21,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.29
+              },
+              "marketValue": 1765349,
+              "firstName": "Matthew",
+              "lastName": "Pollock",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "name": "goalAssists",
-              "displayValue": "15"
+              "id": 1076138,
+              "age": 25,
+              "optaId": "464599",
+              "name": "Hector Kyprianou",
+              "positionId": 35,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "5",
+              "countryName": "Cyprus",
+              "countryCode": "CYP",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.29
+              },
+              "marketValue": 1342969,
+              "firstName": "Hector",
+              "lastName": "Kyprianou",
+              "nationalTeamId": 5793,
+              "rankings": null
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "42"
+              "id": 1712223,
+              "age": 19,
+              "optaId": "685714",
+              "name": "Branimir Mlačić",
+              "positionId": 37,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "29",
+              "countryName": "Croatia",
+              "countryCode": "CRO",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.21,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.79,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.29
+              },
+              "marketValue": 8089068,
+              "firstName": "Branimir",
+              "lastName": "Mlačić",
+              "nationalTeamId": 10155,
+              "rankings": null
+            },
+            {
+              "id": 1080917,
+              "age": 28,
+              "optaId": "452914",
+              "name": "Omar Traoré",
+              "positionId": 62,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "23",
+              "countryName": "Germany",
+              "countryCode": "GER",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 1449562,
+              "firstName": "Omar",
+              "lastName": "Traoré",
+              "nationalTeamId": 8570,
+              "rankings": null
+            },
+            {
+              "id": 1212866,
+              "age": 24,
+              "optaId": "466148",
+              "name": "Edoardo Bove",
+              "positionId": 64,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "8",
+              "countryName": "Italy",
+              "countryCode": "ITA",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 4227320,
+              "firstName": "Edoardo",
+              "lastName": "Bove",
+              "nationalTeamId": 8204,
+              "rankings": null
+            },
+            {
+              "id": 874621,
+              "age": 28,
+              "optaId": "433779",
+              "name": "Martín Payero",
+              "positionId": 66,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "22",
+              "countryName": "Argentina",
+              "countryCode": "ARG",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 3732028,
+              "firstName": "Martín",
+              "lastName": "Payero",
+              "nationalTeamId": 6706,
+              "rankings": null
+            },
+            {
+              "id": 909803,
+              "age": 28,
+              "optaId": "442335",
+              "name": "Edo Kayembe",
+              "positionId": 68,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "39",
+              "countryName": "Congo DR",
+              "countryCode": "COD",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 1853579,
+              "firstName": "Edo",
+              "lastName": "Kayembe",
+              "nationalTeamId": 6321,
+              "rankings": null
+            },
+            {
+              "id": 1308892,
+              "age": 21,
+              "optaId": "554650",
+              "name": "Iker Bravo",
+              "positionId": 84,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "17",
+              "countryName": "Spain",
+              "countryCode": "ESP",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.7,
+                "height": 0.25,
+                "width": 0.193
+              },
+              "verticalLayout": {
+                "x": 0.3,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 5807598,
+              "firstName": "Iker",
+              "lastName": "Bravo",
+              "nationalTeamId": 6720,
+              "rankings": null
+            },
+            {
+              "id": 759580,
+              "age": 28,
+              "optaId": "154048",
+              "name": "Stephy Mavididi",
+              "positionId": 86,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "45",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.3,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.7,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.4
+              },
+              "marketValue": 3620284,
+              "firstName": "Stephy",
+              "lastName": "Mavididi",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 866517,
+              "age": 25,
+              "optaId": "235627",
+              "name": "Myron Boadu",
+              "positionId": 105,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "10",
+              "countryName": "Netherlands",
+              "countryCode": "NED",
+              "horizontalLayout": {
+                "x": 0.87,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.87,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 2405780,
+              "firstName": "Myron",
+              "lastName": "Boadu",
+              "nationalTeamId": 6708,
+              "rankings": null
             }
-          ]
+          ],
+          "coach": {
+            "id": 299186,
+            "age": 48,
+            "optaId": "13",
+            "name": "Edward Iordănescu",
+            "countryName": "Romania",
+            "countryCode": "ROU",
+            "firstName": "Edward",
+            "lastName": "Iordănescu",
+            "nationalTeamId": 9730,
+            "primaryTeamId": 9817,
+            "primaryTeamName": "Watford",
+            "usualPlayingPositionId": null,
+            "isCoach": true
+          },
+          "subs": [
+            {
+              "id": 203964,
+              "age": 32,
+              "optaId": "154506",
+              "name": "Daniel Bachmann",
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "26",
+              "countryName": "Austria",
+              "countryCode": "AUT",
+              "marketValue": 587880,
+              "firstName": "Daniel",
+              "lastName": "Bachmann",
+              "nationalTeamId": 8255,
+              "rankings": null
+            },
+            {
+              "id": 1426418,
+              "age": 20,
+              "optaId": "564506",
+              "name": "Travis Akomeah",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "51",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 304760,
+              "firstName": "Travis",
+              "lastName": "Akomeah",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1235431,
+              "age": 22,
+              "optaId": "531015",
+              "name": "Kévin Keben",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "4",
+              "countryName": "Cameroon",
+              "countryCode": "CMR",
+              "marketValue": 3935348,
+              "firstName": "Kévin",
+              "lastName": "Keben",
+              "nationalTeamId": 6629,
+              "rankings": null
+            },
+            {
+              "id": 837061,
+              "age": 27,
+              "optaId": "249956",
+              "name": "Krépin Diatta",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "15",
+              "countryName": "Senegal",
+              "countryCode": "SEN",
+              "marketValue": 2370537,
+              "firstName": "Krépin",
+              "lastName": "Diatta",
+              "nationalTeamId": 6395,
+              "rankings": null
+            },
+            {
+              "id": 1609716,
+              "age": 19,
+              "optaId": "645589",
+              "name": "Amin Nabizada",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "21",
+              "countryName": "Afghanistan",
+              "countryCode": "AFG",
+              "marketValue": 1012320,
+              "firstName": "Amin",
+              "lastName": "Nabizada",
+              "nationalTeamId": 95796,
+              "rankings": null
+            },
+            {
+              "id": 158545,
+              "age": 36,
+              "optaId": "57531",
+              "name": "Michail Antonio",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "18",
+              "countryName": "Jamaica",
+              "countryCode": "JAM",
+              "marketValue": 340472,
+              "firstName": "Michail",
+              "lastName": "Antonio",
+              "nationalTeamId": 5806,
+              "rankings": null
+            },
+            {
+              "id": 1394402,
+              "age": 21,
+              "optaId": "546089",
+              "name": "Rocco Vata",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "11",
+              "countryName": "Republic of Ireland",
+              "countryCode": "IRL",
+              "marketValue": 2282880,
+              "firstName": "Rocco",
+              "lastName": "Vata",
+              "nationalTeamId": 5791,
+              "rankings": null
+            },
+            {
+              "id": 1365254,
+              "age": 22,
+              "optaId": "573808",
+              "name": "Jack Grieves",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "43",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 393039,
+              "firstName": "Jack",
+              "lastName": "Grieves",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 1579845,
+              "age": 20,
+              "optaId": "618863",
+              "name": "Mamadou Doumbia",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "20",
+              "countryName": "Mali",
+              "countryCode": "MLI",
+              "marketValue": 6545495,
+              "firstName": "Mamadou",
+              "lastName": "Doumbia",
+              "nationalTeamId": 5815,
+              "rankings": null
+            }
+          ],
+          "unavailable": [
+            {
+              "id": 1381571,
+              "age": 23,
+              "name": "Luca Kjerrumgaard",
+              "countryName": "Denmark",
+              "countryCode": "DEN",
+              "marketValue": 10147812,
+              "unavailability": {
+                "injuryId": 69,
+                "type": "injury",
+                "expectedReturn": "Doubtful"
+              },
+              "firstName": "Luca",
+              "lastName": "Kjerrumgaard",
+              "nationalTeamId": 8238
+            },
+            {
+              "id": 982624,
+              "age": 26,
+              "name": "Jeremy Ngakia",
+              "countryName": "DR Congo",
+              "countryCode": "COD",
+              "marketValue": 1991345,
+              "unavailability": {
+                "injuryId": 87,
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Jeremy",
+              "lastName": "Ngakia",
+              "nationalTeamId": 6321
+            },
+            {
+              "id": 982633,
+              "age": 27,
+              "name": "Jordan Zemura",
+              "countryName": "Zimbabwe",
+              "countryCode": "ZIM",
+              "marketValue": 2200673,
+              "unavailability": {
+                "injuryId": 42,
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Jordan",
+              "lastName": "Zemura",
+              "nationalTeamId": 6290
+            },
+            {
+              "id": 1579894,
+              "age": 21,
+              "name": "Othmane Maamma",
+              "countryName": "Morocco",
+              "countryCode": "MAR",
+              "marketValue": 13269748,
+              "unavailability": {
+                "injuryId": 45,
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Othmane",
+              "lastName": "Maamma",
+              "nationalTeamId": 6262
+            },
+            {
+              "id": 759563,
+              "age": 29,
+              "name": "Marc Bola",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 1146042,
+              "unavailability": {
+                "injuryId": 30,
+                "type": "injury",
+                "expectedReturn": "Early February 2027"
+              },
+              "firstName": "Marc",
+              "lastName": "Bola",
+              "nationalTeamId": 8491
+            },
+            {
+              "id": 1682322,
+              "age": 19,
+              "name": "Nikoloz Chikovani",
+              "countryName": "Georgia",
+              "countryCode": "GEO",
+              "unavailability": {
+                "injuryId": 87,
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Nikoloz",
+              "lastName": "Chikovani",
+              "nationalTeamId": 8268
+            },
+            {
+              "id": 1282000,
+              "age": 23,
+              "name": "Soumaïla Coulibaly",
+              "countryName": "France",
+              "countryCode": "FRA",
+              "marketValue": 7184572,
+              "unavailability": {
+                "injuryId": 87,
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Soumaïla",
+              "lastName": "Coulibaly",
+              "nationalTeamId": 6723
+            }
+          ],
+          "averageStarterAge": 25.9,
+          "totalStarterMarketValue": 38781162,
+          "lastMatch": {
+            "matchId": 5837039,
+            "homeTeamId": 9817,
+            "awayTeamId": 8602,
+            "homeTeamName": "Watford",
+            "awayTeamName": "Wolverhampton Wanderers",
+            "homeScore": 0,
+            "awayScore": 0,
+            "matchDate": "2026-12-29T20:45:00"
+          }
         },
-        {
-          "team": "Queens Park Rangers",
-          "homeAway": "away",
-          "statistics": [
+        "awayTeam": {
+          "id": 10172,
+          "name": "Queens Park Rangers",
+          "formation": "4-1-4-1",
+          "starters": [
             {
-              "name": "goalDifference",
-              "displayValue": "5"
+              "id": 1420144,
+              "age": 21,
+              "optaId": "530330",
+              "name": "Pierce Charles",
+              "positionId": 11,
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "1",
+              "countryName": "Northern Ireland",
+              "countryCode": "NIR",
+              "horizontalLayout": {
+                "x": 0.1,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.1,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 2423064,
+              "firstName": "Pierce",
+              "lastName": "Charles",
+              "nationalTeamId": 10259,
+              "rankings": null
             },
             {
-              "name": "totalGoals",
-              "displayValue": "34"
+              "id": 1603284,
+              "age": 23,
+              "optaId": "572364",
+              "name": "Kealey Adamson",
+              "positionId": 32,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "2",
+              "countryName": "Australia",
+              "countryCode": "AUS",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 1186327,
+              "firstName": "Kealey",
+              "lastName": "Adamson",
+              "nationalTeamId": 6716,
+              "rankings": null
             },
             {
-              "name": "goalAssists",
-              "displayValue": "24"
+              "id": 1420934,
+              "age": 23,
+              "optaId": "233461",
+              "name": "Liam Morrison",
+              "positionId": 34,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "4",
+              "countryName": "Scotland",
+              "countryCode": "SCO",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 1110064,
+              "firstName": "Liam",
+              "lastName": "Morrison",
+              "nationalTeamId": 8498,
+              "rankings": null
             },
             {
-              "name": "goalsConceded",
-              "displayValue": "29"
+              "id": 1121314,
+              "age": 23,
+              "optaId": "500926",
+              "name": "Ronnie Edwards",
+              "positionId": 36,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "5",
+              "isCaptain": true,
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 6210793,
+              "firstName": "Ronnie",
+              "lastName": "Edwards",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 873572,
+              "age": 27,
+              "optaId": "428774",
+              "name": "Boy Kemper",
+              "positionId": 38,
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "12",
+              "countryName": "Netherlands",
+              "countryCode": "NED",
+              "horizontalLayout": {
+                "x": 0.292,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.292,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 620450,
+              "firstName": "Boy",
+              "lastName": "Kemper",
+              "nationalTeamId": 6708,
+              "rankings": null
+            },
+            {
+              "id": 1250510,
+              "age": 25,
+              "optaId": "537475",
+              "name": "Jonathan Varane",
+              "positionId": 65,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "40",
+              "countryName": "Martinique",
+              "countryCode": "MTQ",
+              "horizontalLayout": {
+                "x": 0.485,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.192
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.485,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 1876291,
+              "firstName": "Jonathan",
+              "lastName": "Varane",
+              "nationalTeamId": 5859,
+              "rankings": null
+            },
+            {
+              "id": 1052689,
+              "age": 23,
+              "optaId": "244854",
+              "name": "Karamoko Dembélé",
+              "positionId": 82,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "7",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.875,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.125,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 1508360,
+              "firstName": "Karamoko",
+              "lastName": "Dembélé",
+              "nationalTeamId": 8491,
+              "rankings": null
+            },
+            {
+              "id": 917830,
+              "age": 26,
+              "optaId": "449213",
+              "name": "Nicolas Madsen",
+              "positionId": 84,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "24",
+              "countryName": "Denmark",
+              "countryCode": "DEN",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.625,
+                "height": 0.25,
+                "width": 0.193
+              },
+              "verticalLayout": {
+                "x": 0.375,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 4425820,
+              "firstName": "Nicolas",
+              "lastName": "Madsen",
+              "nationalTeamId": 8238,
+              "rankings": null
+            },
+            {
+              "id": 604783,
+              "age": 31,
+              "optaId": "153134",
+              "name": "Glen Kamara",
+              "positionId": 86,
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "18",
+              "countryName": "Finland",
+              "countryCode": "FIN",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.375,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.625,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 1421077,
+              "firstName": "Glen",
+              "lastName": "Kamara",
+              "nationalTeamId": 7871,
+              "rankings": null
+            },
+            {
+              "id": 1414866,
+              "age": 20,
+              "optaId": "594297",
+              "name": "Isak Alemayehu Mulugeta",
+              "positionId": 88,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "23",
+              "countryName": "Sweden",
+              "countryCode": "SWE",
+              "horizontalLayout": {
+                "x": 0.678,
+                "y": 0.125,
+                "height": 0.25,
+                "width": 0.385
+              },
+              "verticalLayout": {
+                "x": 0.875,
+                "y": 0.678,
+                "height": 0.192,
+                "width": 0.25
+              },
+              "marketValue": 556749,
+              "firstName": "Isak Alemayehu",
+              "lastName": "Mulugeta",
+              "nationalTeamId": 8520,
+              "rankings": null
+            },
+            {
+              "id": 1601917,
+              "age": 23,
+              "optaId": "645282",
+              "name": "Richard Kone",
+              "positionId": 115,
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "22",
+              "countryName": "Côte d'Ivoire",
+              "countryCode": "CIV",
+              "horizontalLayout": {
+                "x": 0.89,
+                "y": 0.5,
+                "height": 0.25,
+                "width": 0.212
+              },
+              "verticalLayout": {
+                "x": 0.5,
+                "y": 0.89,
+                "height": 0.192,
+                "width": 1
+              },
+              "marketValue": 10073059,
+              "firstName": "Richard",
+              "lastName": "Kone",
+              "nationalTeamId": 6709,
+              "rankings": null
             }
-          ]
-        }
-      ],
-      "h2h": [
-        {
-          "title": "Watford vs. Queens Park Rangers",
-          "summary": "QPR leads series 3-1-1",
-          "events": [
+          ],
+          "coach": {
+            "id": 996174,
+            "age": 46,
+            "optaId": "29",
+            "name": "Julien Stéphan",
+            "countryName": "France",
+            "countryCode": "FRA",
+            "firstName": "Julien",
+            "lastName": "Stéphan",
+            "nationalTeamId": 6723,
+            "primaryTeamId": 10172,
+            "primaryTeamName": "Queens Park Rangers",
+            "usualPlayingPositionId": null,
+            "isCoach": true
+          },
+          "subs": [
             {
-              "id": "401880093",
-              "date": "2026-12-12T12:30:00Z",
-              "competitors": [
-                {
-                  "team": "Queens Park Rangers",
-                  "homeAway": "home",
-                  "score": "3",
-                  "winner": true
-                },
-                {
-                  "team": "Watford",
-                  "homeAway": "away",
-                  "score": "2",
-                  "winner": false
-                }
-              ]
+              "id": 1083200,
+              "age": 26,
+              "optaId": "444184",
+              "name": "Calum Ward",
+              "usualPlayingPositionId": 0,
+              "shirtNumber": "13",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 566127,
+              "firstName": "Calum",
+              "lastName": "Ward",
+              "nationalTeamId": 8491,
+              "rankings": null
             },
             {
-              "id": "745071",
-              "date": "2026-04-03T14:00:00Z",
-              "competitors": [
-                {
-                  "team": "Queens Park Rangers",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": true
-                },
-                {
-                  "team": "Watford",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
+              "id": 955139,
+              "age": 26,
+              "optaId": "232792",
+              "name": "Tariq Lamptey",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "48",
+              "countryName": "Ghana",
+              "countryCode": "GHA",
+              "marketValue": 1827915,
+              "firstName": "Tariq",
+              "lastName": "Lamptey",
+              "nationalTeamId": 6714,
+              "rankings": null
             },
             {
-              "id": "744612",
-              "date": "2025-08-16T14:00:00Z",
-              "competitors": [
-                {
-                  "team": "Watford",
-                  "homeAway": "home",
-                  "score": "2",
-                  "winner": true
-                },
-                {
-                  "team": "Queens Park Rangers",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
+              "id": 2122487,
+              "age": 19,
+              "optaId": "647134",
+              "name": "Cory Adjetey-Brew",
+              "usualPlayingPositionId": 1,
+              "shirtNumber": "29",
+              "countryName": "Ghana",
+              "countryCode": "GHA",
+              "firstName": "Cory",
+              "lastName": "Adjetey-Brew",
+              "nationalTeamId": 6714,
+              "rankings": null
             },
             {
-              "id": "707919",
-              "date": "2025-01-01T12:30:00Z",
-              "competitors": [
-                {
-                  "team": "Queens Park Rangers",
-                  "homeAway": "home",
-                  "score": "3",
-                  "winner": true
-                },
-                {
-                  "team": "Watford",
-                  "homeAway": "away",
-                  "score": "1",
-                  "winner": false
-                }
-              ]
+              "id": 1948406,
+              "age": 17,
+              "optaId": "695410",
+              "name": "Leon Scarlett",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "33",
+              "countryName": "Wales",
+              "countryCode": "WAL",
+              "marketValue": 761760,
+              "firstName": "Leon",
+              "lastName": "Scarlett",
+              "nationalTeamId": 5790,
+              "rankings": null
             },
             {
-              "id": "707834",
-              "date": "2024-11-30T12:30:00Z",
-              "competitors": [
-                {
-                  "team": "Watford",
-                  "homeAway": "home",
-                  "score": "0",
-                  "winner": false
-                },
-                {
-                  "team": "Queens Park Rangers",
-                  "homeAway": "away",
-                  "score": "0",
-                  "winner": false
-                }
-              ]
+              "id": 1180500,
+              "age": 23,
+              "optaId": "491785",
+              "name": "Harvey Vale",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "20",
+              "countryName": "Republic of Ireland",
+              "countryCode": "IRL",
+              "marketValue": 4219481,
+              "firstName": "Harvey",
+              "lastName": "Vale",
+              "nationalTeamId": 5791,
+              "rankings": null
+            },
+            {
+              "id": 676504,
+              "age": 29,
+              "optaId": "432668",
+              "name": "Ilias Chair",
+              "usualPlayingPositionId": 2,
+              "shirtNumber": "10",
+              "countryName": "Morocco",
+              "countryCode": "MAR",
+              "marketValue": 1978094,
+              "firstName": "Ilias",
+              "lastName": "Chair",
+              "nationalTeamId": 6262,
+              "rankings": null
+            },
+            {
+              "id": 968935,
+              "age": 26,
+              "optaId": "467312",
+              "name": "Rumarn Burrell",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "16",
+              "countryName": "Jamaica",
+              "countryCode": "JAM",
+              "marketValue": 6385987,
+              "firstName": "Rumarn",
+              "lastName": "Burrell",
+              "nationalTeamId": 5806,
+              "rankings": null
+            },
+            {
+              "id": 712737,
+              "age": 29,
+              "optaId": "220803",
+              "name": "Paul Smyth",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "11",
+              "countryName": "Northern Ireland",
+              "countryCode": "NIR",
+              "marketValue": 431158,
+              "firstName": "Paul",
+              "lastName": "Smyth",
+              "nationalTeamId": 10259,
+              "rankings": null
+            },
+            {
+              "id": 950861,
+              "age": 25,
+              "optaId": "433971",
+              "name": "Koki Saito",
+              "usualPlayingPositionId": 3,
+              "shirtNumber": "14",
+              "countryName": "Japan",
+              "countryCode": "JPN",
+              "marketValue": 1886316,
+              "firstName": "Koki",
+              "lastName": "Saito",
+              "nationalTeamId": 6715,
+              "rankings": null
             }
-          ]
+          ],
+          "unavailable": [
+            {
+              "id": 1199638,
+              "age": 23,
+              "name": "Alfie Lloyd",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 482464,
+              "unavailability": {
+                "injuryId": 87,
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Alfie",
+              "lastName": "Lloyd",
+              "nationalTeamId": 8491
+            },
+            {
+              "id": 1118480,
+              "age": 24,
+              "name": "Dennis Cirkin",
+              "countryName": "Latvia",
+              "countryCode": "LVA",
+              "marketValue": 6167680,
+              "unavailability": {
+                "injuryId": 87,
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Dennis",
+              "lastName": "Cirkin",
+              "nationalTeamId": 5795
+            },
+            {
+              "id": 1090202,
+              "age": 25,
+              "name": "Kwame Poku",
+              "countryName": "Ghana",
+              "countryCode": "GHA",
+              "marketValue": 794510,
+              "unavailability": {
+                "injuryId": 87,
+                "type": "injury",
+                "expectedReturn": "Mid January 2027"
+              },
+              "firstName": "Kwame",
+              "lastName": "Poku",
+              "nationalTeamId": 6714
+            },
+            {
+              "id": 729721,
+              "age": 29,
+              "name": "Jake Clarke-Salter",
+              "countryName": "England",
+              "countryCode": "ENG",
+              "marketValue": 591377,
+              "unavailability": {
+                "injuryId": 87,
+                "type": "injury",
+                "expectedReturn": "Late January 2027"
+              },
+              "firstName": "Jake",
+              "lastName": "Clarke-Salter",
+              "nationalTeamId": 8491
+            },
+            {
+              "id": 767173,
+              "age": 29,
+              "name": "Jimmy Dunne",
+              "countryName": "Ireland",
+              "countryCode": "IRL",
+              "marketValue": 2069905,
+              "unavailability": {
+                "injuryId": 87,
+                "type": "injury",
+                "expectedReturn": "Early March 2027"
+              },
+              "firstName": "Jimmy",
+              "lastName": "Dunne",
+              "nationalTeamId": 5791
+            },
+            {
+              "id": 1292335,
+              "age": 24,
+              "name": "Amadou Salif Mbengue",
+              "countryName": "Senegal",
+              "countryCode": "SEN",
+              "marketValue": 1550238,
+              "unavailability": {
+                "injuryId": 76,
+                "type": "injury",
+                "expectedReturn": "Out for season"
+              },
+              "firstName": "Amadou Salif",
+              "lastName": "Mbengue",
+              "nationalTeamId": 6395
+            }
+          ],
+          "averageStarterAge": 24.6,
+          "totalStarterMarketValue": 31412054,
+          "lastMatch": {
+            "matchId": 5837038,
+            "homeTeamId": 10003,
+            "awayTeamId": 10172,
+            "homeTeamName": "Swansea City",
+            "awayTeamName": "Queens Park Rangers",
+            "homeScore": 2,
+            "awayScore": 2,
+            "matchDate": "2026-12-29T20:45:00"
+          }
         }
-      ],
-      "table": {
-        "header": "English League Championship Standings",
-        "groups": [
+      },
+      "stats": null,
+      "h2h": {
+        "summary": [
+          6,
+          3,
+          9
+        ],
+        "matches": [
           {
-            "name": null,
-            "entries": [
-              {
-                "team": "Middlesbrough",
-                "id": "369",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 4.0,
-                  "pointDifferential": 17.0,
-                  "points": 48.0,
-                  "ties": 6.0,
-                  "wins": 14.0,
-                  "rank": 1.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Stoke City",
-                "id": "336",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 7.0,
-                  "pointDifferential": 9.0,
-                  "points": 45.0,
-                  "ties": 3.0,
-                  "wins": 14.0,
-                  "rank": 2.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Wolverhampton Wanderers",
-                "id": "380",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 4.0,
-                  "pointDifferential": 14.0,
-                  "points": 44.0,
-                  "ties": 8.0,
-                  "wins": 12.0,
-                  "rank": 3.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "West Bromwich Albion",
-                "id": "383",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 5.0,
-                  "pointDifferential": 8.0,
-                  "points": 43.0,
-                  "ties": 7.0,
-                  "wins": 12.0,
-                  "rank": 4.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Birmingham City",
-                "id": "392",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 7.0,
-                  "pointDifferential": 12.0,
-                  "points": 39.0,
-                  "ties": 6.0,
-                  "wins": 11.0,
-                  "rank": 5.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "West Ham United",
-                "id": "371",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 6.0,
-                  "pointDifferential": 19.0,
-                  "points": 38.0,
-                  "ties": 8.0,
-                  "wins": 10.0,
-                  "rank": 6.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Swansea City",
-                "id": "318",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 7.0,
-                  "pointDifferential": 7.0,
-                  "points": 37.0,
-                  "ties": 7.0,
-                  "wins": 10.0,
-                  "rank": 7.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Norwich City",
-                "id": "381",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 8.0,
-                  "pointDifferential": 12.0,
-                  "points": 36.0,
-                  "ties": 6.0,
-                  "wins": 10.0,
-                  "rank": 8.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Sheffield United",
-                "id": "398",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 6.0,
-                  "pointDifferential": 8.0,
-                  "points": 36.0,
-                  "ties": 9.0,
-                  "wins": 9.0,
-                  "rank": 9.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Southampton",
-                "id": "376",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 7.0,
-                  "pointDifferential": 9.0,
-                  "points": 35.0,
-                  "ties": 6.0,
-                  "wins": 11.0,
-                  "rank": 10.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Wrexham",
-                "id": "352",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 7.0,
-                  "pointDifferential": 2.0,
-                  "points": 35.0,
-                  "ties": 8.0,
-                  "wins": 9.0,
-                  "rank": 11.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Queens Park Rangers",
-                "id": "334",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 6.0,
-                  "pointDifferential": 5.0,
-                  "points": 34.0,
-                  "ties": 10.0,
-                  "wins": 8.0,
-                  "rank": 12.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Bolton Wanderers",
-                "id": "358",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 11.0,
-                  "pointDifferential": -6.0,
-                  "points": 33.0,
-                  "ties": 3.0,
-                  "wins": 10.0,
-                  "rank": 13.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Blackburn Rovers",
-                "id": "365",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 10.0,
-                  "pointDifferential": -4.0,
-                  "points": 32.0,
-                  "ties": 5.0,
-                  "wins": 9.0,
-                  "rank": 14.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Cardiff City",
-                "id": "347",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 9.0,
-                  "pointDifferential": -1.0,
-                  "points": 31.0,
-                  "ties": 7.0,
-                  "wins": 8.0,
-                  "rank": 15.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Millwall",
-                "id": "391",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 10.0,
-                  "pointDifferential": -3.0,
-                  "points": 30.0,
-                  "ties": 6.0,
-                  "wins": 8.0,
-                  "rank": 16.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Portsmouth",
-                "id": "385",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 10.0,
-                  "pointDifferential": -3.0,
-                  "points": 30.0,
-                  "ties": 6.0,
-                  "wins": 8.0,
-                  "rank": 17.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Charlton Athletic",
-                "id": "372",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 10.0,
-                  "pointDifferential": -9.0,
-                  "points": 28.0,
-                  "ties": 7.0,
-                  "wins": 7.0,
-                  "rank": 18.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Watford",
-                "id": "395",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 12.0,
-                  "pointDifferential": -16.0,
-                  "points": 22.0,
-                  "ties": 7.0,
-                  "wins": 5.0,
-                  "rank": 19.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Lincoln City",
-                "id": "314",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 12.0,
-                  "pointDifferential": -16.0,
-                  "points": 22.0,
-                  "ties": 7.0,
-                  "wins": 5.0,
-                  "rank": 20.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Derby County",
-                "id": "374",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 11.0,
-                  "pointDifferential": -17.0,
-                  "points": 21.0,
-                  "ties": 9.0,
-                  "wins": 4.0,
-                  "rank": 21.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Burnley",
-                "id": "379",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 10.0,
-                  "pointDifferential": -13.0,
-                  "points": 20.0,
-                  "ties": 11.0,
-                  "wins": 3.0,
-                  "rank": 22.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Bristol City",
-                "id": "333",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 14.0,
-                  "pointDifferential": -24.0,
-                  "points": 20.0,
-                  "ties": 5.0,
-                  "wins": 5.0,
-                  "rank": 23.0,
-                  "overall": null
-                }
-              },
-              {
-                "team": "Preston North End",
-                "id": "394",
-                "stats": {
-                  "gamesPlayed": 24.0,
-                  "losses": 13.0,
-                  "pointDifferential": -10.0,
-                  "points": 19.0,
-                  "ties": 7.0,
-                  "wins": 4.0,
-                  "rank": 24.0,
-                  "overall": null
-                }
+            "time": {
+              "utcTime": "2026-12-12T12:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/watford-vs-queens-park-rangers/3ayekg#5837001",
+            "league": {
+              "name": "Championship",
+              "id": "48",
+              "pageUrl": "/leagues/48/overview/championship"
+            },
+            "home": {
+              "name": "Queens Park Rangers",
+              "id": "10172"
+            },
+            "status": {
+              "utcTime": "2026-12-12T12:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
               }
-            ]
+            },
+            "finished": false,
+            "away": {
+              "name": "Watford",
+              "id": "9817"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2026-04-03T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/watford-vs-queens-park-rangers/3ayekg#4825509",
+            "league": {
+              "name": "Championship",
+              "id": "48",
+              "pageUrl": "/leagues/48/overview/championship"
+            },
+            "home": {
+              "name": "Queens Park Rangers",
+              "id": "10172"
+            },
+            "status": {
+              "utcTime": "2026-04-03T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Watford",
+              "id": "9817"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-08-16T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/watford-vs-queens-park-rangers/3ayekg#4825055",
+            "league": {
+              "name": "Championship",
+              "id": "48",
+              "pageUrl": "/leagues/48/overview/championship"
+            },
+            "home": {
+              "name": "Watford",
+              "id": "9817"
+            },
+            "status": {
+              "utcTime": "2025-08-16T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Queens Park Rangers",
+              "id": "10172"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2025-01-01T12:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/watford-vs-queens-park-rangers/3ayekg#4520366",
+            "league": {
+              "name": "Championship",
+              "id": "48",
+              "pageUrl": "/leagues/48/overview/championship"
+            },
+            "home": {
+              "name": "Queens Park Rangers",
+              "id": "10172"
+            },
+            "status": {
+              "utcTime": "2025-01-01T12:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "3 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Watford",
+              "id": "9817"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2024-11-30T12:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/watford-vs-queens-park-rangers/3ayekg#4519677",
+            "league": {
+              "name": "Championship",
+              "id": "48",
+              "pageUrl": "/leagues/48/overview/championship"
+            },
+            "home": {
+              "name": "Watford",
+              "id": "9817"
+            },
+            "status": {
+              "utcTime": "2024-11-30T12:30:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Queens Park Rangers",
+              "id": "10172"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2024-01-14T12:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/watford-vs-queens-park-rangers/3ayekg#4202546",
+            "league": {
+              "name": "Championship",
+              "id": "48",
+              "pageUrl": "/leagues/48/overview/championship"
+            },
+            "home": {
+              "name": "Queens Park Rangers",
+              "id": "10172"
+            },
+            "status": {
+              "utcTime": "2024-01-14T12:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Watford",
+              "id": "9817"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2023-08-05T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/watford-vs-queens-park-rangers/3ayekg#4202256",
+            "league": {
+              "name": "Championship",
+              "id": "48",
+              "pageUrl": "/leagues/48/overview/championship"
+            },
+            "home": {
+              "name": "Watford",
+              "id": "9817"
+            },
+            "status": {
+              "utcTime": "2023-08-05T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "4 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Queens Park Rangers",
+              "id": "10172"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2023-03-11T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/watford-vs-queens-park-rangers/3ayekg#3915663",
+            "league": {
+              "name": "Championship",
+              "id": "48",
+              "pageUrl": "/leagues/48/overview/championship"
+            },
+            "home": {
+              "name": "Queens Park Rangers",
+              "id": "10172"
+            },
+            "status": {
+              "utcTime": "2023-03-11T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Watford",
+              "id": "9817"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2022-08-27T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/watford-vs-queens-park-rangers/3ayekg#3915354",
+            "league": {
+              "name": "Championship",
+              "id": "48",
+              "pageUrl": "/leagues/48/overview/championship"
+            },
+            "home": {
+              "name": "Watford",
+              "id": "9817"
+            },
+            "status": {
+              "utcTime": "2022-08-27T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 3",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Queens Park Rangers",
+              "id": "10172"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2021-02-01T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/watford-vs-queens-park-rangers/3ayekg#3414272",
+            "league": {
+              "name": "Championship",
+              "id": "48",
+              "pageUrl": "/leagues/48/overview/championship"
+            },
+            "home": {
+              "name": "Watford",
+              "id": "9817"
+            },
+            "status": {
+              "utcTime": "2021-02-01T19:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Queens Park Rangers",
+              "id": "10172"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2020-11-21T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/watford-vs-queens-park-rangers/3ayekg#3414068",
+            "league": {
+              "name": "Championship",
+              "id": "48",
+              "pageUrl": "/leagues/48/overview/championship"
+            },
+            "home": {
+              "name": "Queens Park Rangers",
+              "id": "10172"
+            },
+            "status": {
+              "utcTime": "2020-11-21T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Watford",
+              "id": "9817"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2019-07-27T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/watford-vs-queens-park-rangers/3ayekg#3043630",
+            "league": {
+              "name": "Club Friendlies",
+              "id": "489",
+              "pageUrl": "/leagues/489/overview/club-friendlies"
+            },
+            "home": {
+              "name": "Queens Park Rangers",
+              "id": "10172"
+            },
+            "status": {
+              "utcTime": "2019-07-27T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Watford",
+              "id": "9817"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2019-02-15T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/watford-vs-queens-park-rangers/3ayekg#2978891",
+            "league": {
+              "name": "FA Cup",
+              "id": "132",
+              "pageUrl": "/leagues/132/overview/fa-cup"
+            },
+            "home": {
+              "name": "Queens Park Rangers",
+              "id": "10172"
+            },
+            "status": {
+              "utcTime": "2019-02-15T19:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Watford",
+              "id": "9817"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2016-07-30T14:05:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/watford-vs-queens-park-rangers/3ayekg#2231040",
+            "league": {
+              "name": "Club Friendlies",
+              "id": "489",
+              "pageUrl": "/leagues/489/overview/club-friendlies"
+            },
+            "home": {
+              "name": "Queens Park Rangers",
+              "id": "10172"
+            },
+            "status": {
+              "utcTime": "2016-07-30T14:05:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Watford",
+              "id": "9817"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2014-04-21T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/watford-vs-queens-park-rangers/3ayekg#1475784",
+            "league": {
+              "name": "Championship",
+              "id": "48",
+              "pageUrl": "/leagues/48/overview/championship"
+            },
+            "home": {
+              "name": "Queens Park Rangers",
+              "id": "10172"
+            },
+            "status": {
+              "utcTime": "2014-04-21T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "2 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Watford",
+              "id": "9817"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2013-12-29T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/watford-vs-queens-park-rangers/3ayekg#1475524",
+            "league": {
+              "name": "Championship",
+              "id": "48",
+              "pageUrl": "/leagues/48/overview/championship"
+            },
+            "home": {
+              "name": "Watford",
+              "id": "9817"
+            },
+            "status": {
+              "utcTime": "2013-12-29T15:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 0",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Queens Park Rangers",
+              "id": "10172"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2011-04-30T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/watford-vs-queens-park-rangers/3ayekg#840948",
+            "league": {
+              "name": "Championship",
+              "id": "48",
+              "pageUrl": "/leagues/48/overview/championship"
+            },
+            "home": {
+              "name": "Watford",
+              "id": "9817"
+            },
+            "status": {
+              "utcTime": "2011-04-30T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "0 - 2",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Queens Park Rangers",
+              "id": "10172"
+            }
+          },
+          {
+            "time": {
+              "utcTime": "2010-12-10T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/watford-vs-queens-park-rangers/3ayekg#840660",
+            "league": {
+              "name": "Championship",
+              "id": "48",
+              "pageUrl": "/leagues/48/overview/championship"
+            },
+            "home": {
+              "name": "Queens Park Rangers",
+              "id": "10172"
+            },
+            "status": {
+              "utcTime": "2010-12-10T19:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 3",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Watford",
+              "id": "9817"
+            }
           }
         ]
       },
-      "form": [
-        {
-          "team": "Watford",
-          "events": [
-            {
-              "id": "401880112",
-              "date": "2026-12-08T20:00Z",
-              "opponent": "Birmingham City",
-              "score": "3-3",
-              "result": "D"
+      "table": {
+        "leagueId": "48",
+        "url": "https://data.fotmob.com/historic/48/season/1000000498/table.fot.gz",
+        "teams": [
+          9817,
+          10172
+        ],
+        "tournamentNameForUrl": "Championship",
+        "parentLeagueId": 48,
+        "countryCode": "ENG"
+      },
+      "top_players": {
+        "homeTopPlayers": [],
+        "awayTopPlayers": []
+      },
+      "team_form": [
+        [
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8658.png",
+            "linkToMatch": "/matches/birmingham-city-vs-watford/2tmayz#5836982",
+            "date": {
+              "utcTime": "2026-12-08T20:00:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401880093",
-              "date": "2026-12-12T12:30Z",
-              "opponent": "Queens Park Rangers",
-              "score": "3-2",
-              "result": "L"
+            "teamPageUrl": "/teams/8658/overview/birmingham-city",
+            "tooltipText": {
+              "utcTime": "2026-12-08T20:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Birmingham City",
+              "homeTeamId": 8658,
+              "homeScore": "3",
+              "awayTeam": "Watford",
+              "awayTeamId": 9817,
+              "awayScore": "3"
             },
-            {
-              "id": "401880079",
-              "date": "2026-12-19T12:30Z",
-              "opponent": "Bolton Wanderers",
-              "score": "3-2",
-              "result": "W"
+            "score": "3 - 3",
+            "home": {
+              "id": "8658",
+              "name": "Birmingham City",
+              "isOurTeam": false
             },
-            {
-              "id": "401880071",
-              "date": "2026-12-26T15:00Z",
-              "opponent": "Portsmouth",
-              "score": "4-4",
-              "result": "D"
-            },
-            {
-              "id": "401879668",
-              "date": "2026-12-29T19:45Z",
-              "opponent": "Wolverhampton Wanderers",
-              "score": "0-0",
-              "result": "D"
+            "away": {
+              "id": "9817",
+              "name": "Watford",
+              "isOurTeam": true
             }
-          ]
-        },
-        {
-          "team": "Queens Park Rangers",
-          "events": [
-            {
-              "id": "401880109",
-              "date": "2026-12-08T19:45Z",
-              "opponent": "Wolverhampton Wanderers",
-              "score": "1-0",
-              "result": "L"
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10172.png",
+            "linkToMatch": "/matches/watford-vs-queens-park-rangers/3ayekg#5837001",
+            "date": {
+              "utcTime": "2026-12-12T12:30:00.000Z",
+              "timezone": "UTC"
             },
-            {
-              "id": "401880093",
-              "date": "2026-12-12T12:30Z",
-              "opponent": "Watford",
-              "score": "3-2",
-              "result": "W"
+            "teamPageUrl": "/teams/10172/overview/queens-park-rangers",
+            "tooltipText": {
+              "utcTime": "2026-12-12T12:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Queens Park Rangers",
+              "homeTeamId": 10172,
+              "homeScore": "3",
+              "awayTeam": "Watford",
+              "awayTeamId": 9817,
+              "awayScore": "2"
             },
-            {
-              "id": "401880077",
-              "date": "2026-12-19T15:00Z",
-              "opponent": "Wrexham",
-              "score": "2-1",
-              "result": "L"
+            "score": "3 - 2",
+            "home": {
+              "id": "10172",
+              "name": "Queens Park Rangers",
+              "isOurTeam": false
             },
-            {
-              "id": "401880069",
-              "date": "2026-12-26T15:00Z",
-              "opponent": "Bristol City",
-              "score": "1-1",
-              "result": "D"
-            },
-            {
-              "id": "401879669",
-              "date": "2026-12-29T19:45Z",
-              "opponent": "Swansea City",
-              "score": "2-2",
-              "result": "D"
+            "away": {
+              "id": "9817",
+              "name": "Watford",
+              "isOurTeam": true
             }
-          ]
-        }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8559.png",
+            "linkToMatch": "/matches/bolton-wanderers-vs-watford/2sj7fh#5837015",
+            "date": {
+              "utcTime": "2026-12-19T12:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8559/overview/bolton-wanderers",
+            "tooltipText": {
+              "utcTime": "2026-12-19T12:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Watford",
+              "homeTeamId": 9817,
+              "homeScore": "3",
+              "awayTeam": "Bolton Wanderers",
+              "awayTeamId": 8559,
+              "awayScore": "2"
+            },
+            "score": "3 - 2",
+            "home": {
+              "id": "9817",
+              "name": "Watford",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8559",
+              "name": "Bolton Wanderers",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8462.png",
+            "linkToMatch": "/matches/portsmouth-vs-watford/2rh3np#5837023",
+            "date": {
+              "utcTime": "2026-12-26T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8462/overview/portsmouth",
+            "tooltipText": {
+              "utcTime": "2026-12-26T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Portsmouth",
+              "homeTeamId": 8462,
+              "homeScore": "4",
+              "awayTeam": "Watford",
+              "awayTeamId": 9817,
+              "awayScore": "4"
+            },
+            "score": "4 - 4",
+            "home": {
+              "id": "8462",
+              "name": "Portsmouth",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "9817",
+              "name": "Watford",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8602.png",
+            "linkToMatch": "/matches/wolverhampton-wanderers-vs-watford/2t05uv#5837039",
+            "date": {
+              "utcTime": "2026-12-29T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8602/overview/wolverhampton-wanderers",
+            "tooltipText": {
+              "utcTime": "2026-12-29T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Watford",
+              "homeTeamId": 9817,
+              "homeScore": "0",
+              "awayTeam": "Wolverhampton Wanderers",
+              "awayTeamId": 8602,
+              "awayScore": "0"
+            },
+            "score": "0 - 0",
+            "home": {
+              "id": "9817",
+              "name": "Watford",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8602",
+              "name": "Wolverhampton Wanderers",
+              "isOurTeam": false
+            }
+          }
+        ],
+        [
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8602.png",
+            "linkToMatch": "/matches/wolverhampton-wanderers-vs-queens-park-rangers/2wxn07#5836985",
+            "date": {
+              "utcTime": "2026-12-08T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8602/overview/wolverhampton-wanderers",
+            "tooltipText": {
+              "utcTime": "2026-12-08T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Queens Park Rangers",
+              "homeTeamId": 10172,
+              "homeScore": "0",
+              "awayTeam": "Wolverhampton Wanderers",
+              "awayTeamId": 8602,
+              "awayScore": "1"
+            },
+            "score": "0 - 1",
+            "home": {
+              "id": "10172",
+              "name": "Queens Park Rangers",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8602",
+              "name": "Wolverhampton Wanderers",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9817.png",
+            "linkToMatch": "/matches/watford-vs-queens-park-rangers/3ayekg#5837001",
+            "date": {
+              "utcTime": "2026-12-12T12:30:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9817/overview/watford",
+            "tooltipText": {
+              "utcTime": "2026-12-12T12:30:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Queens Park Rangers",
+              "homeTeamId": 10172,
+              "homeScore": "3",
+              "awayTeam": "Watford",
+              "awayTeamId": 9817,
+              "awayScore": "2"
+            },
+            "score": "3 - 2",
+            "home": {
+              "id": "10172",
+              "name": "Queens Park Rangers",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "9817",
+              "name": "Watford",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9841.png",
+            "linkToMatch": "/matches/wrexham-vs-queens-park-rangers/3b8ozg#5837017",
+            "date": {
+              "utcTime": "2026-12-19T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9841/overview/wrexham",
+            "tooltipText": {
+              "utcTime": "2026-12-19T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Wrexham",
+              "homeTeamId": 9841,
+              "homeScore": "2",
+              "awayTeam": "Queens Park Rangers",
+              "awayTeamId": 10172,
+              "awayScore": "1"
+            },
+            "score": "2 - 1",
+            "home": {
+              "id": "9841",
+              "name": "Wrexham",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "10172",
+              "name": "Queens Park Rangers",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8427.png",
+            "linkToMatch": "/matches/bristol-city-vs-queens-park-rangers/2uzjjr#5837025",
+            "date": {
+              "utcTime": "2026-12-26T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8427/overview/bristol-city",
+            "tooltipText": {
+              "utcTime": "2026-12-26T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Queens Park Rangers",
+              "homeTeamId": 10172,
+              "homeScore": "1",
+              "awayTeam": "Bristol City",
+              "awayTeamId": 8427,
+              "awayScore": "1"
+            },
+            "score": "1 - 1",
+            "home": {
+              "id": "10172",
+              "name": "Queens Park Rangers",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "8427",
+              "name": "Bristol City",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10003.png",
+            "linkToMatch": "/matches/swansea-city-vs-queens-park-rangers/3d6h1w#5837038",
+            "date": {
+              "utcTime": "2026-12-29T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/10003/overview/swansea-city",
+            "tooltipText": {
+              "utcTime": "2026-12-29T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Swansea City",
+              "homeTeamId": 10003,
+              "homeScore": "2",
+              "awayTeam": "Queens Park Rangers",
+              "awayTeamId": 10172,
+              "awayScore": "2"
+            },
+            "score": "2 - 2",
+            "home": {
+              "id": "10003",
+              "name": "Swansea City",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "10172",
+              "name": "Queens Park Rangers",
+              "isOurTeam": true
+            }
+          }
+        ]
       ],
-      "injuries": null
-    }
-  },
-  "_meta": {
-    "enricher": "v2-365scores-espn-only",
-    "scanned_at": "2026-12-31T03:00:57.169286+00:00",
-    "missing_fields": [
-      "lineup",
-      "score",
-      "injuries"
-    ]
+      "events": {
+        "ongoing": true,
+        "events": [],
+        "eventTypes": [
+          "Injuries"
+        ],
+        "penaltyShootoutEvents": null
+      }
+    },
+    "sofascore": null,
+    "scores365": null
   }
 }
