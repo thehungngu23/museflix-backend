@@ -4,10 +4,8 @@
   "home": "Ottawa Senators",
   "away": "Dallas Stars",
   "sources": {
-    "fotmob": null,
     "scores365": {
       "game_id": 4774974,
-      "sport": null,
       "competition": "USA, NHL",
       "status": "Final",
       "scores": {
@@ -48,10 +46,3448 @@
             "isEnded": true
           }
         ]
-      },
-      "statistics": [],
-      "lineups": {}
+      }
     },
-    "espn": null
+    "espn": {
+      "espn_id": "401893020",
+      "league": "nhl",
+      "score": {
+        "home": "5",
+        "away": "2",
+        "status": "STATUS_FINAL"
+      },
+      "lineups": [
+        {
+          "team": "Dallas Stars",
+          "players": [
+            {
+              "name": "forwards",
+              "keys": [
+                "blockedShots",
+                "hits",
+                "takeaways",
+                "plusMinus",
+                "timeOnIce",
+                "powerPlayTimeOnIce",
+                "shortHandedTimeOnIce",
+                "evenStrengthTimeOnIce",
+                "shifts",
+                "goals",
+                "ytdGoals",
+                "assists",
+                "shotsTotal",
+                "shotsMissed",
+                "shootoutGoals",
+                "faceoffsWon",
+                "faceoffsLost",
+                "faceoffPercent",
+                "giveaways",
+                "penalties",
+                "penaltyMinutes"
+              ],
+              "labels": [
+                "BS",
+                "HT",
+                "TK",
+                "+/-",
+                "TOI",
+                "PPTOI",
+                "SHTOI",
+                "ESTOI",
+                "SHFT",
+                "G",
+                "YTDG",
+                "A",
+                "S",
+                "SM",
+                "SOG",
+                "FW",
+                "FL",
+                "FO%",
+                "GV",
+                "PN",
+                "PIM"
+              ],
+              "descriptions": [
+                "Total shots blocked.",
+                "Total hits.",
+                "Total takeaways.",
+                "Plus/Minus Rating",
+                "Total time on ice.",
+                "Total power play time on ice.",
+                "Total short handed time on ice.",
+                "Total even strength time on ice.",
+                "Total shifts.",
+                "Total goals scored.",
+                "Year to date goals/",
+                "Total goal assists.",
+                "Total shots.",
+                "Total missed shots.",
+                "Total shootout goals.",
+                "Total faceoffs won.",
+                "Total faceoffs lost.",
+                "Percentage of faceoffs won.",
+                "Total giveaways.",
+                "Total number of penalties.",
+                "Total penalty minutes."
+              ],
+              "athletes": [
+                {
+                  "athlete": {
+                    "id": "4894398",
+                    "uid": "s:70~l:90~a:4894398",
+                    "guid": "00390041-e20a-3469-8727-e764036cfc31",
+                    "lastName": "Back",
+                    "displayName": "Oskar Back",
+                    "shortName": "O. Back",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/4894398",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/4894398.png",
+                      "alt": "Oskar Back"
+                    },
+                    "jersey": "10",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/1?lang=en&region=us",
+                      "id": "1",
+                      "name": "Center",
+                      "displayName": "Center",
+                      "abbreviation": "C",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "0",
+                    "1",
+                    "0",
+                    "-1",
+                    "15:21",
+                    "0:00",
+                    "1:52",
+                    "13:29",
+                    "21",
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "3",
+                    "1",
+                    "75.0",
+                    "0",
+                    "0",
+                    "0"
+                  ]
+                },
+                {
+                  "athlete": {
+                    "id": "3998",
+                    "uid": "s:70~l:90~a:3998",
+                    "guid": "6ab9098b-dba3-6bda-44ef-c232c0d8db57",
+                    "lastName": "Benn",
+                    "displayName": "Jamie Benn",
+                    "shortName": "J. Benn",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/3998",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/3998.png",
+                      "alt": "Jamie Benn"
+                    },
+                    "jersey": "14",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/2?lang=en&region=us",
+                      "id": "2",
+                      "name": "Left Wing",
+                      "displayName": "Left Wing",
+                      "abbreviation": "LW",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "0",
+                    "6",
+                    "0",
+                    "2",
+                    "20:27",
+                    "4:43",
+                    "0:00",
+                    "15:44",
+                    "24",
+                    "0",
+                    "9",
+                    "0",
+                    "0",
+                    "2",
+                    "0",
+                    "0",
+                    "0",
+                    "0.0",
+                    "0",
+                    "0",
+                    "0"
+                  ]
+                },
+                {
+                  "athlete": {
+                    "id": "2590857",
+                    "uid": "s:70~l:90~a:2590857",
+                    "guid": "d4c14b9c-b3a1-f51b-b14c-8a3fc868c0b0",
+                    "lastName": "Blackwell",
+                    "displayName": "Colin Blackwell",
+                    "shortName": "C. Blackwell",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/2590857",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/2590857.png",
+                      "alt": "Colin Blackwell"
+                    },
+                    "jersey": "15",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/1?lang=en&region=us",
+                      "id": "1",
+                      "name": "Center",
+                      "displayName": "Center",
+                      "abbreviation": "C",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "0",
+                    "2",
+                    "0",
+                    "-1",
+                    "13:47",
+                    "0:00",
+                    "1:26",
+                    "12:21",
+                    "20",
+                    "0",
+                    "1",
+                    "1",
+                    "2",
+                    "0",
+                    "0",
+                    "2",
+                    "1",
+                    "66.7",
+                    "1",
+                    "0",
+                    "0"
+                  ]
+                },
+                {
+                  "athlete": {
+                    "id": "3904183",
+                    "uid": "s:70~l:90~a:3904183",
+                    "guid": "98034927-b797-0e79-46a2-e0a1c803c801",
+                    "lastName": "Hintz",
+                    "displayName": "Roope Hintz",
+                    "shortName": "R. Hintz",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/3904183",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/3904183.png",
+                      "alt": "Roope Hintz"
+                    },
+                    "jersey": "24",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/1?lang=en&region=us",
+                      "id": "1",
+                      "name": "Center",
+                      "displayName": "Center",
+                      "abbreviation": "C",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "0",
+                    "1",
+                    "0",
+                    "-1",
+                    "17:43",
+                    "4:45",
+                    "0:00",
+                    "12:58",
+                    "25",
+                    "0",
+                    "10",
+                    "0",
+                    "3",
+                    "4",
+                    "0",
+                    "6",
+                    "3",
+                    "66.7",
+                    "1",
+                    "0",
+                    "0"
+                  ]
+                },
+                {
+                  "athlete": {
+                    "id": "5229176",
+                    "uid": "s:70~l:90~a:5229176",
+                    "guid": "17c3d71c-e63e-31f6-99de-46c89402568f",
+                    "lastName": "Hryckowian",
+                    "displayName": "Justin Hryckowian",
+                    "shortName": "J. Hryckowian",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/5229176",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/5229176.png",
+                      "alt": "Justin Hryckowian"
+                    },
+                    "jersey": "49",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/1?lang=en&region=us",
+                      "id": "1",
+                      "name": "Center",
+                      "displayName": "Center",
+                      "abbreviation": "C",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "0",
+                    "1",
+                    "0",
+                    "1",
+                    "20:34",
+                    "4:16",
+                    "0:38",
+                    "15:40",
+                    "24",
+                    "0",
+                    "4",
+                    "1",
+                    "1",
+                    "3",
+                    "0",
+                    "7",
+                    "6",
+                    "53.8",
+                    "0",
+                    "0",
+                    "0"
+                  ]
+                },
+                {
+                  "athlete": {
+                    "id": "5209793",
+                    "uid": "s:70~l:90~a:5209793",
+                    "guid": "bce6dbb8-795c-3fe3-aca2-7a433cfd6189",
+                    "lastName": "Hyry",
+                    "displayName": "Arttu Hyry",
+                    "shortName": "A. Hyry",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/5209793",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/5209793.png",
+                      "alt": "Arttu Hyry"
+                    },
+                    "jersey": "25",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/3?lang=en&region=us",
+                      "id": "3",
+                      "name": "Right Wing",
+                      "displayName": "Right Wing",
+                      "abbreviation": "RW",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "2",
+                    "1",
+                    "0",
+                    "-2",
+                    "14:36",
+                    "1:12",
+                    "1:01",
+                    "12:23",
+                    "21",
+                    "0",
+                    "7",
+                    "0",
+                    "2",
+                    "1",
+                    "0",
+                    "7",
+                    "4",
+                    "63.6",
+                    "0",
+                    "0",
+                    "0"
+                  ]
+                },
+                {
+                  "athlete": {
+                    "id": "4874740",
+                    "uid": "s:70~l:90~a:4874740",
+                    "guid": "cbb8bb2a-c9cf-335f-857d-52493542775a",
+                    "lastName": "Johnston",
+                    "displayName": "Wyatt Johnston",
+                    "shortName": "W. Johnston",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/4874740",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/4874740.png",
+                      "alt": "Wyatt Johnston"
+                    },
+                    "jersey": "53",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/1?lang=en&region=us",
+                      "id": "1",
+                      "name": "Center",
+                      "displayName": "Center",
+                      "abbreviation": "C",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "1",
+                    "2",
+                    "0",
+                    "2",
+                    "23:20",
+                    "4:48",
+                    "0:00",
+                    "18:32",
+                    "26",
+                    "2",
+                    "21",
+                    "0",
+                    "8",
+                    "2",
+                    "0",
+                    "3",
+                    "2",
+                    "60.0",
+                    "2",
+                    "0",
+                    "0"
+                  ]
+                },
+                {
+                  "athlete": {
+                    "id": "4587910",
+                    "uid": "s:70~l:90~a:4587910",
+                    "guid": "e2b799cb-4089-31ca-23a7-3d5f84ac4b0d",
+                    "lastName": "Kiviranta",
+                    "displayName": "Joel Kiviranta",
+                    "shortName": "J. Kiviranta",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/4587910",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/4587910.png",
+                      "alt": "Joel Kiviranta"
+                    },
+                    "jersey": "22",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/2?lang=en&region=us",
+                      "id": "2",
+                      "name": "Left Wing",
+                      "displayName": "Left Wing",
+                      "abbreviation": "LW",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "0",
+                    "4",
+                    "1",
+                    "-1",
+                    "16:05",
+                    "0:00",
+                    "0:34",
+                    "15:31",
+                    "25",
+                    "0",
+                    "4",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "0.0",
+                    "0",
+                    "0",
+                    "0"
+                  ]
+                },
+                {
+                  "athlete": {
+                    "id": "3792",
+                    "uid": "s:70~l:90~a:3792",
+                    "guid": "3e33774e-ac0a-1fe2-f10d-d9ae7c78ac50",
+                    "lastName": "Perron",
+                    "displayName": "David Perron",
+                    "shortName": "D. Perron",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/3792",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/3792.png",
+                      "alt": "David Perron"
+                    },
+                    "jersey": "16",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/2?lang=en&region=us",
+                      "id": "2",
+                      "name": "Left Wing",
+                      "displayName": "Left Wing",
+                      "abbreviation": "LW",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "1",
+                    "3",
+                    "0",
+                    "-2",
+                    "14:19",
+                    "1:15",
+                    "0:00",
+                    "13:04",
+                    "21",
+                    "0",
+                    "1",
+                    "0",
+                    "4",
+                    "3",
+                    "0",
+                    "0",
+                    "0",
+                    "0.0",
+                    "1",
+                    "0",
+                    "0"
+                  ]
+                },
+                {
+                  "athlete": {
+                    "id": "5139042",
+                    "uid": "s:70~l:90~a:5139042",
+                    "guid": "03a43ad6-b571-3cea-b5a1-d209f1881faa",
+                    "lastName": "Seminoff",
+                    "displayName": "Matthew Seminoff",
+                    "shortName": "M. Seminoff",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/5139042",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/5139042.png",
+                      "alt": "Matthew Seminoff"
+                    },
+                    "jersey": "43",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/3?lang=en&region=us",
+                      "id": "3",
+                      "name": "Right Wing",
+                      "displayName": "Right Wing",
+                      "abbreviation": "RW",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "9:29",
+                    "0:00",
+                    "0:00",
+                    "9:29",
+                    "16",
+                    "0",
+                    "0",
+                    "0",
+                    "2",
+                    "3",
+                    "0",
+                    "0",
+                    "0",
+                    "0.0",
+                    "1",
+                    "0",
+                    "0"
+                  ]
+                },
+                {
+                  "athlete": {
+                    "id": "4024998",
+                    "uid": "s:70~l:90~a:4024998",
+                    "guid": "0523e66c-150a-f058-68c3-eea22a3d63d0",
+                    "lastName": "Steel",
+                    "displayName": "Sam Steel",
+                    "shortName": "S. Steel",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/4024998",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/4024998.png",
+                      "alt": "Sam Steel"
+                    },
+                    "jersey": "18",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/1?lang=en&region=us",
+                      "id": "1",
+                      "name": "Center",
+                      "displayName": "Center",
+                      "abbreviation": "C",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "0",
+                    "2",
+                    "0",
+                    "-2",
+                    "17:00",
+                    "1:17",
+                    "1:26",
+                    "14:17",
+                    "24",
+                    "0",
+                    "2",
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "6",
+                    "2",
+                    "75.0",
+                    "1",
+                    "0",
+                    "0"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "defenses",
+              "keys": [
+                "blockedShots",
+                "hits",
+                "takeaways",
+                "plusMinus",
+                "timeOnIce",
+                "powerPlayTimeOnIce",
+                "shortHandedTimeOnIce",
+                "evenStrengthTimeOnIce",
+                "shifts",
+                "goals",
+                "ytdGoals",
+                "assists",
+                "shotsTotal",
+                "shotsMissed",
+                "shootoutGoals",
+                "faceoffsWon",
+                "faceoffsLost",
+                "faceoffPercent",
+                "giveaways",
+                "penalties",
+                "penaltyMinutes"
+              ],
+              "labels": [
+                "BS",
+                "HT",
+                "TK",
+                "+/-",
+                "TOI",
+                "PPTOI",
+                "SHTOI",
+                "ESTOI",
+                "SHFT",
+                "G",
+                "YTDG",
+                "A",
+                "S",
+                "SM",
+                "SOG",
+                "FW",
+                "FL",
+                "FO%",
+                "GV",
+                "PN",
+                "PIM"
+              ],
+              "descriptions": [
+                "Total shots blocked.",
+                "Total hits.",
+                "Total takeaways.",
+                "Plus/Minus Rating",
+                "Total time on ice.",
+                "Total power play time on ice.",
+                "Total short handed time on ice.",
+                "Total even strength time on ice.",
+                "Total shifts.",
+                "Total goals scored.",
+                "Year to date goals/",
+                "Total goal assists.",
+                "Total shots.",
+                "Total missed shots.",
+                "Total shootout goals.",
+                "Total faceoffs won.",
+                "Total faceoffs lost.",
+                "Percentage of faceoffs won.",
+                "Total giveaways.",
+                "Total number of penalties.",
+                "Total penalty minutes."
+              ],
+              "athletes": [
+                {
+                  "athlete": {
+                    "id": "5080162",
+                    "uid": "s:70~l:90~a:5080162",
+                    "guid": "27594eb0-8fa7-3c83-8e43-20892a0e3c5f",
+                    "lastName": "Bichsel",
+                    "displayName": "Lian Bichsel",
+                    "shortName": "L. Bichsel",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/5080162",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/5080162.png",
+                      "alt": "Lian Bichsel"
+                    },
+                    "jersey": "6",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/4?lang=en&region=us",
+                      "id": "4",
+                      "name": "Defense",
+                      "displayName": "Defense",
+                      "abbreviation": "D",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/27?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "0",
+                    "2",
+                    "0",
+                    "-2",
+                    "12:24",
+                    "0:00",
+                    "0:52",
+                    "11:32",
+                    "17",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0.0",
+                    "2",
+                    "0",
+                    "0"
+                  ]
+                },
+                {
+                  "athlete": {
+                    "id": "3939716",
+                    "uid": "s:70~l:90~a:3939716",
+                    "guid": "0889ae17-0f92-678d-20b1-c6b63eb809c9",
+                    "lastName": "Capobianco",
+                    "displayName": "Kyle Capobianco",
+                    "shortName": "K. Capobianco",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/3939716",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/3939716.png",
+                      "alt": "Kyle Capobianco"
+                    },
+                    "jersey": "20",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/4?lang=en&region=us",
+                      "id": "4",
+                      "name": "Defense",
+                      "displayName": "Defense",
+                      "abbreviation": "D",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/27?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "0",
+                    "0",
+                    "0",
+                    "-1",
+                    "10:58",
+                    "1:15",
+                    "0:00",
+                    "9:43",
+                    "17",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0.0",
+                    "0",
+                    "1",
+                    "2"
+                  ]
+                },
+                {
+                  "athlete": {
+                    "id": "4565239",
+                    "uid": "s:70~l:90~a:4565239",
+                    "guid": "6fbe8989-4227-423e-be38-42bf83bbc924",
+                    "lastName": "Harley",
+                    "displayName": "Thomas Harley",
+                    "shortName": "T. Harley",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/4565239",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/4565239.png",
+                      "alt": "Thomas Harley"
+                    },
+                    "jersey": "55",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/4?lang=en&region=us",
+                      "id": "4",
+                      "name": "Defense",
+                      "displayName": "Defense",
+                      "abbreviation": "D",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/27?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "2",
+                    "0",
+                    "1",
+                    "1",
+                    "23:09",
+                    "1:37",
+                    "1:03",
+                    "20:29",
+                    "21",
+                    "0",
+                    "3",
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0.0",
+                    "1",
+                    "0",
+                    "0"
+                  ]
+                },
+                {
+                  "athlete": {
+                    "id": "4233536",
+                    "uid": "s:70~l:90~a:4233536",
+                    "guid": "ea859950-cffc-74b5-c1eb-e8409d922b29",
+                    "lastName": "Heiskanen",
+                    "displayName": "Miro Heiskanen",
+                    "shortName": "M. Heiskanen",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/4233536",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/4233536.png",
+                      "alt": "Miro Heiskanen"
+                    },
+                    "jersey": "4",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/4?lang=en&region=us",
+                      "id": "4",
+                      "name": "Defense",
+                      "displayName": "Defense",
+                      "abbreviation": "D",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/27?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "0",
+                    "0",
+                    "1",
+                    "-2",
+                    "23:27",
+                    "4:52",
+                    "0:25",
+                    "18:10",
+                    "23",
+                    "0",
+                    "7",
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0.0",
+                    "3",
+                    "0",
+                    "0"
+                  ]
+                },
+                {
+                  "athlete": {
+                    "id": "3069352",
+                    "uid": "s:70~l:90~a:3069352",
+                    "guid": "ada42ce6-e16f-7fa1-8fec-72f0abfe15b4",
+                    "lastName": "Lindell",
+                    "displayName": "Esa Lindell",
+                    "shortName": "E. Lindell",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/3069352",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/3069352.png",
+                      "alt": "Esa Lindell"
+                    },
+                    "jersey": "23",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/4?lang=en&region=us",
+                      "id": "4",
+                      "name": "Defense",
+                      "displayName": "Defense",
+                      "abbreviation": "D",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/27?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "18:11",
+                    "0:00",
+                    "1:45",
+                    "16:26",
+                    "20",
+                    "0",
+                    "1",
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0.0",
+                    "0",
+                    "0",
+                    "0"
+                  ]
+                },
+                {
+                  "athlete": {
+                    "id": "4352800",
+                    "uid": "s:70~l:90~a:4352800",
+                    "guid": "6f309f78-140a-b88e-adb9-1b67a8c6dd9f",
+                    "lastName": "Lundkvist",
+                    "displayName": "Nils Lundkvist",
+                    "shortName": "N. Lundkvist",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/4352800",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/4352800.png",
+                      "alt": "Nils Lundkvist"
+                    },
+                    "jersey": "5",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/4?lang=en&region=us",
+                      "id": "4",
+                      "name": "Defense",
+                      "displayName": "Defense",
+                      "abbreviation": "D",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/27?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "0",
+                    "0",
+                    "0",
+                    "-1",
+                    "16:11",
+                    "0:00",
+                    "0:51",
+                    "15:20",
+                    "18",
+                    "0",
+                    "2",
+                    "0",
+                    "0",
+                    "2",
+                    "0",
+                    "0",
+                    "0",
+                    "0.0",
+                    "2",
+                    "0",
+                    "0"
+                  ]
+                },
+                {
+                  "athlete": {
+                    "id": "5052",
+                    "uid": "s:70~l:90~a:5052",
+                    "guid": "c98c3d86-3105-9659-a14a-414cfe0196dc",
+                    "lastName": "Myers",
+                    "displayName": "Tyler Myers",
+                    "shortName": "T. Myers",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/5052",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/5052.png",
+                      "alt": "Tyler Myers"
+                    },
+                    "jersey": "57",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/4?lang=en&region=us",
+                      "id": "4",
+                      "name": "Defense",
+                      "displayName": "Defense",
+                      "abbreviation": "D",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/27?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "2",
+                    "0",
+                    "1",
+                    "0",
+                    "13:21",
+                    "0:00",
+                    "1:59",
+                    "11:22",
+                    "18",
+                    "0",
+                    "1",
+                    "0",
+                    "3",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0.0",
+                    "0",
+                    "0",
+                    "0"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "skaters",
+              "keys": [
+                "blockedShots",
+                "hits",
+                "takeaways",
+                "plusMinus",
+                "timeOnIce",
+                "powerPlayTimeOnIce",
+                "shortHandedTimeOnIce",
+                "evenStrengthTimeOnIce",
+                "shifts",
+                "goals",
+                "ytdGoals",
+                "assists",
+                "shotsTotal",
+                "shotsMissed",
+                "shootoutGoals",
+                "faceoffsWon",
+                "faceoffsLost",
+                "faceoffPercent",
+                "giveaways",
+                "penalties",
+                "penaltyMinutes"
+              ],
+              "labels": [
+                "BS",
+                "HT",
+                "TK",
+                "+/-",
+                "TOI",
+                "PPTOI",
+                "SHTOI",
+                "ESTOI",
+                "SHFT",
+                "G",
+                "YTDG",
+                "A",
+                "S",
+                "SM",
+                "SOG",
+                "FW",
+                "FL",
+                "FO%",
+                "GV",
+                "PN",
+                "PIM"
+              ],
+              "descriptions": [
+                "Total shots blocked.",
+                "Total hits.",
+                "Total takeaways.",
+                "Plus/Minus Rating",
+                "Total time on ice.",
+                "Total power play time on ice.",
+                "Total short handed time on ice.",
+                "Total even strength time on ice.",
+                "Total shifts.",
+                "Total goals scored.",
+                "Year to date goals/",
+                "Total goal assists.",
+                "Total shots.",
+                "Total missed shots.",
+                "Total shootout goals.",
+                "Total faceoffs won.",
+                "Total faceoffs lost.",
+                "Percentage of faceoffs won.",
+                "Total giveaways.",
+                "Total number of penalties.",
+                "Total penalty minutes."
+              ],
+              "athletes": []
+            },
+            {
+              "name": "goalies",
+              "keys": [
+                "goalsAgainst",
+                "shotsAgainst",
+                "shootoutSaves",
+                "shootoutShotsAgainst",
+                "saves",
+                "savePct",
+                "evenStrengthSaves",
+                "powerPlaySaves",
+                "shortHandedSaves",
+                "timeOnIce",
+                "ytdGoals",
+                "penaltyMinutes"
+              ],
+              "labels": [
+                "GA",
+                "SA",
+                "SOS",
+                "SOSA",
+                "SV",
+                "SV%",
+                "ESSV",
+                "PPSV",
+                "SHSV",
+                "TOI",
+                "YTDG",
+                "PIM"
+              ],
+              "descriptions": [
+                "Total goals against.",
+                "Total shots against.",
+                "Total shootout saves.",
+                "Total shootout shots against.",
+                "Total saves.",
+                "Percentage of shots saved.",
+                "Saves made at even strength.",
+                "Saves made while in a power play.",
+                "Saves made while shorthanded",
+                "Total time on ice.",
+                "Year to date goals/",
+                "Total penalty minutes."
+              ],
+              "athletes": [
+                {
+                  "athlete": {
+                    "id": "4196914",
+                    "uid": "s:70~l:90~a:4196914",
+                    "guid": "b78ca77d-0b31-4397-94a0-e73bf476af03",
+                    "lastName": "Oettinger",
+                    "displayName": "Jake Oettinger",
+                    "shortName": "J. Oettinger",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/4196914",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/4196914.png",
+                      "alt": "Jake Oettinger"
+                    },
+                    "jersey": "29",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/5?lang=en&region=us",
+                      "id": "5",
+                      "name": "Goaltender",
+                      "displayName": "Goaltender",
+                      "abbreviation": "G",
+                      "leaf": false
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "5",
+                    "26",
+                    "0",
+                    "0",
+                    "21",
+                    ".808",
+                    "16",
+                    "3",
+                    "2",
+                    "56:10",
+                    "0",
+                    "0"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "team": "Ottawa Senators",
+          "players": [
+            {
+              "name": "forwards",
+              "keys": [
+                "blockedShots",
+                "hits",
+                "takeaways",
+                "plusMinus",
+                "timeOnIce",
+                "powerPlayTimeOnIce",
+                "shortHandedTimeOnIce",
+                "evenStrengthTimeOnIce",
+                "shifts",
+                "goals",
+                "ytdGoals",
+                "assists",
+                "shotsTotal",
+                "shotsMissed",
+                "shootoutGoals",
+                "faceoffsWon",
+                "faceoffsLost",
+                "faceoffPercent",
+                "giveaways",
+                "penalties",
+                "penaltyMinutes"
+              ],
+              "labels": [
+                "BS",
+                "HT",
+                "TK",
+                "+/-",
+                "TOI",
+                "PPTOI",
+                "SHTOI",
+                "ESTOI",
+                "SHFT",
+                "G",
+                "YTDG",
+                "A",
+                "S",
+                "SM",
+                "SOG",
+                "FW",
+                "FL",
+                "FO%",
+                "GV",
+                "PN",
+                "PIM"
+              ],
+              "descriptions": [
+                "Total shots blocked.",
+                "Total hits.",
+                "Total takeaways.",
+                "Plus/Minus Rating",
+                "Total time on ice.",
+                "Total power play time on ice.",
+                "Total short handed time on ice.",
+                "Total even strength time on ice.",
+                "Total shifts.",
+                "Total goals scored.",
+                "Year to date goals/",
+                "Total goal assists.",
+                "Total shots.",
+                "Total missed shots.",
+                "Total shootout goals.",
+                "Total faceoffs won.",
+                "Total faceoffs lost.",
+                "Percentage of faceoffs won.",
+                "Total giveaways.",
+                "Total number of penalties.",
+                "Total penalty minutes."
+              ],
+              "athletes": [
+                {
+                  "athlete": {
+                    "id": "3149829",
+                    "uid": "s:70~l:90~a:3149829",
+                    "guid": "7db1b23a-a932-eb33-d051-9da9ab1e879d",
+                    "lastName": "Amadio",
+                    "displayName": "Michael Amadio",
+                    "shortName": "M. Amadio",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/3149829",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/3149829.png",
+                      "alt": "Michael Amadio"
+                    },
+                    "jersey": "22",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/3?lang=en&region=us",
+                      "id": "3",
+                      "name": "Right Wing",
+                      "displayName": "Right Wing",
+                      "abbreviation": "RW",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "0",
+                    "0",
+                    "0",
+                    "-1",
+                    "16:10",
+                    "0:00",
+                    "2:06",
+                    "14:04",
+                    "22",
+                    "0",
+                    "13",
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0.0",
+                    "1",
+                    "1",
+                    "2"
+                  ]
+                },
+                {
+                  "athlete": {
+                    "id": "4271734",
+                    "uid": "s:70~l:90~a:4271734",
+                    "guid": "2f4a7b10-7fee-a77a-de14-f3c7fca9efdd",
+                    "lastName": "Batherson",
+                    "displayName": "Drake Batherson",
+                    "shortName": "D. Batherson",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/4271734",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/4271734.png",
+                      "alt": "Drake Batherson"
+                    },
+                    "jersey": "19",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/3?lang=en&region=us",
+                      "id": "3",
+                      "name": "Right Wing",
+                      "displayName": "Right Wing",
+                      "abbreviation": "RW",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "0",
+                    "1",
+                    "1",
+                    "1",
+                    "14:57",
+                    "1:02",
+                    "0:00",
+                    "13:55",
+                    "20",
+                    "0",
+                    "15",
+                    "0",
+                    "1",
+                    "1",
+                    "0",
+                    "0",
+                    "1",
+                    "0.0",
+                    "2",
+                    "0",
+                    "0"
+                  ]
+                },
+                {
+                  "athlete": {
+                    "id": "3042044",
+                    "uid": "s:70~l:90~a:3042044",
+                    "guid": "b9dac7f4-5885-87b4-a8ae-1b96f0b48cad",
+                    "lastName": "Burakovsky",
+                    "displayName": "Andre Burakovsky",
+                    "shortName": "A. Burakovsky",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/3042044",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/3042044.png",
+                      "alt": "Andre Burakovsky"
+                    },
+                    "jersey": "95",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/2?lang=en&region=us",
+                      "id": "2",
+                      "name": "Left Wing",
+                      "displayName": "Left Wing",
+                      "abbreviation": "LW",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "1",
+                    "0",
+                    "1",
+                    "1",
+                    "13:00",
+                    "1:20",
+                    "0:00",
+                    "11:40",
+                    "18",
+                    "1",
+                    "4",
+                    "0",
+                    "3",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0.0",
+                    "0",
+                    "0",
+                    "0"
+                  ]
+                },
+                {
+                  "athlete": {
+                    "id": "2563027",
+                    "uid": "s:70~l:90~a:2563027",
+                    "guid": "95f8d816-7147-d7f5-e556-ddf2e2fcf72d",
+                    "lastName": "Cousins",
+                    "displayName": "Nick Cousins",
+                    "shortName": "N. Cousins",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/2563027",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/2563027.png",
+                      "alt": "Nick Cousins"
+                    },
+                    "jersey": "21",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/1?lang=en&region=us",
+                      "id": "1",
+                      "name": "Center",
+                      "displayName": "Center",
+                      "abbreviation": "C",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "0",
+                    "1",
+                    "0",
+                    "1",
+                    "10:29",
+                    "1:12",
+                    "0:00",
+                    "9:17",
+                    "14",
+                    "0",
+                    "4",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0.0",
+                    "0",
+                    "0",
+                    "0"
+                  ]
+                },
+                {
+                  "athlete": {
+                    "id": "4565228",
+                    "uid": "s:70~l:90~a:4565228",
+                    "guid": "42dc23e9-634b-7ded-a000-86a651a7a59f",
+                    "lastName": "Cozens",
+                    "displayName": "Dylan Cozens",
+                    "shortName": "D. Cozens",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/4565228",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/4565228.png",
+                      "alt": "Dylan Cozens"
+                    },
+                    "jersey": "24",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/1?lang=en&region=us",
+                      "id": "1",
+                      "name": "Center",
+                      "displayName": "Center",
+                      "abbreviation": "C",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "0",
+                    "7",
+                    "0",
+                    "0",
+                    "16:45",
+                    "1:34",
+                    "0:00",
+                    "15:11",
+                    "20",
+                    "0",
+                    "11",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "3",
+                    "4",
+                    "42.9",
+                    "0",
+                    "0",
+                    "0"
+                  ]
+                },
+                {
+                  "athlete": {
+                    "id": "3775",
+                    "uid": "s:70~l:90~a:3775",
+                    "guid": "75cfa172-4a61-e290-fbcd-395463f964bf",
+                    "lastName": "Giroux",
+                    "displayName": "Claude Giroux",
+                    "shortName": "C. Giroux",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/3775",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/3775.png",
+                      "alt": "Claude Giroux"
+                    },
+                    "jersey": "28",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/3?lang=en&region=us",
+                      "id": "3",
+                      "name": "Right Wing",
+                      "displayName": "Right Wing",
+                      "abbreviation": "RW",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "15:14",
+                    "0:25",
+                    "1:57",
+                    "12:52",
+                    "23",
+                    "1",
+                    "8",
+                    "1",
+                    "1",
+                    "0",
+                    "0",
+                    "3",
+                    "5",
+                    "37.5",
+                    "1",
+                    "0",
+                    "0"
+                  ]
+                },
+                {
+                  "athlete": {
+                    "id": "4697411",
+                    "uid": "s:70~l:90~a:4697411",
+                    "guid": "41731d52-2d7f-339e-9b13-65475cbdaff0",
+                    "lastName": "Greig",
+                    "displayName": "Ridly Greig",
+                    "shortName": "R. Greig",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/4697411",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/4697411.png",
+                      "alt": "Ridly Greig"
+                    },
+                    "jersey": "71",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/1?lang=en&region=us",
+                      "id": "1",
+                      "name": "Center",
+                      "displayName": "Center",
+                      "abbreviation": "C",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "2",
+                    "1",
+                    "0",
+                    "0",
+                    "17:23",
+                    "1:04",
+                    "2:31",
+                    "13:48",
+                    "23",
+                    "0",
+                    "4",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "5",
+                    "16.7",
+                    "0",
+                    "0",
+                    "0"
+                  ]
+                },
+                {
+                  "athlete": {
+                    "id": "5136706",
+                    "uid": "s:70~l:90~a:5136706",
+                    "guid": "80431c58-a92e-3b58-954c-b2eaa091c28f",
+                    "lastName": "Halliday",
+                    "displayName": "Stephen Halliday",
+                    "shortName": "S. Halliday",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/5136706",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/5136706.png",
+                      "alt": "Stephen Halliday"
+                    },
+                    "jersey": "34",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/1?lang=en&region=us",
+                      "id": "1",
+                      "name": "Center",
+                      "displayName": "Center",
+                      "abbreviation": "C",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "1",
+                    "1",
+                    "0",
+                    "1",
+                    "10:00",
+                    "1:51",
+                    "0:00",
+                    "8:09",
+                    "15",
+                    "0",
+                    "6",
+                    "2",
+                    "2",
+                    "0",
+                    "0",
+                    "0",
+                    "5",
+                    "0.0",
+                    "0",
+                    "0",
+                    "0"
+                  ]
+                },
+                {
+                  "athlete": {
+                    "id": "3150479",
+                    "uid": "s:70~l:90~a:3150479",
+                    "guid": "af687803-8878-dfdb-1d8d-451815e71156",
+                    "lastName": "Hodgson",
+                    "displayName": "Hayden Hodgson",
+                    "shortName": "H. Hodgson",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/3150479",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/3150479.png",
+                      "alt": "Hayden Hodgson"
+                    },
+                    "jersey": "42",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/3?lang=en&region=us",
+                      "id": "3",
+                      "name": "Right Wing",
+                      "displayName": "Right Wing",
+                      "abbreviation": "RW",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "0",
+                    "1",
+                    "0",
+                    "1",
+                    "9:08",
+                    "0:48",
+                    "0:00",
+                    "8:20",
+                    "12",
+                    "1",
+                    "2",
+                    "0",
+                    "3",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0.0",
+                    "1",
+                    "0",
+                    "0"
+                  ]
+                },
+                {
+                  "athlete": {
+                    "id": "4565255",
+                    "uid": "s:70~l:90~a:4565255",
+                    "guid": "aea05973-3e85-dbc2-54a9-243f3f59c537",
+                    "lastName": "Pinto",
+                    "displayName": "Shane Pinto",
+                    "shortName": "S. Pinto",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/4565255",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/4565255.png",
+                      "alt": "Shane Pinto"
+                    },
+                    "jersey": "12",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/1?lang=en&region=us",
+                      "id": "1",
+                      "name": "Center",
+                      "displayName": "Center",
+                      "abbreviation": "C",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "2",
+                    "1",
+                    "0",
+                    "1",
+                    "17:25",
+                    "0:59",
+                    "2:03",
+                    "14:23",
+                    "26",
+                    "1",
+                    "15",
+                    "1",
+                    "3",
+                    "0",
+                    "0",
+                    "6",
+                    "9",
+                    "40.0",
+                    "0",
+                    "1",
+                    "2"
+                  ]
+                },
+                {
+                  "athlete": {
+                    "id": "4697384",
+                    "uid": "s:70~l:90~a:4697384",
+                    "guid": "f2e158f8-2a7f-36b7-8ee4-8f89b6a56b66",
+                    "lastName": "Stutzle",
+                    "displayName": "Tim Stutzle",
+                    "shortName": "T. Stutzle",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/4697384",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/4697384.png",
+                      "alt": "Tim Stutzle"
+                    },
+                    "jersey": "18",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/1?lang=en&region=us",
+                      "id": "1",
+                      "name": "Center",
+                      "displayName": "Center",
+                      "abbreviation": "C",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "0",
+                    "3",
+                    "0",
+                    "0",
+                    "20:18",
+                    "1:04",
+                    "3:23",
+                    "15:51",
+                    "26",
+                    "1",
+                    "21",
+                    "0",
+                    "4",
+                    "0",
+                    "0",
+                    "7",
+                    "5",
+                    "58.3",
+                    "0",
+                    "0",
+                    "0"
+                  ]
+                },
+                {
+                  "athlete": {
+                    "id": "4587837",
+                    "uid": "s:70~l:90~a:4587837",
+                    "guid": "ae763e54-19c7-b0ea-585c-2868bd7fdee5",
+                    "lastName": "Zetterlund",
+                    "displayName": "Fabian Zetterlund",
+                    "shortName": "F. Zetterlund",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/4587837",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/4587837.png",
+                      "alt": "Fabian Zetterlund"
+                    },
+                    "jersey": "20",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/2?lang=en&region=us",
+                      "id": "2",
+                      "name": "Left Wing",
+                      "displayName": "Left Wing",
+                      "abbreviation": "LW",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/20?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "1",
+                    "3",
+                    "0",
+                    "0",
+                    "14:29",
+                    "0:33",
+                    "0:00",
+                    "13:56",
+                    "20",
+                    "0",
+                    "3",
+                    "1",
+                    "2",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0.0",
+                    "0",
+                    "0",
+                    "0"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "defenses",
+              "keys": [
+                "blockedShots",
+                "hits",
+                "takeaways",
+                "plusMinus",
+                "timeOnIce",
+                "powerPlayTimeOnIce",
+                "shortHandedTimeOnIce",
+                "evenStrengthTimeOnIce",
+                "shifts",
+                "goals",
+                "ytdGoals",
+                "assists",
+                "shotsTotal",
+                "shotsMissed",
+                "shootoutGoals",
+                "faceoffsWon",
+                "faceoffsLost",
+                "faceoffPercent",
+                "giveaways",
+                "penalties",
+                "penaltyMinutes"
+              ],
+              "labels": [
+                "BS",
+                "HT",
+                "TK",
+                "+/-",
+                "TOI",
+                "PPTOI",
+                "SHTOI",
+                "ESTOI",
+                "SHFT",
+                "G",
+                "YTDG",
+                "A",
+                "S",
+                "SM",
+                "SOG",
+                "FW",
+                "FL",
+                "FO%",
+                "GV",
+                "PN",
+                "PIM"
+              ],
+              "descriptions": [
+                "Total shots blocked.",
+                "Total hits.",
+                "Total takeaways.",
+                "Plus/Minus Rating",
+                "Total time on ice.",
+                "Total power play time on ice.",
+                "Total short handed time on ice.",
+                "Total even strength time on ice.",
+                "Total shifts.",
+                "Total goals scored.",
+                "Year to date goals/",
+                "Total goal assists.",
+                "Total shots.",
+                "Total missed shots.",
+                "Total shootout goals.",
+                "Total faceoffs won.",
+                "Total faceoffs lost.",
+                "Percentage of faceoffs won.",
+                "Total giveaways.",
+                "Total number of penalties.",
+                "Total penalty minutes."
+              ],
+              "athletes": [
+                {
+                  "athlete": {
+                    "id": "3900219",
+                    "uid": "s:70~l:90~a:3900219",
+                    "guid": "223db9a1-95e4-894b-8d98-a8f22bcd9f7b",
+                    "lastName": "Chabot",
+                    "displayName": "Thomas Chabot",
+                    "shortName": "T. Chabot",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/3900219",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/3900219.png",
+                      "alt": "Thomas Chabot"
+                    },
+                    "jersey": "72",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/4?lang=en&region=us",
+                      "id": "4",
+                      "name": "Defense",
+                      "displayName": "Defense",
+                      "abbreviation": "D",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/27?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "2",
+                    "2",
+                    "0",
+                    "1",
+                    "21:55",
+                    "1:38",
+                    "2:02",
+                    "18:15",
+                    "25",
+                    "0",
+                    "2",
+                    "1",
+                    "2",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0.0",
+                    "1",
+                    "0",
+                    "0"
+                  ]
+                },
+                {
+                  "athlete": {
+                    "id": "4697448",
+                    "uid": "s:70~l:90~a:4697448",
+                    "guid": "e81a8ced-09ea-3f6d-8f49-94a2a8d8d699",
+                    "lastName": "Kleven",
+                    "displayName": "Tyler Kleven",
+                    "shortName": "T. Kleven",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/4697448",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/4697448.png",
+                      "alt": "Tyler Kleven"
+                    },
+                    "jersey": "43",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/4?lang=en&region=us",
+                      "id": "4",
+                      "name": "Defense",
+                      "displayName": "Defense",
+                      "abbreviation": "D",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/27?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "1",
+                    "4",
+                    "1",
+                    "0",
+                    "17:36",
+                    "0:00",
+                    "1:48",
+                    "15:48",
+                    "23",
+                    "0",
+                    "3",
+                    "0",
+                    "1",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0.0",
+                    "2",
+                    "0",
+                    "0"
+                  ]
+                },
+                {
+                  "athlete": {
+                    "id": "5174232",
+                    "uid": "s:70~l:90~a:5174232",
+                    "guid": "d1f1e5c1-73e4-3cbe-8e79-f7770e3224af",
+                    "lastName": "Matinpalo",
+                    "displayName": "Nikolas Matinpalo",
+                    "shortName": "N. Matinpalo",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/5174232",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/5174232.png",
+                      "alt": "Nikolas Matinpalo"
+                    },
+                    "jersey": "33",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/4?lang=en&region=us",
+                      "id": "4",
+                      "name": "Defense",
+                      "displayName": "Defense",
+                      "abbreviation": "D",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/27?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "0",
+                    "3",
+                    "0",
+                    "1",
+                    "14:22",
+                    "0:00",
+                    "0:00",
+                    "14:22",
+                    "19",
+                    "0",
+                    "1",
+                    "2",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0.0",
+                    "0",
+                    "0",
+                    "0"
+                  ]
+                },
+                {
+                  "athlete": {
+                    "id": "4697386",
+                    "uid": "s:70~l:90~a:4697386",
+                    "guid": "a38ed8e1-891b-3269-8ac9-2784803ac9ec",
+                    "lastName": "Sanderson",
+                    "displayName": "Jake Sanderson",
+                    "shortName": "J. Sanderson",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/4697386",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/4697386.png",
+                      "alt": "Jake Sanderson"
+                    },
+                    "jersey": "85",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/4?lang=en&region=us",
+                      "id": "4",
+                      "name": "Defense",
+                      "displayName": "Defense",
+                      "abbreviation": "D",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/27?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "2",
+                    "0",
+                    "0",
+                    "1",
+                    "22:37",
+                    "1:53",
+                    "3:58",
+                    "16:46",
+                    "26",
+                    "0",
+                    "3",
+                    "0",
+                    "1",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0.0",
+                    "2",
+                    "0",
+                    "0"
+                  ]
+                },
+                {
+                  "athlete": {
+                    "id": "4588190",
+                    "uid": "s:70~l:90~a:4588190",
+                    "guid": "200db70c-45b8-a968-aa96-6001597d018a",
+                    "lastName": "Spence",
+                    "displayName": "Jordan Spence",
+                    "shortName": "J. Spence",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/4588190",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/4588190.png",
+                      "alt": "Jordan Spence"
+                    },
+                    "jersey": "10",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/4?lang=en&region=us",
+                      "id": "4",
+                      "name": "Defense",
+                      "displayName": "Defense",
+                      "abbreviation": "D",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/27?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "2",
+                    "0",
+                    "0",
+                    "-1",
+                    "21:06",
+                    "1:08",
+                    "0:00",
+                    "19:58",
+                    "23",
+                    "0",
+                    "2",
+                    "0",
+                    "1",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0.0",
+                    "3",
+                    "0",
+                    "0"
+                  ]
+                },
+                {
+                  "athlete": {
+                    "id": "4712021",
+                    "uid": "s:70~l:90~a:4712021",
+                    "guid": "dbdcdc08-46e0-383e-8f93-8e424a899e08",
+                    "lastName": "Zub",
+                    "displayName": "Artem Zub",
+                    "shortName": "A. Zub",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/4712021",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/4712021.png",
+                      "alt": "Artem Zub"
+                    },
+                    "jersey": "2",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/4?lang=en&region=us",
+                      "id": "4",
+                      "name": "Defense",
+                      "displayName": "Defense",
+                      "abbreviation": "D",
+                      "leaf": true,
+                      "parent": {
+                        "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/27?lang=en&region=us"
+                      }
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "2",
+                    "0",
+                    "1",
+                    "2",
+                    "21:06",
+                    "0:49",
+                    "4:12",
+                    "16:05",
+                    "27",
+                    "0",
+                    "1",
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0.0",
+                    "1",
+                    "0",
+                    "0"
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "skaters",
+              "keys": [
+                "blockedShots",
+                "hits",
+                "takeaways",
+                "plusMinus",
+                "timeOnIce",
+                "powerPlayTimeOnIce",
+                "shortHandedTimeOnIce",
+                "evenStrengthTimeOnIce",
+                "shifts",
+                "goals",
+                "ytdGoals",
+                "assists",
+                "shotsTotal",
+                "shotsMissed",
+                "shootoutGoals",
+                "faceoffsWon",
+                "faceoffsLost",
+                "faceoffPercent",
+                "giveaways",
+                "penalties",
+                "penaltyMinutes"
+              ],
+              "labels": [
+                "BS",
+                "HT",
+                "TK",
+                "+/-",
+                "TOI",
+                "PPTOI",
+                "SHTOI",
+                "ESTOI",
+                "SHFT",
+                "G",
+                "YTDG",
+                "A",
+                "S",
+                "SM",
+                "SOG",
+                "FW",
+                "FL",
+                "FO%",
+                "GV",
+                "PN",
+                "PIM"
+              ],
+              "descriptions": [
+                "Total shots blocked.",
+                "Total hits.",
+                "Total takeaways.",
+                "Plus/Minus Rating",
+                "Total time on ice.",
+                "Total power play time on ice.",
+                "Total short handed time on ice.",
+                "Total even strength time on ice.",
+                "Total shifts.",
+                "Total goals scored.",
+                "Year to date goals/",
+                "Total goal assists.",
+                "Total shots.",
+                "Total missed shots.",
+                "Total shootout goals.",
+                "Total faceoffs won.",
+                "Total faceoffs lost.",
+                "Percentage of faceoffs won.",
+                "Total giveaways.",
+                "Total number of penalties.",
+                "Total penalty minutes."
+              ],
+              "athletes": []
+            },
+            {
+              "name": "goalies",
+              "keys": [
+                "goalsAgainst",
+                "shotsAgainst",
+                "shootoutSaves",
+                "shootoutShotsAgainst",
+                "saves",
+                "savePct",
+                "evenStrengthSaves",
+                "powerPlaySaves",
+                "shortHandedSaves",
+                "timeOnIce",
+                "ytdGoals",
+                "penaltyMinutes"
+              ],
+              "labels": [
+                "GA",
+                "SA",
+                "SOS",
+                "SOSA",
+                "SV",
+                "SV%",
+                "ESSV",
+                "PPSV",
+                "SHSV",
+                "TOI",
+                "YTDG",
+                "PIM"
+              ],
+              "descriptions": [
+                "Total goals against.",
+                "Total shots against.",
+                "Total shootout saves.",
+                "Total shootout shots against.",
+                "Total saves.",
+                "Percentage of shots saved.",
+                "Saves made at even strength.",
+                "Saves made while in a power play.",
+                "Saves made while shorthanded",
+                "Total time on ice.",
+                "Year to date goals/",
+                "Total penalty minutes."
+              ],
+              "athletes": [
+                {
+                  "athlete": {
+                    "id": "3069285",
+                    "uid": "s:70~l:90~a:3069285",
+                    "guid": "884b8818-a6be-cfeb-7d80-f38b5c0dac83",
+                    "lastName": "Ullmark",
+                    "displayName": "Linus Ullmark",
+                    "shortName": "L. Ullmark",
+                    "links": [
+                      {
+                        "language": "en-US",
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nhl/player/_/id/3069285",
+                        "text": "Player Card",
+                        "shortText": "Player Card",
+                        "isExternal": false,
+                        "isPremium": false
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nhl/players/full/3069285.png",
+                      "alt": "Linus Ullmark"
+                    },
+                    "jersey": "35",
+                    "position": {
+                      "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/positions/5?lang=en&region=us",
+                      "id": "5",
+                      "name": "Goaltender",
+                      "displayName": "Goaltender",
+                      "abbreviation": "G",
+                      "leaf": false
+                    },
+                    "active": true,
+                    "scratched": false
+                  },
+                  "stats": [
+                    "2",
+                    "28",
+                    "0",
+                    "0",
+                    "26",
+                    ".929",
+                    "19",
+                    "6",
+                    "1",
+                    "60:00",
+                    "0",
+                    "0"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "statistics": [
+        {
+          "team": "Dallas Stars",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "blockedShots",
+              "displayValue": "8"
+            },
+            {
+              "name": "hits",
+              "displayValue": "25"
+            },
+            {
+              "name": "takeaways",
+              "displayValue": "4"
+            },
+            {
+              "name": "shotsTotal",
+              "displayValue": "28"
+            },
+            {
+              "name": "powerPlayGoals",
+              "displayValue": "0"
+            },
+            {
+              "name": "powerPlayOpportunities",
+              "displayValue": "3"
+            },
+            {
+              "name": "powerPlayPct",
+              "displayValue": "0.0"
+            },
+            {
+              "name": "shortHandedGoals",
+              "displayValue": "0"
+            },
+            {
+              "name": "shootoutGoals",
+              "displayValue": "0"
+            },
+            {
+              "name": "faceoffsWon",
+              "displayValue": "34"
+            },
+            {
+              "name": "faceoffPercent",
+              "displayValue": "63.0"
+            },
+            {
+              "name": "giveaways",
+              "displayValue": "16"
+            },
+            {
+              "name": "penalties",
+              "displayValue": "2"
+            },
+            {
+              "name": "penaltyMinutes",
+              "displayValue": "4"
+            }
+          ]
+        },
+        {
+          "team": "Ottawa Senators",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "blockedShots",
+              "displayValue": "16"
+            },
+            {
+              "name": "hits",
+              "displayValue": "29"
+            },
+            {
+              "name": "takeaways",
+              "displayValue": "4"
+            },
+            {
+              "name": "shotsTotal",
+              "displayValue": "26"
+            },
+            {
+              "name": "powerPlayGoals",
+              "displayValue": "1"
+            },
+            {
+              "name": "powerPlayOpportunities",
+              "displayValue": "2"
+            },
+            {
+              "name": "powerPlayPct",
+              "displayValue": "50.0"
+            },
+            {
+              "name": "shortHandedGoals",
+              "displayValue": "1"
+            },
+            {
+              "name": "shootoutGoals",
+              "displayValue": "0"
+            },
+            {
+              "name": "faceoffsWon",
+              "displayValue": "20"
+            },
+            {
+              "name": "faceoffPercent",
+              "displayValue": "37.0"
+            },
+            {
+              "name": "giveaways",
+              "displayValue": "15"
+            },
+            {
+              "name": "penalties",
+              "displayValue": "3"
+            },
+            {
+              "name": "penaltyMinutes",
+              "displayValue": "6"
+            }
+          ]
+        }
+      ],
+      "h2h": [
+        {
+          "title": "Regular Season Series",
+          "summary": "OTT leads series 1-0",
+          "events": [
+            {
+              "id": "401893020",
+              "date": "2026-12-30T00:00:00Z",
+              "competitors": [
+                {
+                  "team": "Ottawa Senators",
+                  "homeAway": "home",
+                  "score": "5",
+                  "winner": true
+                },
+                {
+                  "team": "Dallas Stars",
+                  "homeAway": "away",
+                  "score": "2",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "401893126",
+              "date": "2027-01-13T01:00:00Z",
+              "competitors": [
+                {
+                  "team": "Dallas Stars",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Ottawa Senators",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": null,
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Minnesota",
+                "id": "30",
+                "stats": {
+                  "otLosses": 7.0,
+                  "losses": 9.0,
+                  "points": 57.0,
+                  "wins": 25.0
+                }
+              },
+              {
+                "team": "Colorado",
+                "id": "17",
+                "stats": {
+                  "otLosses": 5.0,
+                  "losses": 10.0,
+                  "points": 51.0,
+                  "wins": 23.0
+                }
+              },
+              {
+                "team": "Nashville",
+                "id": "27",
+                "stats": {
+                  "otLosses": 9.0,
+                  "losses": 10.0,
+                  "points": 51.0,
+                  "wins": 21.0
+                }
+              },
+              {
+                "team": "Dallas",
+                "id": "9",
+                "stats": {
+                  "otLosses": 3.0,
+                  "losses": 13.0,
+                  "points": 47.0,
+                  "wins": 22.0
+                }
+              },
+              {
+                "team": "Utah",
+                "id": "129764",
+                "stats": {
+                  "otLosses": 5.0,
+                  "losses": 15.0,
+                  "points": 47.0,
+                  "wins": 21.0
+                }
+              },
+              {
+                "team": "St. Louis",
+                "id": "19",
+                "stats": {
+                  "otLosses": 4.0,
+                  "losses": 16.0,
+                  "points": 46.0,
+                  "wins": 21.0
+                }
+              },
+              {
+                "team": "Winnipeg",
+                "id": "28",
+                "stats": {
+                  "otLosses": 5.0,
+                  "losses": 16.0,
+                  "points": 45.0,
+                  "wins": 20.0
+                }
+              },
+              {
+                "team": "Chicago",
+                "id": "4",
+                "stats": {
+                  "otLosses": 2.0,
+                  "losses": 22.0,
+                  "points": 30.0,
+                  "wins": 14.0
+                }
+              }
+            ]
+          },
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Ottawa",
+                "id": "14",
+                "stats": {
+                  "otLosses": 5.0,
+                  "losses": 11.0,
+                  "points": 53.0,
+                  "wins": 24.0
+                }
+              },
+              {
+                "team": "Florida",
+                "id": "26",
+                "stats": {
+                  "otLosses": 5.0,
+                  "losses": 11.0,
+                  "points": 51.0,
+                  "wins": 23.0
+                }
+              },
+              {
+                "team": "Montreal",
+                "id": "10",
+                "stats": {
+                  "otLosses": 8.0,
+                  "losses": 13.0,
+                  "points": 48.0,
+                  "wins": 20.0
+                }
+              },
+              {
+                "team": "Tampa Bay",
+                "id": "20",
+                "stats": {
+                  "otLosses": 6.0,
+                  "losses": 14.0,
+                  "points": 46.0,
+                  "wins": 20.0
+                }
+              },
+              {
+                "team": "Buffalo",
+                "id": "2",
+                "stats": {
+                  "otLosses": 5.0,
+                  "losses": 14.0,
+                  "points": 45.0,
+                  "wins": 20.0
+                }
+              },
+              {
+                "team": "Boston",
+                "id": "1",
+                "stats": {
+                  "otLosses": 1.0,
+                  "losses": 17.0,
+                  "points": 43.0,
+                  "wins": 21.0
+                }
+              },
+              {
+                "team": "Detroit",
+                "id": "5",
+                "stats": {
+                  "otLosses": 5.0,
+                  "losses": 20.0,
+                  "points": 35.0,
+                  "wins": 15.0
+                }
+              },
+              {
+                "team": "Toronto",
+                "id": "21",
+                "stats": {
+                  "otLosses": 7.0,
+                  "losses": 21.0,
+                  "points": 33.0,
+                  "wins": 13.0
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": null,
+      "injuries": [
+        {
+          "team": "Ottawa Senators",
+          "injuries": [
+            {
+              "name": "William Eklund",
+              "status": "Injured Reserve",
+              "type": "Ankle"
+            },
+            {
+              "name": "Warren Foegele",
+              "status": "Injured Reserve",
+              "type": "Jaw"
+            }
+          ]
+        },
+        {
+          "team": "Dallas Stars",
+          "injuries": [
+            {
+              "name": "Casey DeSmith",
+              "status": "Day-To-Day",
+              "type": "Personal"
+            },
+            {
+              "name": "Jason Robertson",
+              "status": "Injured Reserve",
+              "type": "Lower Body"
+            },
+            {
+              "name": "Tyler Seguin",
+              "status": "Injured Reserve",
+              "type": "Lower Body"
+            },
+            {
+              "name": "Mikko Rantanen",
+              "status": "Injured Reserve",
+              "type": "Finger"
+            },
+            {
+              "name": "Radek Faksa",
+              "status": "Injured Reserve",
+              "type": "Lower Body"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:11:33.537382+00:00",
+    "missing_fields": [
+      "form"
+    ]
   }
 }

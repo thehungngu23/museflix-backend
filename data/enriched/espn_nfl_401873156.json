@@ -4,10 +4,8 @@
   "home": "Cincinnati Bengals",
   "away": "Baltimore Ravens",
   "sources": {
-    "fotmob": null,
     "scores365": {
       "game_id": 4715004,
-      "sport": null,
       "competition": "USA, NFL",
       "status": "Final",
       "scores": {
@@ -56,10 +54,306 @@
             "isEnded": true
           }
         ]
-      },
-      "statistics": [],
-      "lineups": {}
+      }
     },
-    "espn": null
+    "espn": {
+      "espn_id": "401873156",
+      "league": "nfl",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Baltimore Ravens",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "totalPointsPerGame",
+              "displayValue": "22.2"
+            },
+            {
+              "name": "yardsPerGame",
+              "displayValue": "351.4"
+            },
+            {
+              "name": "passingYardsPerGame",
+              "displayValue": "227.3"
+            },
+            {
+              "name": "rushingYardsPerGame",
+              "displayValue": "124.1"
+            },
+            {
+              "name": "totalPointsPerGameAllowed",
+              "displayValue": "25.7"
+            },
+            {
+              "name": "yardsPerGameAllowed",
+              "displayValue": "344.3"
+            },
+            {
+              "name": "passingYardsPerGameAllowed",
+              "displayValue": "243.5"
+            },
+            {
+              "name": "rushingYardsPerGameAllowed",
+              "displayValue": "100.8"
+            }
+          ]
+        },
+        {
+          "team": "Cincinnati Bengals",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "totalPointsPerGame",
+              "displayValue": "27.9"
+            },
+            {
+              "name": "yardsPerGame",
+              "displayValue": "372.1"
+            },
+            {
+              "name": "passingYardsPerGame",
+              "displayValue": "278.3"
+            },
+            {
+              "name": "rushingYardsPerGame",
+              "displayValue": "93.7"
+            },
+            {
+              "name": "totalPointsPerGameAllowed",
+              "displayValue": "22.6"
+            },
+            {
+              "name": "yardsPerGameAllowed",
+              "displayValue": "374.5"
+            },
+            {
+              "name": "passingYardsPerGameAllowed",
+              "displayValue": "245.7"
+            },
+            {
+              "name": "rushingYardsPerGameAllowed",
+              "displayValue": "128.9"
+            }
+          ]
+        }
+      ],
+      "h2h": null,
+      "table": {
+        "header": "2026 Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Cincinnati",
+                "id": "4",
+                "stats": {
+                  "losses": 5.0,
+                  "pointsAgainst": 339.0,
+                  "pointsFor": 418.0,
+                  "ties": 0.0,
+                  "winPercent": 0.6666667,
+                  "wins": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Pittsburgh",
+                "id": "23",
+                "stats": {
+                  "losses": 6.0,
+                  "pointsAgainst": 272.0,
+                  "pointsFor": 282.0,
+                  "ties": 1.0,
+                  "winPercent": 0.56666666,
+                  "wins": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Cleveland",
+                "id": "5",
+                "stats": {
+                  "losses": 7.0,
+                  "pointsAgainst": 303.0,
+                  "pointsFor": 288.0,
+                  "ties": 0.0,
+                  "winPercent": 0.53333336,
+                  "wins": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Baltimore",
+                "id": "33",
+                "stats": {
+                  "losses": 9.0,
+                  "pointsAgainst": 386.0,
+                  "pointsFor": 333.0,
+                  "ties": 1.0,
+                  "winPercent": 0.36666667,
+                  "wins": 5.0,
+                  "overall": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Cincinnati Bengals",
+          "events": [
+            {
+              "id": "401873087",
+              "date": "2026-11-29T18:00Z",
+              "opponent": "New Orleans Saints",
+              "score": "19-9",
+              "result": "W"
+            },
+            {
+              "id": "401873097",
+              "date": "2026-12-06T18:00Z",
+              "opponent": "Cleveland Browns",
+              "score": "27-10",
+              "result": "L"
+            },
+            {
+              "id": "401873119",
+              "date": "2026-12-13T18:00Z",
+              "opponent": "Kansas City Chiefs",
+              "score": "30-20",
+              "result": "W"
+            },
+            {
+              "id": "401873129",
+              "date": "2026-12-20T18:00Z",
+              "opponent": "Carolina Panthers",
+              "score": "45-20",
+              "result": "L"
+            },
+            {
+              "id": "401873145",
+              "date": "2026-12-26T21:30Z",
+              "opponent": "Indianapolis Colts",
+              "score": "41-23",
+              "result": "W"
+            }
+          ]
+        },
+        {
+          "team": "Baltimore Ravens",
+          "events": [
+            {
+              "id": "401873068",
+              "date": "2026-11-22T18:00Z",
+              "opponent": "Carolina Panthers",
+              "score": "35-33",
+              "result": "L"
+            },
+            {
+              "id": "401873085",
+              "date": "2026-11-29T18:00Z",
+              "opponent": "Houston Texans",
+              "score": "26-23 OT",
+              "result": "L"
+            },
+            {
+              "id": "401873116",
+              "date": "2026-12-13T18:00Z",
+              "opponent": "Tampa Bay Buccaneers",
+              "score": "33-32",
+              "result": "L"
+            },
+            {
+              "id": "401873128",
+              "date": "2026-12-20T18:00Z",
+              "opponent": "Pittsburgh Steelers",
+              "score": "13-13 OT",
+              "result": "T"
+            },
+            {
+              "id": "401873149",
+              "date": "2026-12-27T18:00Z",
+              "opponent": "Cleveland Browns",
+              "score": "23-20 OT",
+              "result": "W"
+            }
+          ]
+        }
+      ],
+      "injuries": [
+        {
+          "team": "Cincinnati Bengals",
+          "injuries": [
+            {
+              "name": "Dax Hill",
+              "status": "Out",
+              "type": "Concussion"
+            },
+            {
+              "name": "Dalton Risner",
+              "status": "Out",
+              "type": "Knee"
+            },
+            {
+              "name": "Shemar Stewart",
+              "status": "Out",
+              "type": "Knee"
+            },
+            {
+              "name": "Cedric Johnson",
+              "status": "Out",
+              "type": "Shoulder"
+            },
+            {
+              "name": "Swayze Bozeman",
+              "status": "Out",
+              "type": "Neck"
+            }
+          ]
+        },
+        {
+          "team": "Baltimore Ravens",
+          "injuries": [
+            {
+              "name": "Kyle Hamilton",
+              "status": "Out",
+              "type": "Groin"
+            },
+            {
+              "name": "Marlon Humphrey",
+              "status": "Out",
+              "type": "Neck"
+            },
+            {
+              "name": "Chidobe Awuzie",
+              "status": "Out",
+              "type": "Neck"
+            },
+            {
+              "name": "Ronnie Stanley",
+              "status": "Out",
+              "type": "Ankle"
+            },
+            {
+              "name": "Mike Green",
+              "status": "Injured Reserve",
+              "type": "Foot"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:14:30.964041+00:00",
+    "missing_fields": [
+      "lineup",
+      "h2h"
+    ]
   }
 }

@@ -4,8 +4,404 @@
   "home": "Phoenix Suns",
   "away": "Sacramento Kings",
   "sources": {
-    "fotmob": null,
     "scores365": null,
-    "espn": null
+    "espn": {
+      "espn_id": "401910249",
+      "league": "nba",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Sacramento Kings",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "streak",
+              "displayValue": "L5"
+            },
+            {
+              "name": "avgPointsAgainst",
+              "displayValue": "119.1"
+            },
+            {
+              "name": "Last Ten Games",
+              "displayValue": "2-8"
+            },
+            {
+              "name": "avgPoints",
+              "displayValue": "106.4"
+            },
+            {
+              "name": "fieldGoalPct",
+              "displayValue": "44"
+            },
+            {
+              "name": "threePointFieldGoalPct",
+              "displayValue": "34"
+            },
+            {
+              "name": "avgRebounds",
+              "displayValue": "42.2"
+            },
+            {
+              "name": "avgAssists",
+              "displayValue": "24.5"
+            },
+            {
+              "name": "avgBlocks",
+              "displayValue": "3.6"
+            },
+            {
+              "name": "avgSteals",
+              "displayValue": "7.5"
+            },
+            {
+              "name": "avgTeamTurnovers",
+              "displayValue": "1.0"
+            },
+            {
+              "name": "avgTotalTurnovers",
+              "displayValue": "16.4"
+            }
+          ]
+        },
+        {
+          "team": "Phoenix Suns",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "streak",
+              "displayValue": "W1"
+            },
+            {
+              "name": "avgPointsAgainst",
+              "displayValue": "113.5"
+            },
+            {
+              "name": "Last Ten Games",
+              "displayValue": "6-4"
+            },
+            {
+              "name": "avgPoints",
+              "displayValue": "111.9"
+            },
+            {
+              "name": "fieldGoalPct",
+              "displayValue": "47"
+            },
+            {
+              "name": "threePointFieldGoalPct",
+              "displayValue": "36"
+            },
+            {
+              "name": "avgRebounds",
+              "displayValue": "40.7"
+            },
+            {
+              "name": "avgAssists",
+              "displayValue": "25.0"
+            },
+            {
+              "name": "avgBlocks",
+              "displayValue": "3.7"
+            },
+            {
+              "name": "avgSteals",
+              "displayValue": "8.0"
+            },
+            {
+              "name": "avgTeamTurnovers",
+              "displayValue": "1.0"
+            },
+            {
+              "name": "avgTotalTurnovers",
+              "displayValue": "14.1"
+            }
+          ]
+        }
+      ],
+      "h2h": [
+        {
+          "title": "Regular Season Series",
+          "summary": "PHX leads series 2-0",
+          "events": [
+            {
+              "id": "401910018",
+              "date": "2026-11-19T03:00:00Z",
+              "competitors": [
+                {
+                  "team": "Sacramento Kings",
+                  "homeAway": "home",
+                  "score": "107",
+                  "winner": false
+                },
+                {
+                  "team": "Phoenix Suns",
+                  "homeAway": "away",
+                  "score": "128",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "401910083",
+              "date": "2026-12-03T02:00:00Z",
+              "competitors": [
+                {
+                  "team": "Phoenix Suns",
+                  "homeAway": "home",
+                  "score": "116",
+                  "winner": true
+                },
+                {
+                  "team": "Sacramento Kings",
+                  "homeAway": "away",
+                  "score": "101",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "401910249",
+              "date": "2027-01-03T02:00:00Z",
+              "competitors": [
+                {
+                  "team": "Phoenix Suns",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Sacramento Kings",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            },
+            {
+              "id": "401910512",
+              "date": "2027-02-07T03:00:00Z",
+              "competitors": [
+                {
+                  "team": "Sacramento Kings",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Phoenix Suns",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "2026-27 Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "LA Lakers",
+                "id": "13",
+                "stats": {
+                  "gamesBehind": 0.0,
+                  "losses": 8.0,
+                  "streak": 2.0,
+                  "winPercent": 0.75757575,
+                  "wins": 25.0
+                }
+              },
+              {
+                "team": "Phoenix",
+                "id": "21",
+                "stats": {
+                  "gamesBehind": 8.5,
+                  "losses": 16.0,
+                  "streak": 1.0,
+                  "winPercent": 0.5,
+                  "wins": 16.0
+                }
+              },
+              {
+                "team": "Golden State",
+                "id": "9",
+                "stats": {
+                  "gamesBehind": 9.0,
+                  "losses": 17.0,
+                  "streak": -1.0,
+                  "winPercent": 0.4848485,
+                  "wins": 16.0
+                }
+              },
+              {
+                "team": "LA Clippers",
+                "id": "12",
+                "stats": {
+                  "gamesBehind": 18.5,
+                  "losses": 26.0,
+                  "streak": -3.0,
+                  "winPercent": 0.1875,
+                  "wins": 6.0
+                }
+              },
+              {
+                "team": "Sacramento",
+                "id": "23",
+                "stats": {
+                  "gamesBehind": 20.0,
+                  "losses": 27.0,
+                  "streak": -5.0,
+                  "winPercent": 0.12903225,
+                  "wins": 4.0
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Phoenix Suns",
+          "events": [
+            {
+              "id": "401910151",
+              "date": "2026-12-20T21:00Z",
+              "opponent": "Memphis Grizzlies",
+              "score": "105-96",
+              "result": "W"
+            },
+            {
+              "id": "401910164",
+              "date": "2026-12-22T01:00Z",
+              "opponent": "Minnesota Timberwolves",
+              "score": "119-113",
+              "result": "W"
+            },
+            {
+              "id": "401910183",
+              "date": "2026-12-24T02:00Z",
+              "opponent": "Indiana Pacers",
+              "score": "111-82",
+              "result": "L"
+            },
+            {
+              "id": "401910193",
+              "date": "2026-12-27T01:00Z",
+              "opponent": "Dallas Mavericks",
+              "score": "117-109",
+              "result": "L"
+            },
+            {
+              "id": "401910209",
+              "date": "2026-12-29T02:00Z",
+              "opponent": "Golden State Warriors",
+              "score": "110-107",
+              "result": "W"
+            }
+          ]
+        },
+        {
+          "team": "Sacramento Kings",
+          "events": [
+            {
+              "id": "401910153",
+              "date": "2026-12-20T23:00Z",
+              "opponent": "Miami Heat",
+              "score": "119-107",
+              "result": "L"
+            },
+            {
+              "id": "401910161",
+              "date": "2026-12-22T00:00Z",
+              "opponent": "Orlando Magic",
+              "score": "136-103",
+              "result": "L"
+            },
+            {
+              "id": "401910185",
+              "date": "2026-12-24T03:00Z",
+              "opponent": "Dallas Mavericks",
+              "score": "117-111",
+              "result": "L"
+            },
+            {
+              "id": "401910200",
+              "date": "2026-12-27T23:00Z",
+              "opponent": "Utah Jazz",
+              "score": "122-117",
+              "result": "L"
+            },
+            {
+              "id": "401910218",
+              "date": "2026-12-30T03:00Z",
+              "opponent": "Philadelphia 76ers",
+              "score": "128-85",
+              "result": "L"
+            }
+          ]
+        }
+      ],
+      "injuries": [
+        {
+          "team": "Phoenix Suns",
+          "injuries": [
+            {
+              "name": "Koa Peat",
+              "status": "Out",
+              "type": "Ankle"
+            },
+            {
+              "name": "Dillon Brooks",
+              "status": "Out",
+              "type": "Knee"
+            },
+            {
+              "name": "Mark Williams",
+              "status": "Out",
+              "type": "Shoulder"
+            }
+          ]
+        },
+        {
+          "team": "Sacramento Kings",
+          "injuries": [
+            {
+              "name": "Gabe Vincent",
+              "status": "Day-To-Day",
+              "type": "Knee"
+            },
+            {
+              "name": "Leaky Black",
+              "status": "Out",
+              "type": "Foot"
+            },
+            {
+              "name": "Keegan Murray",
+              "status": "Out",
+              "type": "Ankle"
+            },
+            {
+              "name": "Ben Simmons",
+              "status": "Out",
+              "type": "Achilles"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:16:48.577147+00:00",
+    "missing_fields": [
+      "lineup",
+      "score"
+    ]
   }
 }
