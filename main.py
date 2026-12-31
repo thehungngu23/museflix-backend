@@ -24,10 +24,6 @@ SPORTS_CONFIG = {
     "esports": {"name": "Esports", "espn_endpoint": "https://site.api.espn.com/apis/site/v2/sports/esports/scoreboard"}
 }
 
-async def fetch_from_sofascore(sport_key: str):
-    # Simulated Sofascore fetch with fallback
-    raise Exception("Sofascore 403 Forbidden / Rate limit")
-
 async def fetch_from_espn(sport_key: str):
     cfg = SPORTS_CONFIG.get(sport_key)
     if not cfg:
@@ -89,11 +85,8 @@ async def sync_sports():
     async with httpx.AsyncClient(timeout=10.0) as client:
         for sport_key in SPORTS_CONFIG.keys():
             matches = []
-            try:
-                # Try sofascore first (simulated fallback)
-                matches = await fetch_from_sofascore(sport_key)
-            except Exception:
-                # Fallback to ESPN Public API
+            # mfx545 bo SofaScore (chot Sep, khong impersonate/vong chan)
+            if True:
                 try:
                     matches = await fetch_from_espn(sport_key)
                     # Use fallback if odds are missing

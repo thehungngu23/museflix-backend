@@ -141,6 +141,19 @@ def supplement_rows(now):
     urls = [(f"{S365}?{S365_QS}&sports={sid}", None) for sid in SPORT_365]
     urls += [(f"{S365}?{S365_QS}&sportId=2&competitions={cid}", cid)
              for cid in BASKETBALL_COMPETITIONS]
+    # mfx545: allscores -1..+3 ngay cho mon 3-9 (tennis/hockey/
+    # handball/A.football/baseball/volleyball/rugby) de tran sap
+    # toi khong bi games/current cat; bong da/bong ro da co duong
+    # rieng o tren. 365 chi sportId 1-9, khong them 30/34/35/36.
+    today_vn = datetime.datetime.now(
+        datetime.timezone(datetime.timedelta(hours=7))).date()
+    for delta in (-1, 0, 1, 2, 3):
+        day = today_vn + datetime.timedelta(days=delta)
+        ds = day.strftime("%d%%2F%m%%2F%Y")
+        urls.append((
+            "https://webws.365scores.com/web/games/allscores/"
+            f"?{S365_QS}&sports=3,4,5,6,7,8,9"
+            f"&startDate={ds}&endDate={ds}", None))
     for url, _cid in urls:
         try:
             data = fetch_json(url)

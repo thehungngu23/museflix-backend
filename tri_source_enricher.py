@@ -1,4 +1,4 @@
-"""Tri-source enricher: FotMob + SofaScore + 365Scores -> data/enriched/*.json.
+"""Enricher: FotMob + 365Scores -> data/enriched/*.json (mfx545 bo SofaScore).
 
 Sua 31/12/2026 (lane B):
 - 365Scores: nap danh sach tran bang endpoint TONG
@@ -13,9 +13,9 @@ Sua 31/12/2026 (lane B):
   Tran bo sung id s365_<competitionId>_<gameId> thi lay thang
   /web/game/?gameId= + /web/game/stats/?games= bang gameId da biet,
   khong khop lai theo ten.
-- SofaScore: log ro pool tung mon + loi tung request (truoc day nuot
-  exception im lang nen khong biet chan IP hay khop ten). Cua so ngay
-  -2..+4 thay -1..+1. Them american_football (gach duoi) vao sport map.
+- mfx545: bo SofaScore, loc sportId dung that 1-9 khi khop ten,
+  ghi standings/form/last_lineups/record truoc tran (lane E CBA),
+  SUMMARY dem phu scores365 theo tung mon.
 - Giu du lieu cu: nguon nao luot nay lay khong duoc thi giu ban cu neu co,
   khong ghi de null len du lieu that. FotMob da co lineup/stats thi khong
   hut lai (day la phan ton thoi gian nhat, 31 phut/792 tran).
@@ -36,7 +36,6 @@ INPUT_FILE = "active_matches.json"
 OUT_DIR = "data/enriched"
 DOT = chr(46)
 S365_HOST = "https://webws" + DOT + "365scores" + DOT + "com"
-SOFA_HOST = "https://api" + DOT + "sofascore" + DOT + "com"
 S365_QS = ("appTypeId=5&langId=1&timezoneName=Asia%2FHo_Chi_Minh"
            "&userCountryId=14")
 VN_TZ = timezone(timedelta(hours=7))
@@ -54,17 +53,13 @@ VN_TEAM_MAP = {
     "tp.hcm": "Ho Chi Minh City", "clb tp.hcm": "Ho Chi Minh City", "quảng nam": "Quang Nam"
 }
 
-SOFA_SPORT_MAP = {
-    "football": "football", "soccer": "football", "tennis": "tennis",
-    "basketball": "basketball", "nba": "basketball", "cba": "basketball", "kbl": "basketball", "nbl": "basketball", "vtb": "basketball",
-    "american-football": "american-football", "american_football": "american-football", "nfl": "american-football", "volleyball": "volleyball",
-    "handball": "handball", "table-tennis": "table-tennis", "tabletennis": "table-tennis",
-    "hockey": "ice-hockey", "ice-hockey": "ice-hockey", "nhl": "ice-hockey", "baseball": "baseball",
-    "darts": "darts", "esports": "esports", "lol": "esports", "csgo": "esports", "cs2": "esports", "dota2": "esports",
-    "motorsport": "motorsport", "f1": "motorsport", "racing": "motorsport", "cycling": "cycling",
-    "cricket": "cricket", "mma": "mma", "ufc": "mma", "rugby": "rugby", "futsal": "futsal",
-    "badminton": "badminton", "water-polo": "water-polo", "snooker": "snooker", "aussie-rules": "aussie-rules",
-    "beach-volleyball": "beach-volleyball", "floorball": "floorball", "bandy": "bandy", "padel": "padel"
+# mfx545: ma dung that 365Scores (do 31/12, chi 1-9). Snooker/
+# TableTennis/Badminton/Darts/Esports 365 rong, KHONG them 30/34/35/36.
+SPORT_365_ID = {
+    "football": 1, "soccer": 1, "basketball": 2, "tennis": 3,
+    "hockey": 4, "handball": 5, "american_football": 6,
+    "american-football": 6, "nfl": 6, "baseball": 7,
+    "volleyball": 8, "rugby": 9,
 }
 
 # competitionId bong ro 365 -> ten giai (de dem SUMMARY)
@@ -139,6 +134,147 @@ def load_365_pool(today_vn):
     return games, by_comp
 
 
+# 31/12 CBA trong truoc tran: game detail chua dau khong co
+# lineups/statistics (dung nguon), nhung competitor co record +
+# recentMatches va giai co standings (BXH + detailedRecentForm 5
+# tran). Enricher cu bo het cac truong nay nen chi tiet truoc tran
+# cua moi giai 365 (bong ro/hockey/bong chuyen/bong chay...) chi con
+# trang thai + ten giai. Nay ghi them standings/form/last_lineups,
+# cache standings theo competition + doi hinh tran gan nhat theo
+# gameId trong mot luot chay de khong dot request.
+_STANDINGS_CACHE = {}
+_LAST_LINEUP_CACHE = {}
+
+
+def _365_players(full, comp):
+    """Doi hinh 1 competitor: competitor.lineups.members (status
+    1 da chinh/2 du bi/4 HLV bo) join tu dien members top-level
+    lay ten/so ao. Thieu lineups thi members theo competitorId."""
+    members = full.get("members") or []
+    by_id = {m.get("id"): m for m in members if isinstance(m, dict)}
+    lu = ((comp or {}).get("lineups") or {}).get("members") or []
+    out = []
+    if lu:
+        for m in lu:
+            if not isinstance(m, dict) or m.get("status") not in (1, 2):
+                continue
+            info = by_id.get(m.get("id")) or {}
+            name = info.get("name") or m.get("name")
+            if not name:
+                continue
+            out.append({"name": name,
+                        "jerseyNumber": info.get("jerseyNumber"),
+                        "starter": m.get("status") == 1,
+                        "competitorId": (comp or {}).get("id")})
+        return out
+    cid = (comp or {}).get("id")
+    return [{"name": m.get("name"), "jerseyNumber": m.get("jerseyNumber"),
+             "starter": None, "competitorId": cid}
+            for m in members
+            if isinstance(m, dict) and m.get("competitorId") == cid
+            and m.get("name") and m.get("jerseyNumber") is not None]
+
+
+def _365_standings(comp_id, season_num, stage_num):
+    if comp_id in _STANDINGS_CACHE:
+        return _STANDINGS_CACHE[comp_id]
+    result = None
+    try:
+        data = get_json(f"{S365_HOST}/web/standings/?{S365_QS}"
+                        f"&competitions={comp_id}")
+        groups = data.get("standings") or []
+        group = next((g for g in groups
+                      if g.get("seasonNum") == season_num
+                      and g.get("stageNum") == stage_num), None) \
+            or next((g for g in groups if g.get("isCurrentStage")), None) \
+            or (groups[0] if groups else None)
+        if group and group.get("rows"):
+            result = group
+    except Exception as err:
+        print(f"[365] standings {comp_id} LOI {type(err).__name__}: {err}")
+    _STANDINGS_CACHE[comp_id] = result
+    return result
+
+
+def _365_form_and_table(full, home_comp, away_comp):
+    """BXH (rows rut gon toan giai) + phong do 5 tran tu
+    detailedRecentForm, chi khi ca hai competitor co mat trong
+    bang theo id — khong khop thi bo fail-closed."""
+    if not full.get("hasStandings") or not full.get("competitionId"):
+        return None, None
+    group = _365_standings(full.get("competitionId"),
+                           full.get("seasonNum"), full.get("stageNum"))
+    if not group:
+        return None, None
+    rows = group.get("rows") or []
+    by_cid = {(r.get("competitor") or {}).get("id"): r for r in rows}
+    home_row = by_cid.get((home_comp or {}).get("id"))
+    away_row = by_cid.get((away_comp or {}).get("id"))
+    if not home_row or not away_row:
+        return None, None
+    headers = group.get("headers") or []
+    table = {
+        "title": group.get("displayName"),
+        "headers": headers,
+        "rows": [{
+            "pos": r.get("position"),
+            "team": (r.get("competitor") or {}).get("name"),
+            "teamId": (r.get("competitor") or {}).get("id"),
+            "played": r.get("gamePlayed"), "won": r.get("gamesWon"),
+            "drawn": r.get("gamesEven"), "lost": r.get("gamesLost"),
+            "gd": r.get("ratio"), "points": r.get("points"),
+        } for r in rows if (r.get("competitor") or {}).get("name")],
+    }
+
+    def form_of(row, cid):
+        out = []
+        for g in (row.get("detailedRecentForm") or [])[:10]:
+            h = g.get("homeCompetitor") or {}
+            a = g.get("awayCompetitor") or {}
+            hs, as_ = h.get("score"), a.get("score")
+            if hs is None or as_ is None or hs < 0 or as_ < 0:
+                continue
+            mine = hs if h.get("id") == cid else as_
+            theirs = as_ if h.get("id") == cid else hs
+            opp = a.get("name") if h.get("id") == cid else h.get("name")
+            out.append({
+                "result": "W" if mine > theirs else "D" if mine == theirs else "L",
+                "opponent": opp,
+                "score": f"{int(hs)} - {int(as_)}",
+            })
+        return out
+
+    form = {"home": form_of(home_row, (home_comp or {}).get("id")),
+            "away": form_of(away_row, (away_comp or {}).get("id"))}
+    return table, (form if form["home"] or form["away"] else None)
+
+
+def _365_last_lineup(comp):
+    """Doi hinh tran gan nhat cua 1 doi (recentMatches[0]) khi tran
+    nay chua co doi hinh. Chi lay dung competitor id, cache theo
+    gameId+competitor."""
+    recent = (comp or {}).get("recentMatches") or []
+    cid = (comp or {}).get("id")
+    if not recent or cid is None:
+        return []
+    key = (recent[0], cid)
+    if key in _LAST_LINEUP_CACHE:
+        return _LAST_LINEUP_CACHE[key]
+    out = []
+    try:
+        full = get_json(f"{S365_HOST}/web/game/?{S365_QS}"
+                        f"&gameId={recent[0]}").get("game", {})
+        for side in ("homeCompetitor", "awayCompetitor"):
+            c = full.get(side) or {}
+            if c.get("id") == cid:
+                out = _365_players(full, c)
+                break
+    except Exception as err:
+        print(f"[365] last-lineup {key} LOI {type(err).__name__}: {err}")
+    _LAST_LINEUP_CACHE[key] = out
+    return out
+
+
 def fetch_365_detail(gid):
     """Chi tiet 1 tran 365 theo gameId: ti so theo hiep, thong ke, doi hinh."""
     try:
@@ -156,13 +292,20 @@ def fetch_365_detail(gid):
             ).get("statistics", [])
         except Exception:
             statistics = []
-    home_id = (full.get("homeCompetitor") or {}).get("id")
-    away_id = (full.get("awayCompetitor") or {}).get("id")
+    home_comp = full.get("homeCompetitor") or {}
+    away_comp = full.get("awayCompetitor") or {}
     members = full.get("members") or []
-    lineups = {
-        "home": [m for m in members if m.get("competitorId") == home_id],
-        "away": [m for m in members if m.get("competitorId") == away_id],
-    }
+    # Doi hinh chuan hoa starter that, bo HLV (truoc day ghi thang
+    # tu dien members: lan HLV, khong co starter).
+    lineups = {"home": _365_players(full, home_comp),
+               "away": _365_players(full, away_comp)}
+    table, form = _365_form_and_table(full, home_comp, away_comp)
+    last_lineups = None
+    if not lineups["home"] and not lineups["away"]:
+        last = {"home": _365_last_lineup(home_comp),
+                "away": _365_last_lineup(away_comp)}
+        if last["home"] or last["away"]:
+            last_lineups = last
     return {
         "game_id": gid,
         "competition_id": full.get("competitionId"),
@@ -176,22 +319,38 @@ def fetch_365_detail(gid):
         "statistics": statistics,
         "lineups": lineups if (lineups["home"] or lineups["away"]) else {},
         "members": members,
+        "home_competitor": {"id": home_comp.get("id"),
+                            "name": home_comp.get("name"),
+                            "record": home_comp.get("record")},
+        "away_competitor": {"id": away_comp.get("id"),
+                            "name": away_comp.get("name"),
+                            "record": away_comp.get("record")},
+        "standings": table,
+        "form": form,
+        "last_lineups": last_lineups,
         "venue": full.get("venue"),
         "has_stats": bool(full.get("hasStats")),
         "has_lineups": bool(full.get("hasLineups")),
     }
 
 
-def get_365(wid, home, away, pool):
+def get_365(wid, home, away, pool, sport=None):
     # Tran bo sung tu 365: gameId nam san trong web_match_id, lay thang.
     m = re.fullmatch(r"s365_(\d+)_(\d+)", str(wid))
     if m:
         return fetch_365_detail(int(m.group(2)))
+    # mfx545: loc sportId khop mon truoc khi khop ten (tranh khop
+    # cheo mon trung ten doi/van dong vien). Mon ngoai 1-9 thi
+    # 365 khong co, tra None fail-closed.
+    want_sid = SPORT_365_ID.get(str(sport or "").lower())
+    if sport and want_sid is None:
+        return None
     gid = next((g.get("id") for g in pool.values()
-                if (is_team_match(home, (g.get("homeCompetitor") or {}).get("name", ""))
+                if (want_sid is None or g.get("sportId") == want_sid)
+                and ((is_team_match(home, (g.get("homeCompetitor") or {}).get("name", ""))
                     and is_team_match(away, (g.get("awayCompetitor") or {}).get("name", "")))
                 or (is_team_match(home, (g.get("awayCompetitor") or {}).get("name", ""))
-                    and is_team_match(away, (g.get("homeCompetitor") or {}).get("name", "")))),
+                    and is_team_match(away, (g.get("homeCompetitor") or {}).get("name", ""))))),
                None)
     if not gid:
         # Fallback: search tra competitors (khong co games), lay competitor
@@ -207,74 +366,14 @@ def get_365(wid, home, away, pool):
                     f"{S365_HOST}/web/games/current/?{S365_QS}&competitors={comp.get('id')}"
                 ).get("games", [])
                 gid = next((g.get("id") for g in rows
-                            if is_team_match(away, (g.get("homeCompetitor") or {}).get("name", ""))
-                            or is_team_match(away, (g.get("awayCompetitor") or {}).get("name", ""))),
+                            if (want_sid is None
+                                or g.get("sportId") == want_sid)
+                            and (is_team_match(away, (g.get("homeCompetitor") or {}).get("name", ""))
+                            or is_team_match(away, (g.get("awayCompetitor") or {}).get("name", "")))),
                            None)
         except Exception:
             gid = None
     return fetch_365_detail(gid) if gid else None
-
-
-# ---------------------------------------------------------------- SofaScore
-def load_sofa_pools(sofa, sports, today_utc):
-    pools = {}
-    if sofa is None:
-        print("[Sofa] LanusStats khong nap duoc, bo qua SofaScore")
-        return pools
-    for sp in sorted(sports):
-        pool, errors = [], []
-        for delta in (-2, -1, 0, 1, 2, 3, 4):
-            ds = (today_utc + timedelta(days=delta)).strftime("%Y-%m-%d")
-            try:
-                pool.extend(sofa.sofascore_request(
-                    f"{SOFA_HOST}/api/v1/sport/{sp}/scheduled-events/{ds}"
-                ).get("events", []))
-            except Exception as err:
-                errors.append(f"{ds}:{type(err).__name__}:{str(err)[:120]}")
-        pools[sp] = pool
-        print(f"[Sofa] pool {sp}: {len(pool)} events, {len(errors)} loi"
-              + (f" | {errors[0]}" if errors else ""))
-    if pools and all(not p for p in pools.values()):
-        print("[Sofa] SOFA_POOL_EMPTY toan bo mon: scheduled-events khong tra "
-              "event nao (chan IP/bot hoac LanusStats loi), sofascore se null, "
-              "365Scores la nguon bong ro chinh")
-    return pools
-
-
-def get_sofa(sofa, pools, sport, home, away):
-    sp = SOFA_SPORT_MAP.get(sport)
-    if not sp or sofa is None:
-        return None
-    mev = next((ev for ev in pools.get(sp, [])
-                if (is_team_match(home, (ev.get("homeTeam") or {}).get("name", ""))
-                    and is_team_match(away, (ev.get("awayTeam") or {}).get("name", "")))
-                or (is_team_match(home, (ev.get("awayTeam") or {}).get("name", ""))
-                    and is_team_match(away, (ev.get("homeTeam") or {}).get("name", "")))),
-               None)
-    if not mev:
-        return None
-    eid = mev.get("id")
-    base = f"{SOFA_HOST}/api/v1/event/{eid}"
-    st, lu, inc = {}, {}, {}
-    try:
-        st = sofa.sofascore_request(f"{base}/statistics")
-    except Exception:
-        pass
-    try:
-        lu = sofa.sofascore_request(f"{base}/lineups")
-    except Exception:
-        pass
-    try:
-        inc = sofa.sofascore_request(f"{base}/incidents")
-    except Exception:
-        pass
-    return {"event_id": eid, "sport": sp,
-            "tournament": (mev.get("tournament") or {}).get("name"),
-            "status": (mev.get("status") or {}).get("description"),
-            "home_score": mev.get("homeScore", {}),
-            "away_score": mev.get("awayScore", {}),
-            "statistics": st.get("statistics", []), "lineups": lu,
-            "incidents": inc.get("incidents", [])}
 
 
 # ------------------------------------------------------------------- FotMob
@@ -347,38 +446,38 @@ def load_existing(path):
 def has_deep(sources):
     fm = sources.get("fotmob") or {}
     s3 = sources.get("scores365") or {}
-    sf = sources.get("sofascore") or {}
     lineup = bool(((fm.get("lineup") or {}).get("homeTeam") or {}).get("starters")
-                  or s3.get("lineups") or sf.get("lineups"))
+                  or s3.get("lineups") or s3.get("last_lineups"))
     deep = bool(fm.get("h2h") or fm.get("table")
-                or s3.get("statistics") or sf.get("statistics"))
+                or s3.get("statistics") or s3.get("standings"))
     return lineup and deep
 
 
 def main():
     os.makedirs(OUT_DIR, exist_ok=True)
     with open(INPUT_FILE, encoding="utf-8") as f:
-        active_matches = json.load(f)
+        _active = json.load(f)
+    active_matches = (_active.get("matches", [])
+                      if isinstance(_active, dict) else _active)
     try:
         import LanusStats as ls
-        fotmob = ls.FotMob()
-        sofa = ls.SofaScore()
+        fotmob = ls.FotMob()  # mfx545 bo SofaScore theo chot Sep
     except Exception as err:
         print(f"[LanusStats] khong nap duoc: {type(err).__name__}: {err}")
-        fotmob = sofa = None
+        fotmob = None
     fm = FotMobFetcher(fotmob)
 
     today_vn = datetime.now(VN_TZ).date()
     pool365, _ = load_365_pool(today_vn)
-    needed_sofa = {SOFA_SPORT_MAP[m.get("sport", "football").lower()]
-                   for m in active_matches
-                   if m.get("sport", "football").lower() in SOFA_SPORT_MAP}
-    sofa_pools = load_sofa_pools(sofa, needed_sofa, datetime.now(timezone.utc).date())
 
     up = sk = 0
     counts = collections.Counter()
     by_sport = collections.defaultdict(collections.Counter)
     bb_by_comp = collections.Counter()
+    active_by_sport = collections.Counter(
+        str(m.get("sport", "football")).lower() for m in active_matches)
+    pool_by_sport = collections.Counter(
+        str(g.get("sportId")) for g in pool365.values())
     try:
         for m in active_matches:
             wid = str(m["web_match_id"])
@@ -386,6 +485,8 @@ def main():
             op = os.path.join(OUT_DIR, f"{wid}.json")
             old = load_existing(op)
             old_sources = old.get("sources", {}) if isinstance(old, dict) else {}
+            old_sources = {k: v for k, v in old_sources.items()
+                           if k in ("fotmob", "scores365")}
             h, a = normalize_name(m["home"]), normalize_name(m["away"])
             if has_deep(old_sources):
                 sources = old_sources
@@ -397,9 +498,7 @@ def main():
                     else (fm.get(h, a) if sp in ("football", "soccer") else None)
                 sources = {
                     "fotmob": new_fm or old_fm,
-                    "sofascore": get_sofa(sofa, sofa_pools, sp, h, a)
-                                 or old_sources.get("sofascore"),
-                    "scores365": get_365(wid, h, a, pool365)
+                    "scores365": get_365(wid, h, a, pool365, sp)
                                  or old_sources.get("scores365"),
                 }
                 fused = {"web_match_id": wid, "sport": sp, "home": h, "away": a,
@@ -408,7 +507,7 @@ def main():
                     json.dump(fused, f, ensure_ascii=False, indent=2)
                 up += 1
                 time.sleep(0.05)
-            for name in ("fotmob", "sofascore", "scores365"):
+            for name in ("fotmob", "scores365"):
                 if sources.get(name):
                     counts[name] += 1
                     by_sport[sp][name] += 1
@@ -428,6 +527,12 @@ def main():
         "sources_non_null": dict(counts),
         "by_sport": {k: dict(v) for k, v in sorted(by_sport.items())},
         "basketball_scores365_by_competition": dict(bb_by_comp.most_common()),
+        "active_by_sport": dict(sorted(active_by_sport.items())),
+        "pool365_by_sportId": dict(sorted(pool_by_sport.items())),
+        "scores365_coverage_by_sport": {
+            sp: {"active": active_by_sport.get(sp, 0),
+                 "scores365": by_sport.get(sp, {}).get("scores365", 0)}
+            for sp in sorted(active_by_sport)},
     }, ensure_ascii=False))
 
 
