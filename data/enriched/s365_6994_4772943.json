@@ -9,10 +9,10 @@
       "game_id": 4772943,
       "competition_id": 6994,
       "competition": "Egypt, Second Division",
-      "status": "Halftime",
+      "status": "Ended",
       "scores": {
-        "home": 1.0,
-        "away": 0.0,
+        "home": 3.0,
+        "away": 2.0,
         "stages": [
           {
             "id": 7,
@@ -20,23 +20,24 @@
             "shortName": "HT",
             "homeCompetitorScore": 1.0,
             "awayCompetitorScore": 0.0,
-            "isLive": true
+            "isEnded": true
           },
           {
             "id": 9,
             "name": "End of 90 Minutes",
             "shortName": "90 Min.",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 3.0,
+            "awayCompetitorScore": 2.0,
+            "isEnded": true
           },
           {
             "id": 1,
             "name": "Current",
             "shortName": "Current",
-            "homeCompetitorScore": 1.0,
-            "awayCompetitorScore": 0.0,
+            "homeCompetitorScore": 3.0,
+            "awayCompetitorScore": 2.0,
             "isCurrent": true,
-            "isLive": true
+            "isEnded": true
           }
         ]
       },
@@ -46,8 +47,8 @@
           "name": "Possession",
           "competitorId": 85756,
           "isMajor": true,
-          "value": "54%",
-          "valuePercentage": 0.54,
+          "value": "55%",
+          "valuePercentage": 0.55,
           "isPrimary": true,
           "order": 0,
           "markedTeam": 1,
@@ -60,8 +61,8 @@
           "categoryId": 46,
           "categoryName": "Shots",
           "isMajor": true,
-          "value": "0",
-          "valuePercentage": 0.0,
+          "value": "1",
+          "valuePercentage": 0.5,
           "categoryOrder": 1,
           "order": 2,
           "isTop": true
@@ -73,8 +74,8 @@
           "categoryId": 46,
           "categoryName": "Shots",
           "isMajor": true,
-          "value": "0",
-          "valuePercentage": 0.0,
+          "value": "1",
+          "valuePercentage": 0.5,
           "categoryOrder": 1,
           "order": 3,
           "isTop": true
@@ -83,8 +84,8 @@
           "id": 8,
           "name": "Corners",
           "competitorId": 85756,
-          "value": "3",
-          "valuePercentage": 1.0,
+          "value": "5",
+          "valuePercentage": 0.71,
           "order": 5,
           "markedTeam": 1,
           "isTop": true
@@ -108,14 +109,15 @@
           "valuePercentage": 0.0,
           "categoryOrder": 5,
           "order": 9,
+          "markedTeam": 1,
           "isTop": true
         },
         {
           "id": 11,
           "name": "Attacks",
           "competitorId": 85756,
-          "value": "76",
-          "valuePercentage": 0.52,
+          "value": "148",
+          "valuePercentage": 0.51,
           "order": 10,
           "markedTeam": 1,
           "isTop": true
@@ -134,8 +136,8 @@
           "competitorId": 85756,
           "categoryId": 47,
           "categoryName": "Passes",
-          "value": "9",
-          "valuePercentage": 0.38,
+          "value": "17",
+          "valuePercentage": 0.47,
           "categoryOrder": 2,
           "order": 38,
           "markedTeam": 2
@@ -146,8 +148,8 @@
           "competitorId": 85756,
           "categoryId": 47,
           "categoryName": "Passes",
-          "value": "1",
-          "valuePercentage": 0.25,
+          "value": "3",
+          "valuePercentage": 0.27,
           "categoryOrder": 2,
           "order": 42,
           "markedTeam": 2
@@ -158,8 +160,8 @@
           "competitorId": 85756,
           "categoryId": 50,
           "categoryName": "Discipline",
-          "value": "0",
-          "valuePercentage": 0.0,
+          "value": "1",
+          "valuePercentage": 0.2,
           "categoryOrder": 5,
           "order": 92,
           "markedTeam": 1
@@ -169,8 +171,8 @@
           "name": "Possession",
           "competitorId": 20475,
           "isMajor": true,
-          "value": "46%",
-          "valuePercentage": 0.46,
+          "value": "45%",
+          "valuePercentage": 0.45,
           "isPrimary": true,
           "order": 0,
           "markedTeam": 1,
@@ -183,8 +185,8 @@
           "categoryId": 46,
           "categoryName": "Shots",
           "isMajor": true,
-          "value": "0",
-          "valuePercentage": 0.0,
+          "value": "1",
+          "valuePercentage": 0.5,
           "categoryOrder": 1,
           "order": 2,
           "isTop": true
@@ -196,8 +198,8 @@
           "categoryId": 46,
           "categoryName": "Shots",
           "isMajor": true,
-          "value": "0",
-          "valuePercentage": 0.0,
+          "value": "1",
+          "valuePercentage": 0.5,
           "categoryOrder": 1,
           "order": 3,
           "isTop": true
@@ -206,8 +208,8 @@
           "id": 8,
           "name": "Corners",
           "competitorId": 20475,
-          "value": "0",
-          "valuePercentage": 0.0,
+          "value": "2",
+          "valuePercentage": 0.29,
           "order": 5,
           "markedTeam": 1,
           "isTop": true
@@ -227,18 +229,19 @@
           "competitorId": 20475,
           "categoryId": 50,
           "categoryName": "Discipline",
-          "value": "0",
-          "valuePercentage": 0.0,
+          "value": "1",
+          "valuePercentage": 1.0,
           "categoryOrder": 5,
           "order": 9,
+          "markedTeam": 1,
           "isTop": true
         },
         {
           "id": 11,
           "name": "Attacks",
           "competitorId": 20475,
-          "value": "69",
-          "valuePercentage": 0.48,
+          "value": "144",
+          "valuePercentage": 0.49,
           "order": 10,
           "markedTeam": 1,
           "isTop": true
@@ -257,8 +260,8 @@
           "competitorId": 20475,
           "categoryId": 47,
           "categoryName": "Passes",
-          "value": "15",
-          "valuePercentage": 0.62,
+          "value": "19",
+          "valuePercentage": 0.53,
           "categoryOrder": 2,
           "order": 38,
           "markedTeam": 2
@@ -269,8 +272,8 @@
           "competitorId": 20475,
           "categoryId": 47,
           "categoryName": "Passes",
-          "value": "3",
-          "valuePercentage": 0.75,
+          "value": "8",
+          "valuePercentage": 0.73,
           "categoryOrder": 2,
           "order": 42,
           "markedTeam": 2
@@ -281,8 +284,8 @@
           "competitorId": 20475,
           "categoryId": 50,
           "categoryName": "Discipline",
-          "value": "1",
-          "valuePercentage": 1.0,
+          "value": "4",
+          "valuePercentage": 0.8,
           "categoryOrder": 5,
           "order": 92,
           "markedTeam": 1
@@ -575,6 +578,11 @@
       "form": {
         "home": [
           {
+            "result": "W",
+            "opponent": "Dayrout",
+            "score": "3 - 2"
+          },
+          {
             "result": "D",
             "opponent": "Ismaily",
             "score": "1 - 1"
@@ -593,14 +601,14 @@
             "result": "L",
             "opponent": "Al Nasr Cairo",
             "score": "0 - 1"
-          },
-          {
-            "result": "W",
-            "opponent": "Egypt Telecom",
-            "score": "1 - 2"
           }
         ],
         "away": [
+          {
+            "result": "L",
+            "opponent": "Team FC",
+            "score": "3 - 2"
+          },
           {
             "result": "L",
             "opponent": "Al Tersana",
@@ -620,11 +628,6 @@
             "result": "L",
             "opponent": "Baladiyet El Mahallah",
             "score": "1 - 0"
-          },
-          {
-            "result": "L",
-            "opponent": "El Dakhleya FC",
-            "score": "1 - 3"
           }
         ]
       },

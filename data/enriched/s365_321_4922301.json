@@ -9,7 +9,7 @@
       "game_id": 4922301,
       "competition_id": 321,
       "competition": "International, Club Friendlies",
-      "status": "Scheduled",
+      "status": "Postponed",
       "scores": {
         "home": -1.0,
         "away": -1.0,
@@ -34,35 +34,14 @@
             "shortName": "Current",
             "homeCompetitorScore": -1.0,
             "awayCompetitorScore": -1.0,
-            "isCurrent": true
+            "isCurrent": true,
+            "isEnded": true
           }
         ]
       },
       "statistics": [],
       "lineups": {},
-      "members": [
-        {
-          "competitorId": 1260,
-          "id": 608283,
-          "athleteId": 15157,
-          "name": "Jesús Medina",
-          "shortName": "Medina",
-          "jerseyNumber": 28,
-          "nameForURL": "j.-maldonado",
-          "imageVersion": 30,
-          "createdAt": "2015-01-16T22:03:02.45"
-        },
-        {
-          "competitorId": 1260,
-          "id": 76146394,
-          "athleteId": 9662,
-          "name": "João Pedro Galvão",
-          "shortName": "Galvão",
-          "jerseyNumber": 9,
-          "nameForURL": "joao-pedro-galvao",
-          "imageVersion": 27
-        }
-      ],
+      "members": [],
       "home_competitor": {
         "id": 1260,
         "name": "Atlético San Luis",
@@ -81,7 +60,7 @@
         "name": "Estadio Libertad Financiera",
         "shortName": "estadio-libertad-financiera"
       },
-      "has_stats": true,
+      "has_stats": false,
       "has_lineups": false
     }
   }

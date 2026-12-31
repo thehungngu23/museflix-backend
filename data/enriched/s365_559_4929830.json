@@ -9,32 +9,35 @@
       "game_id": 4929830,
       "competition_id": 559,
       "competition": "Libya, Premier League",
-      "status": "Scheduled",
+      "status": "Ended",
       "scores": {
-        "home": -1.0,
-        "away": -1.0,
+        "home": 1.0,
+        "away": 1.0,
         "stages": [
           {
             "id": 7,
             "name": "Halftime",
             "shortName": "HT",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 0.0,
+            "awayCompetitorScore": 1.0,
+            "isEnded": true
           },
           {
             "id": 9,
             "name": "End of 90 Minutes",
             "shortName": "90 Min.",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 1.0,
+            "awayCompetitorScore": 1.0,
+            "isEnded": true
           },
           {
             "id": 1,
             "name": "Current",
             "shortName": "Current",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0,
-            "isCurrent": true
+            "homeCompetitorScore": 1.0,
+            "awayCompetitorScore": 1.0,
+            "isCurrent": true,
+            "isEnded": true
           }
         ]
       },
@@ -180,6 +183,17 @@
           },
           {
             "pos": 8,
+            "team": "Assabah Club",
+            "teamId": 93004,
+            "played": 10,
+            "won": 2,
+            "drawn": 2,
+            "lost": 6,
+            "gd": -3.0,
+            "points": 8.0
+          },
+          {
+            "pos": 9,
             "team": "Al Watan",
             "teamId": 85565,
             "played": 9,
@@ -188,17 +202,6 @@
             "lost": 5,
             "gd": -6.0,
             "points": 8.0
-          },
-          {
-            "pos": 9,
-            "team": "Assabah Club",
-            "teamId": 93004,
-            "played": 9,
-            "won": 2,
-            "drawn": 1,
-            "lost": 6,
-            "gd": -3.0,
-            "points": 7.0
           },
           {
             "pos": 10,
@@ -213,6 +216,17 @@
           },
           {
             "pos": 11,
+            "team": "Al Shomooa SC",
+            "teamId": 93008,
+            "played": 9,
+            "won": 1,
+            "drawn": 3,
+            "lost": 5,
+            "gd": -5.0,
+            "points": 6.0
+          },
+          {
+            "pos": 12,
             "team": "Al-Magd",
             "teamId": 85562,
             "played": 8,
@@ -220,17 +234,6 @@
             "drawn": 2,
             "lost": 5,
             "gd": -4.0,
-            "points": 5.0
-          },
-          {
-            "pos": 12,
-            "team": "Al Shomooa SC",
-            "teamId": 93008,
-            "played": 8,
-            "won": 1,
-            "drawn": 2,
-            "lost": 5,
-            "gd": -5.0,
             "points": 5.0
           },
           {
@@ -257,6 +260,17 @@
           },
           {
             "pos": 1,
+            "team": "Al Ahli Benghazi",
+            "teamId": 8320,
+            "played": 10,
+            "won": 8,
+            "drawn": 2,
+            "lost": 0,
+            "gd": 11.0,
+            "points": 26.0
+          },
+          {
+            "pos": 2,
             "team": "Military Union SC",
             "teamId": 93009,
             "played": 9,
@@ -267,36 +281,25 @@
             "points": 25.0
           },
           {
-            "pos": 2,
-            "team": "Al Ahli Benghazi",
-            "teamId": 8320,
-            "played": 9,
-            "won": 7,
-            "drawn": 2,
-            "lost": 0,
-            "gd": 10.0,
-            "points": 23.0
-          },
-          {
             "pos": 3,
             "team": "Tahaddy Benghazi",
             "teamId": 8268,
             "played": 10,
-            "won": 5,
+            "won": 6,
             "drawn": 3,
-            "lost": 2,
-            "gd": 5.0,
-            "points": 18.0
+            "lost": 1,
+            "gd": 8.0,
+            "points": 21.0
           },
           {
             "pos": 4,
             "team": "Hilal Benghazi",
             "teamId": 8263,
-            "played": 9,
+            "played": 10,
             "won": 4,
             "drawn": 4,
-            "lost": 1,
-            "gd": 8.0,
+            "lost": 2,
+            "gd": 7.0,
             "points": 16.0
           },
           {
@@ -371,21 +374,21 @@
             "teamId": 98022,
             "played": 10,
             "won": 2,
-            "drawn": 3,
-            "lost": 5,
-            "gd": -6.0,
-            "points": 9.0
+            "drawn": 2,
+            "lost": 6,
+            "gd": -7.0,
+            "points": 8.0
           },
           {
             "pos": 12,
-            "team": "Khaleej Sirte",
-            "teamId": 8318,
+            "team": "Al Sadaqa",
+            "teamId": 55471,
             "played": 10,
-            "won": 1,
-            "drawn": 4,
-            "lost": 5,
-            "gd": -7.0,
-            "points": 7.0
+            "won": 2,
+            "drawn": 2,
+            "lost": 6,
+            "gd": -13.0,
+            "points": 8.0
           },
           {
             "pos": 13,
@@ -400,19 +403,24 @@
           },
           {
             "pos": 14,
-            "team": "Al Sadaqa",
-            "teamId": 55471,
+            "team": "Khaleej Sirte",
+            "teamId": 8318,
             "played": 10,
-            "won": 1,
-            "drawn": 3,
+            "won": 0,
+            "drawn": 4,
             "lost": 6,
-            "gd": -14.0,
-            "points": 6.0
+            "gd": -10.0,
+            "points": 4.0
           }
         ]
       },
       "form": {
         "home": [
+          {
+            "result": "D",
+            "opponent": "Assabah Club",
+            "score": "1 - 1"
+          },
           {
             "result": "D",
             "opponent": "Al Bashaer",
@@ -432,14 +440,14 @@
             "result": "L",
             "opponent": "Olympic Zawiya",
             "score": "1 - 2"
-          },
-          {
-            "result": "L",
-            "opponent": "Al Madina",
-            "score": "3 - 1"
           }
         ],
         "away": [
+          {
+            "result": "D",
+            "opponent": "Al Shomooa SC",
+            "score": "1 - 1"
+          },
           {
             "result": "L",
             "opponent": "Al Ittihad",
@@ -459,11 +467,6 @@
             "result": "L",
             "opponent": "Al Ahli Tripoli",
             "score": "1 - 2"
-          },
-          {
-            "result": "L",
-            "opponent": "Al Watan",
-            "score": "1 - 0"
           }
         ]
       },
@@ -472,9 +475,11 @@
         "id": 8070,
         "name": "9 July Stadium",
         "shortName": "9-july-stadium",
-        "capacity": 16000
+        "capacity": 16000,
+        "country": 161,
+        "countryCode": "LY"
       },
-      "has_stats": true,
+      "has_stats": false,
       "has_lineups": false
     }
   }

@@ -9,7 +9,7 @@
       "game_id": 4932138,
       "competition_id": 5481,
       "competition": "Sudan, Premier League",
-      "status": "Final Result Only",
+      "status": "Scheduled",
       "scores": {
         "home": -1.0,
         "away": -1.0,
@@ -34,8 +34,7 @@
             "shortName": "Current",
             "homeCompetitorScore": -1.0,
             "awayCompetitorScore": -1.0,
-            "isCurrent": true,
-            "isEnded": true
+            "isCurrent": true
           }
         ]
       },
@@ -115,6 +114,17 @@
           },
           {
             "pos": 2,
+            "team": "Kober Khartoum",
+            "teamId": 51279,
+            "played": 8,
+            "won": 5,
+            "drawn": 2,
+            "lost": 1,
+            "gd": 14.0,
+            "points": 17.0
+          },
+          {
+            "pos": 3,
             "team": "Merreikh Al Sudan",
             "teamId": 15877,
             "played": 8,
@@ -125,26 +135,15 @@
             "points": 16.0
           },
           {
-            "pos": 3,
+            "pos": 4,
             "team": "Al Nasir Omdurman",
             "teamId": 99106,
-            "played": 7,
+            "played": 8,
             "won": 5,
             "drawn": 1,
-            "lost": 1,
-            "gd": 10.0,
+            "lost": 2,
+            "gd": 9.0,
             "points": 16.0
-          },
-          {
-            "pos": 4,
-            "team": "Kober Khartoum",
-            "teamId": 51279,
-            "played": 7,
-            "won": 4,
-            "drawn": 2,
-            "lost": 1,
-            "gd": 13.0,
-            "points": 14.0
           },
           {
             "pos": 5,
@@ -532,7 +531,7 @@
         "country": 130,
         "countryCode": "sd"
       },
-      "has_stats": false,
+      "has_stats": true,
       "has_lineups": false
     }
   }

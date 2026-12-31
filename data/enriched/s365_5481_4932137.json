@@ -9,31 +9,33 @@
       "game_id": 4932137,
       "competition_id": 5481,
       "competition": "Sudan, Premier League",
-      "status": "Final Result Only",
+      "status": "Ended",
       "scores": {
-        "home": -1.0,
-        "away": -1.0,
+        "home": 1.0,
+        "away": 2.0,
         "stages": [
           {
             "id": 7,
             "name": "Halftime",
             "shortName": "HT",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 1.0,
+            "awayCompetitorScore": 0.0,
+            "isEnded": true
           },
           {
             "id": 9,
             "name": "End of 90 Minutes",
             "shortName": "90 Min.",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 1.0,
+            "awayCompetitorScore": 2.0,
+            "isEnded": true
           },
           {
             "id": 1,
             "name": "Current",
             "shortName": "Current",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0,
+            "homeCompetitorScore": 1.0,
+            "awayCompetitorScore": 2.0,
             "isCurrent": true,
             "isEnded": true
           }
@@ -115,6 +117,17 @@
           },
           {
             "pos": 2,
+            "team": "Kober Khartoum",
+            "teamId": 51279,
+            "played": 8,
+            "won": 5,
+            "drawn": 2,
+            "lost": 1,
+            "gd": 14.0,
+            "points": 17.0
+          },
+          {
+            "pos": 3,
             "team": "Merreikh Al Sudan",
             "teamId": 15877,
             "played": 8,
@@ -125,26 +138,15 @@
             "points": 16.0
           },
           {
-            "pos": 3,
+            "pos": 4,
             "team": "Al Nasir Omdurman",
             "teamId": 99106,
-            "played": 7,
+            "played": 8,
             "won": 5,
             "drawn": 1,
-            "lost": 1,
-            "gd": 10.0,
+            "lost": 2,
+            "gd": 9.0,
             "points": 16.0
-          },
-          {
-            "pos": 4,
-            "team": "Kober Khartoum",
-            "teamId": 51279,
-            "played": 7,
-            "won": 4,
-            "drawn": 2,
-            "lost": 1,
-            "gd": 13.0,
-            "points": 14.0
           },
           {
             "pos": 5,
@@ -470,6 +472,11 @@
       "form": {
         "home": [
           {
+            "result": "L",
+            "opponent": "Kober Khartoum",
+            "score": "1 - 2"
+          },
+          {
             "result": "W",
             "opponent": "Hay Al Wadi",
             "score": "2 - 0"
@@ -488,14 +495,14 @@
             "result": "W",
             "opponent": "Haidob Al Nuhod",
             "score": "5 - 0"
-          },
-          {
-            "result": "W",
-            "opponent": "Ahli Khartoum",
-            "score": "2 - 1"
           }
         ],
         "away": [
+          {
+            "result": "W",
+            "opponent": "Al Nasir Omdurman",
+            "score": "1 - 2"
+          },
           {
             "result": "W",
             "opponent": "Ahli Khartoum",
@@ -515,11 +522,6 @@
             "result": "W",
             "opponent": "Al Fjer Football Club",
             "score": "3 - 0"
-          },
-          {
-            "result": "D",
-            "opponent": "Hay Al Wadi",
-            "score": "1 - 1"
           }
         ]
       },

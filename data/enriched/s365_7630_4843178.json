@@ -9,32 +9,35 @@
       "game_id": 4843178,
       "competition_id": 7630,
       "competition": "USA, NCAA Basketball",
-      "status": "Scheduled",
+      "status": "Just Ended",
       "scores": {
-        "home": -1.0,
-        "away": -1.0,
+        "home": 83.0,
+        "away": 65.0,
         "stages": [
           {
             "id": 17,
             "name": "1st Half",
             "shortName": "1st",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 38.0,
+            "awayCompetitorScore": 38.0,
+            "isEnded": true
           },
           {
             "id": 19,
             "name": "2nd Half",
             "shortName": "2nd",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 45.0,
+            "awayCompetitorScore": 27.0,
+            "isEnded": true
           },
           {
             "id": 22,
             "name": "Current Score",
             "shortName": "Score",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0,
-            "isCurrent": true
+            "homeCompetitorScore": 83.0,
+            "awayCompetitorScore": 65.0,
+            "isCurrent": true,
+            "isEnded": true
           }
         ]
       },
@@ -46,7 +49,7 @@
         "name": "North Dakota State",
         "record": {
           "loses": 12,
-          "wins": 5
+          "wins": 6
         }
       },
       "away_competitor": {
@@ -56,240 +59,7 @@
       },
       "standings": null,
       "form": null,
-      "last_lineups": {
-        "home": [
-          {
-            "name": "Andy Stefonowicz",
-            "jerseyNumber": 5,
-            "starter": true,
-            "competitorId": 6858
-          },
-          {
-            "name": "Jaziah Harper",
-            "jerseyNumber": 14,
-            "starter": true,
-            "competitorId": 6858
-          },
-          {
-            "name": "Riley Massey",
-            "jerseyNumber": 2,
-            "starter": true,
-            "competitorId": 6858
-          },
-          {
-            "name": "Andrew Nagy",
-            "jerseyNumber": 44,
-            "starter": true,
-            "competitorId": 6858
-          },
-          {
-            "name": "Melvin Bell",
-            "jerseyNumber": 1,
-            "starter": true,
-            "competitorId": 6858
-          },
-          {
-            "name": "Colin Stack",
-            "jerseyNumber": 35,
-            "starter": false,
-            "competitorId": 6858
-          },
-          {
-            "name": "Kaden Tate",
-            "jerseyNumber": 3,
-            "starter": false,
-            "competitorId": 6858
-          },
-          {
-            "name": "Karl Poom",
-            "jerseyNumber": 23,
-            "starter": false,
-            "competitorId": 6858
-          },
-          {
-            "name": "Carson Smith",
-            "jerseyNumber": 7,
-            "starter": false,
-            "competitorId": 6858
-          },
-          {
-            "name": "Amir Danforth",
-            "jerseyNumber": 13,
-            "starter": false,
-            "competitorId": 6858
-          },
-          {
-            "name": "Chance Schoenfeld",
-            "jerseyNumber": 12,
-            "starter": false,
-            "competitorId": 6858
-          },
-          {
-            "name": "Max Iversen",
-            "jerseyNumber": 4,
-            "starter": false,
-            "competitorId": 6858
-          },
-          {
-            "name": "Santiago Paz Vazquez",
-            "jerseyNumber": 30,
-            "starter": false,
-            "competitorId": 6858
-          },
-          {
-            "name": "Oliver Junker",
-            "jerseyNumber": 22,
-            "starter": false,
-            "competitorId": 6858
-          },
-          {
-            "name": "Rob Diaz",
-            "jerseyNumber": 0,
-            "starter": false,
-            "competitorId": 6858
-          },
-          {
-            "name": "Jack Robison",
-            "jerseyNumber": 11,
-            "starter": false,
-            "competitorId": 6858
-          }
-        ],
-        "away": [
-          {
-            "name": "Brooks Kissinger",
-            "jerseyNumber": 10,
-            "starter": true,
-            "competitorId": 92755
-          },
-          {
-            "name": "Dane Jacobsen",
-            "jerseyNumber": 2,
-            "starter": true,
-            "competitorId": 92755
-          },
-          {
-            "name": "Jaxon Stueve",
-            "jerseyNumber": 14,
-            "starter": true,
-            "competitorId": 92755
-          },
-          {
-            "name": "Logan Wilson",
-            "jerseyNumber": 11,
-            "starter": true,
-            "competitorId": 92755
-          },
-          {
-            "name": "Tate Odvody",
-            "jerseyNumber": 33,
-            "starter": true,
-            "competitorId": 92755
-          },
-          {
-            "name": "Ki Blanchat",
-            "jerseyNumber": 12,
-            "starter": false,
-            "competitorId": 92755
-          },
-          {
-            "name": "Jacob Kober",
-            "jerseyNumber": 21,
-            "starter": false,
-            "competitorId": 92755
-          },
-          {
-            "name": "Jace Nelson",
-            "jerseyNumber": 44,
-            "starter": false,
-            "competitorId": 92755
-          },
-          {
-            "name": "Jerry Ingison",
-            "jerseyNumber": 22,
-            "starter": false,
-            "competitorId": 92755
-          },
-          {
-            "name": "Brandt Van Dyke",
-            "jerseyNumber": 30,
-            "starter": false,
-            "competitorId": 92755
-          },
-          {
-            "name": "Nathan Lindesmith",
-            "jerseyNumber": 0,
-            "starter": false,
-            "competitorId": 92755
-          },
-          {
-            "name": "Tyler Harre",
-            "jerseyNumber": 34,
-            "starter": false,
-            "competitorId": 92755
-          },
-          {
-            "name": "MJ Wragge",
-            "jerseyNumber": 5,
-            "starter": false,
-            "competitorId": 92755
-          },
-          {
-            "name": "Garret Johnson",
-            "jerseyNumber": 20,
-            "starter": false,
-            "competitorId": 92755
-          },
-          {
-            "name": "Luka Kokochashvili",
-            "jerseyNumber": 0,
-            "starter": false,
-            "competitorId": 92755
-          },
-          {
-            "name": "Hayden Frank",
-            "jerseyNumber": 24,
-            "starter": false,
-            "competitorId": 92755
-          },
-          {
-            "name": "Eli Nordling",
-            "jerseyNumber": 0,
-            "starter": false,
-            "competitorId": 92755
-          },
-          {
-            "name": "Zac Kulus",
-            "jerseyNumber": 4,
-            "starter": false,
-            "competitorId": 92755
-          },
-          {
-            "name": "Jacob Duitsman",
-            "jerseyNumber": 3,
-            "starter": false,
-            "competitorId": 92755
-          },
-          {
-            "name": "Peyton Brown",
-            "jerseyNumber": 50,
-            "starter": false,
-            "competitorId": 92755
-          },
-          {
-            "name": "MJ Coffey",
-            "jerseyNumber": 0,
-            "starter": false,
-            "competitorId": 92755
-          },
-          {
-            "name": "Garrett Grandgennett",
-            "jerseyNumber": 0,
-            "starter": false,
-            "competitorId": 92755
-          }
-        ]
-      },
+      "last_lineups": null,
       "venue": {
         "id": 0,
         "name": "Scheels Center",

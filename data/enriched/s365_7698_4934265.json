@@ -9,32 +9,35 @@
       "game_id": 4934265,
       "competition_id": 7698,
       "competition": "Israel, Division 4 - Regular Season",
-      "status": "Scheduled",
+      "status": "Ended",
       "scores": {
-        "home": -1.0,
-        "away": -1.0,
+        "home": 2.0,
+        "away": 1.0,
         "stages": [
           {
             "id": 7,
             "name": "Halftime",
             "shortName": "HT",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 0.0,
+            "awayCompetitorScore": 0.0,
+            "isEnded": true
           },
           {
             "id": 9,
             "name": "End of 90 Minutes",
             "shortName": "90 Min.",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 2.0,
+            "awayCompetitorScore": 1.0,
+            "isEnded": true
           },
           {
             "id": 1,
             "name": "Current",
             "shortName": "Current",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0,
-            "isCurrent": true
+            "homeCompetitorScore": 2.0,
+            "awayCompetitorScore": 1.0,
+            "isCurrent": true,
+            "isEnded": true
           }
         ]
       },
@@ -105,56 +108,56 @@
             "pos": 1,
             "team": "Amishav Petah Tikva",
             "teamId": 625,
-            "played": 15,
-            "won": 11,
+            "played": 16,
+            "won": 12,
             "drawn": 2,
             "lost": 2,
-            "gd": 18.0,
-            "points": 35.0
+            "gd": 26.0,
+            "points": 38.0
           },
           {
             "pos": 2,
             "team": "Bnei Yehod",
             "teamId": 8131,
-            "played": 15,
-            "won": 10,
+            "played": 16,
+            "won": 11,
             "drawn": 2,
             "lost": 3,
-            "gd": 10.0,
-            "points": 32.0
+            "gd": 12.0,
+            "points": 35.0
           },
           {
             "pos": 3,
-            "team": "Ironi Bet Dagan",
-            "teamId": 8132,
-            "played": 15,
-            "won": 9,
-            "drawn": 4,
-            "lost": 2,
-            "gd": 19.0,
-            "points": 31.0
+            "team": "Beitar Tel Aviv Holon F.C.",
+            "teamId": 588,
+            "played": 16,
+            "won": 11,
+            "drawn": 1,
+            "lost": 4,
+            "gd": 15.0,
+            "points": 34.0
           },
           {
             "pos": 4,
-            "team": "Beitar Tel Aviv Holon F.C.",
-            "teamId": 588,
-            "played": 15,
+            "team": "Hapoel Kafr Qasim",
+            "teamId": 7874,
+            "played": 16,
             "won": 10,
-            "drawn": 1,
-            "lost": 4,
-            "gd": 12.0,
-            "points": 31.0
+            "drawn": 3,
+            "lost": 3,
+            "gd": 20.0,
+            "points": 33.0
           },
           {
             "pos": 5,
-            "team": "Hapoel Kafr Qasim",
-            "teamId": 7874,
-            "played": 15,
+            "team": "Ironi Bet Dagan",
+            "teamId": 8132,
+            "played": 16,
             "won": 9,
-            "drawn": 3,
+            "drawn": 4,
             "lost": 3,
-            "gd": 19.0,
-            "points": 30.0
+            "gd": 16.0,
+            "points": 31.0
           },
           {
             "pos": 6,
@@ -193,11 +196,11 @@
             "pos": 9,
             "team": "Hapoel Lod",
             "teamId": 50042,
-            "played": 15,
+            "played": 16,
             "won": 4,
             "drawn": 5,
-            "lost": 6,
-            "gd": -7.0,
+            "lost": 7,
+            "gd": -15.0,
             "points": 17.0
           },
           {
@@ -248,22 +251,22 @@
             "pos": 14,
             "team": "Beitar Kfar Saba FC",
             "teamId": 617,
-            "played": 15,
+            "played": 16,
             "won": 4,
             "drawn": 1,
-            "lost": 10,
-            "gd": -10.0,
+            "lost": 11,
+            "gd": -12.0,
             "points": 13.0
           },
           {
             "pos": 15,
             "team": "Bnei Jaljulia",
             "teamId": 7948,
-            "played": 15,
+            "played": 16,
             "won": 3,
             "drawn": 2,
-            "lost": 10,
-            "gd": -17.0,
+            "lost": 11,
+            "gd": -18.0,
             "points": 11.0
           },
           {
@@ -281,110 +284,110 @@
             "pos": 1,
             "team": "MS Shikun HaMizrah",
             "teamId": 7957,
-            "played": 15,
+            "played": 16,
             "won": 12,
             "drawn": 2,
-            "lost": 1,
-            "gd": 36.0,
+            "lost": 2,
+            "gd": 35.0,
             "points": 38.0
           },
           {
             "pos": 2,
             "team": "M.S Ramla",
             "teamId": 54479,
-            "played": 15,
-            "won": 11,
+            "played": 16,
+            "won": 12,
             "drawn": 1,
             "lost": 3,
-            "gd": 24.0,
-            "points": 34.0
+            "gd": 25.0,
+            "points": 37.0
           },
           {
             "pos": 3,
             "team": "Maccabi Bnei Eilat",
             "teamId": 7757,
-            "played": 13,
+            "played": 14,
             "won": 10,
-            "drawn": 2,
+            "drawn": 3,
             "lost": 1,
             "gd": 23.0,
-            "points": 32.0
+            "points": 33.0
           },
           {
             "pos": 4,
             "team": "Ironi Ashkelon",
             "teamId": 589,
-            "played": 15,
+            "played": 16,
             "won": 9,
-            "drawn": 3,
+            "drawn": 4,
             "lost": 3,
             "gd": 19.0,
-            "points": 30.0
+            "points": 31.0
           },
           {
             "pos": 5,
             "team": "Maccabi Ironi Netivot",
             "teamId": 621,
-            "played": 14,
-            "won": 8,
+            "played": 15,
+            "won": 9,
             "drawn": 3,
             "lost": 3,
-            "gd": 12.0,
-            "points": 27.0
+            "gd": 13.0,
+            "points": 30.0
           },
           {
             "pos": 6,
-            "team": "Hapoel Bnei Ashdod",
-            "teamId": 27402,
-            "played": 15,
-            "won": 7,
-            "drawn": 3,
-            "lost": 5,
-            "gd": -4.0,
-            "points": 24.0
+            "team": "SC Arad",
+            "teamId": 9888,
+            "played": 14,
+            "won": 8,
+            "drawn": 2,
+            "lost": 4,
+            "gd": 13.0,
+            "points": 26.0
           },
           {
             "pos": 7,
-            "team": "SC Arad",
-            "teamId": 9888,
-            "played": 13,
-            "won": 7,
+            "team": "Hapoel Segev Shalom",
+            "teamId": 7945,
+            "played": 16,
+            "won": 8,
             "drawn": 2,
-            "lost": 4,
-            "gd": 12.0,
-            "points": 23.0
+            "lost": 6,
+            "gd": 4.0,
+            "points": 26.0
           },
           {
             "pos": 8,
-            "team": "Hapoel Segev Shalom",
-            "teamId": 7945,
-            "played": 15,
+            "team": "Hapoel Bnei Ashdod",
+            "teamId": 27402,
+            "played": 16,
             "won": 7,
-            "drawn": 2,
-            "lost": 6,
-            "gd": 3.0,
-            "points": 23.0
+            "drawn": 4,
+            "lost": 5,
+            "gd": -4.0,
+            "points": 25.0
           },
           {
             "pos": 9,
             "team": "Hapoel Yeruham",
             "teamId": 10447,
-            "played": 14,
+            "played": 15,
             "won": 5,
-            "drawn": 3,
+            "drawn": 4,
             "lost": 6,
             "gd": -8.0,
-            "points": 18.0
+            "points": 19.0
           },
           {
             "pos": 10,
             "team": "Beitar Mevaseret Zion",
             "teamId": 98066,
-            "played": 15,
+            "played": 16,
             "won": 3,
             "drawn": 4,
-            "lost": 8,
-            "gd": -7.0,
+            "lost": 9,
+            "gd": -8.0,
             "points": 13.0
           },
           {
@@ -402,44 +405,44 @@
             "pos": 12,
             "team": "Hapoel Bnei Kuseife",
             "teamId": 22845,
-            "played": 13,
+            "played": 14,
             "won": 3,
             "drawn": 3,
-            "lost": 7,
-            "gd": -20.0,
+            "lost": 8,
+            "gd": -21.0,
             "points": 12.0
           },
           {
             "pos": 13,
             "team": "Beitar Ironi Kiryat Gat",
             "teamId": 45636,
-            "played": 14,
-            "won": 2,
+            "played": 15,
+            "won": 3,
             "drawn": 3,
             "lost": 9,
-            "gd": -27.0,
-            "points": 9.0
+            "gd": -26.0,
+            "points": 12.0
           },
           {
             "pos": 14,
             "team": "Maccabi Ashkelon",
             "teamId": 54397,
-            "played": 13,
+            "played": 14,
             "won": 2,
             "drawn": 1,
-            "lost": 10,
-            "gd": -12.0,
+            "lost": 11,
+            "gd": -13.0,
             "points": 7.0
           },
           {
             "pos": 15,
             "team": "Maccabi Beer Sheva",
             "teamId": 619,
-            "played": 15,
+            "played": 16,
             "won": 1,
             "drawn": 4,
-            "lost": 10,
-            "gd": -21.0,
+            "lost": 11,
+            "gd": -22.0,
             "points": 7.0
           },
           {
@@ -810,6 +813,11 @@
       "form": {
         "home": [
           {
+            "result": "W",
+            "opponent": "Bnei Jaljulia",
+            "score": "2 - 1"
+          },
+          {
             "result": "L",
             "opponent": "Beitar Tel Aviv Holon F.C.",
             "score": "0 - 1"
@@ -828,14 +836,14 @@
             "result": "L",
             "opponent": "Bnei Yehod",
             "score": "1 - 0"
-          },
-          {
-            "result": "W",
-            "opponent": "Hapoel Kiryat Ono",
-            "score": "4 - 0"
           }
         ],
         "away": [
+          {
+            "result": "L",
+            "opponent": "Hapoel Kafr Qasim",
+            "score": "2 - 1"
+          },
           {
             "result": "L",
             "opponent": "Maccabi Ramat Hasharon",
@@ -855,17 +863,12 @@
             "result": "W",
             "opponent": "Bnei Jaffa",
             "score": "2 - 1"
-          },
-          {
-            "result": "W",
-            "opponent": "Hakoah Amidar Ramat Gan F.C.",
-            "score": "0 - 1"
           }
         ]
       },
       "last_lineups": null,
       "venue": null,
-      "has_stats": true,
+      "has_stats": false,
       "has_lineups": false
     }
   }

@@ -9,46 +9,51 @@
       "game_id": 4851799,
       "competition_id": 5623,
       "competition": "USA, NBA G League - Regular Season",
-      "status": "Scheduled",
+      "status": "Q4",
       "scores": {
-        "home": -1.0,
-        "away": -1.0,
+        "home": 86.0,
+        "away": 109.0,
         "stages": [
           {
             "id": 16,
             "name": "Q1",
             "shortName": "Q1",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 29.0,
+            "awayCompetitorScore": 24.0,
+            "isEnded": true
           },
           {
             "id": 17,
             "name": "Q2",
             "shortName": "Q2",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 31.0,
+            "awayCompetitorScore": 45.0,
+            "isEnded": true
           },
           {
             "id": 18,
             "name": "Q3",
             "shortName": "Q3",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 21.0,
+            "awayCompetitorScore": 32.0,
+            "isEnded": true
           },
           {
             "id": 19,
             "name": "Q4",
             "shortName": "Q4",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 5.0,
+            "awayCompetitorScore": 8.0,
+            "isLive": true
           },
           {
             "id": 22,
             "name": "Current Score",
             "shortName": "Score",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0,
-            "isCurrent": true
+            "homeCompetitorScore": 86.0,
+            "awayCompetitorScore": 109.0,
+            "isCurrent": true,
+            "isLive": true
           }
         ]
       },
@@ -108,14 +113,14 @@
         "rows": [
           {
             "pos": 1,
-            "team": "Delaware Blue Coats",
-            "teamId": 55072,
+            "team": "Maine Celtics",
+            "teamId": 17531,
             "played": 4,
             "won": 4,
             "drawn": 0,
             "lost": 0,
-            "gd": 67.0,
-            "points": 0.0
+            "gd": 76.0,
+            "points": 2.0
           },
           {
             "pos": 2,
@@ -130,28 +135,39 @@
           },
           {
             "pos": 3,
-            "team": "Maine Celtics",
-            "teamId": 17531,
-            "played": 3,
-            "won": 3,
+            "team": "Noblesville Boom",
+            "teamId": 17525,
+            "played": 5,
+            "won": 4,
             "drawn": 0,
-            "lost": 0,
-            "gd": 48.0,
-            "points": 0.0
+            "lost": 1,
+            "gd": 123.0,
+            "points": 2.0
           },
           {
             "pos": 4,
-            "team": "Noblesville Boom",
-            "teamId": 17525,
-            "played": 4,
-            "won": 3,
+            "team": "Delaware Blue Coats",
+            "teamId": 55072,
+            "played": 5,
+            "won": 4,
             "drawn": 0,
             "lost": 1,
-            "gd": 100.0,
-            "points": 0.0
+            "gd": 60.0,
+            "points": 1.0
           },
           {
             "pos": 5,
+            "team": "Cleveland Charge",
+            "teamId": 17537,
+            "played": 5,
+            "won": 3,
+            "drawn": 0,
+            "lost": 2,
+            "gd": 5.0,
+            "points": 2.0
+          },
+          {
+            "pos": 6,
             "team": "Windy City Bulls",
             "teamId": 44956,
             "played": 4,
@@ -159,17 +175,6 @@
             "drawn": 0,
             "lost": 2,
             "gd": -6.0,
-            "points": 0.0
-          },
-          {
-            "pos": 6,
-            "team": "Cleveland Charge",
-            "teamId": 17537,
-            "played": 4,
-            "won": 2,
-            "drawn": 0,
-            "lost": 2,
-            "gd": -2.0,
             "points": 0.0
           },
           {
@@ -187,12 +192,12 @@
             "pos": 8,
             "team": "Motor City Cruise",
             "teamId": 45026,
-            "played": 4,
+            "played": 5,
             "won": 2,
             "drawn": 0,
-            "lost": 2,
-            "gd": -55.0,
-            "points": 0.0
+            "lost": 3,
+            "gd": -83.0,
+            "points": 1.0
           },
           {
             "pos": 9,
@@ -242,12 +247,12 @@
             "pos": 13,
             "team": "Raptors 905",
             "teamId": 28175,
-            "played": 3,
+            "played": 4,
             "won": 1,
             "drawn": 0,
-            "lost": 2,
-            "gd": -6.0,
-            "points": 0.0
+            "lost": 3,
+            "gd": -29.0,
+            "points": 1.0
           },
           {
             "pos": 14,
@@ -317,17 +322,6 @@
           },
           {
             "pos": 4,
-            "team": "Sioux Falls Skyforce",
-            "teamId": 17523,
-            "played": 3,
-            "won": 2,
-            "drawn": 0,
-            "lost": 1,
-            "gd": -19.0,
-            "points": 0.0
-          },
-          {
-            "pos": 5,
             "team": "Stockton Kings",
             "teamId": 55088,
             "played": 5,
@@ -338,7 +332,7 @@
             "points": 0.0
           },
           {
-            "pos": 6,
+            "pos": 5,
             "team": "Memphis Hustle",
             "teamId": 50560,
             "played": 5,
@@ -349,7 +343,29 @@
             "points": 0.0
           },
           {
+            "pos": 6,
+            "team": "Rip City Remix",
+            "teamId": 78124,
+            "played": 4,
+            "won": 2,
+            "drawn": 0,
+            "lost": 2,
+            "gd": 6.0,
+            "points": 2.0
+          },
+          {
             "pos": 7,
+            "team": "Sioux Falls Skyforce",
+            "teamId": 17523,
+            "played": 4,
+            "won": 2,
+            "drawn": 0,
+            "lost": 2,
+            "gd": -26.0,
+            "points": 1.0
+          },
+          {
+            "pos": 8,
             "team": "Rio Grande Valley Vipers",
             "teamId": 46156,
             "played": 4,
@@ -360,7 +376,7 @@
             "points": 0.0
           },
           {
-            "pos": 8,
+            "pos": 9,
             "team": "Santa Cruz Warriors",
             "teamId": 17534,
             "played": 4,
@@ -371,7 +387,7 @@
             "points": 0.0
           },
           {
-            "pos": 9,
+            "pos": 10,
             "team": "Valley Suns",
             "teamId": 85331,
             "played": 4,
@@ -382,7 +398,7 @@
             "points": 0.0
           },
           {
-            "pos": 10,
+            "pos": 11,
             "team": "Iowa Wolves",
             "teamId": 50556,
             "played": 5,
@@ -390,17 +406,6 @@
             "drawn": 0,
             "lost": 3,
             "gd": -20.0,
-            "points": 0.0
-          },
-          {
-            "pos": 11,
-            "team": "Rip City Remix",
-            "teamId": 78124,
-            "played": 3,
-            "won": 1,
-            "drawn": 0,
-            "lost": 2,
-            "gd": -1.0,
             "points": 0.0
           },
           {
@@ -481,6 +486,11 @@
           {
             "result": "W",
             "opponent": "Motor City Cruise",
+            "score": "169 - 116"
+          },
+          {
+            "result": "W",
+            "opponent": "Motor City Cruise",
             "score": "139 - 108"
           },
           {
@@ -497,11 +507,6 @@
             "result": "L",
             "opponent": "Wisconsin Herd",
             "score": "128 - 126"
-          },
-          {
-            "result": "L",
-            "opponent": "Sioux Falls Skyforce",
-            "score": "127 - 133"
           }
         ]
       },

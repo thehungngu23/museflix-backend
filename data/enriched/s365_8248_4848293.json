@@ -9,38 +9,343 @@
       "game_id": 4848293,
       "competition_id": 8248,
       "competition": "Israel, Division 3",
-      "status": "Scheduled",
+      "status": "Ended",
       "scores": {
-        "home": -1.0,
-        "away": -1.0,
+        "home": 6.0,
+        "away": 1.0,
         "stages": [
           {
             "id": 7,
             "name": "Halftime",
             "shortName": "HT",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 2.0,
+            "awayCompetitorScore": 0.0,
+            "isEnded": true
           },
           {
             "id": 9,
             "name": "End of 90 Minutes",
             "shortName": "90 Min.",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 6.0,
+            "awayCompetitorScore": 1.0,
+            "isEnded": true
           },
           {
             "id": 1,
             "name": "Current",
             "shortName": "Current",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0,
-            "isCurrent": true
+            "homeCompetitorScore": 6.0,
+            "awayCompetitorScore": 1.0,
+            "isCurrent": true,
+            "isEnded": true
           }
         ]
       },
-      "statistics": [],
+      "statistics": [
+        {
+          "id": 10,
+          "name": "Possession",
+          "competitorId": 672,
+          "isMajor": true,
+          "value": "45%",
+          "valuePercentage": 0.45,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 3,
+          "name": "Total Shots",
+          "competitorId": 672,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "isMajor": true,
+          "value": "1",
+          "valuePercentage": 0.5,
+          "categoryOrder": 1,
+          "order": 2,
+          "isTop": true
+        },
+        {
+          "id": 4,
+          "name": "Shots On Target",
+          "competitorId": 672,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "isMajor": true,
+          "value": "1",
+          "valuePercentage": 1.0,
+          "categoryOrder": 1,
+          "order": 3,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Corners",
+          "competitorId": 672,
+          "value": "5",
+          "valuePercentage": 0.56,
+          "order": 5,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Offsides",
+          "competitorId": 672,
+          "value": "3",
+          "valuePercentage": 0.6,
+          "order": 7,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Red Cards",
+          "competitorId": 672,
+          "categoryId": 50,
+          "categoryName": "Discipline",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 5,
+          "order": 9,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Attacks",
+          "competitorId": 672,
+          "value": "101",
+          "valuePercentage": 0.5,
+          "order": 10,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 5,
+          "name": "Shots Off Target",
+          "competitorId": 672,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 1,
+          "order": 11,
+          "markedTeam": 2
+        },
+        {
+          "id": 13,
+          "name": "Free Kicks",
+          "competitorId": 672,
+          "value": "10",
+          "valuePercentage": 0.53,
+          "order": 15
+        },
+        {
+          "id": 15,
+          "name": "Throw-Ins",
+          "competitorId": 672,
+          "categoryId": 47,
+          "categoryName": "Passes",
+          "value": "14",
+          "valuePercentage": 0.45,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 2
+        },
+        {
+          "id": 14,
+          "name": "Goal Kicks",
+          "competitorId": 672,
+          "categoryId": 47,
+          "categoryName": "Passes",
+          "value": "8",
+          "valuePercentage": 0.53,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 1
+        },
+        {
+          "id": 1,
+          "name": "Yellow Cards",
+          "competitorId": 672,
+          "categoryId": 50,
+          "categoryName": "Discipline",
+          "value": "1",
+          "valuePercentage": 0.33,
+          "categoryOrder": 5,
+          "order": 92,
+          "markedTeam": 1
+        },
+        {
+          "id": 10,
+          "name": "Possession",
+          "competitorId": 27705,
+          "isMajor": true,
+          "value": "55%",
+          "valuePercentage": 0.55,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 3,
+          "name": "Total Shots",
+          "competitorId": 27705,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "isMajor": true,
+          "value": "1",
+          "valuePercentage": 0.5,
+          "categoryOrder": 1,
+          "order": 2,
+          "isTop": true
+        },
+        {
+          "id": 4,
+          "name": "Shots On Target",
+          "competitorId": 27705,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "isMajor": true,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 1,
+          "order": 3,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Corners",
+          "competitorId": 27705,
+          "value": "4",
+          "valuePercentage": 0.44,
+          "order": 5,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Offsides",
+          "competitorId": 27705,
+          "value": "2",
+          "valuePercentage": 0.4,
+          "order": 7,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Red Cards",
+          "competitorId": 27705,
+          "categoryId": 50,
+          "categoryName": "Discipline",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 5,
+          "order": 9,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Attacks",
+          "competitorId": 27705,
+          "value": "100",
+          "valuePercentage": 0.5,
+          "order": 10,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 5,
+          "name": "Shots Off Target",
+          "competitorId": 27705,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "value": "1",
+          "valuePercentage": 1.0,
+          "categoryOrder": 1,
+          "order": 11,
+          "markedTeam": 2
+        },
+        {
+          "id": 13,
+          "name": "Free Kicks",
+          "competitorId": 27705,
+          "value": "9",
+          "valuePercentage": 0.47,
+          "order": 15
+        },
+        {
+          "id": 15,
+          "name": "Throw-Ins",
+          "competitorId": 27705,
+          "categoryId": 47,
+          "categoryName": "Passes",
+          "value": "17",
+          "valuePercentage": 0.55,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 2
+        },
+        {
+          "id": 14,
+          "name": "Goal Kicks",
+          "competitorId": 27705,
+          "categoryId": 47,
+          "categoryName": "Passes",
+          "value": "7",
+          "valuePercentage": 0.47,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 1
+        },
+        {
+          "id": 1,
+          "name": "Yellow Cards",
+          "competitorId": 27705,
+          "categoryId": 50,
+          "categoryName": "Discipline",
+          "value": "2",
+          "valuePercentage": 0.67,
+          "categoryOrder": 5,
+          "order": 92,
+          "markedTeam": 1
+        }
+      ],
       "lineups": {},
-      "members": [],
+      "members": [
+        {
+          "competitorId": 672,
+          "id": 67527096,
+          "athleteId": 125747,
+          "name": "Bar Nawi",
+          "nameForURL": "bar-nawi",
+          "createdAt": "2022-12-13T10:11:29.57Z"
+        },
+        {
+          "competitorId": 672,
+          "id": 79544538,
+          "name": "Gil Hadad",
+          "nameForURL": "gil-hadad"
+        },
+        {
+          "competitorId": 672,
+          "id": 85121646,
+          "name": "Matan Schwartz",
+          "nameForURL": "matan-schwartz"
+        },
+        {
+          "competitorId": 27705,
+          "id": 81358939,
+          "name": "Yakir Zilberman",
+          "nameForURL": "yakir-zilberman"
+        }
+      ],
       "home_competitor": {
         "id": 672,
         "name": "MS Dimona",
@@ -160,23 +465,23 @@
             "pos": 6,
             "team": "Hapoel Migdal HaEmek",
             "teamId": 7897,
-            "played": 15,
-            "won": 6,
+            "played": 16,
+            "won": 7,
             "drawn": 7,
             "lost": 2,
-            "gd": 7.0,
-            "points": 25.0
+            "gd": 10.0,
+            "points": 28.0
           },
           {
             "pos": 7,
             "team": "Beitar Nahariya",
             "teamId": 661,
-            "played": 15,
-            "won": 7,
+            "played": 16,
+            "won": 8,
             "drawn": 3,
             "lost": 5,
-            "gd": 3.0,
-            "points": 24.0
+            "gd": 5.0,
+            "points": 27.0
           },
           {
             "pos": 8,
@@ -193,11 +498,11 @@
             "pos": 9,
             "team": "Hapoel Tirat HaCarmel",
             "teamId": 15540,
-            "played": 15,
+            "played": 16,
             "won": 5,
             "drawn": 3,
-            "lost": 7,
-            "gd": -7.0,
+            "lost": 8,
+            "gd": -10.0,
             "points": 18.0
           },
           {
@@ -226,11 +531,11 @@
             "pos": 12,
             "team": "Maccabi Nujidat",
             "teamId": 45616,
-            "played": 15,
+            "played": 16,
             "won": 4,
             "drawn": 2,
-            "lost": 9,
-            "gd": -6.0,
+            "lost": 10,
+            "gd": -8.0,
             "points": 14.0
           },
           {
@@ -290,6 +595,17 @@
           },
           {
             "pos": 1,
+            "team": "MS Dimona",
+            "teamId": 672,
+            "played": 17,
+            "won": 10,
+            "drawn": 2,
+            "lost": 5,
+            "gd": 14.0,
+            "points": 32.0
+          },
+          {
+            "pos": 2,
             "team": "Ironi Nir Ramat HaSharon",
             "teamId": 580,
             "played": 16,
@@ -298,17 +614,6 @@
             "lost": 1,
             "gd": 9.0,
             "points": 31.0
-          },
-          {
-            "pos": 2,
-            "team": "MS Dimona",
-            "teamId": 672,
-            "played": 16,
-            "won": 9,
-            "drawn": 2,
-            "lost": 5,
-            "gd": 9.0,
-            "points": 29.0
           },
           {
             "pos": 3,
@@ -323,6 +628,17 @@
           },
           {
             "pos": 4,
+            "team": "Hapoel Herzliya",
+            "teamId": 601,
+            "played": 17,
+            "won": 7,
+            "drawn": 7,
+            "lost": 3,
+            "gd": 1.0,
+            "points": 28.0
+          },
+          {
+            "pos": 5,
             "team": "SC Sderot",
             "teamId": 7968,
             "played": 16,
@@ -333,7 +649,7 @@
             "points": 27.0
           },
           {
-            "pos": 5,
+            "pos": 6,
             "team": "Hapoel Hadera",
             "teamId": 627,
             "played": 16,
@@ -342,17 +658,6 @@
             "lost": 3,
             "gd": 8.0,
             "points": 27.0
-          },
-          {
-            "pos": 6,
-            "team": "Maccabi Ironi Ashdod",
-            "teamId": 27705,
-            "played": 17,
-            "won": 6,
-            "drawn": 8,
-            "lost": 3,
-            "gd": 13.0,
-            "points": 26.0
           },
           {
             "pos": 7,
@@ -367,6 +672,28 @@
           },
           {
             "pos": 8,
+            "team": "Maccabi Ironi Ashdod",
+            "teamId": 27705,
+            "played": 18,
+            "won": 6,
+            "drawn": 8,
+            "lost": 4,
+            "gd": 8.0,
+            "points": 26.0
+          },
+          {
+            "pos": 9,
+            "team": "Ironi Bet Shemesh",
+            "teamId": 7969,
+            "played": 17,
+            "won": 7,
+            "drawn": 5,
+            "lost": 5,
+            "gd": 0.0,
+            "points": 26.0
+          },
+          {
+            "pos": 10,
             "team": "Hapoel Azur",
             "teamId": 660,
             "played": 16,
@@ -377,29 +704,29 @@
             "points": 25.0
           },
           {
-            "pos": 9,
-            "team": "Hapoel Herzliya",
-            "teamId": 601,
-            "played": 16,
-            "won": 6,
-            "drawn": 7,
-            "lost": 3,
-            "gd": -3.0,
-            "points": 25.0
-          },
-          {
-            "pos": 10,
+            "pos": 11,
             "team": "Shimshon Tel Aviv",
             "teamId": 22838,
-            "played": 16,
+            "played": 17,
             "won": 7,
             "drawn": 3,
-            "lost": 6,
-            "gd": 4.0,
+            "lost": 7,
+            "gd": 2.0,
             "points": 24.0
           },
           {
-            "pos": 11,
+            "pos": 12,
+            "team": "FC Jerusalem",
+            "teamId": 67630,
+            "played": 17,
+            "won": 7,
+            "drawn": 3,
+            "lost": 7,
+            "gd": -2.0,
+            "points": 24.0
+          },
+          {
+            "pos": 13,
             "team": "Maccabi Yavne",
             "teamId": 623,
             "played": 16,
@@ -408,28 +735,6 @@
             "lost": 5,
             "gd": 7.0,
             "points": 23.0
-          },
-          {
-            "pos": 12,
-            "team": "Ironi Bet Shemesh",
-            "teamId": 7969,
-            "played": 16,
-            "won": 6,
-            "drawn": 5,
-            "lost": 5,
-            "gd": -1.0,
-            "points": 23.0
-          },
-          {
-            "pos": 13,
-            "team": "FC Jerusalem",
-            "teamId": 67630,
-            "played": 16,
-            "won": 6,
-            "drawn": 3,
-            "lost": 7,
-            "gd": -4.0,
-            "points": 21.0
           },
           {
             "pos": 14,
@@ -446,22 +751,22 @@
             "pos": 15,
             "team": "Hapoel Marmorek",
             "teamId": 586,
-            "played": 16,
+            "played": 17,
             "won": 4,
             "drawn": 5,
-            "lost": 7,
-            "gd": -7.0,
+            "lost": 8,
+            "gd": -8.0,
             "points": 17.0
           },
           {
             "pos": 16,
             "team": "F.C Kfar Saba 1928",
             "teamId": 80992,
-            "played": 16,
+            "played": 17,
             "won": 2,
             "drawn": 3,
-            "lost": 11,
-            "gd": -12.0,
+            "lost": 12,
+            "gd": -16.0,
             "points": 9.0
           },
           {
@@ -492,6 +797,11 @@
         "home": [
           {
             "result": "W",
+            "opponent": "Maccabi Ironi Ashdod",
+            "score": "6 - 1"
+          },
+          {
+            "result": "W",
             "opponent": "F.C Kfar Saba 1928",
             "score": "2 - 3"
           },
@@ -509,14 +819,14 @@
             "result": "D",
             "opponent": "Yirmiahu Holon",
             "score": "1 - 1"
-          },
-          {
-            "result": "L",
-            "opponent": "Hapoel Hadera",
-            "score": "3 - 1"
           }
         ],
         "away": [
+          {
+            "result": "L",
+            "opponent": "MS Dimona",
+            "score": "6 - 1"
+          },
           {
             "result": "D",
             "opponent": "Hapoel Azur",
@@ -536,16 +846,15 @@
             "result": "L",
             "opponent": "Kiryat Malahi",
             "score": "1 - 0"
-          },
-          {
-            "result": "D",
-            "opponent": "FC Tzeiri Tira",
-            "score": "1 - 1"
           }
         ]
       },
       "last_lineups": null,
-      "venue": null,
+      "venue": {
+        "id": 0,
+        "name": "Városi Sporttelep",
+        "shortName": "varosi-sporttelep"
+      },
       "has_stats": true,
       "has_lineups": false
     }
