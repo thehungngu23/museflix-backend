@@ -4,908 +4,566 @@
   "home": "Cádiz",
   "away": "Albacete",
   "sources": {
-    "fotmob": {
-      "match_id": 5868602,
-      "lineup": {
-        "matchId": 5868602,
-        "lineupType": "standard",
-        "availableFilters": [
-          "match"
-        ],
-        "homeTeam": {
-          "id": 8385,
-          "name": "Cádiz",
-          "unavailable": [
+    "scores365": null,
+    "espn": {
+      "espn_id": "401883079",
+      "league": "esp.2",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Cádiz",
+          "homeAway": "home",
+          "statistics": [
             {
-              "id": 1202048,
-              "name": "Cristian Gutiérrez",
-              "unavailability": {
-                "injuryId": 121,
-                "lastUpdated": "2026-12-29T16:04:00Z",
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Cristian",
-              "lastName": "Gutiérrez"
+              "name": "goalDifference",
+              "displayValue": "-3"
             },
             {
-              "id": 1067725,
-              "name": "Iuri Tabatadze",
-              "unavailability": {
-                "injuryId": 76,
-                "lastUpdated": "2026-12-18T12:00:32Z",
-                "type": "injury",
-                "expectedReturn": "Unknown"
-              },
-              "firstName": "Iuri",
-              "lastName": "Tabatadze"
+              "name": "totalGoals",
+              "displayValue": "26"
+            },
+            {
+              "name": "goalAssists",
+              "displayValue": "16"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "29"
             }
           ]
         },
-        "awayTeam": {
-          "id": 8393,
-          "name": "Albacete",
-          "unavailable": [
+        {
+          "team": "Albacete",
+          "homeAway": "away",
+          "statistics": [
             {
-              "id": 391165,
-              "name": "Higinio Marín",
-              "unavailability": {
-                "injuryId": 8,
-                "lastUpdated": "2026-12-29T15:07:54Z",
-                "type": "injury",
-                "expectedReturn": "Mid April 2027"
-              },
-              "firstName": "Higinio",
-              "lastName": "Marín"
+              "name": "goalDifference",
+              "displayValue": "-7"
             },
             {
-              "id": 1446819,
-              "name": "Víctor Valverde",
-              "unavailability": {
-                "injuryId": 87,
-                "lastUpdated": "2026-12-29T16:05:06Z",
-                "type": "injury",
-                "expectedReturn": "Mid January 2027"
-              },
-              "firstName": "Víctor",
-              "lastName": "Valverde"
+              "name": "totalGoals",
+              "displayValue": "22"
             },
             {
-              "id": 940745,
-              "name": "Víctor San Bartolomé",
-              "unavailability": {
-                "injuryId": 121,
-                "lastUpdated": "2026-12-29T16:02:20Z",
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Víctor San",
-              "lastName": "Bartolomé"
+              "name": "goalAssists",
+              "displayValue": "9"
             },
             {
-              "id": 803203,
-              "name": "Fran Gámez",
-              "unavailability": {
-                "injuryId": 69,
-                "lastUpdated": "2026-12-19T15:04:23Z",
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Fran",
-              "lastName": "Gámez"
-            },
-            {
-              "id": 965013,
-              "name": "Samuel Obeng",
-              "unavailability": {
-                "injuryId": 87,
-                "lastUpdated": "2026-12-19T15:04:30Z",
-                "type": "injury",
-                "expectedReturn": "Unknown"
-              },
-              "firstName": "Samuel",
-              "lastName": "Obeng"
-            },
-            {
-              "id": 434593,
-              "name": "Antonio Puertas",
-              "unavailability": {
-                "injuryId": 76,
-                "lastUpdated": "2026-12-29T16:08:38Z",
-                "type": "injury",
-                "expectedReturn": "Mid January 2027"
-              },
-              "firstName": "Antonio",
-              "lastName": "Puertas"
+              "name": "goalsConceded",
+              "displayValue": "29"
             }
           ]
         }
-      },
-      "stats": null,
-      "h2h": {
-        "summary": [
-          5,
-          2,
-          4
-        ],
-        "matches": [
-          {
-            "time": {
-              "utcTime": "2027-06-06T00:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cadiz-vs-albacete/2bt4u8#5868844",
-            "league": {
-              "name": "LaLiga2",
-              "id": "140",
-              "pageUrl": "/leagues/140/overview/laliga2"
-            },
-            "home": {
-              "name": "Albacete",
-              "id": "8393"
-            },
-            "status": {
-              "utcTime": "2027-06-06T00:00:00.000Z",
-              "timezone": "UTC",
-              "started": false,
-              "cancelled": false,
-              "finished": false
-            },
-            "finished": false,
-            "away": {
-              "name": "Cádiz",
-              "id": "8385"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2026-01-18T17:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cadiz-vs-albacete/2bt4u8#4837727",
-            "league": {
-              "name": "LaLiga2",
-              "id": "140",
-              "pageUrl": "/leagues/140/overview/laliga2"
-            },
-            "home": {
-              "name": "Albacete",
-              "id": "8393"
-            },
-            "status": {
-              "utcTime": "2026-01-18T17:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Cádiz",
-              "id": "8385"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-08-31T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cadiz-vs-albacete/2bt4u8#4837522",
-            "league": {
-              "name": "LaLiga2",
-              "id": "140",
-              "pageUrl": "/leagues/140/overview/laliga2"
-            },
-            "home": {
-              "name": "Cádiz",
-              "id": "8385"
-            },
-            "status": {
-              "utcTime": "2025-08-31T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Albacete",
-              "id": "8393"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-03-02T17:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cadiz-vs-albacete/2bt4u8#4522130",
-            "league": {
-              "name": "LaLiga2",
-              "id": "140",
-              "pageUrl": "/leagues/140/overview/laliga2"
-            },
-            "home": {
-              "name": "Albacete",
-              "id": "8393"
-            },
-            "status": {
-              "utcTime": "2025-03-02T17:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Cádiz",
-              "id": "8385"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2024-12-14T15:15:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cadiz-vs-albacete/2bt4u8#4522038",
-            "league": {
-              "name": "LaLiga2",
-              "id": "140",
-              "pageUrl": "/leagues/140/overview/laliga2"
-            },
-            "home": {
-              "name": "Cádiz",
-              "id": "8385"
-            },
-            "status": {
-              "utcTime": "2024-12-14T15:15:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Albacete",
-              "id": "8393"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2021-12-16T20:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cadiz-vs-albacete/2bt4u8#3776742",
-            "league": {
-              "name": "Copa del Rey",
-              "id": "138",
-              "pageUrl": "/leagues/138/overview/copa-del-rey"
-            },
-            "home": {
-              "name": "Albacete",
-              "id": "8393"
-            },
-            "status": {
-              "utcTime": "2021-12-16T20:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Cádiz",
-              "id": "8385"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2020-07-20T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cadiz-vs-albacete/2bt4u8#3094698",
-            "league": {
-              "name": "LaLiga2",
-              "id": "140",
-              "pageUrl": "/leagues/140/overview/laliga2"
-            },
-            "home": {
-              "name": "Cádiz",
-              "id": "8385"
-            },
-            "status": {
-              "utcTime": "2020-07-20T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Albacete",
-              "id": "8393"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2019-10-25T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cadiz-vs-albacete/2bt4u8#3094377",
-            "league": {
-              "name": "LaLiga2",
-              "id": "140",
-              "pageUrl": "/leagues/140/overview/laliga2"
-            },
-            "home": {
-              "name": "Albacete",
-              "id": "8393"
-            },
-            "status": {
-              "utcTime": "2019-10-25T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Cádiz",
-              "id": "8385"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2019-03-02T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cadiz-vs-albacete/2bt4u8#2845692",
-            "league": {
-              "name": "LaLiga2",
-              "id": "140",
-              "pageUrl": "/leagues/140/overview/laliga2"
-            },
-            "home": {
-              "name": "Cádiz",
-              "id": "8385"
-            },
-            "status": {
-              "utcTime": "2019-03-02T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Albacete",
-              "id": "8393"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2018-09-17T18:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cadiz-vs-albacete/2bt4u8#2845433",
-            "league": {
-              "name": "LaLiga2",
-              "id": "140",
-              "pageUrl": "/leagues/140/overview/laliga2"
-            },
-            "home": {
-              "name": "Albacete",
-              "id": "8393"
-            },
-            "status": {
-              "utcTime": "2018-09-17T18:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Cádiz",
-              "id": "8385"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2018-05-06T16:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cadiz-vs-albacete/2bt4u8#2581673",
-            "league": {
-              "name": "LaLiga2",
-              "id": "140",
-              "pageUrl": "/leagues/140/overview/laliga2"
-            },
-            "home": {
-              "name": "Albacete",
-              "id": "8393"
-            },
-            "status": {
-              "utcTime": "2018-05-06T16:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Cádiz",
-              "id": "8385"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2017-12-03T17:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/cadiz-vs-albacete/2bt4u8#2581442",
-            "league": {
-              "name": "LaLiga2",
-              "id": "140",
-              "pageUrl": "/leagues/140/overview/laliga2"
-            },
-            "home": {
-              "name": "Cádiz",
-              "id": "8385"
-            },
-            "status": {
-              "utcTime": "2017-12-03T17:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Albacete",
-              "id": "8393"
-            }
-          }
-        ]
-      },
-      "table": {
-        "leagueId": "140",
-        "url": "https://data.fotmob.com/historic/140/season/1000002232/table.fot.gz",
-        "teams": [
-          8385,
-          8393
-        ],
-        "tournamentNameForUrl": "LaLiga2",
-        "parentLeagueId": 140,
-        "countryCode": "ESP"
-      },
-      "top_players": {
-        "homeTopPlayers": [],
-        "awayTopPlayers": []
-      },
-      "team_form": [
-        [
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/357259.png",
-            "linkToMatch": "/matches/cadiz-vs-ad-ceuta-fc/upjjqy7#1000024663",
-            "date": {
-              "utcTime": "2026-12-02T17:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/357259/overview/ad-ceuta-fc",
-            "tooltipText": {
-              "utcTime": "2026-12-02T17:30:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "AD Ceuta FC",
-              "homeTeamId": 357259,
-              "homeScore": "1",
-              "awayTeam": "Cádiz",
-              "awayTeamId": 8385,
-              "awayScore": "2"
-            },
-            "score": "1 - 2",
-            "home": {
-              "id": "357259",
-              "name": "AD Ceuta FC",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8385",
-              "name": "Cádiz",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7876.png",
-            "linkToMatch": "/matches/burgos-cf-vs-cadiz/26q2og#5868570",
-            "date": {
-              "utcTime": "2026-12-07T15:15:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/7876/overview/burgos-cf",
-            "tooltipText": {
-              "utcTime": "2026-12-07T15:15:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Burgos CF",
-              "homeTeamId": 7876,
-              "homeScore": "4",
-              "awayTeam": "Cádiz",
-              "awayTeamId": 8385,
-              "awayScore": "3"
-            },
-            "score": "4 - 3",
-            "home": {
-              "id": "7876",
-              "name": "Burgos CF",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8385",
-              "name": "Cádiz",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/4033.png",
-            "linkToMatch": "/matches/sabadell-vs-cadiz/19wwlg#5868581",
-            "date": {
-              "utcTime": "2026-12-12T15:15:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/4033/overview/sabadell",
-            "tooltipText": {
-              "utcTime": "2026-12-12T15:15:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Cádiz",
-              "homeTeamId": 8385,
-              "homeScore": "2",
-              "awayTeam": "Sabadell",
-              "awayTeamId": 4033,
-              "awayScore": "2"
-            },
-            "score": "2 - 2",
-            "home": {
-              "id": "8385",
-              "name": "Cádiz",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "4033",
-              "name": "Sabadell",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9869.png",
-            "linkToMatch": "/matches/cadiz-vs-sporting-gijon/2r7bbq#1000025111",
-            "date": {
-              "utcTime": "2026-12-17T18:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/9869/overview/sporting-gijon",
-            "tooltipText": {
-              "utcTime": "2026-12-17T18:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Cádiz",
-              "homeTeamId": 8385,
-              "homeScore": "2",
-              "awayTeam": "Sporting Gijón",
-              "awayTeamId": 9869,
-              "awayScore": "4"
-            },
-            "score": "2 - 4",
-            "home": {
-              "id": "8385",
-              "name": "Cádiz",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "9869",
-              "name": "Sporting Gijón",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/494050.png",
-            "linkToMatch": "/matches/cadiz-vs-fc-andorra/1lzgk647#5868593",
-            "date": {
-              "utcTime": "2026-12-20T17:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/494050/overview/fc-andorra",
-            "tooltipText": {
-              "utcTime": "2026-12-20T17:30:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "FC Andorra",
-              "homeTeamId": 494050,
-              "homeScore": "1",
-              "awayTeam": "Cádiz",
-              "awayTeamId": 8385,
-              "awayScore": "0"
-            },
-            "score": "1 - 0",
-            "home": {
-              "id": "494050",
-              "name": "FC Andorra",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8385",
-              "name": "Cádiz",
-              "isOurTeam": true
-            }
-          }
-        ],
-        [
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8306.png",
-            "linkToMatch": "/matches/las-palmas-vs-albacete/2b0shf#1000024661",
-            "date": {
-              "utcTime": "2026-12-01T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8306/overview/las-palmas",
-            "tooltipText": {
-              "utcTime": "2026-12-01T19:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Albacete",
-              "homeTeamId": 8393,
-              "homeScore": "2",
-              "awayTeam": "Las Palmas",
-              "awayTeamId": 8306,
-              "awayScore": "1"
-            },
-            "score": "2 - 1",
-            "home": {
-              "id": "8393",
-              "name": "Albacete",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "8306",
-              "name": "Las Palmas",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/357259.png",
-            "linkToMatch": "/matches/albacete-vs-ad-ceuta-fc/uplag1n#5868573",
-            "date": {
-              "utcTime": "2026-12-06T17:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/357259/overview/ad-ceuta-fc",
-            "tooltipText": {
-              "utcTime": "2026-12-06T17:30:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "AD Ceuta FC",
-              "homeTeamId": 357259,
-              "homeScore": "0",
-              "awayTeam": "Albacete",
-              "awayTeamId": 8393,
-              "awayScore": "0"
-            },
-            "score": "0 - 0",
-            "home": {
-              "id": "357259",
-              "name": "AD Ceuta FC",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8393",
-              "name": "Albacete",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9865.png",
-            "linkToMatch": "/matches/albacete-vs-almeria/2r8vo4#5868580",
-            "date": {
-              "utcTime": "2026-12-11T19:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/9865/overview/almeria",
-            "tooltipText": {
-              "utcTime": "2026-12-11T19:30:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Almería",
-              "homeTeamId": 9865,
-              "homeScore": "3",
-              "awayTeam": "Albacete",
-              "awayTeamId": 8393,
-              "awayScore": "3"
-            },
-            "score": "3 - 3",
-            "home": {
-              "id": "9865",
-              "name": "Almería",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8393",
-              "name": "Albacete",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10279.png",
-            "linkToMatch": "/matches/albacete-vs-castellon/2vsp8h#1000025105",
-            "date": {
-              "utcTime": "2026-12-16T18:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/10279/overview/castellon",
-            "tooltipText": {
-              "utcTime": "2026-12-16T18:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Castellón",
-              "homeTeamId": 10279,
-              "homeScore": "3",
-              "awayTeam": "Albacete",
-              "awayTeamId": 8393,
-              "awayScore": "1"
-            },
-            "score": "3 - 1",
-            "home": {
-              "id": "10279",
-              "name": "Castellón",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8393",
-              "name": "Albacete",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8661.png",
-            "linkToMatch": "/matches/albacete-vs-mallorca/2el7mu#5868591",
-            "date": {
-              "utcTime": "2026-12-20T13:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8661/overview/mallorca",
-            "tooltipText": {
-              "utcTime": "2026-12-20T13:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Albacete",
-              "homeTeamId": 8393,
-              "homeScore": "1",
-              "awayTeam": "Mallorca",
-              "awayTeamId": 8661,
-              "awayScore": "1"
-            },
-            "score": "1 - 1",
-            "home": {
-              "id": "8393",
-              "name": "Albacete",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "8661",
-              "name": "Mallorca",
-              "isOurTeam": false
-            }
-          }
-        ]
       ],
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [
-          "Injuries"
-        ],
-        "penaltyShootoutEvents": null
-      }
-    },
-    "scores365": null,
-    "espn": null
+      "h2h": [
+        {
+          "title": "Cádiz vs. Albacete",
+          "summary": "CAD leads series 3-2",
+          "events": [
+            {
+              "id": "748755",
+              "date": "2026-01-18T17:30:00Z",
+              "competitors": [
+                {
+                  "team": "Albacete",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": true
+                },
+                {
+                  "team": "Cádiz",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "748555",
+              "date": "2025-08-31T15:00:00Z",
+              "competitors": [
+                {
+                  "team": "Cádiz",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": true
+                },
+                {
+                  "team": "Albacete",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "709593",
+              "date": "2025-03-02T17:30:00Z",
+              "competitors": [
+                {
+                  "team": "Albacete",
+                  "homeAway": "home",
+                  "score": "3",
+                  "winner": true
+                },
+                {
+                  "team": "Cádiz",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "709480",
+              "date": "2024-12-14T15:15:00Z",
+              "competitors": [
+                {
+                  "team": "Cádiz",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": true
+                },
+                {
+                  "team": "Albacete",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "622607",
+              "date": "2021-12-16T20:00:00Z",
+              "competitors": [
+                {
+                  "team": "Albacete",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "Cádiz",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "Spanish LALIGA 2 Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Castellón",
+                "id": "4438",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 1.0,
+                  "pointDifferential": 29.0,
+                  "points": 46.0,
+                  "ties": 4.0,
+                  "wins": 14.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Almería",
+                "id": "6832",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 4.0,
+                  "pointDifferential": 13.0,
+                  "points": 39.0,
+                  "ties": 3.0,
+                  "wins": 12.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Burgos",
+                "id": "12597",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 6.0,
+                  "pointDifferential": 3.0,
+                  "points": 33.0,
+                  "ties": 3.0,
+                  "wins": 10.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Eibar",
+                "id": "3752",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 5.0,
+                  "pointDifferential": 9.0,
+                  "points": 32.0,
+                  "ties": 5.0,
+                  "wins": 9.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Mallorca",
+                "id": "84",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 3.0,
+                  "pointDifferential": 9.0,
+                  "points": 32.0,
+                  "ties": 8.0,
+                  "wins": 8.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Granada",
+                "id": "3747",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 5.0,
+                  "pointDifferential": 6.0,
+                  "points": 32.0,
+                  "ties": 5.0,
+                  "wins": 9.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Girona",
+                "id": "9812",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 6.0,
+                  "pointDifferential": 11.0,
+                  "points": 31.0,
+                  "ties": 4.0,
+                  "wins": 9.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Córdoba",
+                "id": "8447",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 7.0,
+                  "pointDifferential": 5.0,
+                  "points": 30.0,
+                  "ties": 3.0,
+                  "wins": 9.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Real Valladolid",
+                "id": "95",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 7.0,
+                  "pointDifferential": 4.0,
+                  "points": 28.0,
+                  "ties": 4.0,
+                  "wins": 8.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Sporting Gijón",
+                "id": "3788",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 7.0,
+                  "pointDifferential": -1.0,
+                  "points": 28.0,
+                  "ties": 4.0,
+                  "wins": 8.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Las Palmas",
+                "id": "98",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 8.0,
+                  "pointDifferential": -2.0,
+                  "points": 27.0,
+                  "ties": 3.0,
+                  "wins": 8.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Real Oviedo",
+                "id": "92",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 7.0,
+                  "pointDifferential": -1.0,
+                  "points": 26.0,
+                  "ties": 5.0,
+                  "wins": 7.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "CD Sabadell",
+                "id": "11487",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 4.0,
+                  "pointDifferential": 0.0,
+                  "points": 25.0,
+                  "ties": 10.0,
+                  "wins": 5.0,
+                  "rank": 13.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Tenerife",
+                "id": "245",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 5.0,
+                  "pointDifferential": -3.0,
+                  "points": 24.0,
+                  "ties": 9.0,
+                  "wins": 5.0,
+                  "rank": 14.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Eldense",
+                "id": "7320",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 9.0,
+                  "pointDifferential": -4.0,
+                  "points": 24.0,
+                  "ties": 3.0,
+                  "wins": 7.0,
+                  "rank": 15.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "FC Andorra",
+                "id": "20179",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 10.0,
+                  "pointDifferential": -7.0,
+                  "points": 23.0,
+                  "ties": 2.0,
+                  "wins": 7.0,
+                  "rank": 16.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Leganés",
+                "id": "17534",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 9.0,
+                  "pointDifferential": -13.0,
+                  "points": 20.0,
+                  "ties": 5.0,
+                  "wins": 5.0,
+                  "rank": 17.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Albacete",
+                "id": "2737",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 10.0,
+                  "pointDifferential": -7.0,
+                  "points": 19.0,
+                  "ties": 4.0,
+                  "wins": 5.0,
+                  "rank": 18.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Real Sociedad II",
+                "id": "20983",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 10.0,
+                  "pointDifferential": -11.0,
+                  "points": 17.0,
+                  "ties": 5.0,
+                  "wins": 4.0,
+                  "rank": 19.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "RC Celta Fortuna",
+                "id": "131858",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 9.0,
+                  "pointDifferential": -10.0,
+                  "points": 16.0,
+                  "ties": 7.0,
+                  "wins": 3.0,
+                  "rank": 20.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Cádiz",
+                "id": "3842",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 10.0,
+                  "pointDifferential": -3.0,
+                  "points": 15.0,
+                  "ties": 6.0,
+                  "wins": 3.0,
+                  "rank": 21.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Ceuta",
+                "id": "5404",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 14.0,
+                  "pointDifferential": -27.0,
+                  "points": 7.0,
+                  "ties": 4.0,
+                  "wins": 1.0,
+                  "rank": 22.0,
+                  "overall": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Cádiz",
+          "events": [
+            {
+              "id": "401936412",
+              "date": "2026-12-02T17:30Z",
+              "opponent": "Ceuta",
+              "score": "2-1",
+              "result": "W"
+            },
+            {
+              "id": "401882293",
+              "date": "2026-12-07T15:15Z",
+              "opponent": "Burgos",
+              "score": "4-3",
+              "result": "L"
+            },
+            {
+              "id": "401883093",
+              "date": "2026-12-12T15:15Z",
+              "opponent": "CD Sabadell",
+              "score": "2-2",
+              "result": "D"
+            },
+            {
+              "id": "401938068",
+              "date": "2026-12-17T18:00Z",
+              "opponent": "Sporting Gijón",
+              "score": "4-2",
+              "result": "L"
+            },
+            {
+              "id": "401883085",
+              "date": "2026-12-20T17:30Z",
+              "opponent": "FC Andorra",
+              "score": "1-0",
+              "result": "L"
+            }
+          ]
+        },
+        {
+          "team": "Albacete",
+          "events": [
+            {
+              "id": "401936424",
+              "date": "2026-12-01T19:00Z",
+              "opponent": "Las Palmas",
+              "score": "2-1",
+              "result": "W"
+            },
+            {
+              "id": "401882292",
+              "date": "2026-12-06T17:30Z",
+              "opponent": "Ceuta",
+              "score": "0-0",
+              "result": "D"
+            },
+            {
+              "id": "401883094",
+              "date": "2026-12-11T19:30Z",
+              "opponent": "Almería",
+              "score": "3-3",
+              "result": "D"
+            },
+            {
+              "id": "401938088",
+              "date": "2026-12-16T18:00Z",
+              "opponent": "Castellón",
+              "score": "3-1",
+              "result": "L"
+            },
+            {
+              "id": "401882287",
+              "date": "2026-12-20T13:00Z",
+              "opponent": "Mallorca",
+              "score": "1-1",
+              "result": "D"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T02:16:06.779104+00:00",
+    "missing_fields": [
+      "lineup",
+      "score",
+      "injuries"
+    ]
   }
 }

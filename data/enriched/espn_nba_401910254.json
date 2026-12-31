@@ -4,8 +4,418 @@
   "home": "Toronto Raptors",
   "away": "Los Angeles Lakers",
   "sources": {
-    "fotmob": null,
     "scores365": null,
-    "espn": null
+    "espn": {
+      "espn_id": "401910254",
+      "league": "nba",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Los Angeles Lakers",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "streak",
+              "displayValue": "W2"
+            },
+            {
+              "name": "avgPointsAgainst",
+              "displayValue": "112.4"
+            },
+            {
+              "name": "Last Ten Games",
+              "displayValue": "7-3"
+            },
+            {
+              "name": "avgPoints",
+              "displayValue": "116.9"
+            },
+            {
+              "name": "fieldGoalPct",
+              "displayValue": "48"
+            },
+            {
+              "name": "threePointFieldGoalPct",
+              "displayValue": "36"
+            },
+            {
+              "name": "avgRebounds",
+              "displayValue": "41.8"
+            },
+            {
+              "name": "avgAssists",
+              "displayValue": "24.7"
+            },
+            {
+              "name": "avgBlocks",
+              "displayValue": "5.8"
+            },
+            {
+              "name": "avgSteals",
+              "displayValue": "10.0"
+            },
+            {
+              "name": "avgTeamTurnovers",
+              "displayValue": "0.9"
+            },
+            {
+              "name": "avgTotalTurnovers",
+              "displayValue": "16.2"
+            }
+          ]
+        },
+        {
+          "team": "Toronto Raptors",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "streak",
+              "displayValue": "W1"
+            },
+            {
+              "name": "avgPointsAgainst",
+              "displayValue": "111.3"
+            },
+            {
+              "name": "Last Ten Games",
+              "displayValue": "4-6"
+            },
+            {
+              "name": "avgPoints",
+              "displayValue": "110.3"
+            },
+            {
+              "name": "fieldGoalPct",
+              "displayValue": "45"
+            },
+            {
+              "name": "threePointFieldGoalPct",
+              "displayValue": "33"
+            },
+            {
+              "name": "avgRebounds",
+              "displayValue": "41.1"
+            },
+            {
+              "name": "avgAssists",
+              "displayValue": "27.4"
+            },
+            {
+              "name": "avgBlocks",
+              "displayValue": "4.3"
+            },
+            {
+              "name": "avgSteals",
+              "displayValue": "9.4"
+            },
+            {
+              "name": "avgTeamTurnovers",
+              "displayValue": "0.9"
+            },
+            {
+              "name": "avgTotalTurnovers",
+              "displayValue": "13.8"
+            }
+          ]
+        }
+      ],
+      "h2h": [
+        {
+          "title": "Regular Season Series",
+          "summary": "LAL lead series 1-0",
+          "events": [
+            {
+              "id": "401909906",
+              "date": "2026-11-02T02:00:00Z",
+              "competitors": [
+                {
+                  "team": "Los Angeles Lakers",
+                  "homeAway": "home",
+                  "score": "131",
+                  "winner": true
+                },
+                {
+                  "team": "Toronto Raptors",
+                  "homeAway": "away",
+                  "score": "125",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "401910254",
+              "date": "2027-01-04T00:00:00Z",
+              "competitors": [
+                {
+                  "team": "Toronto Raptors",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Los Angeles Lakers",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "2026-27 Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "LA Lakers",
+                "id": "13",
+                "stats": {
+                  "gamesBehind": 0.0,
+                  "losses": 8.0,
+                  "streak": 2.0,
+                  "winPercent": 0.75757575,
+                  "wins": 25.0
+                }
+              },
+              {
+                "team": "Phoenix",
+                "id": "21",
+                "stats": {
+                  "gamesBehind": 8.5,
+                  "losses": 16.0,
+                  "streak": 1.0,
+                  "winPercent": 0.5,
+                  "wins": 16.0
+                }
+              },
+              {
+                "team": "Golden State",
+                "id": "9",
+                "stats": {
+                  "gamesBehind": 9.0,
+                  "losses": 17.0,
+                  "streak": -1.0,
+                  "winPercent": 0.4848485,
+                  "wins": 16.0
+                }
+              },
+              {
+                "team": "LA Clippers",
+                "id": "12",
+                "stats": {
+                  "gamesBehind": 18.5,
+                  "losses": 26.0,
+                  "streak": -3.0,
+                  "winPercent": 0.1875,
+                  "wins": 6.0
+                }
+              },
+              {
+                "team": "Sacramento",
+                "id": "23",
+                "stats": {
+                  "gamesBehind": 20.0,
+                  "losses": 27.0,
+                  "streak": -5.0,
+                  "winPercent": 0.12903225,
+                  "wins": 4.0
+                }
+              }
+            ]
+          },
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Boston",
+                "id": "2",
+                "stats": {
+                  "gamesBehind": 0.0,
+                  "losses": 8.0,
+                  "streak": 12.0,
+                  "winPercent": 0.75,
+                  "wins": 24.0
+                }
+              },
+              {
+                "team": "Philadelphia",
+                "id": "20",
+                "stats": {
+                  "gamesBehind": 2.5,
+                  "losses": 11.0,
+                  "streak": 3.0,
+                  "winPercent": 0.6666667,
+                  "wins": 22.0
+                }
+              },
+              {
+                "team": "New York",
+                "id": "18",
+                "stats": {
+                  "gamesBehind": 8.0,
+                  "losses": 16.0,
+                  "streak": 1.0,
+                  "winPercent": 0.5,
+                  "wins": 16.0
+                }
+              },
+              {
+                "team": "Toronto",
+                "id": "28",
+                "stats": {
+                  "gamesBehind": 11.0,
+                  "losses": 19.0,
+                  "streak": 1.0,
+                  "winPercent": 0.40625,
+                  "wins": 13.0
+                }
+              },
+              {
+                "team": "Brooklyn",
+                "id": "17",
+                "stats": {
+                  "gamesBehind": 12.5,
+                  "losses": 21.0,
+                  "streak": -2.0,
+                  "winPercent": 0.36363637,
+                  "wins": 12.0
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Toronto Raptors",
+          "events": [
+            {
+              "id": "401910150",
+              "date": "2026-12-20T20:30Z",
+              "opponent": "Houston Rockets",
+              "score": "108-106",
+              "result": "W"
+            },
+            {
+              "id": "401910169",
+              "date": "2026-12-23T00:00Z",
+              "opponent": "Washington Wizards",
+              "score": "109-102",
+              "result": "L"
+            },
+            {
+              "id": "401910180",
+              "date": "2026-12-24T01:00Z",
+              "opponent": "Memphis Grizzlies",
+              "score": "141-104",
+              "result": "L"
+            },
+            {
+              "id": "401910191",
+              "date": "2026-12-27T00:00Z",
+              "opponent": "Orlando Magic",
+              "score": "94-84",
+              "result": "L"
+            },
+            {
+              "id": "401910207",
+              "date": "2026-12-29T00:30Z",
+              "opponent": "New Orleans Pelicans",
+              "score": "108-95",
+              "result": "W"
+            }
+          ]
+        },
+        {
+          "team": "Los Angeles Lakers",
+          "events": [
+            {
+              "id": "401910167",
+              "date": "2026-12-22T03:00Z",
+              "opponent": "Indiana Pacers",
+              "score": "109-108",
+              "result": "W"
+            },
+            {
+              "id": "401910184",
+              "date": "2026-12-24T03:00Z",
+              "opponent": "Denver Nuggets",
+              "score": "132-110",
+              "result": "L"
+            },
+            {
+              "id": "401909099",
+              "date": "2026-12-25T22:00Z",
+              "opponent": "Philadelphia 76ers",
+              "score": "126-104",
+              "result": "L"
+            },
+            {
+              "id": "401910206",
+              "date": "2026-12-28T02:00Z",
+              "opponent": "Memphis Grizzlies",
+              "score": "110-98",
+              "result": "W"
+            },
+            {
+              "id": "401910219",
+              "date": "2026-12-30T03:30Z",
+              "opponent": "Houston Rockets",
+              "score": "131-113",
+              "result": "W"
+            }
+          ]
+        }
+      ],
+      "injuries": [
+        {
+          "team": "Toronto Raptors",
+          "injuries": [
+            {
+              "name": "Immanuel Quickley",
+              "status": "Out",
+              "type": "Finger"
+            },
+            {
+              "name": "Scottie Barnes",
+              "status": "Out",
+              "type": "Knee"
+            },
+            {
+              "name": "Trayce Jackson-Davis",
+              "status": "Out",
+              "type": "Ankle"
+            },
+            {
+              "name": "Kawhi Leonard",
+              "status": "Out",
+              "type": "Knee"
+            }
+          ]
+        },
+        {
+          "team": "Los Angeles Lakers",
+          "injuries": [
+            {
+              "name": "Cameron Carr",
+              "status": "Day-To-Day",
+              "type": "Hip"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T02:16:31.409773+00:00",
+    "missing_fields": [
+      "lineup",
+      "score"
+    ]
   }
 }

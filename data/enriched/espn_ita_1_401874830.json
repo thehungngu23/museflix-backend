@@ -4,767 +4,538 @@
   "home": "Como",
   "away": "Lecce",
   "sources": {
-    "fotmob": {
-      "match_id": 5749803,
-      "lineup": {
-        "matchId": 5749803,
-        "lineupType": "unavailable",
-        "source": "enetpulse",
-        "availableFilters": [],
-        "homeTeam": {
-          "id": 10171,
-          "name": "Como",
-          "formation": "",
-          "starters": [],
-          "unavailable": [
+    "scores365": null,
+    "espn": {
+      "espn_id": "401874830",
+      "league": "ita.1",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Como",
+          "homeAway": "home",
+          "statistics": [
             {
-              "id": 1347241,
-              "age": 21,
-              "name": "Jayden Addai",
-              "countryName": "Netherlands",
-              "countryCode": "NED",
-              "marketValue": 24776806,
-              "unavailability": {
-                "injuryId": 87,
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Jayden",
-              "lastName": "Addai",
-              "nationalTeamId": 6708
+              "name": "goalDifference",
+              "displayValue": "12"
             },
             {
-              "id": 747926,
-              "age": 26,
-              "name": "Moise Kean",
-              "countryName": "Italy",
-              "countryCode": "ITA",
-              "marketValue": 36095131,
-              "unavailability": {
-                "injuryId": 69,
-                "type": "injury",
-                "expectedReturn": "Mid January 2027"
-              },
-              "firstName": "Moise",
-              "lastName": "Kean",
-              "nationalTeamId": 8204
+              "name": "totalGoals",
+              "displayValue": "26"
+            },
+            {
+              "name": "goalAssists",
+              "displayValue": "19"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "14"
             }
           ]
         },
-        "awayTeam": {
-          "id": 9888,
-          "name": "Lecce",
-          "formation": "",
-          "starters": [],
-          "unavailable": [
+        {
+          "team": "Lecce",
+          "homeAway": "away",
+          "statistics": [
             {
-              "id": 1395728,
-              "age": 23,
-              "name": "Medon Berisha",
-              "countryName": "Albania",
-              "countryCode": "ALB",
-              "marketValue": 5086524,
-              "unavailability": {
-                "injuryId": 87,
-                "type": "injury",
-                "expectedReturn": "Mid January 2027"
-              },
-              "firstName": "Medon",
-              "lastName": "Berisha",
-              "nationalTeamId": 10024
+              "name": "goalDifference",
+              "displayValue": "-18"
             },
             {
-              "id": 1202114,
-              "age": 26,
-              "name": "Omri Gandelman",
-              "countryName": "Israel",
-              "countryCode": "ISR",
-              "marketValue": 2176383,
-              "unavailability": {
-                "injuryId": 45,
-                "type": "injury",
-                "expectedReturn": "Mid January 2027"
-              },
-              "firstName": "Omri",
-              "lastName": "Gandelman",
-              "nationalTeamId": 8567
+              "name": "totalGoals",
+              "displayValue": "15"
             },
             {
-              "id": 1039403,
-              "age": 25,
-              "name": "Santiago Pierotti",
-              "countryName": "Argentina",
-              "countryCode": "ARG",
-              "marketValue": 2352994,
-              "unavailability": {
-                "injuryId": 30,
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Santiago",
-              "lastName": "Pierotti",
-              "nationalTeamId": 6706
+              "name": "goalAssists",
+              "displayValue": "10"
             },
             {
-              "id": 1036182,
-              "age": 25,
-              "name": "Ivan Ilić",
-              "countryName": "Serbia",
-              "countryCode": "SRB",
-              "marketValue": 6786149,
-              "unavailability": {
-                "injuryId": 69,
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Ivan",
-              "lastName": "Ilić",
-              "nationalTeamId": 8205
+              "name": "goalsConceded",
+              "displayValue": "33"
             }
           ]
         }
-      },
-      "stats": null,
-      "h2h": {
-        "summary": [
-          4,
-          2,
-          1
-        ],
-        "matches": [
-          {
-            "time": {
-              "utcTime": "2027-03-07T17:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/lecce-vs-como/3bsg6y#5749905",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Lecce",
-              "id": "9888"
-            },
-            "status": {
-              "utcTime": "2027-03-07T17:30:00.000Z",
-              "timezone": "UTC",
-              "started": false,
-              "cancelled": false,
-              "finished": false
-            },
-            "finished": false,
-            "away": {
-              "name": "Como",
-              "id": "10171"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2026-02-28T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/lecce-vs-como/3bsg6y#4803307",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Como",
-              "id": "10171"
-            },
-            "status": {
-              "utcTime": "2026-02-28T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Lecce",
-              "id": "9888"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-12-27T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/lecce-vs-como/3bsg6y#4803200",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Lecce",
-              "id": "9888"
-            },
-            "status": {
-              "utcTime": "2025-12-27T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Como",
-              "id": "10171"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-04-19T13:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/lecce-vs-como/3bsg6y#4535526",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Lecce",
-              "id": "9888"
-            },
-            "status": {
-              "utcTime": "2025-04-19T13:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Como",
-              "id": "10171"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2024-12-30T17:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/lecce-vs-como/3bsg6y#4535564",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Como",
-              "id": "10171"
-            },
-            "status": {
-              "utcTime": "2024-12-30T17:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Lecce",
-              "id": "9888"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2023-08-13T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/lecce-vs-como/3bsg6y#4274688",
-            "league": {
-              "name": "Coppa Italia",
-              "id": "141",
-              "pageUrl": "/leagues/141/overview/coppa-italia"
-            },
-            "home": {
-              "name": "Lecce",
-              "id": "9888"
-            },
-            "status": {
-              "utcTime": "2023-08-13T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Como",
-              "id": "10171"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2022-02-05T13:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/lecce-vs-como/3bsg6y#3675720",
-            "league": {
-              "name": "Serie B",
-              "id": "86",
-              "pageUrl": "/leagues/86/overview/serie-b"
-            },
-            "home": {
-              "name": "Como",
-              "id": "10171"
-            },
-            "status": {
-              "utcTime": "2022-02-05T13:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Lecce",
-              "id": "9888"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2021-08-29T18:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/lecce-vs-como/3bsg6y#3675389",
-            "league": {
-              "name": "Serie B",
-              "id": "86",
-              "pageUrl": "/leagues/86/overview/serie-b"
-            },
-            "home": {
-              "name": "Lecce",
-              "id": "9888"
-            },
-            "status": {
-              "utcTime": "2021-08-29T18:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Como",
-              "id": "10171"
-            }
-          }
-        ]
-      },
-      "table": {
-        "leagueId": "55",
-        "url": "https://data.fotmob.com/historic/55/season/36072/table.fot.gz",
-        "teams": [
-          10171,
-          9888
-        ],
-        "tournamentNameForUrl": "Serie A",
-        "parentLeagueId": 55,
-        "countryCode": "ITA"
-      },
-      "top_players": {
-        "homeTopPlayers": [],
-        "awayTopPlayers": []
-      },
-      "team_form": [
-        [
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7801.png",
-            "linkToMatch": "/matches/cremonese-vs-como/2o5sd7#6003678",
-            "date": {
-              "utcTime": "2026-12-02T20:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/7801/overview/cremonese",
-            "tooltipText": {
-              "utcTime": "2026-12-02T20:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Como",
-              "homeTeamId": 10171,
-              "homeScore": "0",
-              "awayTeam": "Cremonese",
-              "awayTeamId": 7801,
-              "awayScore": "2"
-            },
-            "score": "0 - 2",
-            "home": {
-              "id": "10171",
-              "name": "Como",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "7801",
-              "name": "Cremonese",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6504.png",
-            "linkToMatch": "/matches/monza-vs-como/2as5zy#5749777",
-            "date": {
-              "utcTime": "2026-12-05T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/6504/overview/monza",
-            "tooltipText": {
-              "utcTime": "2026-12-05T14:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Monza",
-              "homeTeamId": 6504,
-              "homeScore": "2",
-              "awayTeam": "Como",
-              "awayTeamId": 10171,
-              "awayScore": "0"
-            },
-            "score": "2 - 0",
-            "home": {
-              "id": "6504",
-              "name": "Monza",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "10171",
-              "name": "Como",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8603.png",
-            "linkToMatch": "/matches/real-betis-vs-como/2wxn08#6106301",
-            "date": {
-              "utcTime": "2026-12-09T17:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8603/overview/real-betis",
-            "tooltipText": {
-              "utcTime": "2026-12-09T17:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Real Betis",
-              "homeTeamId": 8603,
-              "homeScore": "0",
-              "awayTeam": "Como",
-              "awayTeamId": 10171,
-              "awayScore": "0"
-            },
-            "score": "0 - 0",
-            "home": {
-              "id": "8603",
-              "name": "Real Betis",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "10171",
-              "name": "Como",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9857.png",
-            "linkToMatch": "/matches/bologna-vs-como/3bf4pz#5749782",
-            "date": {
-              "utcTime": "2026-12-12T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/9857/overview/bologna",
-            "tooltipText": {
-              "utcTime": "2026-12-12T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Como",
-              "homeTeamId": 10171,
-              "homeScore": "2",
-              "awayTeam": "Bologna",
-              "awayTeamId": 9857,
-              "awayScore": "1"
-            },
-            "score": "2 - 1",
-            "home": {
-              "id": "10171",
-              "name": "Como",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "9857",
-              "name": "Bologna",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8564.png",
-            "linkToMatch": "/matches/milan-vs-como/2whyl8#5749790",
-            "date": {
-              "utcTime": "2026-12-19T17:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8564/overview/milan",
-            "tooltipText": {
-              "utcTime": "2026-12-19T17:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Milan",
-              "homeTeamId": 8564,
-              "homeScore": "1",
-              "awayTeam": "Como",
-              "awayTeamId": 10171,
-              "awayScore": "1"
-            },
-            "score": "1 - 1",
-            "home": {
-              "id": "8564",
-              "name": "Milan",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "10171",
-              "name": "Como",
-              "isOurTeam": true
-            }
-          }
-        ],
-        [
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8543.png",
-            "linkToMatch": "/matches/lazio-vs-lecce/2t4wio#5749755",
-            "date": {
-              "utcTime": "2026-11-21T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8543/overview/lazio",
-            "tooltipText": {
-              "utcTime": "2026-11-21T14:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Lazio",
-              "homeTeamId": 8543,
-              "homeScore": "3",
-              "awayTeam": "Lecce",
-              "awayTeamId": 9888,
-              "awayScore": "0"
-            },
-            "score": "3 - 0",
-            "home": {
-              "id": "8543",
-              "name": "Lazio",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "9888",
-              "name": "Lecce",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8524.png",
-            "linkToMatch": "/matches/atalanta-vs-lecce/2sxefy#5749765",
-            "date": {
-              "utcTime": "2026-11-30T17:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8524/overview/atalanta",
-            "tooltipText": {
-              "utcTime": "2026-11-30T17:30:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Lecce",
-              "homeTeamId": 9888,
-              "homeScore": "1",
-              "awayTeam": "Atalanta",
-              "awayTeamId": 8524,
-              "awayScore": "2"
-            },
-            "score": "1 - 2",
-            "home": {
-              "id": "9888",
-              "name": "Lecce",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "8524",
-              "name": "Atalanta",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9875.png",
-            "linkToMatch": "/matches/napoli-vs-lecce/38a4i6#5749778",
-            "date": {
-              "utcTime": "2026-12-05T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/9875/overview/napoli",
-            "tooltipText": {
-              "utcTime": "2026-12-05T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Napoli",
-              "homeTeamId": 9875,
-              "homeScore": "0",
-              "awayTeam": "Lecce",
-              "awayTeamId": 9888,
-              "awayScore": "1"
-            },
-            "score": "0 - 1",
-            "home": {
-              "id": "9875",
-              "name": "Napoli",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "9888",
-              "name": "Lecce",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7943.png",
-            "linkToMatch": "/matches/sassuolo-vs-lecce/2mnqb0#5749786",
-            "date": {
-              "utcTime": "2026-12-12T17:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/7943/overview/sassuolo",
-            "tooltipText": {
-              "utcTime": "2026-12-12T17:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Lecce",
-              "homeTeamId": 9888,
-              "homeScore": "0",
-              "awayTeam": "Sassuolo",
-              "awayTeamId": 7943,
-              "awayScore": "1"
-            },
-            "score": "0 - 1",
-            "home": {
-              "id": "9888",
-              "name": "Lecce",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "7943",
-              "name": "Sassuolo",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8636.png",
-            "linkToMatch": "/matches/inter-vs-lecce/2u5qhi#5749796",
-            "date": {
-              "utcTime": "2026-12-18T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8636/overview/inter",
-            "tooltipText": {
-              "utcTime": "2026-12-18T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Lecce",
-              "homeTeamId": 9888,
-              "homeScore": "1",
-              "awayTeam": "Inter",
-              "awayTeamId": 8636,
-              "awayScore": "5"
-            },
-            "score": "1 - 5",
-            "home": {
-              "id": "9888",
-              "name": "Lecce",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "8636",
-              "name": "Inter",
-              "isOurTeam": false
-            }
-          }
-        ]
       ],
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [
-          "Injuries"
-        ],
-        "penaltyShootoutEvents": null
-      }
-    },
-    "scores365": null,
-    "espn": null
+      "h2h": [
+        {
+          "title": "Como vs. Lecce",
+          "summary": "COMO leads series 4-1",
+          "events": [
+            {
+              "id": "737052",
+              "date": "2026-02-28T14:00:00Z",
+              "competitors": [
+                {
+                  "team": "Como",
+                  "homeAway": "home",
+                  "score": "3",
+                  "winner": true
+                },
+                {
+                  "team": "Lecce",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "736950",
+              "date": "2025-12-27T14:00:00Z",
+              "competitors": [
+                {
+                  "team": "Lecce",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "Como",
+                  "homeAway": "away",
+                  "score": "3",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "712438",
+              "date": "2025-04-19T13:00:00Z",
+              "competitors": [
+                {
+                  "team": "Lecce",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "Como",
+                  "homeAway": "away",
+                  "score": "3",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "712292",
+              "date": "2024-12-30T17:30:00Z",
+              "competitors": [
+                {
+                  "team": "Como",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": true
+                },
+                {
+                  "team": "Lecce",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "684547",
+              "date": "2023-08-13T19:00:00Z",
+              "competitors": [
+                {
+                  "team": "Lecce",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": true
+                },
+                {
+                  "team": "Como",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "Italian Serie A Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Lazio",
+                "id": "112",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 0.0,
+                  "pointDifferential": 25.0,
+                  "points": 42.0,
+                  "ties": 3.0,
+                  "wins": 13.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Internazionale",
+                "id": "110",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 1.0,
+                  "pointDifferential": 23.0,
+                  "points": 37.0,
+                  "ties": 4.0,
+                  "wins": 11.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "AC Milan",
+                "id": "103",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 1.0,
+                  "pointDifferential": 16.0,
+                  "points": 35.0,
+                  "ties": 5.0,
+                  "wins": 10.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "AS Roma",
+                "id": "104",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 3.0,
+                  "pointDifferential": 24.0,
+                  "points": 33.0,
+                  "ties": 3.0,
+                  "wins": 10.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Como",
+                "id": "2572",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 3.0,
+                  "pointDifferential": 12.0,
+                  "points": 33.0,
+                  "ties": 3.0,
+                  "wins": 10.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Juventus",
+                "id": "111",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 5.0,
+                  "pointDifferential": 10.0,
+                  "points": 27.0,
+                  "ties": 3.0,
+                  "wins": 8.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Frosinone",
+                "id": "4057",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 5.0,
+                  "pointDifferential": 5.0,
+                  "points": 27.0,
+                  "ties": 3.0,
+                  "wins": 8.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Bologna",
+                "id": "107",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 5.0,
+                  "pointDifferential": 4.0,
+                  "points": 25.0,
+                  "ties": 4.0,
+                  "wins": 7.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Atalanta",
+                "id": "105",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 5.0,
+                  "pointDifferential": 1.0,
+                  "points": 23.0,
+                  "ties": 5.0,
+                  "wins": 6.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Napoli",
+                "id": "114",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 5.0,
+                  "pointDifferential": 4.0,
+                  "points": 21.0,
+                  "ties": 6.0,
+                  "wins": 5.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Torino",
+                "id": "239",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 7.0,
+                  "pointDifferential": -3.0,
+                  "points": 19.0,
+                  "ties": 4.0,
+                  "wins": 5.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Monza",
+                "id": "4007",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 9.0,
+                  "pointDifferential": -5.0,
+                  "points": 19.0,
+                  "ties": 1.0,
+                  "wins": 6.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Cagliari",
+                "id": "2925",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 9.0,
+                  "pointDifferential": -11.0,
+                  "points": 17.0,
+                  "ties": 2.0,
+                  "wins": 5.0,
+                  "rank": 13.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Genoa",
+                "id": "3263",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 9.0,
+                  "pointDifferential": -12.0,
+                  "points": 17.0,
+                  "ties": 2.0,
+                  "wins": 5.0,
+                  "rank": 14.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Sassuolo",
+                "id": "3997",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 9.0,
+                  "pointDifferential": -12.0,
+                  "points": 15.0,
+                  "ties": 3.0,
+                  "wins": 4.0,
+                  "rank": 15.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Lecce",
+                "id": "113",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 11.0,
+                  "pointDifferential": -18.0,
+                  "points": 13.0,
+                  "ties": 1.0,
+                  "wins": 4.0,
+                  "rank": 16.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Fiorentina",
+                "id": "109",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 10.0,
+                  "pointDifferential": -13.0,
+                  "points": 12.0,
+                  "ties": 3.0,
+                  "wins": 3.0,
+                  "rank": 17.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Udinese",
+                "id": "118",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 10.0,
+                  "pointDifferential": -15.0,
+                  "points": 12.0,
+                  "ties": 3.0,
+                  "wins": 3.0,
+                  "rank": 18.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Venezia",
+                "id": "17530",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 11.0,
+                  "pointDifferential": -17.0,
+                  "points": 11.0,
+                  "ties": 2.0,
+                  "wins": 3.0,
+                  "rank": 19.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Parma",
+                "id": "115",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 11.0,
+                  "pointDifferential": -18.0,
+                  "points": 11.0,
+                  "ties": 2.0,
+                  "wins": 3.0,
+                  "rank": 20.0,
+                  "overall": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Como",
+          "events": [
+            {
+              "id": "401912495",
+              "date": "2026-12-02T20:00Z",
+              "opponent": "Cremonese",
+              "score": "2-0",
+              "result": "L"
+            },
+            {
+              "id": "401874975",
+              "date": "2026-12-05T14:00Z",
+              "opponent": "Monza",
+              "score": "2-0",
+              "result": "L"
+            },
+            {
+              "id": "401915283",
+              "date": "2026-12-09T17:45Z",
+              "opponent": "Real Betis",
+              "score": "0-0",
+              "result": "D"
+            },
+            {
+              "id": "401874821",
+              "date": "2026-12-12T19:45Z",
+              "opponent": "Bologna",
+              "score": "2-1",
+              "result": "W"
+            },
+            {
+              "id": "401875044",
+              "date": "2026-12-19T17:00Z",
+              "opponent": "AC Milan",
+              "score": "1-1",
+              "result": "D"
+            }
+          ]
+        },
+        {
+          "team": "Lecce",
+          "events": [
+            {
+              "id": "401874981",
+              "date": "2026-11-21T14:00Z",
+              "opponent": "Lazio",
+              "score": "3-0",
+              "result": "L"
+            },
+            {
+              "id": "401875095",
+              "date": "2026-11-30T17:30Z",
+              "opponent": "Atalanta",
+              "score": "2-1",
+              "result": "L"
+            },
+            {
+              "id": "401874788",
+              "date": "2026-12-05T19:45Z",
+              "opponent": "Napoli",
+              "score": "1-0",
+              "result": "W"
+            },
+            {
+              "id": "401874982",
+              "date": "2026-12-12T17:00Z",
+              "opponent": "Sassuolo",
+              "score": "1-0",
+              "result": "L"
+            },
+            {
+              "id": "401874996",
+              "date": "2026-12-18T19:45Z",
+              "opponent": "Internazionale",
+              "score": "5-1",
+              "result": "L"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T02:16:10.271096+00:00",
+    "missing_fields": [
+      "lineup",
+      "score",
+      "injuries"
+    ]
   }
 }

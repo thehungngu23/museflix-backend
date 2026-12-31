@@ -4,1111 +4,566 @@
   "home": "Mallorca",
   "away": "Sporting Gijón",
   "sources": {
-    "fotmob": {
-      "match_id": 5868610,
-      "lineup": {
-        "matchId": 5868610,
-        "lineupType": "standard",
-        "availableFilters": [
-          "match"
-        ],
-        "homeTeam": {
-          "id": 8661,
-          "name": "Mallorca",
-          "unavailable": [
+    "scores365": null,
+    "espn": {
+      "espn_id": "401883072",
+      "league": "esp.2",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Mallorca",
+          "homeAway": "home",
+          "statistics": [
             {
-              "id": 1623826,
-              "name": "Aboubaka Soumahoro",
-              "unavailability": {
-                "lastUpdated": "0001-01-01T00:00:00",
-                "type": "suspension"
-              },
-              "firstName": "Aboubaka",
-              "lastName": "Soumahoro"
+              "name": "goalDifference",
+              "displayValue": "9"
             },
             {
-              "id": 1217644,
-              "name": "John Donald",
-              "unavailability": {
-                "injuryId": 87,
-                "lastUpdated": "2026-12-25T11:53:28Z",
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "John",
-              "lastName": "Donald"
+              "name": "totalGoals",
+              "displayValue": "21"
             },
             {
-              "id": 1552991,
-              "name": "David López",
-              "unavailability": {
-                "injuryId": 87,
-                "lastUpdated": "2026-12-29T15:57:21Z",
-                "type": "injury",
-                "expectedReturn": "Mid January 2027"
-              },
-              "firstName": "David",
-              "lastName": "López"
+              "name": "goalAssists",
+              "displayValue": "16"
             },
             {
-              "id": 1323403,
-              "name": "Antoniu Roca",
-              "unavailability": {
-                "injuryId": 42,
-                "lastUpdated": "2026-12-19T15:03:59Z",
-                "type": "injury",
-                "expectedReturn": "Unknown"
-              },
-              "firstName": "Antoniu",
-              "lastName": "Roca"
-            },
-            {
-              "id": 784241,
-              "name": "Manu Morlanes",
-              "unavailability": {
-                "injuryId": 71,
-                "lastUpdated": "2026-12-29T16:08:47Z",
-                "type": "injury",
-                "expectedReturn": "Mid January 2027"
-              },
-              "firstName": "Manu",
-              "lastName": "Morlanes"
+              "name": "goalsConceded",
+              "displayValue": "12"
             }
           ]
         },
-        "awayTeam": {
-          "id": 9869,
-          "name": "Sporting Gijón",
-          "unavailable": [
+        {
+          "team": "Sporting Gijón",
+          "homeAway": "away",
+          "statistics": [
             {
-              "id": 792308,
-              "name": "Pablo Vázquez",
-              "unavailability": {
-                "injuryId": 87,
-                "lastUpdated": "2026-12-29T15:57:17Z",
-                "type": "injury",
-                "expectedReturn": "Mid January 2027"
-              },
-              "firstName": "Pablo",
-              "lastName": "Vázquez"
+              "name": "goalDifference",
+              "displayValue": "-1"
             },
             {
-              "id": 874045,
-              "name": "Alex Corredera",
-              "unavailability": {
-                "injuryId": 87,
-                "lastUpdated": "2026-12-29T16:02:47Z",
-                "type": "injury",
-                "expectedReturn": "Mid January 2027"
-              },
-              "firstName": "Alex",
-              "lastName": "Corredera"
+              "name": "totalGoals",
+              "displayValue": "19"
             },
             {
-              "id": 1617224,
-              "name": "Alejo Sarco",
-              "unavailability": {
-                "injuryId": 87,
-                "lastUpdated": "2026-12-29T16:05:00Z",
-                "type": "injury",
-                "expectedReturn": "Mid January 2027"
-              },
-              "firstName": "Alejo",
-              "lastName": "Sarco"
+              "name": "goalAssists",
+              "displayValue": "15"
             },
             {
-              "id": 1842890,
-              "name": "Manu Rodríguez",
-              "unavailability": {
-                "injuryId": 87,
-                "lastUpdated": "2026-12-29T16:09:20Z",
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Manu",
-              "lastName": "Rodríguez"
-            },
-            {
-              "id": 1054033,
-              "name": "Konrad de la Fuente",
-              "unavailability": {
-                "injuryId": 69,
-                "lastUpdated": "2026-12-19T15:03:32Z",
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Konrad",
-              "lastName": "de la Fuente"
+              "name": "goalsConceded",
+              "displayValue": "20"
             }
           ]
         }
-      },
-      "stats": null,
-      "h2h": {
-        "summary": [
-          4,
-          2,
-          10
-        ],
-        "matches": [
-          {
-            "time": {
-              "utcTime": "2027-03-21T00:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/mallorca-vs-sporting-gijon/2u848w#5868732",
-            "league": {
-              "name": "LaLiga2",
-              "id": "140",
-              "pageUrl": "/leagues/140/overview/laliga2"
-            },
-            "home": {
-              "name": "Sporting Gijón",
-              "id": "9869"
-            },
-            "status": {
-              "utcTime": "2027-03-21T00:00:00.000Z",
-              "timezone": "UTC",
-              "started": false,
-              "cancelled": false,
-              "finished": false
-            },
-            "finished": false,
-            "away": {
-              "name": "Mallorca",
-              "id": "8661"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2021-03-14T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/mallorca-vs-sporting-gijon/2u848w#3424734",
-            "league": {
-              "name": "LaLiga2",
-              "id": "140",
-              "pageUrl": "/leagues/140/overview/laliga2"
-            },
-            "home": {
-              "name": "Sporting Gijón",
-              "id": "9869"
-            },
-            "status": {
-              "utcTime": "2021-03-14T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Mallorca",
-              "id": "8661"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2020-11-22T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/mallorca-vs-sporting-gijon/2u848w#3424576",
-            "league": {
-              "name": "LaLiga2",
-              "id": "140",
-              "pageUrl": "/leagues/140/overview/laliga2"
-            },
-            "home": {
-              "name": "Mallorca",
-              "id": "8661"
-            },
-            "status": {
-              "utcTime": "2020-11-22T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Sporting Gijón",
-              "id": "9869"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2019-05-05T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/mallorca-vs-sporting-gijon/2u848w#2845790",
-            "league": {
-              "name": "LaLiga2",
-              "id": "140",
-              "pageUrl": "/leagues/140/overview/laliga2"
-            },
-            "home": {
-              "name": "Mallorca",
-              "id": "8661"
-            },
-            "status": {
-              "utcTime": "2019-05-05T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Sporting Gijón",
-              "id": "9869"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2018-12-15T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/mallorca-vs-sporting-gijon/2u848w#2845586",
-            "league": {
-              "name": "LaLiga2",
-              "id": "140",
-              "pageUrl": "/leagues/140/overview/laliga2"
-            },
-            "home": {
-              "name": "Sporting Gijón",
-              "id": "9869"
-            },
-            "status": {
-              "utcTime": "2018-12-15T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Mallorca",
-              "id": "8661"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2015-05-03T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/mallorca-vs-sporting-gijon/2u848w#1780957",
-            "league": {
-              "name": "Segunda Division",
-              "id": "140",
-              "pageUrl": "/leagues/140/overview/segunda-division"
-            },
-            "home": {
-              "name": "Sporting Gijón",
-              "id": "9869"
-            },
-            "status": {
-              "utcTime": "2015-05-03T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Mallorca",
-              "id": "8661"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2014-11-30T11:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/mallorca-vs-sporting-gijon/2u848w#1780726",
-            "league": {
-              "name": "Segunda Division",
-              "id": "140",
-              "pageUrl": "/leagues/140/overview/segunda-division"
-            },
-            "home": {
-              "name": "Mallorca",
-              "id": "8661"
-            },
-            "status": {
-              "utcTime": "2014-11-30T11:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Sporting Gijón",
-              "id": "9869"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2014-02-02T11:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/mallorca-vs-sporting-gijon/2u848w#1506547",
-            "league": {
-              "name": "Segunda Division",
-              "id": "140",
-              "pageUrl": "/leagues/140/overview/segunda-division"
-            },
-            "home": {
-              "name": "Mallorca",
-              "id": "8661"
-            },
-            "status": {
-              "utcTime": "2014-02-02T11:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Sporting Gijón",
-              "id": "9869"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2013-09-01T10:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/mallorca-vs-sporting-gijon/2u848w#1506336",
-            "league": {
-              "name": "Segunda Division",
-              "id": "140",
-              "pageUrl": "/leagues/140/overview/segunda-division"
-            },
-            "home": {
-              "name": "Sporting Gijón",
-              "id": "9869"
-            },
-            "status": {
-              "utcTime": "2013-09-01T10:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Mallorca",
-              "id": "8661"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2012-03-21T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/mallorca-vs-sporting-gijon/2u848w#1051921",
-            "league": {
-              "name": "LaLiga",
-              "id": "87",
-              "pageUrl": "/leagues/87/overview/laliga"
-            },
-            "home": {
-              "name": "Sporting Gijón",
-              "id": "9869"
-            },
-            "status": {
-              "utcTime": "2012-03-21T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Mallorca",
-              "id": "8661"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2011-12-20T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/mallorca-vs-sporting-gijon/2u848w#1121624",
-            "league": {
-              "name": "Copa del Rey",
-              "id": "138",
-              "pageUrl": "/leagues/138/overview/copa-del-rey"
-            },
-            "home": {
-              "name": "Sporting Gijón",
-              "id": "9869"
-            },
-            "status": {
-              "utcTime": "2011-12-20T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Mallorca",
-              "id": "8661"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2011-12-13T20:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/mallorca-vs-sporting-gijon/2u848w#1121608",
-            "league": {
-              "name": "Copa del Rey",
-              "id": "138",
-              "pageUrl": "/leagues/138/overview/copa-del-rey"
-            },
-            "home": {
-              "name": "Mallorca",
-              "id": "8661"
-            },
-            "status": {
-              "utcTime": "2011-12-13T20:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Sporting Gijón",
-              "id": "9869"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2011-10-26T20:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/mallorca-vs-sporting-gijon/2u848w#1051741",
-            "league": {
-              "name": "LaLiga",
-              "id": "87",
-              "pageUrl": "/leagues/87/overview/laliga"
-            },
-            "home": {
-              "name": "Mallorca",
-              "id": "8661"
-            },
-            "status": {
-              "utcTime": "2011-10-26T20:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Sporting Gijón",
-              "id": "9869"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2011-01-29T17:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/mallorca-vs-sporting-gijon/2u848w#875847",
-            "league": {
-              "name": "LaLiga",
-              "id": "87",
-              "pageUrl": "/leagues/87/overview/laliga"
-            },
-            "home": {
-              "name": "Mallorca",
-              "id": "8661"
-            },
-            "status": {
-              "utcTime": "2011-01-29T17:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 4",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Sporting Gijón",
-              "id": "9869"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2010-11-11T20:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/mallorca-vs-sporting-gijon/2u848w#928617",
-            "league": {
-              "name": "Copa del Rey",
-              "id": "138",
-              "pageUrl": "/leagues/138/overview/copa-del-rey"
-            },
-            "home": {
-              "name": "Sporting Gijón",
-              "id": "9869"
-            },
-            "status": {
-              "utcTime": "2010-11-11T20:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Mallorca",
-              "id": "8661"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2010-10-27T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/mallorca-vs-sporting-gijon/2u848w#928620",
-            "league": {
-              "name": "Copa del Rey",
-              "id": "138",
-              "pageUrl": "/leagues/138/overview/copa-del-rey"
-            },
-            "home": {
-              "name": "Mallorca",
-              "id": "8661"
-            },
-            "status": {
-              "utcTime": "2010-10-27T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Sporting Gijón",
-              "id": "9869"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2010-09-12T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/mallorca-vs-sporting-gijon/2u848w#875490",
-            "league": {
-              "name": "LaLiga",
-              "id": "87",
-              "pageUrl": "/leagues/87/overview/laliga"
-            },
-            "home": {
-              "name": "Sporting Gijón",
-              "id": "9869"
-            },
-            "status": {
-              "utcTime": "2010-09-12T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Mallorca",
-              "id": "8661"
-            }
-          }
-        ]
-      },
-      "table": {
-        "leagueId": "140",
-        "url": "https://data.fotmob.com/historic/140/season/1000002232/table.fot.gz",
-        "teams": [
-          8661,
-          9869
-        ],
-        "tournamentNameForUrl": "LaLiga2",
-        "parentLeagueId": 140,
-        "countryCode": "ESP"
-      },
-      "top_players": {
-        "homeTopPlayers": [],
-        "awayTopPlayers": []
-      },
-      "team_form": [
-        [
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/189674.png",
-            "linkToMatch": "/matches/mallorca-vs-rayo-majadahonda/91a431x#1000024653",
-            "date": {
-              "utcTime": "2026-12-02T20:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/189674/overview/rayo-majadahonda",
-            "tooltipText": {
-              "utcTime": "2026-12-02T20:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Rayo Majadahonda",
-              "homeTeamId": 189674,
-              "homeScore": "1",
-              "awayTeam": "Mallorca",
-              "awayTeamId": 8661,
-              "awayScore": "1"
-            },
-            "score": "1 - 1",
-            "home": {
-              "id": "189674",
-              "name": "Rayo Majadahonda",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8661",
-              "name": "Mallorca",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/161743.png",
-            "linkToMatch": "/matches/mallorca-vs-celta-fortuna/6o45gkv#5868572",
-            "date": {
-              "utcTime": "2026-12-06T13:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/161743/overview/celta-fortuna",
-            "tooltipText": {
-              "utcTime": "2026-12-06T13:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Celta Fortuna",
-              "homeTeamId": 161743,
-              "homeScore": "0",
-              "awayTeam": "Mallorca",
-              "awayTeamId": 8661,
-              "awayScore": "1"
-            },
-            "score": "0 - 1",
-            "home": {
-              "id": "161743",
-              "name": "Celta Fortuna",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8661",
-              "name": "Mallorca",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/494050.png",
-            "linkToMatch": "/matches/mallorca-vs-fc-andorra/1m1r57vd#5868525",
-            "date": {
-              "utcTime": "2026-12-09T20:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/494050/overview/fc-andorra",
-            "tooltipText": {
-              "utcTime": "2026-12-09T20:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "FC Andorra",
-              "homeTeamId": 494050,
-              "homeScore": "1",
-              "awayTeam": "Mallorca",
-              "awayTeamId": 8661,
-              "awayScore": "0"
-            },
-            "score": "1 - 0",
-            "home": {
-              "id": "494050",
-              "name": "FC Andorra",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8661",
-              "name": "Mallorca",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7876.png",
-            "linkToMatch": "/matches/burgos-cf-vs-mallorca/29f3dm#5868588",
-            "date": {
-              "utcTime": "2026-12-13T17:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/7876/overview/burgos-cf",
-            "tooltipText": {
-              "utcTime": "2026-12-13T17:30:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Mallorca",
-              "homeTeamId": 8661,
-              "homeScore": "1",
-              "awayTeam": "Burgos CF",
-              "awayTeamId": 7876,
-              "awayScore": "0"
-            },
-            "score": "1 - 0",
-            "home": {
-              "id": "8661",
-              "name": "Mallorca",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "7876",
-              "name": "Burgos CF",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8393.png",
-            "linkToMatch": "/matches/albacete-vs-mallorca/2el7mu#5868591",
-            "date": {
-              "utcTime": "2026-12-20T13:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8393/overview/albacete",
-            "tooltipText": {
-              "utcTime": "2026-12-20T13:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Albacete",
-              "homeTeamId": 8393,
-              "homeScore": "1",
-              "awayTeam": "Mallorca",
-              "awayTeamId": 8661,
-              "awayScore": "1"
-            },
-            "score": "1 - 1",
-            "home": {
-              "id": "8393",
-              "name": "Albacete",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8661",
-              "name": "Mallorca",
-              "isOurTeam": true
-            }
-          }
-        ],
-        [
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/4033.png",
-            "linkToMatch": "/matches/sabadell-vs-sporting-gijon/1ljjbq#1000024656",
-            "date": {
-              "utcTime": "2026-12-02T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/4033/overview/sabadell",
-            "tooltipText": {
-              "utcTime": "2026-12-02T19:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Sabadell",
-              "homeTeamId": 4033,
-              "homeScore": "0",
-              "awayTeam": "Sporting Gijón",
-              "awayTeamId": 9869,
-              "awayScore": "3"
-            },
-            "score": "0 - 3",
-            "home": {
-              "id": "4033",
-              "name": "Sabadell",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "9869",
-              "name": "Sporting Gijón",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7878.png",
-            "linkToMatch": "/matches/granada-vs-sporting-gijon/2lrp9n#5868578",
-            "date": {
-              "utcTime": "2026-12-06T17:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/7878/overview/granada",
-            "tooltipText": {
-              "utcTime": "2026-12-06T17:30:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Sporting Gijón",
-              "homeTeamId": 9869,
-              "homeScore": "0",
-              "awayTeam": "Granada",
-              "awayTeamId": 7878,
-              "awayScore": "0"
-            },
-            "score": "0 - 0",
-            "home": {
-              "id": "9869",
-              "name": "Sporting Gijón",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "7878",
-              "name": "Granada",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8372.png",
-            "linkToMatch": "/matches/eibar-vs-sporting-gijon/2r28a6#5868583",
-            "date": {
-              "utcTime": "2026-12-13T13:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8372/overview/eibar",
-            "tooltipText": {
-              "utcTime": "2026-12-13T13:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Eibar",
-              "homeTeamId": 8372,
-              "homeScore": "0",
-              "awayTeam": "Sporting Gijón",
-              "awayTeamId": 9869,
-              "awayScore": "0"
-            },
-            "score": "0 - 0",
-            "home": {
-              "id": "8372",
-              "name": "Eibar",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "9869",
-              "name": "Sporting Gijón",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8385.png",
-            "linkToMatch": "/matches/cadiz-vs-sporting-gijon/2r7bbq#1000025111",
-            "date": {
-              "utcTime": "2026-12-17T18:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8385/overview/cadiz",
-            "tooltipText": {
-              "utcTime": "2026-12-17T18:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Cádiz",
-              "homeTeamId": 8385,
-              "homeScore": "2",
-              "awayTeam": "Sporting Gijón",
-              "awayTeamId": 9869,
-              "awayScore": "4"
-            },
-            "score": "2 - 4",
-            "home": {
-              "id": "8385",
-              "name": "Cádiz",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "9869",
-              "name": "Sporting Gijón",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7854.png",
-            "linkToMatch": "/matches/leganes-vs-sporting-gijon/2liktz#5868600",
-            "date": {
-              "utcTime": "2026-12-20T17:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/7854/overview/leganes",
-            "tooltipText": {
-              "utcTime": "2026-12-20T17:30:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Sporting Gijón",
-              "homeTeamId": 9869,
-              "homeScore": "3",
-              "awayTeam": "Leganés",
-              "awayTeamId": 7854,
-              "awayScore": "0"
-            },
-            "score": "3 - 0",
-            "home": {
-              "id": "9869",
-              "name": "Sporting Gijón",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "7854",
-              "name": "Leganés",
-              "isOurTeam": false
-            }
-          }
-        ]
       ],
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [
-          "Injuries",
-          "InternationalDuty"
-        ],
-        "penaltyShootoutEvents": null
-      }
-    },
-    "scores365": null,
-    "espn": null
+      "h2h": [
+        {
+          "title": "Mallorca vs. Sporting Gijón",
+          "summary": "RSG leads series 3-1-1",
+          "events": [
+            {
+              "id": "582513",
+              "date": "2021-03-14T15:00:00Z",
+              "competitors": [
+                {
+                  "team": "Sporting Gijón",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": true
+                },
+                {
+                  "team": "Mallorca",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "582336",
+              "date": "2020-11-22T15:00:00Z",
+              "competitors": [
+                {
+                  "team": "Mallorca",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "Sporting Gijón",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "521984",
+              "date": "2019-05-05T14:00:00Z",
+              "competitors": [
+                {
+                  "team": "Mallorca",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": true
+                },
+                {
+                  "team": "Sporting Gijón",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "522190",
+              "date": "2018-12-15T19:00:00Z",
+              "competitors": [
+                {
+                  "team": "Sporting Gijón",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": true
+                },
+                {
+                  "team": "Mallorca",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "403060",
+              "date": "2015-05-03T15:00:00Z",
+              "competitors": [
+                {
+                  "team": "Sporting Gijón",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": true
+                },
+                {
+                  "team": "Mallorca",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "Spanish LALIGA 2 Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Castellón",
+                "id": "4438",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 1.0,
+                  "pointDifferential": 29.0,
+                  "points": 46.0,
+                  "ties": 4.0,
+                  "wins": 14.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Almería",
+                "id": "6832",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 4.0,
+                  "pointDifferential": 13.0,
+                  "points": 39.0,
+                  "ties": 3.0,
+                  "wins": 12.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Burgos",
+                "id": "12597",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 6.0,
+                  "pointDifferential": 3.0,
+                  "points": 33.0,
+                  "ties": 3.0,
+                  "wins": 10.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Eibar",
+                "id": "3752",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 5.0,
+                  "pointDifferential": 9.0,
+                  "points": 32.0,
+                  "ties": 5.0,
+                  "wins": 9.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Mallorca",
+                "id": "84",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 3.0,
+                  "pointDifferential": 9.0,
+                  "points": 32.0,
+                  "ties": 8.0,
+                  "wins": 8.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Granada",
+                "id": "3747",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 5.0,
+                  "pointDifferential": 6.0,
+                  "points": 32.0,
+                  "ties": 5.0,
+                  "wins": 9.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Girona",
+                "id": "9812",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 6.0,
+                  "pointDifferential": 11.0,
+                  "points": 31.0,
+                  "ties": 4.0,
+                  "wins": 9.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Córdoba",
+                "id": "8447",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 7.0,
+                  "pointDifferential": 5.0,
+                  "points": 30.0,
+                  "ties": 3.0,
+                  "wins": 9.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Real Valladolid",
+                "id": "95",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 7.0,
+                  "pointDifferential": 4.0,
+                  "points": 28.0,
+                  "ties": 4.0,
+                  "wins": 8.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Sporting Gijón",
+                "id": "3788",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 7.0,
+                  "pointDifferential": -1.0,
+                  "points": 28.0,
+                  "ties": 4.0,
+                  "wins": 8.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Las Palmas",
+                "id": "98",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 8.0,
+                  "pointDifferential": -2.0,
+                  "points": 27.0,
+                  "ties": 3.0,
+                  "wins": 8.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Real Oviedo",
+                "id": "92",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 7.0,
+                  "pointDifferential": -1.0,
+                  "points": 26.0,
+                  "ties": 5.0,
+                  "wins": 7.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "CD Sabadell",
+                "id": "11487",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 4.0,
+                  "pointDifferential": 0.0,
+                  "points": 25.0,
+                  "ties": 10.0,
+                  "wins": 5.0,
+                  "rank": 13.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Tenerife",
+                "id": "245",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 5.0,
+                  "pointDifferential": -3.0,
+                  "points": 24.0,
+                  "ties": 9.0,
+                  "wins": 5.0,
+                  "rank": 14.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Eldense",
+                "id": "7320",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 9.0,
+                  "pointDifferential": -4.0,
+                  "points": 24.0,
+                  "ties": 3.0,
+                  "wins": 7.0,
+                  "rank": 15.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "FC Andorra",
+                "id": "20179",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 10.0,
+                  "pointDifferential": -7.0,
+                  "points": 23.0,
+                  "ties": 2.0,
+                  "wins": 7.0,
+                  "rank": 16.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Leganés",
+                "id": "17534",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 9.0,
+                  "pointDifferential": -13.0,
+                  "points": 20.0,
+                  "ties": 5.0,
+                  "wins": 5.0,
+                  "rank": 17.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Albacete",
+                "id": "2737",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 10.0,
+                  "pointDifferential": -7.0,
+                  "points": 19.0,
+                  "ties": 4.0,
+                  "wins": 5.0,
+                  "rank": 18.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Real Sociedad II",
+                "id": "20983",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 10.0,
+                  "pointDifferential": -11.0,
+                  "points": 17.0,
+                  "ties": 5.0,
+                  "wins": 4.0,
+                  "rank": 19.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "RC Celta Fortuna",
+                "id": "131858",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 9.0,
+                  "pointDifferential": -10.0,
+                  "points": 16.0,
+                  "ties": 7.0,
+                  "wins": 3.0,
+                  "rank": 20.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Cádiz",
+                "id": "3842",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 10.0,
+                  "pointDifferential": -3.0,
+                  "points": 15.0,
+                  "ties": 6.0,
+                  "wins": 3.0,
+                  "rank": 21.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Ceuta",
+                "id": "5404",
+                "stats": {
+                  "gamesPlayed": 19.0,
+                  "losses": 14.0,
+                  "pointDifferential": -27.0,
+                  "points": 7.0,
+                  "ties": 4.0,
+                  "wins": 1.0,
+                  "rank": 22.0,
+                  "overall": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Mallorca",
+          "events": [
+            {
+              "id": "401936421",
+              "date": "2026-12-02T20:00Z",
+              "opponent": "Rayo Majadahonda",
+              "score": "1-1",
+              "result": "L"
+            },
+            {
+              "id": "401883302",
+              "date": "2026-12-06T13:00Z",
+              "opponent": "RC Celta Fortuna",
+              "score": "1-0",
+              "result": "W"
+            },
+            {
+              "id": "401883122",
+              "date": "2026-12-09T20:00Z",
+              "opponent": "FC Andorra",
+              "score": "1-0",
+              "result": "L"
+            },
+            {
+              "id": "401883088",
+              "date": "2026-12-13T17:30Z",
+              "opponent": "Burgos",
+              "score": "1-0",
+              "result": "W"
+            },
+            {
+              "id": "401882287",
+              "date": "2026-12-20T13:00Z",
+              "opponent": "Albacete",
+              "score": "1-1",
+              "result": "D"
+            }
+          ]
+        },
+        {
+          "team": "Sporting Gijón",
+          "events": [
+            {
+              "id": "401936402",
+              "date": "2026-12-02T19:00Z",
+              "opponent": "CD Sabadell",
+              "score": "3-0",
+              "result": "W"
+            },
+            {
+              "id": "401882290",
+              "date": "2026-12-06T17:30Z",
+              "opponent": "Granada",
+              "score": "0-0",
+              "result": "D"
+            },
+            {
+              "id": "401883091",
+              "date": "2026-12-13T13:00Z",
+              "opponent": "Eibar",
+              "score": "0-0",
+              "result": "D"
+            },
+            {
+              "id": "401938068",
+              "date": "2026-12-17T18:00Z",
+              "opponent": "Cádiz",
+              "score": "4-2",
+              "result": "W"
+            },
+            {
+              "id": "401883081",
+              "date": "2026-12-20T17:30Z",
+              "opponent": "Leganés",
+              "score": "3-0",
+              "result": "W"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T02:16:05.270517+00:00",
+    "missing_fields": [
+      "lineup",
+      "score",
+      "injuries"
+    ]
   }
 }

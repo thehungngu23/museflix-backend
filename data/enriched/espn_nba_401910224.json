@@ -59,8 +59,1241 @@
     "espn": {
       "espn_id": "401910224",
       "league": "nba",
-      "score": null,
-      "lineups": null,
+      "score": {
+        "home": "2",
+        "away": "8",
+        "status": "STATUS_IN_PROGRESS"
+      },
+      "lineups": [
+        {
+          "team": "New York Knicks",
+          "players": [
+            {
+              "names": [
+                "MIN",
+                "PTS",
+                "FG",
+                "3PT",
+                "FT",
+                "REB",
+                "AST",
+                "TO",
+                "STL",
+                "BLK",
+                "OREB",
+                "DREB",
+                "PF",
+                "+/-"
+              ],
+              "keys": [
+                "minutes",
+                "points",
+                "fieldGoalsMade-fieldGoalsAttempted",
+                "threePointFieldGoalsMade-threePointFieldGoalsAttempted",
+                "freeThrowsMade-freeThrowsAttempted",
+                "rebounds",
+                "assists",
+                "turnovers",
+                "steals",
+                "blocks",
+                "offensiveRebounds",
+                "defensiveRebounds",
+                "fouls",
+                "plusMinus"
+              ],
+              "labels": [
+                "MIN",
+                "PTS",
+                "FG",
+                "3PT",
+                "FT",
+                "REB",
+                "AST",
+                "TO",
+                "STL",
+                "BLK",
+                "OREB",
+                "DREB",
+                "PF",
+                "+/-"
+              ],
+              "descriptions": [
+                "Minutes",
+                "Points",
+                "Field Goals Made/Attempted",
+                "3-Point Field Goals Made/Attempted",
+                "Free Throws Made/Attempted",
+                "Rebounds",
+                "Assists",
+                "Turnovers",
+                "Steals",
+                "Blocks",
+                "Offensive Rebounds",
+                "Defensive Rebounds",
+                "Personal Fouls",
+                "Teams net points while player is on the court."
+              ],
+              "athletes": [
+                {
+                  "active": true,
+                  "athlete": {
+                    "id": "3934719",
+                    "uid": "s:40~l:46~a:3934719",
+                    "guid": "31ec117d-6e14-d4f0-9414-9d2467197179",
+                    "displayName": "OG Anunoby",
+                    "shortName": "O. Anunoby",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/3934719/og-anunoby",
+                        "text": "Player Card"
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nba/players/full/3934719.png",
+                      "alt": "OG Anunoby"
+                    },
+                    "jersey": "8",
+                    "position": {
+                      "name": "Forward",
+                      "displayName": "Forward",
+                      "abbreviation": "F"
+                    }
+                  },
+                  "starter": true,
+                  "didNotPlay": false,
+                  "reason": "COACH'S DECISION",
+                  "ejected": false,
+                  "stats": [
+                    "2",
+                    "0",
+                    "0-0",
+                    "0-0",
+                    "0-0",
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "+6"
+                  ]
+                },
+                {
+                  "active": true,
+                  "athlete": {
+                    "id": "3136195",
+                    "uid": "s:40~l:46~a:3136195",
+                    "guid": "12998df5-b137-fe32-8e90-f3844e8d8ee6",
+                    "displayName": "Karl-Anthony Towns",
+                    "shortName": "K. Towns",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/3136195/karl-anthony-towns",
+                        "text": "Player Card"
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nba/players/full/3136195.png",
+                      "alt": "Karl-Anthony Towns"
+                    },
+                    "jersey": "32",
+                    "position": {
+                      "name": "Center",
+                      "displayName": "Center",
+                      "abbreviation": "C"
+                    }
+                  },
+                  "starter": true,
+                  "didNotPlay": false,
+                  "reason": "COACH'S DECISION",
+                  "ejected": false,
+                  "stats": [
+                    "2",
+                    "0",
+                    "0-0",
+                    "0-0",
+                    "0-0",
+                    "1",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "+6"
+                  ]
+                },
+                {
+                  "active": true,
+                  "athlete": {
+                    "id": "3062679",
+                    "uid": "s:40~l:46~a:3062679",
+                    "guid": "4384c489-e5e6-695a-1c5f-b3e66edcb897",
+                    "displayName": "Josh Hart",
+                    "shortName": "J. Hart",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/3062679/josh-hart",
+                        "text": "Player Card"
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nba/players/full/3062679.png",
+                      "alt": "Josh Hart"
+                    },
+                    "jersey": "3",
+                    "position": {
+                      "name": "Guard",
+                      "displayName": "Guard",
+                      "abbreviation": "G"
+                    }
+                  },
+                  "starter": true,
+                  "didNotPlay": false,
+                  "reason": "COACH'S DECISION",
+                  "ejected": false,
+                  "stats": [
+                    "2",
+                    "2",
+                    "1-1",
+                    "0-0",
+                    "0-0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "+6"
+                  ]
+                },
+                {
+                  "active": true,
+                  "athlete": {
+                    "id": "3147657",
+                    "uid": "s:40~l:46~a:3147657",
+                    "guid": "cb79ebc7-b282-8247-5296-7b803d2cbc9e",
+                    "displayName": "Mikal Bridges",
+                    "shortName": "M. Bridges",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/3147657/mikal-bridges",
+                        "text": "Player Card"
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nba/players/full/3147657.png",
+                      "alt": "Mikal Bridges"
+                    },
+                    "jersey": "25",
+                    "position": {
+                      "name": "Guard",
+                      "displayName": "Guard",
+                      "abbreviation": "G"
+                    }
+                  },
+                  "starter": true,
+                  "didNotPlay": false,
+                  "reason": "COACH'S DECISION",
+                  "ejected": false,
+                  "stats": [
+                    "2",
+                    "4",
+                    "2-2",
+                    "0-0",
+                    "0-1",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "+6"
+                  ]
+                },
+                {
+                  "active": true,
+                  "athlete": {
+                    "id": "3934672",
+                    "uid": "s:40~l:46~a:3934672",
+                    "guid": "89519c75-cf8a-38e7-1151-b6247a2d4535",
+                    "displayName": "Jalen Brunson",
+                    "shortName": "J. Brunson",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/3934672/jalen-brunson",
+                        "text": "Player Card"
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nba/players/full/3934672.png",
+                      "alt": "Jalen Brunson"
+                    },
+                    "jersey": "11",
+                    "position": {
+                      "name": "Guard",
+                      "displayName": "Guard",
+                      "abbreviation": "G"
+                    }
+                  },
+                  "starter": true,
+                  "didNotPlay": false,
+                  "reason": "COACH'S DECISION",
+                  "ejected": false,
+                  "stats": [
+                    "2",
+                    "2",
+                    "1-1",
+                    "0-0",
+                    "0-0",
+                    "1",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "+6"
+                  ]
+                },
+                {
+                  "active": false,
+                  "athlete": {
+                    "id": "4897943",
+                    "uid": "s:40~l:46~a:4897943",
+                    "guid": "11d78ed1-9289-39e6-9718-53544707277d",
+                    "displayName": "Dalton Knecht",
+                    "shortName": "D. Knecht",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/4897943/dalton-knecht",
+                        "text": "Player Card"
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nba/players/full/4897943.png",
+                      "alt": "Dalton Knecht"
+                    },
+                    "jersey": "1",
+                    "position": {
+                      "name": "Forward",
+                      "displayName": "Forward",
+                      "abbreviation": "F"
+                    }
+                  },
+                  "starter": false,
+                  "didNotPlay": true,
+                  "reason": "COACH'S DECISION",
+                  "ejected": false,
+                  "stats": []
+                },
+                {
+                  "active": false,
+                  "athlete": {
+                    "id": "5211983",
+                    "uid": "s:40~l:46~a:5211983",
+                    "guid": "a00e377d-9445-3ae2-8842-24810673d951",
+                    "displayName": "Pacome Dadiet",
+                    "shortName": "P. Dadiet",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/5211983/pacome-dadiet",
+                        "text": "Player Card"
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nba/players/full/5211983.png",
+                      "alt": "Pacome Dadiet"
+                    },
+                    "jersey": "4",
+                    "position": {
+                      "name": "Forward",
+                      "displayName": "Forward",
+                      "abbreviation": "F"
+                    }
+                  },
+                  "starter": false,
+                  "didNotPlay": true,
+                  "reason": "COACH'S DECISION",
+                  "ejected": false,
+                  "stats": []
+                },
+                {
+                  "active": false,
+                  "athlete": {
+                    "id": "6585",
+                    "uid": "s:40~l:46~a:6585",
+                    "guid": "355269b7-21fc-8104-b40e-d7c81ec96c9a",
+                    "displayName": "Andre Drummond",
+                    "shortName": "A. Drummond",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/6585/andre-drummond",
+                        "text": "Player Card"
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nba/players/full/6585.png",
+                      "alt": "Andre Drummond"
+                    },
+                    "jersey": "0",
+                    "position": {
+                      "name": "Center",
+                      "displayName": "Center",
+                      "abbreviation": "C"
+                    }
+                  },
+                  "starter": false,
+                  "didNotPlay": true,
+                  "reason": "COACH'S DECISION",
+                  "ejected": false,
+                  "stats": []
+                },
+                {
+                  "active": false,
+                  "athlete": {
+                    "id": "4432808",
+                    "uid": "s:40~l:46~a:4432808",
+                    "guid": "78395694-832b-3357-8773-a07cc3ce782f",
+                    "displayName": "James Wiseman",
+                    "shortName": "J. Wiseman",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/4432808/james-wiseman",
+                        "text": "Player Card"
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432808.png",
+                      "alt": "James Wiseman"
+                    },
+                    "jersey": "35",
+                    "position": {
+                      "name": "Center",
+                      "displayName": "Center",
+                      "abbreviation": "C"
+                    }
+                  },
+                  "starter": false,
+                  "didNotPlay": true,
+                  "reason": "COACH'S DECISION",
+                  "ejected": false,
+                  "stats": []
+                },
+                {
+                  "active": false,
+                  "athlete": {
+                    "id": "2528426",
+                    "uid": "s:40~l:46~a:2528426",
+                    "guid": "e50b7c1f-0792-372f-d2b9-ce80188f029f",
+                    "displayName": "Jordan Clarkson",
+                    "shortName": "J. Clarkson",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/2528426/jordan-clarkson",
+                        "text": "Player Card"
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nba/players/full/2528426.png",
+                      "alt": "Jordan Clarkson"
+                    },
+                    "jersey": "00",
+                    "position": {
+                      "name": "Guard",
+                      "displayName": "Guard",
+                      "abbreviation": "G"
+                    }
+                  },
+                  "starter": false,
+                  "didNotPlay": true,
+                  "reason": "COACH'S DECISION",
+                  "ejected": false,
+                  "stats": []
+                },
+                {
+                  "active": false,
+                  "athlete": {
+                    "id": "3914044",
+                    "uid": "s:40~l:46~a:3914044",
+                    "guid": "69fd7509-a4ad-0c68-9252-49708020e668",
+                    "displayName": "Landry Shamet",
+                    "shortName": "L. Shamet",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/3914044/landry-shamet",
+                        "text": "Player Card"
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nba/players/full/3914044.png",
+                      "alt": "Landry Shamet"
+                    },
+                    "jersey": "44",
+                    "position": {
+                      "name": "Guard",
+                      "displayName": "Guard",
+                      "abbreviation": "G"
+                    }
+                  },
+                  "starter": false,
+                  "didNotPlay": true,
+                  "reason": "COACH'S DECISION",
+                  "ejected": false,
+                  "stats": []
+                },
+                {
+                  "active": false,
+                  "athlete": {
+                    "id": "4277869",
+                    "uid": "s:40~l:46~a:4277869",
+                    "guid": "18344833-a108-3e67-e097-893870b766ce",
+                    "displayName": "Jose Alvarado",
+                    "shortName": "J. Alvarado",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/4277869/jose-alvarado",
+                        "text": "Player Card"
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nba/players/full/4277869.png",
+                      "alt": "Jose Alvarado"
+                    },
+                    "jersey": "5",
+                    "position": {
+                      "name": "Guard",
+                      "displayName": "Guard",
+                      "abbreviation": "G"
+                    }
+                  },
+                  "starter": false,
+                  "didNotPlay": true,
+                  "reason": "COACH'S DECISION",
+                  "ejected": false,
+                  "stats": []
+                },
+                {
+                  "active": false,
+                  "athlete": {
+                    "id": "4433225",
+                    "uid": "s:40~l:46~a:4433225",
+                    "guid": "fa027354-73ff-3dd5-b322-151eb6346a1e",
+                    "displayName": "Tyler Kolek",
+                    "shortName": "T. Kolek",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/4433225/tyler-kolek",
+                        "text": "Player Card"
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nba/players/full/4433225.png",
+                      "alt": "Tyler Kolek"
+                    },
+                    "jersey": "13",
+                    "position": {
+                      "name": "Guard",
+                      "displayName": "Guard",
+                      "abbreviation": "G"
+                    }
+                  },
+                  "starter": false,
+                  "didNotPlay": true,
+                  "reason": "COACH'S DECISION",
+                  "ejected": false,
+                  "stats": []
+                }
+              ],
+              "totals": [
+                "",
+                "8",
+                "4-4",
+                "0-0",
+                "0-1",
+                "2",
+                "3",
+                "0",
+                "0",
+                "0",
+                "0",
+                "2",
+                "0",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "team": "Utah Jazz",
+          "players": [
+            {
+              "names": [
+                "MIN",
+                "PTS",
+                "FG",
+                "3PT",
+                "FT",
+                "REB",
+                "AST",
+                "TO",
+                "STL",
+                "BLK",
+                "OREB",
+                "DREB",
+                "PF",
+                "+/-"
+              ],
+              "keys": [
+                "minutes",
+                "points",
+                "fieldGoalsMade-fieldGoalsAttempted",
+                "threePointFieldGoalsMade-threePointFieldGoalsAttempted",
+                "freeThrowsMade-freeThrowsAttempted",
+                "rebounds",
+                "assists",
+                "turnovers",
+                "steals",
+                "blocks",
+                "offensiveRebounds",
+                "defensiveRebounds",
+                "fouls",
+                "plusMinus"
+              ],
+              "labels": [
+                "MIN",
+                "PTS",
+                "FG",
+                "3PT",
+                "FT",
+                "REB",
+                "AST",
+                "TO",
+                "STL",
+                "BLK",
+                "OREB",
+                "DREB",
+                "PF",
+                "+/-"
+              ],
+              "descriptions": [
+                "Minutes",
+                "Points",
+                "Field Goals Made/Attempted",
+                "3-Point Field Goals Made/Attempted",
+                "Free Throws Made/Attempted",
+                "Rebounds",
+                "Assists",
+                "Turnovers",
+                "Steals",
+                "Blocks",
+                "Offensive Rebounds",
+                "Defensive Rebounds",
+                "Personal Fouls",
+                "Teams net points while player is on the court."
+              ],
+              "athletes": [
+                {
+                  "active": true,
+                  "athlete": {
+                    "id": "4066336",
+                    "uid": "s:40~l:46~a:4066336",
+                    "guid": "87ff7f1b-e52a-b236-308c-878d12df8446",
+                    "displayName": "Lauri Markkanen",
+                    "shortName": "L. Markkanen",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/4066336/lauri-markkanen",
+                        "text": "Player Card"
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nba/players/full/4066336.png",
+                      "alt": "Lauri Markkanen"
+                    },
+                    "jersey": "23",
+                    "position": {
+                      "name": "Forward",
+                      "displayName": "Forward",
+                      "abbreviation": "F"
+                    }
+                  },
+                  "starter": true,
+                  "didNotPlay": false,
+                  "reason": "COACH'S DECISION",
+                  "ejected": false,
+                  "stats": [
+                    "2",
+                    "0",
+                    "0-0",
+                    "0-0",
+                    "0-0",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "-6"
+                  ]
+                },
+                {
+                  "active": true,
+                  "athlete": {
+                    "id": "4277961",
+                    "uid": "s:40~l:46~a:4277961",
+                    "guid": "dbe0e9e5-0046-c414-000b-f4e629b08f5d",
+                    "displayName": "Jaren Jackson Jr.",
+                    "shortName": "J. Jackson Jr.",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/4277961/jaren-jackson-jr",
+                        "text": "Player Card"
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nba/players/full/4277961.png",
+                      "alt": "Jaren Jackson Jr."
+                    },
+                    "jersey": "20",
+                    "position": {
+                      "name": "Forward",
+                      "displayName": "Forward",
+                      "abbreviation": "F"
+                    }
+                  },
+                  "starter": true,
+                  "didNotPlay": false,
+                  "reason": "COACH'S DECISION",
+                  "ejected": false,
+                  "stats": [
+                    "2",
+                    "0",
+                    "0-2",
+                    "0-1",
+                    "0-0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "-6"
+                  ]
+                },
+                {
+                  "active": true,
+                  "athlete": {
+                    "id": "3133602",
+                    "uid": "s:40~l:46~a:3133602",
+                    "guid": "42c14314-82ab-e530-625f-862388fee382",
+                    "displayName": "Svi Mykhailiuk",
+                    "shortName": "S. Mykhailiuk",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/3133602/svi-mykhailiuk",
+                        "text": "Player Card"
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nba/players/full/3133602.png",
+                      "alt": "Svi Mykhailiuk"
+                    },
+                    "jersey": "10",
+                    "position": {
+                      "name": "Guard",
+                      "displayName": "Guard",
+                      "abbreviation": "G"
+                    }
+                  },
+                  "starter": true,
+                  "didNotPlay": false,
+                  "reason": "COACH'S DECISION",
+                  "ejected": false,
+                  "stats": [
+                    "2",
+                    "0",
+                    "0-0",
+                    "0-0",
+                    "0-0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "-6"
+                  ]
+                },
+                {
+                  "active": true,
+                  "athlete": {
+                    "id": "4433627",
+                    "uid": "s:40~l:46~a:4433627",
+                    "guid": "56541eba-510f-3521-b5a5-1b19bf92be56",
+                    "displayName": "Keyonte George",
+                    "shortName": "K. George",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/4433627/keyonte-george",
+                        "text": "Player Card"
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nba/players/full/4433627.png",
+                      "alt": "Keyonte George"
+                    },
+                    "jersey": "3",
+                    "position": {
+                      "name": "Guard",
+                      "displayName": "Guard",
+                      "abbreviation": "G"
+                    }
+                  },
+                  "starter": true,
+                  "didNotPlay": false,
+                  "reason": "COACH'S DECISION",
+                  "ejected": false,
+                  "stats": [
+                    "2",
+                    "0",
+                    "0-0",
+                    "0-0",
+                    "0-0",
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "-6"
+                  ]
+                },
+                {
+                  "active": true,
+                  "athlete": {
+                    "id": "4873138",
+                    "uid": "s:40~l:46~a:4873138",
+                    "guid": "51ddca1a-e632-38f9-a875-b8858a2884de",
+                    "displayName": "Ace Bailey",
+                    "shortName": "A. Bailey",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/4873138/ace-bailey",
+                        "text": "Player Card"
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nba/players/full/4873138.png",
+                      "alt": "Ace Bailey"
+                    },
+                    "jersey": "19",
+                    "position": {
+                      "name": "Guard",
+                      "displayName": "Guard",
+                      "abbreviation": "G"
+                    }
+                  },
+                  "starter": true,
+                  "didNotPlay": false,
+                  "reason": "COACH'S DECISION",
+                  "ejected": false,
+                  "stats": [
+                    "2",
+                    "2",
+                    "1-1",
+                    "0-0",
+                    "0-0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "-6"
+                  ]
+                },
+                {
+                  "active": false,
+                  "athlete": {
+                    "id": "4684793",
+                    "uid": "s:40~l:46~a:4684793",
+                    "guid": "023d339f-b36c-3cdc-9a20-9e148fdefa63",
+                    "displayName": "Kyle Filipowski",
+                    "shortName": "K. Filipowski",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/4684793/kyle-filipowski",
+                        "text": "Player Card"
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nba/players/full/4684793.png",
+                      "alt": "Kyle Filipowski"
+                    },
+                    "jersey": "2",
+                    "position": {
+                      "name": "Forward",
+                      "displayName": "Forward",
+                      "abbreviation": "F"
+                    }
+                  },
+                  "starter": false,
+                  "didNotPlay": true,
+                  "reason": "COACH'S DECISION",
+                  "ejected": false,
+                  "stats": []
+                },
+                {
+                  "active": false,
+                  "athlete": {
+                    "id": "5105839",
+                    "uid": "s:40~l:46~a:5105839",
+                    "guid": "e4a48b2c-b95d-36c5-b69d-b3dc357ff003",
+                    "displayName": "Brice Sensabaugh",
+                    "shortName": "B. Sensabaugh",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/5105839/brice-sensabaugh",
+                        "text": "Player Card"
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nba/players/full/5105839.png",
+                      "alt": "Brice Sensabaugh"
+                    },
+                    "jersey": "28",
+                    "position": {
+                      "name": "Forward",
+                      "displayName": "Forward",
+                      "abbreviation": "F"
+                    }
+                  },
+                  "starter": false,
+                  "didNotPlay": true,
+                  "reason": "COACH'S DECISION",
+                  "ejected": false,
+                  "stats": []
+                },
+                {
+                  "active": false,
+                  "athlete": {
+                    "id": "4277919",
+                    "uid": "s:40~l:46~a:4277919",
+                    "guid": "74c0d8a8-9086-966f-3f7a-d48490abc675",
+                    "displayName": "Mo Bamba",
+                    "shortName": "M. Bamba",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/4277919/mo-bamba",
+                        "text": "Player Card"
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nba/players/full/4277919.png",
+                      "alt": "Mo Bamba"
+                    },
+                    "jersey": "44",
+                    "position": {
+                      "name": "Center",
+                      "displayName": "Center",
+                      "abbreviation": "C"
+                    }
+                  },
+                  "starter": false,
+                  "didNotPlay": true,
+                  "reason": "COACH'S DECISION",
+                  "ejected": false,
+                  "stats": []
+                },
+                {
+                  "active": false,
+                  "athlete": {
+                    "id": "4397077",
+                    "uid": "s:40~l:46~a:4397077",
+                    "guid": "4cd92ac1-73ce-653d-c3b1-9c68e9c7a4d0",
+                    "displayName": "Jaxson Hayes",
+                    "shortName": "J. Hayes",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/4397077/jaxson-hayes",
+                        "text": "Player Card"
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nba/players/full/4397077.png",
+                      "alt": "Jaxson Hayes"
+                    },
+                    "jersey": "11",
+                    "position": {
+                      "name": "Center",
+                      "displayName": "Center",
+                      "abbreviation": "C"
+                    }
+                  },
+                  "starter": false,
+                  "didNotPlay": true,
+                  "reason": "COACH'S DECISION",
+                  "ejected": false,
+                  "stats": []
+                },
+                {
+                  "active": false,
+                  "athlete": {
+                    "id": "4065663",
+                    "uid": "s:40~l:46~a:4065663",
+                    "guid": "d48af517-8b3f-1f26-ad6b-688b2de84fb4",
+                    "displayName": "Josh Okogie",
+                    "shortName": "J. Okogie",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/4065663/josh-okogie",
+                        "text": "Player Card"
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nba/players/full/4065663.png",
+                      "alt": "Josh Okogie"
+                    },
+                    "jersey": "21",
+                    "position": {
+                      "name": "Guard",
+                      "displayName": "Guard",
+                      "abbreviation": "G"
+                    }
+                  },
+                  "starter": false,
+                  "didNotPlay": true,
+                  "reason": "COACH'S DECISION",
+                  "ejected": false,
+                  "stats": []
+                },
+                {
+                  "active": false,
+                  "athlete": {
+                    "id": "4432174",
+                    "uid": "s:40~l:46~a:4432174",
+                    "guid": "55617f6a-a1fb-326e-8c71-31211dcad955",
+                    "displayName": "Cam Thomas",
+                    "shortName": "C. Thomas",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/4432174/cam-thomas",
+                        "text": "Player Card"
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432174.png",
+                      "alt": "Cam Thomas"
+                    },
+                    "jersey": "24",
+                    "position": {
+                      "name": "Guard",
+                      "displayName": "Guard",
+                      "abbreviation": "G"
+                    }
+                  },
+                  "starter": false,
+                  "didNotPlay": true,
+                  "reason": "COACH'S DECISION",
+                  "ejected": false,
+                  "stats": []
+                },
+                {
+                  "active": false,
+                  "athlete": {
+                    "id": "4683766",
+                    "uid": "s:40~l:46~a:4683766",
+                    "guid": "1040b44f-061d-35d5-b510-59a28ef89f55",
+                    "displayName": "Isaiah Collier",
+                    "shortName": "I. Collier",
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop",
+                          "athlete"
+                        ],
+                        "href": "https://www.espn.com/nba/player/_/id/4683766/isaiah-collier",
+                        "text": "Player Card"
+                      }
+                    ],
+                    "headshot": {
+                      "href": "https://a.espncdn.com/i/headshots/nba/players/full/4683766.png",
+                      "alt": "Isaiah Collier"
+                    },
+                    "jersey": "8",
+                    "position": {
+                      "name": "Guard",
+                      "displayName": "Guard",
+                      "abbreviation": "G"
+                    }
+                  },
+                  "starter": false,
+                  "didNotPlay": true,
+                  "reason": "COACH'S DECISION",
+                  "ejected": false,
+                  "stats": []
+                }
+              ],
+              "totals": [
+                "",
+                "2",
+                "1-3",
+                "0-1",
+                "0-0",
+                "1",
+                "1",
+                "0",
+                "0",
+                "0",
+                "0",
+                "1",
+                "1",
+                ""
+              ]
+            }
+          ]
+        }
+      ],
       "statistics": [
         {
           "team": "New York Knicks",
@@ -473,9 +1706,7 @@
   },
   "_meta": {
     "enricher": "v2-365scores-espn-only",
-    "scanned_at": "2026-12-31T00:12:35.147254+00:00",
-    "missing_fields": [
-      "lineup"
-    ]
+    "scanned_at": "2026-12-31T02:15:03.320980+00:00",
+    "missing_fields": []
   }
 }

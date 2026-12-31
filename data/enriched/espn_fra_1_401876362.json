@@ -4,471 +4,510 @@
   "home": "Paris FC",
   "away": "Le Havre AC",
   "sources": {
-    "fotmob": {
-      "match_id": 5803142,
-      "lineup": {
-        "matchId": 5803142,
-        "lineupType": "standard",
-        "availableFilters": [
-          "match"
-        ],
-        "homeTeam": {
-          "id": 9847,
-          "name": "Paris Saint-Germain",
-          "unavailable": [
+    "scores365": null,
+    "espn": {
+      "espn_id": "401876362",
+      "league": "fra.1",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Paris FC",
+          "homeAway": "home",
+          "statistics": [
             {
-              "id": 1339208,
-              "name": "Désiré Doué",
-              "unavailability": {
-                "injuryId": 76,
-                "lastUpdated": "2026-11-22T13:11:19Z",
-                "type": "injury",
-                "expectedReturn": "Out for season"
-              },
-              "firstName": "Désiré",
-              "lastName": "Doué"
+              "name": "goalDifference",
+              "displayValue": "8"
             },
             {
-              "id": 900433,
-              "name": "Khvicha Kvaratskhelia",
-              "unavailability": {
-                "injuryId": 76,
-                "lastUpdated": "2026-10-21T11:29:56Z",
-                "type": "injury",
-                "expectedReturn": "Out for season"
-              },
-              "firstName": "Khvicha",
-              "lastName": "Kvaratskhelia"
+              "name": "totalGoals",
+              "displayValue": "21"
+            },
+            {
+              "name": "goalAssists",
+              "displayValue": "15"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "13"
             }
           ]
         },
-        "awayTeam": {
-          "id": 9746,
-          "name": "Le Havre",
-          "unavailable": [
+        {
+          "team": "Le Havre AC",
+          "homeAway": "away",
+          "statistics": [
             {
-              "id": 792653,
-              "name": "Ahmed Touba",
-              "unavailability": {
-                "injuryId": 138,
-                "lastUpdated": "2026-12-25T11:28:51Z",
-                "type": "injury",
-                "expectedReturn": "Late January 2027"
-              },
-              "firstName": "Ahmed",
-              "lastName": "Touba"
+              "name": "goalDifference",
+              "displayValue": "-14"
             },
             {
-              "id": 1108603,
-              "name": "Timothée Pembélé",
-              "unavailability": {
-                "injuryId": 47,
-                "lastUpdated": "2026-12-21T10:33:49Z",
-                "type": "injury",
-                "expectedReturn": "Early January 2027"
-              },
-              "firstName": "Timothée",
-              "lastName": "Pembélé"
+              "name": "totalGoals",
+              "displayValue": "14"
             },
             {
-              "id": 912286,
-              "name": "Lionel Mpasi-Nzau",
-              "unavailability": {
-                "injuryId": 73,
-                "lastUpdated": "2026-12-11T00:24:05Z",
-                "type": "injury",
-                "expectedReturn": "Late December 2026"
-              },
-              "firstName": "Lionel",
-              "lastName": "Mpasi-Nzau"
+              "name": "goalAssists",
+              "displayValue": "8"
             },
             {
-              "id": 942354,
-              "name": "Felix Mambimbi",
-              "unavailability": {
-                "injuryId": 73,
-                "lastUpdated": "2026-12-21T10:34:37Z",
-                "type": "injury",
-                "expectedReturn": "Early January 2027"
-              },
-              "firstName": "Felix",
-              "lastName": "Mambimbi"
-            },
-            {
-              "id": 1729826,
-              "name": "Stephan Zagadou",
-              "unavailability": {
-                "injuryId": 76,
-                "lastUpdated": "2026-05-18T13:02:27Z",
-                "type": "injury",
-                "expectedReturn": "Early January 2027"
-              },
-              "firstName": "Stephan",
-              "lastName": "Zagadou"
+              "name": "goalsConceded",
+              "displayValue": "28"
             }
           ]
         }
-      },
-      "stats": null,
-      "h2h": {
-        "summary": [
-          8,
-          1,
-          0
-        ],
-        "matches": [
-          {
-            "time": {
-              "utcTime": "2026-10-30T18:00:00.000Z",
-              "timezone": "UTC"
+      ],
+      "h2h": [
+        {
+          "title": "Paris FC vs. Le Havre AC",
+          "summary": "PAR leads series 1-0-4",
+          "events": [
+            {
+              "id": "746652",
+              "date": "2026-03-22T16:15:00Z",
+              "competitors": [
+                {
+                  "team": "Paris FC",
+                  "homeAway": "home",
+                  "score": "3",
+                  "winner": true
+                },
+                {
+                  "team": "Le Havre AC",
+                  "homeAway": "away",
+                  "score": "2",
+                  "winner": false
+                }
+              ]
             },
-            "matchUrl": "/matches/le-havre-vs-paris-saint-germain/36af6s#5802973",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
+            {
+              "id": "746540",
+              "date": "2025-12-07T16:15:00Z",
+              "competitors": [
+                {
+                  "team": "Le Havre AC",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "Paris FC",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
             },
-            "home": {
-              "name": "Le Havre",
-              "id": "9746"
+            {
+              "id": "640201",
+              "date": "2023-02-03T19:45:00Z",
+              "competitors": [
+                {
+                  "team": "Le Havre AC",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "Paris FC",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
             },
-            "status": {
-              "utcTime": "2026-10-30T18:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 5",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
+            {
+              "id": "640153",
+              "date": "2022-12-30T20:00:00Z",
+              "competitors": [
+                {
+                  "team": "Paris FC",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "Le Havre AC",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
             },
-            "finished": false,
-            "away": {
-              "name": "Paris Saint-Germain",
-              "id": "9847"
+            {
+              "id": "609707",
+              "date": "2022-01-17T19:45:00Z",
+              "competitors": [
+                {
+                  "team": "Paris FC",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": false
+                },
+                {
+                  "team": "Le Havre AC",
+                  "homeAway": "away",
+                  "score": "2",
+                  "winner": false
+                }
+              ]
             }
-          },
+          ]
+        }
+      ],
+      "table": {
+        "header": "French Ligue 1 Standings",
+        "groups": [
           {
-            "time": {
-              "utcTime": "2026-02-28T20:05:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/le-havre-vs-paris-saint-germain/36af6s#4830665",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Le Havre",
-              "id": "9746"
-            },
-            "status": {
-              "utcTime": "2026-02-28T20:05:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
+            "name": null,
+            "entries": [
+              {
+                "team": "Paris Saint-Germain",
+                "id": "160",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 1.0,
+                  "pointDifferential": 19.0,
+                  "points": 35.0,
+                  "ties": 2.0,
+                  "wins": 11.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Marseille",
+                "id": "176",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 5.0,
+                  "pointDifferential": 11.0,
+                  "points": 27.0,
+                  "ties": 0.0,
+                  "wins": 9.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Paris FC",
+                "id": "6851",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 4.0,
+                  "pointDifferential": 8.0,
+                  "points": 24.0,
+                  "ties": 3.0,
+                  "wins": 7.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Lyon",
+                "id": "167",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 5.0,
+                  "pointDifferential": 5.0,
+                  "points": 23.0,
+                  "ties": 2.0,
+                  "wins": 7.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "AS Monaco",
+                "id": "174",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 3.0,
+                  "pointDifferential": 3.0,
+                  "points": 23.0,
+                  "ties": 5.0,
+                  "wins": 6.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Stade Rennais",
+                "id": "169",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 5.0,
+                  "pointDifferential": 2.0,
+                  "points": 23.0,
+                  "ties": 2.0,
+                  "wins": 7.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Lille",
+                "id": "166",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 4.0,
+                  "pointDifferential": 3.0,
+                  "points": 22.0,
+                  "ties": 4.0,
+                  "wins": 6.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Lorient",
+                "id": "273",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 4.0,
+                  "pointDifferential": 3.0,
+                  "points": 22.0,
+                  "ties": 4.0,
+                  "wins": 6.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Brest",
+                "id": "6997",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 5.0,
+                  "pointDifferential": 6.0,
+                  "points": 21.0,
+                  "ties": 3.0,
+                  "wins": 6.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Lens",
+                "id": "175",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 6.0,
+                  "pointDifferential": 5.0,
+                  "points": 20.0,
+                  "ties": 2.0,
+                  "wins": 6.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Nice",
+                "id": "2502",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 6.0,
+                  "pointDifferential": 3.0,
+                  "points": 20.0,
+                  "ties": 2.0,
+                  "wins": 6.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Toulouse",
+                "id": "179",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 4.0,
+                  "pointDifferential": 0.0,
+                  "points": 18.0,
+                  "ties": 6.0,
+                  "wins": 4.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Le Mans",
+                "id": "2697",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 5.0,
+                  "pointDifferential": -7.0,
+                  "points": 15.0,
+                  "ties": 6.0,
+                  "wins": 3.0,
+                  "rank": 13.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Troyes",
+                "id": "170",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 8.0,
+                  "pointDifferential": -11.0,
+                  "points": 14.0,
+                  "ties": 2.0,
+                  "wins": 4.0,
+                  "rank": 14.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Strasbourg",
+                "id": "180",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 9.0,
+                  "pointDifferential": -6.0,
+                  "points": 13.0,
+                  "ties": 1.0,
+                  "wins": 4.0,
+                  "rank": 15.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "AJ Auxerre",
+                "id": "172",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 7.0,
+                  "pointDifferential": -13.0,
+                  "points": 13.0,
+                  "ties": 4.0,
+                  "wins": 3.0,
+                  "rank": 16.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Angers",
+                "id": "7868",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 9.0,
+                  "pointDifferential": -17.0,
+                  "points": 11.0,
+                  "ties": 2.0,
+                  "wins": 3.0,
+                  "rank": 17.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Le Havre AC",
+                "id": "3236",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 10.0,
+                  "pointDifferential": -14.0,
+                  "points": 8.0,
+                  "ties": 2.0,
+                  "wins": 2.0,
+                  "rank": 18.0,
+                  "overall": null
+                }
               }
-            },
-            "finished": false,
-            "away": {
-              "name": "Paris Saint-Germain",
-              "id": "9847"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-11-22T20:05:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/le-havre-vs-paris-saint-germain/36af6s#4830572",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Paris Saint-Germain",
-              "id": "9847"
-            },
-            "status": {
-              "utcTime": "2025-11-22T20:05:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Le Havre",
-              "id": "9746"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-04-19T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/le-havre-vs-paris-saint-germain/36af6s#4514123",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Paris Saint-Germain",
-              "id": "9847"
-            },
-            "status": {
-              "utcTime": "2025-04-19T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Le Havre",
-              "id": "9746"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2024-08-16T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/le-havre-vs-paris-saint-germain/36af6s#4513014",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Le Havre",
-              "id": "9746"
-            },
-            "status": {
-              "utcTime": "2024-08-16T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 4",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Paris Saint-Germain",
-              "id": "9847"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2024-04-27T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/le-havre-vs-paris-saint-germain/36af6s#4219513",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Paris Saint-Germain",
-              "id": "9847"
-            },
-            "status": {
-              "utcTime": "2024-04-27T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Le Havre",
-              "id": "9746"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2023-12-03T12:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/le-havre-vs-paris-saint-germain/36af6s#4219380",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Le Havre",
-              "id": "9746"
-            },
-            "status": {
-              "utcTime": "2023-12-03T12:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Paris Saint-Germain",
-              "id": "9847"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2023-07-21T15:05:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/le-havre-vs-paris-saint-germain/36af6s#4225258",
-            "league": {
-              "name": "Club Friendlies",
-              "id": "489",
-              "pageUrl": "/leagues/489/overview/club-friendlies"
-            },
-            "home": {
-              "name": "Le Havre",
-              "id": "9746"
-            },
-            "status": {
-              "utcTime": "2023-07-21T15:05:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Paris Saint-Germain",
-              "id": "9847"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2020-07-12T17:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/le-havre-vs-paris-saint-germain/36af6s#3357887",
-            "league": {
-              "name": "Club Friendlies",
-              "id": "489",
-              "pageUrl": "/leagues/489/overview/club-friendlies"
-            },
-            "home": {
-              "name": "Le Havre",
-              "id": "9746"
-            },
-            "status": {
-              "utcTime": "2020-07-12T17:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 9",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Paris Saint-Germain",
-              "id": "9847"
-            }
+            ]
           }
         ]
       },
-      "table": {
-        "leagueId": "53",
-        "url": "https://data.fotmob.com/historic/53/season/1000001834/table.fot.gz",
-        "teams": [
-          9847,
-          9746
-        ],
-        "tournamentNameForUrl": "Ligue 1",
-        "parentLeagueId": 53,
-        "countryCode": "FRA"
-      },
-      "top_players": {
-        "homeTopPlayers": [],
-        "awayTopPlayers": []
-      },
-      "team_form": null,
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [
-          "Injuries"
-        ],
-        "penaltyShootoutEvents": null
-      }
-    },
-    "scores365": null,
-    "espn": null
+      "form": [
+        {
+          "team": "Paris FC",
+          "events": [
+            {
+              "id": "401876397",
+              "date": "2026-11-22T14:00Z",
+              "opponent": "Angers",
+              "score": "4-0",
+              "result": "W"
+            },
+            {
+              "id": "401876392",
+              "date": "2026-11-27T19:45Z",
+              "opponent": "Brest",
+              "score": "1-0",
+              "result": "L"
+            },
+            {
+              "id": "401876381",
+              "date": "2026-12-05T19:45Z",
+              "opponent": "Le Mans",
+              "score": "0-0",
+              "result": "D"
+            },
+            {
+              "id": "401876370",
+              "date": "2026-12-12T16:15Z",
+              "opponent": "Paris Saint-Germain",
+              "score": "2-0",
+              "result": "L"
+            },
+            {
+              "id": "401937599",
+              "date": "2026-12-20T13:45Z",
+              "opponent": "Sochaux",
+              "score": "3-2",
+              "result": "L"
+            }
+          ]
+        },
+        {
+          "team": "Le Havre AC",
+          "events": [
+            {
+              "id": "401876395",
+              "date": "2026-11-20T19:45Z",
+              "opponent": "Troyes",
+              "score": "3-1",
+              "result": "L"
+            },
+            {
+              "id": "401876391",
+              "date": "2026-11-28T19:45Z",
+              "opponent": "Strasbourg",
+              "score": "3-1",
+              "result": "L"
+            },
+            {
+              "id": "401876385",
+              "date": "2026-12-05T19:45Z",
+              "opponent": "Lens",
+              "score": "1-0",
+              "result": "W"
+            },
+            {
+              "id": "401876373",
+              "date": "2026-12-12T19:45Z",
+              "opponent": "Le Mans",
+              "score": "2-0",
+              "result": "W"
+            },
+            {
+              "id": "401937582",
+              "date": "2026-12-19T17:00Z",
+              "opponent": "Racing Club de France",
+              "score": "2-1",
+              "result": "W"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T02:16:07.760123+00:00",
+    "missing_fields": [
+      "lineup",
+      "score",
+      "injuries"
+    ]
   }
 }

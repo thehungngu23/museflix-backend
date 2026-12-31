@@ -4,1715 +4,538 @@
   "home": "Bologna",
   "away": "Juventus",
   "sources": {
-    "fotmob": {
-      "match_id": 5749801,
-      "lineup": {
-        "matchId": 5749801,
-        "lineupType": "unavailable",
-        "source": "enetpulse",
-        "availableFilters": [],
-        "homeTeam": {
-          "id": 9857,
-          "name": "Bologna",
-          "formation": "",
-          "starters": [],
-          "unavailable": [
+    "scores365": null,
+    "espn": {
+      "espn_id": "401875000",
+      "league": "ita.1",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Bologna",
+          "homeAway": "home",
+          "statistics": [
             {
-              "id": 1333066,
-              "age": 25,
-              "name": "Rahim Alhassane",
-              "countryName": "Niger",
-              "countryCode": "NIG",
-              "marketValue": 3694698,
-              "unavailability": {
-                "injuryId": 87,
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Rahim",
-              "lastName": "Alhassane",
-              "nationalTeamId": 121281
+              "name": "goalDifference",
+              "displayValue": "4"
             },
             {
-              "id": 655696,
-              "age": 29,
-              "name": "Artem Dovbyk",
-              "countryName": "Ukraine",
-              "countryCode": "UKR",
-              "marketValue": 15534484,
-              "unavailability": {
-                "injuryId": 69,
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Artem",
-              "lastName": "Dovbyk",
-              "nationalTeamId": 6718
+              "name": "totalGoals",
+              "displayValue": "22"
             },
             {
-              "id": 888921,
-              "age": 27,
-              "name": "Lewis Ferguson",
-              "countryName": "Scotland",
-              "countryCode": "SCO",
-              "marketValue": 13045518,
-              "unavailability": {
-                "injuryId": 87,
-                "type": "injury",
-                "expectedReturn": "Mid January 2027"
-              },
-              "firstName": "Lewis",
-              "lastName": "Ferguson",
-              "nationalTeamId": 8498
+              "name": "goalAssists",
+              "displayValue": "14"
             },
             {
-              "id": 1344246,
-              "age": 23,
-              "name": "Jay Enem",
-              "countryName": "Netherlands",
-              "countryCode": "NED",
-              "marketValue": 7420841,
-              "unavailability": {
-                "injuryId": 87,
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Jay",
-              "lastName": "Enem",
-              "nationalTeamId": 6708
-            },
-            {
-              "id": 1014630,
-              "age": 26,
-              "name": "Emil Holm",
-              "countryName": "Sweden",
-              "countryCode": "SWE",
-              "marketValue": 10560786,
-              "unavailability": {
-                "injuryId": 42,
-                "type": "injury",
-                "expectedReturn": "Late February 2027"
-              },
-              "firstName": "Emil",
-              "lastName": "Holm",
-              "nationalTeamId": 8520
+              "name": "goalsConceded",
+              "displayValue": "18"
             }
           ]
         },
-        "awayTeam": {
-          "id": 9885,
-          "name": "Juventus",
-          "formation": "",
-          "starters": [],
-          "unavailable": [
+        {
+          "team": "Juventus",
+          "homeAway": "away",
+          "statistics": [
             {
-              "id": 1083562,
-              "age": 25,
-              "name": "Juan Cabal",
-              "countryName": "Colombia",
-              "countryCode": "COL",
-              "marketValue": 6899969,
-              "unavailability": {
-                "injuryId": 42,
-                "type": "injury",
-                "expectedReturn": "Early March 2027"
-              },
-              "firstName": "Juan",
-              "lastName": "Cabal",
-              "nationalTeamId": 8258
+              "name": "goalDifference",
+              "displayValue": "10"
             },
             {
-              "id": 760722,
-              "age": 27,
-              "name": "Kamil Grabara",
-              "countryName": "Poland",
-              "countryCode": "POL",
-              "marketValue": 11659645,
-              "unavailability": {
-                "injuryId": 76,
-                "type": "injury",
-                "expectedReturn": "Out for season"
-              },
-              "firstName": "Kamil",
-              "lastName": "Grabara",
-              "nationalTeamId": 8568
+              "name": "totalGoals",
+              "displayValue": "27"
             },
             {
-              "id": 624166,
-              "age": 28,
-              "name": "Manuel Locatelli",
-              "countryName": "Italy",
-              "countryCode": "ITA",
-              "marketValue": 23378696,
-              "unavailability": {
-                "injuryId": 70,
-                "type": "injury",
-                "expectedReturn": "Late March 2027"
-              },
-              "firstName": "Manuel",
-              "lastName": "Locatelli",
-              "nationalTeamId": 8204
+              "name": "goalAssists",
+              "displayValue": "19"
             },
             {
-              "id": 980793,
-              "age": 25,
-              "name": "Khéphren Thuram-Ulien",
-              "countryName": "France",
-              "countryCode": "FRA",
-              "marketValue": 38906893,
-              "unavailability": {
-                "injuryId": 140,
-                "type": "injury",
-                "expectedReturn": "Mid January 2027"
-              },
-              "firstName": "Khéphren",
-              "lastName": "Thuram-Ulien",
-              "nationalTeamId": 6723
+              "name": "goalsConceded",
+              "displayValue": "17"
             }
           ]
         }
-      },
-      "stats": null,
-      "h2h": {
-        "summary": [
-          1,
-          10,
-          21
-        ],
-        "matches": [
-          {
-            "time": {
-              "utcTime": "2027-02-21T17:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#5749884",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Juventus",
-              "id": "9885"
-            },
-            "status": {
-              "utcTime": "2027-02-21T17:30:00.000Z",
-              "timezone": "UTC",
-              "started": false,
-              "cancelled": false,
-              "finished": false
-            },
-            "finished": false,
-            "away": {
-              "name": "Bologna",
-              "id": "9857"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2026-04-19T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#4803359",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Juventus",
-              "id": "9885"
-            },
-            "status": {
-              "utcTime": "2026-04-19T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Bologna",
-              "id": "9857"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-12-14T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#4803179",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Bologna",
-              "id": "9857"
-            },
-            "status": {
-              "utcTime": "2025-12-14T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Juventus",
-              "id": "9885"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-05-04T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#4535612",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Bologna",
-              "id": "9857"
-            },
-            "status": {
-              "utcTime": "2025-05-04T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Juventus",
-              "id": "9885"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2024-12-07T17:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#4535537",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Juventus",
-              "id": "9885"
-            },
-            "status": {
-              "utcTime": "2024-12-07T17:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Bologna",
-              "id": "9857"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2024-05-20T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#4230894",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Bologna",
-              "id": "9857"
-            },
-            "status": {
-              "utcTime": "2024-05-20T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Juventus",
-              "id": "9885"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2023-08-27T16:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#4230548",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Juventus",
-              "id": "9885"
-            },
-            "status": {
-              "utcTime": "2023-08-27T16:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Bologna",
-              "id": "9857"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2023-04-30T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#3919409",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Bologna",
-              "id": "9857"
-            },
-            "status": {
-              "utcTime": "2023-04-30T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Juventus",
-              "id": "9885"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2022-10-02T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#3919163",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Juventus",
-              "id": "9885"
-            },
-            "status": {
-              "utcTime": "2022-10-02T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Bologna",
-              "id": "9857"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2022-04-16T16:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#3657296",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Juventus",
-              "id": "9885"
-            },
-            "status": {
-              "utcTime": "2022-04-16T16:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Bologna",
-              "id": "9857"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2021-12-18T17:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#3657173",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Bologna",
-              "id": "9857"
-            },
-            "status": {
-              "utcTime": "2021-12-18T17:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Juventus",
-              "id": "9885"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2021-05-23T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#3429140",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Bologna",
-              "id": "9857"
-            },
-            "status": {
-              "utcTime": "2021-05-23T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 4",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Juventus",
-              "id": "9885"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2021-01-24T11:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#3429130",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Juventus",
-              "id": "9885"
-            },
-            "status": {
-              "utcTime": "2021-01-24T11:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Bologna",
-              "id": "9857"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2020-06-22T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#3135724",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Bologna",
-              "id": "9857"
-            },
-            "status": {
-              "utcTime": "2020-06-22T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Juventus",
-              "id": "9885"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2019-10-19T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#3135499",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Juventus",
-              "id": "9885"
-            },
-            "status": {
-              "utcTime": "2019-10-19T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Bologna",
-              "id": "9857"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2019-02-24T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#2847300",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Bologna",
-              "id": "9857"
-            },
-            "status": {
-              "utcTime": "2019-02-24T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Juventus",
-              "id": "9885"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2019-01-12T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#2865988",
-            "league": {
-              "name": "Coppa Italia",
-              "id": "141",
-              "pageUrl": "/leagues/141/overview/coppa-italia"
-            },
-            "home": {
-              "name": "Bologna",
-              "id": "9857"
-            },
-            "status": {
-              "utcTime": "2019-01-12T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Juventus",
-              "id": "9885"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2018-09-26T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#2846897",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Juventus",
-              "id": "9885"
-            },
-            "status": {
-              "utcTime": "2018-09-26T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Bologna",
-              "id": "9857"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2018-05-05T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#2588676",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Juventus",
-              "id": "9885"
-            },
-            "status": {
-              "utcTime": "2018-05-05T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Bologna",
-              "id": "9857"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2017-12-17T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#2588480",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Bologna",
-              "id": "9857"
-            },
-            "status": {
-              "utcTime": "2017-12-17T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Juventus",
-              "id": "9885"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2017-05-27T16:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#2320069",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Bologna",
-              "id": "9857"
-            },
-            "status": {
-              "utcTime": "2017-05-27T16:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Juventus",
-              "id": "9885"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2017-01-08T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#2320059",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Juventus",
-              "id": "9885"
-            },
-            "status": {
-              "utcTime": "2017-01-08T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Bologna",
-              "id": "9857"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2016-02-19T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#2060398",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Bologna",
-              "id": "9857"
-            },
-            "status": {
-              "utcTime": "2016-02-19T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Juventus",
-              "id": "9885"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2015-10-04T16:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#2060388",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Juventus",
-              "id": "9885"
-            },
-            "status": {
-              "utcTime": "2015-10-04T16:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Bologna",
-              "id": "9857"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2014-04-19T16:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#1536850",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Juventus",
-              "id": "9885"
-            },
-            "status": {
-              "utcTime": "2014-04-19T16:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Bologna",
-              "id": "9857"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2013-12-06T19:50:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#1536660",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Bologna",
-              "id": "9857"
-            },
-            "status": {
-              "utcTime": "2013-12-06T19:50:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Juventus",
-              "id": "9885"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2013-03-16T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#1287252",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Bologna",
-              "id": "9857"
-            },
-            "status": {
-              "utcTime": "2013-03-16T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Juventus",
-              "id": "9885"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2012-10-31T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#1287062",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Juventus",
-              "id": "9885"
-            },
-            "status": {
-              "utcTime": "2012-10-31T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Bologna",
-              "id": "9857"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2012-03-07T17:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#1083387",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Bologna",
-              "id": "9857"
-            },
-            "status": {
-              "utcTime": "2012-03-07T17:30:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Juventus",
-              "id": "9885"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2011-12-08T20:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#1137743",
-            "league": {
-              "name": "Coppa Italia",
-              "id": "141",
-              "pageUrl": "/leagues/141/overview/coppa-italia"
-            },
-            "home": {
-              "name": "Juventus",
-              "id": "9885"
-            },
-            "status": {
-              "utcTime": "2011-12-08T20:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "AET",
-                "shortKey": "afterextratime_short",
-                "long": "After extra time",
-                "longKey": "afterextra"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Bologna",
-              "id": "9857"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2011-09-21T18:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#1082980",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Juventus",
-              "id": "9885"
-            },
-            "status": {
-              "utcTime": "2011-09-21T18:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Bologna",
-              "id": "9857"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2011-02-26T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#888427",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Juventus",
-              "id": "9885"
-            },
-            "status": {
-              "utcTime": "2011-02-26T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Bologna",
-              "id": "9857"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2010-10-24T13:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/bologna-vs-juventus/3818fi#888239",
-            "league": {
-              "name": "Serie A",
-              "id": "55",
-              "pageUrl": "/leagues/55/overview/serie"
-            },
-            "home": {
-              "name": "Bologna",
-              "id": "9857"
-            },
-            "status": {
-              "utcTime": "2010-10-24T13:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Juventus",
-              "id": "9885"
-            }
-          }
-        ]
-      },
-      "table": {
-        "leagueId": "55",
-        "url": "https://data.fotmob.com/historic/55/season/36072/table.fot.gz",
-        "teams": [
-          9857,
-          9885
-        ],
-        "tournamentNameForUrl": "Serie A",
-        "parentLeagueId": 55,
-        "countryCode": "ITA"
-      },
-      "top_players": {
-        "homeTopPlayers": [],
-        "awayTopPlayers": []
-      },
-      "team_form": [
-        [
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7881.png",
-            "linkToMatch": "/matches/venezia-vs-bologna/2loa1k#5749769",
-            "date": {
-              "utcTime": "2026-11-27T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/7881/overview/venezia",
-            "tooltipText": {
-              "utcTime": "2026-11-27T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Venezia",
-              "homeTeamId": 7881,
-              "homeScore": "0",
-              "awayTeam": "Bologna",
-              "awayTeamId": 9857,
-              "awayScore": "0"
-            },
-            "score": "0 - 0",
-            "home": {
-              "id": "7881",
-              "name": "Venezia",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "9857",
-              "name": "Bologna",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8686.png",
-            "linkToMatch": "/matches/roma-vs-bologna/2uda6h#5749771",
-            "date": {
-              "utcTime": "2026-12-04T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8686/overview/roma",
-            "tooltipText": {
-              "utcTime": "2026-12-04T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Bologna",
-              "homeTeamId": 9857,
-              "homeScore": "1",
-              "awayTeam": "Roma",
-              "awayTeamId": 8686,
-              "awayScore": "0"
-            },
-            "score": "1 - 0",
-            "home": {
-              "id": "9857",
-              "name": "Bologna",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "8686",
-              "name": "Roma",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10171.png",
-            "linkToMatch": "/matches/bologna-vs-como/3bf4pz#5749782",
-            "date": {
-              "utcTime": "2026-12-12T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/10171/overview/como",
-            "tooltipText": {
-              "utcTime": "2026-12-12T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Como",
-              "homeTeamId": 10171,
-              "homeScore": "2",
-              "awayTeam": "Bologna",
-              "awayTeamId": 9857,
-              "awayScore": "1"
-            },
-            "score": "2 - 1",
-            "home": {
-              "id": "10171",
-              "name": "Como",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "9857",
-              "name": "Bologna",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8540.png",
-            "linkToMatch": "/matches/palermo-vs-bologna/2srhec#6003676",
-            "date": {
-              "utcTime": "2026-12-15T20:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8540/overview/palermo",
-            "tooltipText": {
-              "utcTime": "2026-12-15T20:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Bologna",
-              "homeTeamId": 9857,
-              "homeScore": "1",
-              "awayTeam": "Palermo",
-              "awayTeamId": 8540,
-              "awayScore": "1"
-            },
-            "score": "1 - 1",
-            "home": {
-              "id": "9857",
-              "name": "Bologna",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "8540",
-              "name": "Palermo",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8535.png",
-            "linkToMatch": "/matches/fiorentina-vs-bologna/2spifh#5749793",
-            "date": {
-              "utcTime": "2026-12-20T11:30:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8535/overview/fiorentina",
-            "tooltipText": {
-              "utcTime": "2026-12-20T11:30:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Fiorentina",
-              "homeTeamId": 8535,
-              "homeScore": "1",
-              "awayTeam": "Bologna",
-              "awayTeamId": 9857,
-              "awayScore": "3"
-            },
-            "score": "1 - 3",
-            "home": {
-              "id": "8535",
-              "name": "Fiorentina",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "9857",
-              "name": "Bologna",
-              "isOurTeam": true
-            }
-          }
-        ],
-        [
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7943.png",
-            "linkToMatch": "/matches/sassuolo-vs-juventus/2mml13#6003680",
-            "date": {
-              "utcTime": "2026-12-03T20:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/7943/overview/sassuolo",
-            "tooltipText": {
-              "utcTime": "2026-12-03T20:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Juventus",
-              "homeTeamId": 9885,
-              "homeScore": "2",
-              "awayTeam": "Sassuolo",
-              "awayTeamId": 7943,
-              "awayScore": "1"
-            },
-            "score": "2 - 1",
-            "home": {
-              "id": "9885",
-              "name": "Juventus",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "7943",
-              "name": "Sassuolo",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8600.png",
-            "linkToMatch": "/matches/udinese-vs-juventus/2tq9mc#5749775",
-            "date": {
-              "utcTime": "2026-12-06T17:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8600/overview/udinese",
-            "tooltipText": {
-              "utcTime": "2026-12-06T17:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Juventus",
-              "homeTeamId": 9885,
-              "homeScore": "4",
-              "awayTeam": "Udinese",
-              "awayTeamId": 8600,
-              "awayScore": "0"
-            },
-            "score": "4 - 0",
-            "home": {
-              "id": "9885",
-              "name": "Juventus",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "8600",
-              "name": "Udinese",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9754.png",
-            "linkToMatch": "/matches/hapoel-beer-sheva-vs-juventus/36trhd#6112362",
-            "date": {
-              "utcTime": "2026-12-10T17:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/9754/overview/hapoel-beer-sheva",
-            "tooltipText": {
-              "utcTime": "2026-12-10T17:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Hapoel Beer Sheva",
-              "homeTeamId": 9754,
-              "homeScore": "1",
-              "awayTeam": "Juventus",
-              "awayTeamId": 9885,
-              "awayScore": "5"
-            },
-            "score": "1 - 5",
-            "home": {
-              "id": "9754",
-              "name": "Hapoel Beer Sheva",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "9885",
-              "name": "Juventus",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6504.png",
-            "linkToMatch": "/matches/monza-vs-juventus/27yw8c#5749784",
-            "date": {
-              "utcTime": "2026-12-14T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/6504/overview/monza",
-            "tooltipText": {
-              "utcTime": "2026-12-14T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Juventus",
-              "homeTeamId": 9885,
-              "homeScore": "1",
-              "awayTeam": "Monza",
-              "awayTeamId": 6504,
-              "awayScore": "2"
-            },
-            "score": "1 - 2",
-            "home": {
-              "id": "9885",
-              "name": "Juventus",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "6504",
-              "name": "Monza",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8686.png",
-            "linkToMatch": "/matches/roma-vs-juventus/2uof4v#5749791",
-            "date": {
-              "utcTime": "2026-12-19T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8686/overview/roma",
-            "tooltipText": {
-              "utcTime": "2026-12-19T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Roma",
-              "homeTeamId": 8686,
-              "homeScore": "0",
-              "awayTeam": "Juventus",
-              "awayTeamId": 9885,
-              "awayScore": "3"
-            },
-            "score": "0 - 3",
-            "home": {
-              "id": "8686",
-              "name": "Roma",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "9885",
-              "name": "Juventus",
-              "isOurTeam": true
-            }
-          }
-        ]
       ],
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [
-          "Injuries"
-        ],
-        "penaltyShootoutEvents": null
-      }
-    },
-    "scores365": null,
-    "espn": null
+      "h2h": [
+        {
+          "title": "Bologna vs. Juventus",
+          "summary": "JUV leads series 2-0-3",
+          "events": [
+            {
+              "id": "737112",
+              "date": "2026-04-19T18:45:00Z",
+              "competitors": [
+                {
+                  "team": "Juventus",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": true
+                },
+                {
+                  "team": "Bologna",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "736931",
+              "date": "2025-12-14T19:45:00Z",
+              "competitors": [
+                {
+                  "team": "Bologna",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "Juventus",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "712461",
+              "date": "2025-05-04T18:45:00Z",
+              "competitors": [
+                {
+                  "team": "Bologna",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": false
+                },
+                {
+                  "team": "Juventus",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "712259",
+              "date": "2024-12-07T17:00:00Z",
+              "competitors": [
+                {
+                  "team": "Juventus",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": false
+                },
+                {
+                  "team": "Bologna",
+                  "homeAway": "away",
+                  "score": "2",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "679200",
+              "date": "2024-05-20T18:45:00Z",
+              "competitors": [
+                {
+                  "team": "Bologna",
+                  "homeAway": "home",
+                  "score": "3",
+                  "winner": false
+                },
+                {
+                  "team": "Juventus",
+                  "homeAway": "away",
+                  "score": "3",
+                  "winner": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "Italian Serie A Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Lazio",
+                "id": "112",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 0.0,
+                  "pointDifferential": 25.0,
+                  "points": 42.0,
+                  "ties": 3.0,
+                  "wins": 13.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Internazionale",
+                "id": "110",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 1.0,
+                  "pointDifferential": 23.0,
+                  "points": 37.0,
+                  "ties": 4.0,
+                  "wins": 11.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "AC Milan",
+                "id": "103",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 1.0,
+                  "pointDifferential": 16.0,
+                  "points": 35.0,
+                  "ties": 5.0,
+                  "wins": 10.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "AS Roma",
+                "id": "104",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 3.0,
+                  "pointDifferential": 24.0,
+                  "points": 33.0,
+                  "ties": 3.0,
+                  "wins": 10.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Como",
+                "id": "2572",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 3.0,
+                  "pointDifferential": 12.0,
+                  "points": 33.0,
+                  "ties": 3.0,
+                  "wins": 10.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Juventus",
+                "id": "111",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 5.0,
+                  "pointDifferential": 10.0,
+                  "points": 27.0,
+                  "ties": 3.0,
+                  "wins": 8.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Frosinone",
+                "id": "4057",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 5.0,
+                  "pointDifferential": 5.0,
+                  "points": 27.0,
+                  "ties": 3.0,
+                  "wins": 8.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Bologna",
+                "id": "107",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 5.0,
+                  "pointDifferential": 4.0,
+                  "points": 25.0,
+                  "ties": 4.0,
+                  "wins": 7.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Atalanta",
+                "id": "105",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 5.0,
+                  "pointDifferential": 1.0,
+                  "points": 23.0,
+                  "ties": 5.0,
+                  "wins": 6.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Napoli",
+                "id": "114",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 5.0,
+                  "pointDifferential": 4.0,
+                  "points": 21.0,
+                  "ties": 6.0,
+                  "wins": 5.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Torino",
+                "id": "239",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 7.0,
+                  "pointDifferential": -3.0,
+                  "points": 19.0,
+                  "ties": 4.0,
+                  "wins": 5.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Monza",
+                "id": "4007",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 9.0,
+                  "pointDifferential": -5.0,
+                  "points": 19.0,
+                  "ties": 1.0,
+                  "wins": 6.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Cagliari",
+                "id": "2925",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 9.0,
+                  "pointDifferential": -11.0,
+                  "points": 17.0,
+                  "ties": 2.0,
+                  "wins": 5.0,
+                  "rank": 13.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Genoa",
+                "id": "3263",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 9.0,
+                  "pointDifferential": -12.0,
+                  "points": 17.0,
+                  "ties": 2.0,
+                  "wins": 5.0,
+                  "rank": 14.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Sassuolo",
+                "id": "3997",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 9.0,
+                  "pointDifferential": -12.0,
+                  "points": 15.0,
+                  "ties": 3.0,
+                  "wins": 4.0,
+                  "rank": 15.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Lecce",
+                "id": "113",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 11.0,
+                  "pointDifferential": -18.0,
+                  "points": 13.0,
+                  "ties": 1.0,
+                  "wins": 4.0,
+                  "rank": 16.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Fiorentina",
+                "id": "109",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 10.0,
+                  "pointDifferential": -13.0,
+                  "points": 12.0,
+                  "ties": 3.0,
+                  "wins": 3.0,
+                  "rank": 17.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Udinese",
+                "id": "118",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 10.0,
+                  "pointDifferential": -15.0,
+                  "points": 12.0,
+                  "ties": 3.0,
+                  "wins": 3.0,
+                  "rank": 18.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Venezia",
+                "id": "17530",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 11.0,
+                  "pointDifferential": -17.0,
+                  "points": 11.0,
+                  "ties": 2.0,
+                  "wins": 3.0,
+                  "rank": 19.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Parma",
+                "id": "115",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 11.0,
+                  "pointDifferential": -18.0,
+                  "points": 11.0,
+                  "ties": 2.0,
+                  "wins": 3.0,
+                  "rank": 20.0,
+                  "overall": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Bologna",
+          "events": [
+            {
+              "id": "401875004",
+              "date": "2026-11-27T19:45Z",
+              "opponent": "Venezia",
+              "score": "0-0",
+              "result": "D"
+            },
+            {
+              "id": "401874984",
+              "date": "2026-12-04T19:45Z",
+              "opponent": "AS Roma",
+              "score": "1-0",
+              "result": "W"
+            },
+            {
+              "id": "401874821",
+              "date": "2026-12-12T19:45Z",
+              "opponent": "Como",
+              "score": "2-1",
+              "result": "L"
+            },
+            {
+              "id": "401912258",
+              "date": "2026-12-15T20:00Z",
+              "opponent": "Palermo",
+              "score": "1-1",
+              "result": "W"
+            },
+            {
+              "id": "401874836",
+              "date": "2026-12-20T11:30Z",
+              "opponent": "Fiorentina",
+              "score": "3-1",
+              "result": "W"
+            }
+          ]
+        },
+        {
+          "team": "Juventus",
+          "events": [
+            {
+              "id": "401912261",
+              "date": "2026-12-03T20:00Z",
+              "opponent": "Sassuolo",
+              "score": "2-1",
+              "result": "W"
+            },
+            {
+              "id": "401875006",
+              "date": "2026-12-06T17:00Z",
+              "opponent": "Udinese",
+              "score": "4-0",
+              "result": "W"
+            },
+            {
+              "id": "401915499",
+              "date": "2026-12-10T17:45Z",
+              "opponent": "Hapoel Be'er",
+              "score": "5-1",
+              "result": "W"
+            },
+            {
+              "id": "401874783",
+              "date": "2026-12-14T19:45Z",
+              "opponent": "Monza",
+              "score": "2-1",
+              "result": "L"
+            },
+            {
+              "id": "401874813",
+              "date": "2026-12-19T19:45Z",
+              "opponent": "AS Roma",
+              "score": "3-0",
+              "result": "W"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T02:16:10.754261+00:00",
+    "missing_fields": [
+      "lineup",
+      "score",
+      "injuries"
+    ]
   }
 }

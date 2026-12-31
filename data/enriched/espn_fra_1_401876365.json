@@ -4,1232 +4,510 @@
   "home": "Lille",
   "away": "Strasbourg",
   "sources": {
-    "fotmob": {
-      "match_id": 5803029,
-      "lineup": {
-        "matchId": 5803029,
-        "lineupType": "standard",
-        "availableFilters": [
-          "match"
-        ],
-        "homeTeam": {
-          "id": 8639,
-          "name": "Lille",
-          "unavailable": [
+    "scores365": null,
+    "espn": {
+      "espn_id": "401876365",
+      "league": "fra.1",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Lille",
+          "homeAway": "home",
+          "statistics": [
             {
-              "id": 1070617,
-              "name": "Tanguy Nianzou",
-              "unavailability": {
-                "injuryId": 87,
-                "lastUpdated": "2026-11-22T10:09:12Z",
-                "type": "injury",
-                "expectedReturn": "About 1-2 weeks"
-              },
-              "firstName": "Tanguy",
-              "lastName": "Nianzou"
+              "name": "goalDifference",
+              "displayValue": "3"
             },
             {
-              "id": 1397857,
-              "name": "Tiago Santos",
-              "unavailability": {
-                "injuryId": 76,
-                "lastUpdated": "2026-10-12T16:05:36Z",
-                "type": "injury",
-                "expectedReturn": "Late June 2027"
-              },
-              "firstName": "Tiago",
-              "lastName": "Santos"
+              "name": "totalGoals",
+              "displayValue": "16"
             },
             {
-              "id": 1421275,
-              "name": "Hamza Igamane",
-              "unavailability": {
-                "injuryId": 76,
-                "lastUpdated": "2026-12-11T00:32:46Z",
-                "type": "injury",
-                "expectedReturn": "Late December 2026"
-              },
-              "firstName": "Hamza",
-              "lastName": "Igamane"
+              "name": "goalAssists",
+              "displayValue": "10"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "13"
             }
           ]
         },
-        "awayTeam": {
-          "id": 9848,
-          "name": "Strasbourg",
-          "unavailable": [
+        {
+          "team": "Strasbourg",
+          "homeAway": "away",
+          "statistics": [
             {
-              "id": 1647186,
-              "name": "Genesis Antwi",
-              "unavailability": {
-                "injuryId": 47,
-                "lastUpdated": "2026-12-04T22:07:55Z",
-                "type": "injury",
-                "expectedReturn": "Early January 2027"
-              },
-              "firstName": "Genesis",
-              "lastName": "Antwi"
+              "name": "goalDifference",
+              "displayValue": "-6"
             },
             {
-              "id": 1178332,
-              "name": "Ismaël Doukouré",
-              "unavailability": {
-                "injuryId": 30,
-                "lastUpdated": "2026-12-21T10:30:08Z",
-                "type": "injury",
-                "expectedReturn": "Early January 2027"
-              },
-              "firstName": "Ismaël",
-              "lastName": "Doukouré"
+              "name": "totalGoals",
+              "displayValue": "21"
             },
             {
-              "id": 1239595,
-              "name": "Dário Essugo",
-              "unavailability": {
-                "injuryId": 6,
-                "lastUpdated": "2026-11-26T15:37:00Z",
-                "type": "injury",
-                "expectedReturn": "About 1-2 weeks"
-              },
-              "firstName": "Dário",
-              "lastName": "Essugo"
+              "name": "goalAssists",
+              "displayValue": "14"
             },
             {
-              "id": 1666019,
-              "name": "Fabio Baldé",
-              "unavailability": {
-                "injuryId": 87,
-                "lastUpdated": "2026-10-24T19:34:53Z",
-                "type": "injury",
-                "expectedReturn": "About 1-2 weeks"
-              },
-              "firstName": "Fabio",
-              "lastName": "Baldé"
-            },
-            {
-              "id": 1408580,
-              "name": "Joaquín Panichelli",
-              "unavailability": {
-                "injuryId": 76,
-                "lastUpdated": "2026-12-11T00:23:05Z",
-                "type": "injury",
-                "expectedReturn": "Late December 2026"
-              },
-              "firstName": "Joaquín",
-              "lastName": "Panichelli"
+              "name": "goalsConceded",
+              "displayValue": "27"
             }
           ]
         }
-      },
-      "stats": null,
-      "h2h": {
-        "summary": [
-          9,
-          4,
-          7
-        ],
-        "matches": [
-          {
-            "time": {
-              "utcTime": "2027-05-01T00:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/lille-vs-strasbourg/2tr24c#5803168",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Strasbourg",
-              "id": "9848"
-            },
-            "status": {
-              "utcTime": "2027-05-01T00:00:00.000Z",
-              "timezone": "UTC",
-              "started": false,
-              "cancelled": false,
-              "finished": false
-            },
-            "finished": false,
-            "away": {
-              "name": "Lille",
-              "id": "8639"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2026-01-25T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/lille-vs-strasbourg/2tr24c#4830623",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Lille",
-              "id": "8639"
-            },
-            "status": {
-              "utcTime": "2026-01-25T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 4",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Strasbourg",
-              "id": "9848"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-11-09T16:15:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/lille-vs-strasbourg/2tr24c#4830565",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Strasbourg",
-              "id": "9848"
-            },
-            "status": {
-              "utcTime": "2025-11-09T16:15:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Lille",
-              "id": "8639"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2025-01-25T18:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/lille-vs-strasbourg/2tr24c#4513839",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Strasbourg",
-              "id": "9848"
-            },
-            "status": {
-              "utcTime": "2025-01-25T18:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Lille",
-              "id": "8639"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2024-09-21T15:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/lille-vs-strasbourg/2tr24c#4513899",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Lille",
-              "id": "8639"
-            },
-            "status": {
-              "utcTime": "2024-09-21T15:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Strasbourg",
-              "id": "9848"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2024-04-21T13:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/lille-vs-strasbourg/2tr24c#4219506",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Lille",
-              "id": "8639"
-            },
-            "status": {
-              "utcTime": "2024-04-21T13:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Strasbourg",
-              "id": "9848"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2023-12-20T20:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/lille-vs-strasbourg/2tr24c#4219401",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Strasbourg",
-              "id": "9848"
-            },
-            "status": {
-              "utcTime": "2023-12-20T20:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Lille",
-              "id": "8639"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2023-02-12T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/lille-vs-strasbourg/2tr24c#3904474",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Lille",
-              "id": "8639"
-            },
-            "status": {
-              "utcTime": "2023-02-12T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Strasbourg",
-              "id": "9848"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2022-10-14T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/lille-vs-strasbourg/2tr24c#3904597",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Strasbourg",
-              "id": "9848"
-            },
-            "status": {
-              "utcTime": "2022-10-14T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Lille",
-              "id": "8639"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2022-04-24T15:05:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/lille-vs-strasbourg/2tr24c#3626157",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Lille",
-              "id": "8639"
-            },
-            "status": {
-              "utcTime": "2022-04-24T15:05:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Strasbourg",
-              "id": "9848"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2021-09-25T17:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/lille-vs-strasbourg/2tr24c#3625904",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Strasbourg",
-              "id": "9848"
-            },
-            "status": {
-              "utcTime": "2021-09-25T17:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Lille",
-              "id": "8639"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2021-02-28T16:05:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/lille-vs-strasbourg/2tr24c#3361875",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Lille",
-              "id": "8639"
-            },
-            "status": {
-              "utcTime": "2021-02-28T16:05:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Strasbourg",
-              "id": "9848"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2020-10-04T13:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/lille-vs-strasbourg/2tr24c#3361666",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Strasbourg",
-              "id": "9848"
-            },
-            "status": {
-              "utcTime": "2020-10-04T13:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 3",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Lille",
-              "id": "8639"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2020-02-01T19:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/lille-vs-strasbourg/2tr24c#3057711",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Strasbourg",
-              "id": "9848"
-            },
-            "status": {
-              "utcTime": "2020-02-01T19:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 2",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Lille",
-              "id": "8639"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2019-09-25T17:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/lille-vs-strasbourg/2tr24c#3057492",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Lille",
-              "id": "8639"
-            },
-            "status": {
-              "utcTime": "2019-09-25T17:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Strasbourg",
-              "id": "9848"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2019-02-22T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/lille-vs-strasbourg/2tr24c#2774156",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Strasbourg",
-              "id": "9848"
-            },
-            "status": {
-              "utcTime": "2019-02-22T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "1 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Lille",
-              "id": "8639"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2018-11-09T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/lille-vs-strasbourg/2tr24c#2774022",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Lille",
-              "id": "8639"
-            },
-            "status": {
-              "utcTime": "2018-11-09T19:45:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "0 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Strasbourg",
-              "id": "9848"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2018-10-30T20:05:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/lille-vs-strasbourg/2tr24c#2888324",
-            "league": {
-              "name": "League Cup",
-              "id": "150",
-              "pageUrl": "/leagues/150/overview/league-cup"
-            },
-            "home": {
-              "name": "Strasbourg",
-              "id": "9848"
-            },
-            "status": {
-              "utcTime": "2018-10-30T20:05:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Lille",
-              "id": "8639"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2018-01-28T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/lille-vs-strasbourg/2tr24c#2525312",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Lille",
-              "id": "8639"
-            },
-            "status": {
-              "utcTime": "2018-01-28T14:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Strasbourg",
-              "id": "9848"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2018-01-25T20:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/lille-vs-strasbourg/2tr24c#2694842",
-            "league": {
-              "name": "Coupe de France",
-              "id": "134",
-              "pageUrl": "/leagues/134/overview/coupe-de-france"
-            },
-            "home": {
-              "name": "Strasbourg",
-              "id": "9848"
-            },
-            "status": {
-              "utcTime": "2018-01-25T20:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "2 - 1",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Lille",
-              "id": "8639"
-            }
-          },
-          {
-            "time": {
-              "utcTime": "2017-08-13T13:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/lille-vs-strasbourg/2tr24c#2525106",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Strasbourg",
-              "id": "9848"
-            },
-            "status": {
-              "utcTime": "2017-08-13T13:00:00.000Z",
-              "timezone": "UTC",
-              "finished": true,
-              "started": true,
-              "cancelled": false,
-              "awarded": false,
-              "scoreStr": "3 - 0",
-              "reason": {
-                "short": "FT",
-                "shortKey": "fulltime_short",
-                "long": "Full-Time",
-                "longKey": "finished"
-              }
-            },
-            "finished": false,
-            "away": {
-              "name": "Lille",
-              "id": "8639"
-            }
-          }
-        ]
-      },
-      "table": {
-        "leagueId": "53",
-        "url": "https://data.fotmob.com/historic/53/season/1000001834/table.fot.gz",
-        "teams": [
-          8639,
-          9848
-        ],
-        "tournamentNameForUrl": "Ligue 1",
-        "parentLeagueId": 53,
-        "countryCode": "FRA"
-      },
-      "top_players": {
-        "homeTopPlayers": [],
-        "awayTopPlayers": []
-      },
-      "team_form": [
-        [
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8682.png",
-            "linkToMatch": "/matches/lille-vs-le-mans/2hbkp3#5803004",
-            "date": {
-              "utcTime": "2026-11-28T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8682/overview/le-mans",
-            "tooltipText": {
-              "utcTime": "2026-11-28T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Le Mans",
-              "homeTeamId": 8682,
-              "homeScore": "2",
-              "awayTeam": "Lille",
-              "awayTeamId": 8639,
-              "awayScore": "1"
-            },
-            "score": "2 - 1",
-            "home": {
-              "id": "8682",
-              "name": "Le Mans",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8639",
-              "name": "Lille",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8583.png",
-            "linkToMatch": "/matches/auxerre-vs-lille/2gax9w#5803010",
-            "date": {
-              "utcTime": "2026-12-05T16:15:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8583/overview/auxerre",
-            "tooltipText": {
-              "utcTime": "2026-12-05T16:15:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Lille",
-              "homeTeamId": 8639,
-              "homeScore": "1",
-              "awayTeam": "Auxerre",
-              "awayTeamId": 8583,
-              "awayScore": "1"
-            },
-            "score": "1 - 1",
-            "home": {
-              "id": "8639",
-              "name": "Lille",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "8583",
-              "name": "Auxerre",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10269.png",
-            "linkToMatch": "/matches/lille-vs-vfb-stuttgart/2yfr5h#6106399",
-            "date": {
-              "utcTime": "2026-12-09T20:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/10269/overview/vfb-stuttgart",
-            "tooltipText": {
-              "utcTime": "2026-12-09T20:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "VfB Stuttgart",
-              "homeTeamId": 10269,
-              "homeScore": "0",
-              "awayTeam": "Lille",
-              "awayTeamId": 8639,
-              "awayScore": "1"
-            },
-            "score": "0 - 1",
-            "home": {
-              "id": "10269",
-              "name": "VfB Stuttgart",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8639",
-              "name": "Lille",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8689.png",
-            "linkToMatch": "/matches/lille-vs-lorient/2he6a1#5803022",
-            "date": {
-              "utcTime": "2026-12-13T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8689/overview/lorient",
-            "tooltipText": {
-              "utcTime": "2026-12-13T14:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Lorient",
-              "homeTeamId": 8689,
-              "homeScore": "2",
-              "awayTeam": "Lille",
-              "awayTeamId": 8639,
-              "awayScore": "0"
-            },
-            "score": "2 - 0",
-            "home": {
-              "id": "8689",
-              "name": "Lorient",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8639",
-              "name": "Lille",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9873.png",
-            "linkToMatch": "/matches/lille-vs-valenciennes/2u0z09#6839103",
-            "date": {
-              "utcTime": "2026-12-20T13:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/9873/overview/valenciennes",
-            "tooltipText": {
-              "utcTime": "2026-12-20T13:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Valenciennes",
-              "homeTeamId": 9873,
-              "homeScore": "1",
-              "awayTeam": "Lille",
-              "awayTeamId": 8639,
-              "awayScore": "3"
-            },
-            "score": "1 - 3",
-            "home": {
-              "id": "9873",
-              "name": "Valenciennes",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8639",
-              "name": "Lille",
-              "isOurTeam": true
-            }
-          }
-        ],
-        [
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8521.png",
-            "linkToMatch": "/matches/brest-vs-strasbourg/2sgg7t#5802998",
-            "date": {
-              "utcTime": "2026-11-21T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8521/overview/brest",
-            "tooltipText": {
-              "utcTime": "2026-11-21T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Strasbourg",
-              "homeTeamId": 9848,
-              "homeScore": "0",
-              "awayTeam": "Brest",
-              "awayTeamId": 8521,
-              "awayScore": "1"
-            },
-            "score": "0 - 1",
-            "home": {
-              "id": "9848",
-              "name": "Strasbourg",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "8521",
-              "name": "Brest",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9746.png",
-            "linkToMatch": "/matches/le-havre-vs-strasbourg/36aub3#5803003",
-            "date": {
-              "utcTime": "2026-11-28T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/9746/overview/le-havre",
-            "tooltipText": {
-              "utcTime": "2026-11-28T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Le Havre",
-              "homeTeamId": 9746,
-              "homeScore": "1",
-              "awayTeam": "Strasbourg",
-              "awayTeamId": 9848,
-              "awayScore": "3"
-            },
-            "score": "1 - 3",
-            "home": {
-              "id": "9746",
-              "name": "Le Havre",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "9848",
-              "name": "Strasbourg",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8689.png",
-            "linkToMatch": "/matches/lorient-vs-strasbourg/2uawc5#5803015",
-            "date": {
-              "utcTime": "2026-12-05T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8689/overview/lorient",
-            "tooltipText": {
-              "utcTime": "2026-12-05T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Strasbourg",
-              "homeTeamId": 9848,
-              "homeScore": "0",
-              "awayTeam": "Lorient",
-              "awayTeamId": 8689,
-              "awayScore": "2"
-            },
-            "score": "0 - 2",
-            "home": {
-              "id": "9848",
-              "name": "Strasbourg",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "8689",
-              "name": "Lorient",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8121.png",
-            "linkToMatch": "/matches/angers-vs-strasbourg/2o4och#5803018",
-            "date": {
-              "utcTime": "2026-12-12T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8121/overview/angers",
-            "tooltipText": {
-              "utcTime": "2026-12-12T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Angers",
-              "homeTeamId": 8121,
-              "homeScore": "1",
-              "awayTeam": "Strasbourg",
-              "awayTeamId": 9848,
-              "awayScore": "0"
-            },
-            "score": "1 - 0",
-            "home": {
-              "id": "8121",
-              "name": "Angers",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "9848",
-              "name": "Strasbourg",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/801217.png",
-            "linkToMatch": "/matches/strasbourg-vs-us-oberlauterbacheberbach/473mon3h#6839104",
-            "date": {
-              "utcTime": "2026-12-18T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/801217/overview/us-oberlauterbacheberbach",
-            "tooltipText": {
-              "utcTime": "2026-12-18T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "US Oberlauterbach/Eberbach",
-              "homeTeamId": 801217,
-              "homeScore": "0",
-              "awayTeam": "Strasbourg",
-              "awayTeamId": 9848,
-              "awayScore": "8"
-            },
-            "score": "0 - 8",
-            "home": {
-              "id": "801217",
-              "name": "US Oberlauterbach/Eberbach",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "9848",
-              "name": "Strasbourg",
-              "isOurTeam": true
-            }
-          }
-        ]
       ],
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [
-          "Injuries"
-        ],
-        "penaltyShootoutEvents": null
-      }
-    },
-    "scores365": null,
-    "espn": null
+      "h2h": [
+        {
+          "title": "Lille vs. Strasbourg",
+          "summary": "STR leads series 3-1-1",
+          "events": [
+            {
+              "id": "746577",
+              "date": "2026-01-25T19:45:00Z",
+              "competitors": [
+                {
+                  "team": "Lille",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": false
+                },
+                {
+                  "team": "Strasbourg",
+                  "homeAway": "away",
+                  "score": "4",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "746513",
+              "date": "2025-11-09T16:15:00Z",
+              "competitors": [
+                {
+                  "team": "Strasbourg",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": true
+                },
+                {
+                  "team": "Lille",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "706589",
+              "date": "2025-01-25T18:00:00Z",
+              "competitors": [
+                {
+                  "team": "Strasbourg",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": true
+                },
+                {
+                  "team": "Lille",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "706464",
+              "date": "2024-09-21T15:00:00Z",
+              "competitors": [
+                {
+                  "team": "Lille",
+                  "homeAway": "home",
+                  "score": "3",
+                  "winner": false
+                },
+                {
+                  "team": "Strasbourg",
+                  "homeAway": "away",
+                  "score": "3",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "677524",
+              "date": "2024-04-21T13:00:00Z",
+              "competitors": [
+                {
+                  "team": "Lille",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": true
+                },
+                {
+                  "team": "Strasbourg",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "French Ligue 1 Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Paris Saint-Germain",
+                "id": "160",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 1.0,
+                  "pointDifferential": 19.0,
+                  "points": 35.0,
+                  "ties": 2.0,
+                  "wins": 11.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Marseille",
+                "id": "176",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 5.0,
+                  "pointDifferential": 11.0,
+                  "points": 27.0,
+                  "ties": 0.0,
+                  "wins": 9.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Paris FC",
+                "id": "6851",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 4.0,
+                  "pointDifferential": 8.0,
+                  "points": 24.0,
+                  "ties": 3.0,
+                  "wins": 7.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Lyon",
+                "id": "167",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 5.0,
+                  "pointDifferential": 5.0,
+                  "points": 23.0,
+                  "ties": 2.0,
+                  "wins": 7.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "AS Monaco",
+                "id": "174",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 3.0,
+                  "pointDifferential": 3.0,
+                  "points": 23.0,
+                  "ties": 5.0,
+                  "wins": 6.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Stade Rennais",
+                "id": "169",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 5.0,
+                  "pointDifferential": 2.0,
+                  "points": 23.0,
+                  "ties": 2.0,
+                  "wins": 7.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Lille",
+                "id": "166",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 4.0,
+                  "pointDifferential": 3.0,
+                  "points": 22.0,
+                  "ties": 4.0,
+                  "wins": 6.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Lorient",
+                "id": "273",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 4.0,
+                  "pointDifferential": 3.0,
+                  "points": 22.0,
+                  "ties": 4.0,
+                  "wins": 6.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Brest",
+                "id": "6997",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 5.0,
+                  "pointDifferential": 6.0,
+                  "points": 21.0,
+                  "ties": 3.0,
+                  "wins": 6.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Lens",
+                "id": "175",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 6.0,
+                  "pointDifferential": 5.0,
+                  "points": 20.0,
+                  "ties": 2.0,
+                  "wins": 6.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Nice",
+                "id": "2502",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 6.0,
+                  "pointDifferential": 3.0,
+                  "points": 20.0,
+                  "ties": 2.0,
+                  "wins": 6.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Toulouse",
+                "id": "179",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 4.0,
+                  "pointDifferential": 0.0,
+                  "points": 18.0,
+                  "ties": 6.0,
+                  "wins": 4.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Le Mans",
+                "id": "2697",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 5.0,
+                  "pointDifferential": -7.0,
+                  "points": 15.0,
+                  "ties": 6.0,
+                  "wins": 3.0,
+                  "rank": 13.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Troyes",
+                "id": "170",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 8.0,
+                  "pointDifferential": -11.0,
+                  "points": 14.0,
+                  "ties": 2.0,
+                  "wins": 4.0,
+                  "rank": 14.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Strasbourg",
+                "id": "180",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 9.0,
+                  "pointDifferential": -6.0,
+                  "points": 13.0,
+                  "ties": 1.0,
+                  "wins": 4.0,
+                  "rank": 15.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "AJ Auxerre",
+                "id": "172",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 7.0,
+                  "pointDifferential": -13.0,
+                  "points": 13.0,
+                  "ties": 4.0,
+                  "wins": 3.0,
+                  "rank": 16.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Angers",
+                "id": "7868",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 9.0,
+                  "pointDifferential": -17.0,
+                  "points": 11.0,
+                  "ties": 2.0,
+                  "wins": 3.0,
+                  "rank": 17.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Le Havre AC",
+                "id": "3236",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 10.0,
+                  "pointDifferential": -14.0,
+                  "points": 8.0,
+                  "ties": 2.0,
+                  "wins": 2.0,
+                  "rank": 18.0,
+                  "overall": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Lille",
+          "events": [
+            {
+              "id": "401876390",
+              "date": "2026-11-28T19:45Z",
+              "opponent": "Le Mans",
+              "score": "2-1",
+              "result": "L"
+            },
+            {
+              "id": "401876384",
+              "date": "2026-12-05T16:15Z",
+              "opponent": "AJ Auxerre",
+              "score": "1-1",
+              "result": "D"
+            },
+            {
+              "id": "401915365",
+              "date": "2026-12-09T20:00Z",
+              "opponent": "VfB Stuttgart",
+              "score": "1-0",
+              "result": "W"
+            },
+            {
+              "id": "401876372",
+              "date": "2026-12-13T14:00Z",
+              "opponent": "Lorient",
+              "score": "2-0",
+              "result": "L"
+            },
+            {
+              "id": "401937596",
+              "date": "2026-12-20T13:45Z",
+              "opponent": "Valenciennes",
+              "score": "3-1",
+              "result": "W"
+            }
+          ]
+        },
+        {
+          "team": "Strasbourg",
+          "events": [
+            {
+              "id": "401876396",
+              "date": "2026-11-21T19:45Z",
+              "opponent": "Brest",
+              "score": "1-0",
+              "result": "L"
+            },
+            {
+              "id": "401876391",
+              "date": "2026-11-28T19:45Z",
+              "opponent": "Le Havre AC",
+              "score": "3-1",
+              "result": "W"
+            },
+            {
+              "id": "401876379",
+              "date": "2026-12-05T19:45Z",
+              "opponent": "Lorient",
+              "score": "2-0",
+              "result": "L"
+            },
+            {
+              "id": "401876376",
+              "date": "2026-12-12T19:45Z",
+              "opponent": "Angers",
+              "score": "1-0",
+              "result": "L"
+            },
+            {
+              "id": "401937581",
+              "date": "2026-12-18T19:45Z",
+              "opponent": "Oberlauterbach",
+              "score": "8-0",
+              "result": "W"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T02:16:08.238602+00:00",
+    "missing_fields": [
+      "lineup",
+      "score",
+      "injuries"
+    ]
   }
 }

@@ -4,175 +4,538 @@
   "home": "Real Madrid",
   "away": "Getafe",
   "sources": {
-    "fotmob": {
-      "match_id": 5868291,
-      "lineup": {
-        "matchId": 5868291,
-        "lineupType": "standard",
-        "availableFilters": [
-          "match"
-        ],
-        "homeTeam": {
-          "id": 9906,
-          "name": "Atlético Madrid",
-          "unavailable": [
+    "scores365": null,
+    "espn": {
+      "espn_id": "401882749",
+      "league": "esp.1",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Real Madrid",
+          "homeAway": "home",
+          "statistics": [
             {
-              "id": 389050,
-              "name": "Juan Musso",
-              "unavailability": {
-                "injuryId": 92,
-                "lastUpdated": "2026-12-30T13:26:55Z",
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Juan",
-              "lastName": "Musso"
+              "name": "goalDifference",
+              "displayValue": "33"
             },
             {
-              "id": 727897,
-              "name": "Dávid Hancko",
-              "unavailability": {
-                "injuryId": 121,
-                "lastUpdated": "2026-12-29T18:38:20Z",
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Dávid",
-              "lastName": "Hancko"
+              "name": "totalGoals",
+              "displayValue": "47"
             },
             {
-              "id": 950199,
-              "name": "Morten Hjulmand",
-              "unavailability": {
-                "injuryId": 69,
-                "lastUpdated": "2026-12-28T12:57:44Z",
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Morten",
-              "lastName": "Hjulmand"
+              "name": "goalAssists",
+              "displayValue": "30"
             },
             {
-              "id": 942372,
-              "name": "Álex Baena",
-              "unavailability": {
-                "injuryId": 47,
-                "lastUpdated": "2026-12-30T13:26:50Z",
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Álex",
-              "lastName": "Baena"
-            },
-            {
-              "id": 440330,
-              "name": "Alexander Sørloth",
-              "unavailability": {
-                "injuryId": 87,
-                "lastUpdated": "2026-12-28T12:57:57Z",
-                "type": "injury",
-                "expectedReturn": "Back in training"
-              },
-              "firstName": "Alexander",
-              "lastName": "Sørloth"
+              "name": "goalsConceded",
+              "displayValue": "14"
             }
           ]
         },
-        "awayTeam": {
-          "id": 8305,
-          "name": "Getafe",
-          "unavailable": [
+        {
+          "team": "Getafe",
+          "homeAway": "away",
+          "statistics": [
             {
-              "id": 175311,
-              "name": "Kiko",
-              "unavailability": {
-                "injuryId": 121,
-                "lastUpdated": "2026-12-30T20:41:08Z",
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "",
-              "lastName": "Kiko"
+              "name": "goalDifference",
+              "displayValue": "-17"
             },
             {
-              "id": 1321605,
-              "name": "Mario Martín",
-              "unavailability": {
-                "injuryId": 14,
-                "lastUpdated": "2026-12-30T20:41:02Z",
-                "type": "injury",
-                "expectedReturn": "Late January 2027"
-              },
-              "firstName": "Mario",
-              "lastName": "Martín"
+              "name": "totalGoals",
+              "displayValue": "9"
             },
             {
-              "id": 765693,
-              "name": "Orel Mangala",
-              "unavailability": {
-                "injuryId": 87,
-                "lastUpdated": "2026-12-30T20:41:13Z",
-                "type": "injury",
-                "expectedReturn": "Back in training"
-              },
-              "firstName": "Orel",
-              "lastName": "Mangala"
+              "name": "goalAssists",
+              "displayValue": "6"
             },
             {
-              "id": 1580704,
-              "name": "Christantus Uche",
-              "unavailability": {
-                "injuryId": 76,
-                "lastUpdated": "2026-08-19T11:50:25Z",
-                "type": "injury",
-                "expectedReturn": "Out for season"
-              },
-              "firstName": "Christantus",
-              "lastName": "Uche"
-            },
-            {
-              "id": 191873,
-              "name": "Juanmi",
-              "unavailability": {
-                "injuryId": 14,
-                "lastUpdated": "2026-12-11T13:59:39Z",
-                "type": "injury",
-                "expectedReturn": "Unknown"
-              },
-              "firstName": "",
-              "lastName": "Juanmi"
+              "name": "goalsConceded",
+              "displayValue": "26"
             }
           ]
         }
-      },
-      "stats": null,
-      "h2h": false,
+      ],
+      "h2h": [
+        {
+          "title": "Real Madrid vs. Getafe",
+          "summary": "RMA leads series 4-1",
+          "events": [
+            {
+              "id": "748395",
+              "date": "2026-03-02T20:00:00Z",
+              "competitors": [
+                {
+                  "team": "Real Madrid",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "Getafe",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "748231",
+              "date": "2025-10-19T19:00:00Z",
+              "competitors": [
+                {
+                  "team": "Getafe",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "Real Madrid",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "704981",
+              "date": "2025-04-23T19:30:00Z",
+              "competitors": [
+                {
+                  "team": "Getafe",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "Real Madrid",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "704804",
+              "date": "2024-12-01T15:15:00Z",
+              "competitors": [
+                {
+                  "team": "Real Madrid",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": true
+                },
+                {
+                  "team": "Getafe",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "674204",
+              "date": "2024-02-01T20:00:00Z",
+              "competitors": [
+                {
+                  "team": "Getafe",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "Real Madrid",
+                  "homeAway": "away",
+                  "score": "2",
+                  "winner": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "table": {
-        "leagueId": "87",
-        "url": "https://data.fotmob.com/historic/87/season/38843/table.fot.gz",
-        "teams": [
-          9906,
-          8305
-        ],
-        "tournamentNameForUrl": "LaLiga",
-        "parentLeagueId": 87,
-        "countryCode": "ESP"
+        "header": "Spanish LALIGA Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Barcelona",
+                "id": "83",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 1.0,
+                  "pointDifferential": 53.0,
+                  "points": 51.0,
+                  "ties": 0.0,
+                  "wins": 17.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Real Madrid",
+                "id": "86",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 3.0,
+                  "pointDifferential": 33.0,
+                  "points": 43.0,
+                  "ties": 1.0,
+                  "wins": 14.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Atlético Madrid",
+                "id": "1068",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 4.0,
+                  "pointDifferential": 17.0,
+                  "points": 38.0,
+                  "ties": 2.0,
+                  "wins": 12.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Real Betis",
+                "id": "244",
+                "stats": {
+                  "gamesPlayed": 17.0,
+                  "losses": 4.0,
+                  "pointDifferential": 4.0,
+                  "points": 31.0,
+                  "ties": 4.0,
+                  "wins": 9.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Sevilla",
+                "id": "243",
+                "stats": {
+                  "gamesPlayed": 17.0,
+                  "losses": 4.0,
+                  "pointDifferential": 9.0,
+                  "points": 29.0,
+                  "ties": 5.0,
+                  "wins": 8.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Athletic Club",
+                "id": "93",
+                "stats": {
+                  "gamesPlayed": 17.0,
+                  "losses": 4.0,
+                  "pointDifferential": 10.0,
+                  "points": 27.0,
+                  "ties": 6.0,
+                  "wins": 7.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Villarreal",
+                "id": "102",
+                "stats": {
+                  "gamesPlayed": 17.0,
+                  "losses": 6.0,
+                  "pointDifferential": 8.0,
+                  "points": 27.0,
+                  "ties": 3.0,
+                  "wins": 8.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Real Sociedad",
+                "id": "89",
+                "stats": {
+                  "gamesPlayed": 18.0,
+                  "losses": 9.0,
+                  "pointDifferential": -9.0,
+                  "points": 25.0,
+                  "ties": 1.0,
+                  "wins": 8.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Alavés",
+                "id": "96",
+                "stats": {
+                  "gamesPlayed": 17.0,
+                  "losses": 5.0,
+                  "pointDifferential": 3.0,
+                  "points": 24.0,
+                  "ties": 6.0,
+                  "wins": 6.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Espanyol",
+                "id": "88",
+                "stats": {
+                  "gamesPlayed": 17.0,
+                  "losses": 6.0,
+                  "pointDifferential": 2.0,
+                  "points": 21.0,
+                  "ties": 6.0,
+                  "wins": 5.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Rayo Vallecano",
+                "id": "101",
+                "stats": {
+                  "gamesPlayed": 17.0,
+                  "losses": 8.0,
+                  "pointDifferential": -11.0,
+                  "points": 21.0,
+                  "ties": 3.0,
+                  "wins": 6.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Racing Santander",
+                "id": "87",
+                "stats": {
+                  "gamesPlayed": 17.0,
+                  "losses": 8.0,
+                  "pointDifferential": -15.0,
+                  "points": 21.0,
+                  "ties": 3.0,
+                  "wins": 6.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Deportivo",
+                "id": "90",
+                "stats": {
+                  "gamesPlayed": 17.0,
+                  "losses": 6.0,
+                  "pointDifferential": -7.0,
+                  "points": 19.0,
+                  "ties": 7.0,
+                  "wins": 4.0,
+                  "rank": 13.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Osasuna",
+                "id": "97",
+                "stats": {
+                  "gamesPlayed": 17.0,
+                  "losses": 8.0,
+                  "pointDifferential": -15.0,
+                  "points": 19.0,
+                  "ties": 4.0,
+                  "wins": 5.0,
+                  "rank": 14.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Valencia",
+                "id": "94",
+                "stats": {
+                  "gamesPlayed": 17.0,
+                  "losses": 8.0,
+                  "pointDifferential": -10.0,
+                  "points": 17.0,
+                  "ties": 5.0,
+                  "wins": 4.0,
+                  "rank": 15.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Getafe",
+                "id": "2922",
+                "stats": {
+                  "gamesPlayed": 17.0,
+                  "losses": 9.0,
+                  "pointDifferential": -17.0,
+                  "points": 16.0,
+                  "ties": 4.0,
+                  "wins": 4.0,
+                  "rank": 16.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Celta Vigo",
+                "id": "85",
+                "stats": {
+                  "gamesPlayed": 17.0,
+                  "losses": 7.0,
+                  "pointDifferential": -7.0,
+                  "points": 14.0,
+                  "ties": 8.0,
+                  "wins": 2.0,
+                  "rank": 17.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Levante",
+                "id": "1538",
+                "stats": {
+                  "gamesPlayed": 17.0,
+                  "losses": 8.0,
+                  "pointDifferential": -9.0,
+                  "points": 13.0,
+                  "ties": 7.0,
+                  "wins": 2.0,
+                  "rank": 18.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Elche",
+                "id": "3751",
+                "stats": {
+                  "gamesPlayed": 17.0,
+                  "losses": 9.0,
+                  "pointDifferential": -11.0,
+                  "points": 12.0,
+                  "ties": 6.0,
+                  "wins": 2.0,
+                  "rank": 19.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Málaga",
+                "id": "99",
+                "stats": {
+                  "gamesPlayed": 17.0,
+                  "losses": 12.0,
+                  "pointDifferential": -28.0,
+                  "points": 5.0,
+                  "ties": 5.0,
+                  "wins": 0.0,
+                  "rank": 20.0,
+                  "overall": null
+                }
+              }
+            ]
+          }
+        ]
       },
-      "top_players": {
-        "homeTopPlayers": [],
-        "awayTopPlayers": []
-      },
-      "team_form": null,
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [
-          "Injuries"
-        ],
-        "penaltyShootoutEvents": null
-      }
-    },
-    "scores365": null,
-    "espn": null
+      "form": [
+        {
+          "team": "Real Madrid",
+          "events": [
+            {
+              "id": "401882785",
+              "date": "2026-12-06T15:15Z",
+              "opponent": "Athletic Club",
+              "score": "1-1",
+              "result": "D"
+            },
+            {
+              "id": "401915367",
+              "date": "2026-12-09T20:00Z",
+              "opponent": "Arsenal",
+              "score": "4-2",
+              "result": "W"
+            },
+            {
+              "id": "401882769",
+              "date": "2026-12-13T20:00Z",
+              "opponent": "Osasuna",
+              "score": "5-0",
+              "result": "W"
+            },
+            {
+              "id": "401938083",
+              "date": "2026-12-17T20:00Z",
+              "opponent": "Real Ávila",
+              "score": "3-1",
+              "result": "W"
+            },
+            {
+              "id": "401882763",
+              "date": "2026-12-20T20:00Z",
+              "opponent": "Deportivo",
+              "score": "3-0",
+              "result": "W"
+            }
+          ]
+        },
+        {
+          "team": "Getafe",
+          "events": [
+            {
+              "id": "401882782",
+              "date": "2026-12-06T17:30Z",
+              "opponent": "Valencia",
+              "score": "3-0",
+              "result": "L"
+            },
+            {
+              "id": "401915736",
+              "date": "2026-12-10T17:45Z",
+              "opponent": "Inter D'Escaldes",
+              "score": "4-1",
+              "result": "W"
+            },
+            {
+              "id": "401882768",
+              "date": "2026-12-13T17:30Z",
+              "opponent": "Real Sociedad",
+              "score": "2-0",
+              "result": "L"
+            },
+            {
+              "id": "401915731",
+              "date": "2026-12-17T20:00Z",
+              "opponent": "Ajax Amsterdam",
+              "score": "2-1",
+              "result": "W"
+            },
+            {
+              "id": "401882761",
+              "date": "2026-12-20T17:30Z",
+              "opponent": "Levante",
+              "score": "1-0",
+              "result": "W"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T02:16:02.829914+00:00",
+    "missing_fields": [
+      "lineup",
+      "score",
+      "injuries"
+    ]
   }
 }

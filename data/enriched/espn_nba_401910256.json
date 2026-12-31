@@ -4,8 +4,428 @@
   "home": "Houston Rockets",
   "away": "Cleveland Cavaliers",
   "sources": {
-    "fotmob": null,
     "scores365": null,
-    "espn": null
+    "espn": {
+      "espn_id": "401910256",
+      "league": "nba",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Cleveland Cavaliers",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "streak",
+              "displayValue": "L1"
+            },
+            {
+              "name": "avgPointsAgainst",
+              "displayValue": "117.0"
+            },
+            {
+              "name": "Last Ten Games",
+              "displayValue": "5-5"
+            },
+            {
+              "name": "avgPoints",
+              "displayValue": "115.7"
+            },
+            {
+              "name": "fieldGoalPct",
+              "displayValue": "47"
+            },
+            {
+              "name": "threePointFieldGoalPct",
+              "displayValue": "36"
+            },
+            {
+              "name": "avgRebounds",
+              "displayValue": "43.2"
+            },
+            {
+              "name": "avgAssists",
+              "displayValue": "26.4"
+            },
+            {
+              "name": "avgBlocks",
+              "displayValue": "4.8"
+            },
+            {
+              "name": "avgSteals",
+              "displayValue": "7.7"
+            },
+            {
+              "name": "avgTeamTurnovers",
+              "displayValue": "0.8"
+            },
+            {
+              "name": "avgTotalTurnovers",
+              "displayValue": "14.3"
+            }
+          ]
+        },
+        {
+          "team": "Houston Rockets",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "streak",
+              "displayValue": "L2"
+            },
+            {
+              "name": "avgPointsAgainst",
+              "displayValue": "110.0"
+            },
+            {
+              "name": "Last Ten Games",
+              "displayValue": "5-5"
+            },
+            {
+              "name": "avgPoints",
+              "displayValue": "117.6"
+            },
+            {
+              "name": "fieldGoalPct",
+              "displayValue": "49"
+            },
+            {
+              "name": "threePointFieldGoalPct",
+              "displayValue": "37"
+            },
+            {
+              "name": "avgRebounds",
+              "displayValue": "44.8"
+            },
+            {
+              "name": "avgAssists",
+              "displayValue": "28.3"
+            },
+            {
+              "name": "avgBlocks",
+              "displayValue": "5.3"
+            },
+            {
+              "name": "avgSteals",
+              "displayValue": "7.8"
+            },
+            {
+              "name": "avgTeamTurnovers",
+              "displayValue": "0.9"
+            },
+            {
+              "name": "avgTotalTurnovers",
+              "displayValue": "14.7"
+            }
+          ]
+        }
+      ],
+      "h2h": [
+        {
+          "title": "Regular Season Series",
+          "summary": "Series starts 1/3",
+          "events": [
+            {
+              "id": "401910256",
+              "date": "2027-01-04T00:00:00Z",
+              "competitors": [
+                {
+                  "team": "Houston Rockets",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Cleveland Cavaliers",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            },
+            {
+              "id": "401910786",
+              "date": "2027-03-22T23:00:00Z",
+              "competitors": [
+                {
+                  "team": "Cleveland Cavaliers",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Houston Rockets",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "2026-27 Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Detroit",
+                "id": "8",
+                "stats": {
+                  "gamesBehind": 0.0,
+                  "losses": 13.0,
+                  "streak": 2.0,
+                  "winPercent": 0.59375,
+                  "wins": 19.0
+                }
+              },
+              {
+                "team": "Cleveland",
+                "id": "5",
+                "stats": {
+                  "gamesBehind": 4.5,
+                  "losses": 18.0,
+                  "streak": -1.0,
+                  "winPercent": 0.45454547,
+                  "wins": 15.0
+                }
+              },
+              {
+                "team": "Indiana",
+                "id": "11",
+                "stats": {
+                  "gamesBehind": 4.5,
+                  "losses": 18.0,
+                  "streak": 1.0,
+                  "winPercent": 0.45454547,
+                  "wins": 15.0
+                }
+              },
+              {
+                "team": "Chicago",
+                "id": "4",
+                "stats": {
+                  "gamesBehind": 6.0,
+                  "losses": 19.0,
+                  "streak": -2.0,
+                  "winPercent": 0.40625,
+                  "wins": 13.0
+                }
+              },
+              {
+                "team": "Milwaukee",
+                "id": "15",
+                "stats": {
+                  "gamesBehind": 15.0,
+                  "losses": 29.0,
+                  "streak": -11.0,
+                  "winPercent": 0.14705883,
+                  "wins": 5.0
+                }
+              }
+            ]
+          },
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "San Antonio",
+                "id": "24",
+                "stats": {
+                  "gamesBehind": 0.0,
+                  "losses": 6.0,
+                  "streak": 6.0,
+                  "winPercent": 0.82857144,
+                  "wins": 29.0
+                }
+              },
+              {
+                "team": "Houston",
+                "id": "10",
+                "stats": {
+                  "gamesBehind": 5.5,
+                  "losses": 10.0,
+                  "streak": -2.0,
+                  "winPercent": 0.6875,
+                  "wins": 22.0
+                }
+              },
+              {
+                "team": "Dallas",
+                "id": "6",
+                "stats": {
+                  "gamesBehind": 7.0,
+                  "losses": 11.0,
+                  "streak": 5.0,
+                  "winPercent": 0.6451613,
+                  "wins": 20.0
+                }
+              },
+              {
+                "team": "Memphis",
+                "id": "29",
+                "stats": {
+                  "gamesBehind": 7.0,
+                  "losses": 13.0,
+                  "streak": -2.0,
+                  "winPercent": 0.62857145,
+                  "wins": 22.0
+                }
+              },
+              {
+                "team": "New Orleans",
+                "id": "3",
+                "stats": {
+                  "gamesBehind": 20.5,
+                  "losses": 26.0,
+                  "streak": -8.0,
+                  "winPercent": 0.23529412,
+                  "wins": 8.0
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Houston Rockets",
+          "events": [
+            {
+              "id": "401910140",
+              "date": "2026-12-19T01:00Z",
+              "opponent": "Memphis Grizzlies",
+              "score": "131-104",
+              "result": "W"
+            },
+            {
+              "id": "401910150",
+              "date": "2026-12-20T20:30Z",
+              "opponent": "Toronto Raptors",
+              "score": "108-106",
+              "result": "L"
+            },
+            {
+              "id": "401910179",
+              "date": "2026-12-24T00:30Z",
+              "opponent": "Philadelphia 76ers",
+              "score": "124-97",
+              "result": "W"
+            },
+            {
+              "id": "401910195",
+              "date": "2026-12-27T20:30Z",
+              "opponent": "Oklahoma City Thunder",
+              "score": "119-102",
+              "result": "L"
+            },
+            {
+              "id": "401910219",
+              "date": "2026-12-30T03:30Z",
+              "opponent": "Los Angeles Lakers",
+              "score": "131-113",
+              "result": "L"
+            }
+          ]
+        },
+        {
+          "team": "Cleveland Cavaliers",
+          "events": [
+            {
+              "id": "401910152",
+              "date": "2026-12-20T23:00Z",
+              "opponent": "Utah Jazz",
+              "score": "119-115",
+              "result": "W"
+            },
+            {
+              "id": "401910160",
+              "date": "2026-12-22T00:00Z",
+              "opponent": "New York Knicks",
+              "score": "107-100",
+              "result": "W"
+            },
+            {
+              "id": "401910174",
+              "date": "2026-12-24T00:00Z",
+              "opponent": "Washington Wizards",
+              "score": "125-112",
+              "result": "W"
+            },
+            {
+              "id": "401910196",
+              "date": "2026-12-27T23:00Z",
+              "opponent": "Washington Wizards",
+              "score": "123-104",
+              "result": "W"
+            },
+            {
+              "id": "401910208",
+              "date": "2026-12-29T01:00Z",
+              "opponent": "Boston Celtics",
+              "score": "134-120",
+              "result": "L"
+            }
+          ]
+        }
+      ],
+      "injuries": [
+        {
+          "team": "Houston Rockets",
+          "injuries": [
+            {
+              "name": "Tari Eason",
+              "status": "Out",
+              "type": "Thigh"
+            },
+            {
+              "name": "Fred VanVleet",
+              "status": "Out",
+              "type": "Knee"
+            },
+            {
+              "name": "Alperen Sengun",
+              "status": "Day-To-Day",
+              "type": "Hand"
+            },
+            {
+              "name": "Kevin Durant",
+              "status": "Out",
+              "type": "Rest"
+            },
+            {
+              "name": "Julian Phillips",
+              "status": "Day-To-Day",
+              "type": "Hamstring"
+            }
+          ]
+        },
+        {
+          "team": "Cleveland Cavaliers",
+          "injuries": [
+            {
+              "name": "Jaylon Tyson",
+              "status": "Out",
+              "type": "Ankle"
+            },
+            {
+              "name": "Nae'Qwan Tomlin",
+              "status": "Out",
+              "type": "Back"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T02:16:32.351045+00:00",
+    "missing_fields": [
+      "lineup",
+      "score"
+    ]
   }
 }

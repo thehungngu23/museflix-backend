@@ -4,560 +4,510 @@
   "home": "Le Mans",
   "away": "Lyon",
   "sources": {
-    "fotmob": {
-      "match_id": 5803028,
-      "lineup": {
-        "matchId": 5803028,
-        "lineupType": "standard",
-        "availableFilters": [
-          "match"
-        ],
-        "homeTeam": {
-          "id": 8682,
-          "name": "Le Mans",
-          "unavailable": [
+    "scores365": null,
+    "espn": {
+      "espn_id": "401876366",
+      "league": "fra.1",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Le Mans",
+          "homeAway": "home",
+          "statistics": [
             {
-              "id": 1202891,
-              "name": "Raúl Torrente",
-              "unavailability": {
-                "injuryId": 14,
-                "lastUpdated": "2026-12-11T19:36:13Z",
-                "type": "injury",
-                "expectedReturn": "Mid January 2027"
-              },
-              "firstName": "Raúl",
-              "lastName": "Torrente"
+              "name": "goalDifference",
+              "displayValue": "-7"
             },
             {
-              "id": 242156,
-              "name": "Djibril Sidibé",
-              "unavailability": {
-                "injuryId": 21,
-                "lastUpdated": "2026-11-07T22:09:45Z",
-                "type": "injury",
-                "expectedReturn": "Late January 2027"
-              },
-              "firstName": "Djibril",
-              "lastName": "Sidibé"
+              "name": "totalGoals",
+              "displayValue": "17"
             },
             {
-              "id": 1420942,
-              "name": "Théo Eyoum",
-              "unavailability": {
-                "injuryId": 6,
-                "lastUpdated": "2026-12-19T11:11:24Z",
-                "type": "injury",
-                "expectedReturn": "Early January 2027"
-              },
-              "firstName": "Théo",
-              "lastName": "Eyoum"
+              "name": "goalAssists",
+              "displayValue": "11"
             },
             {
-              "id": 1900516,
-              "name": "Adil Bourabaa",
-              "unavailability": {
-                "injuryId": 30,
-                "lastUpdated": "2026-10-23T00:07:12Z",
-                "type": "injury",
-                "expectedReturn": "Early January 2027"
-              },
-              "firstName": "Adil",
-              "lastName": "Bourabaa"
-            },
-            {
-              "id": 1367269,
-              "name": "Martin Rossignol",
-              "unavailability": {
-                "injuryId": 6,
-                "lastUpdated": "2026-12-19T11:11:11Z",
-                "type": "injury",
-                "expectedReturn": "Early January 2027"
-              },
-              "firstName": "Martin",
-              "lastName": "Rossignol"
+              "name": "goalsConceded",
+              "displayValue": "24"
             }
           ]
         },
-        "awayTeam": {
-          "id": 9748,
-          "name": "Lyon",
-          "unavailable": [
+        {
+          "team": "Lyon",
+          "homeAway": "away",
+          "statistics": [
             {
-              "id": 1603531,
-              "name": "Alejandro Gomes Rodríguez",
-              "unavailability": {
-                "injuryId": 69,
-                "lastUpdated": "2026-12-08T20:08:40Z",
-                "type": "injury",
-                "expectedReturn": "Early January 2027"
-              },
-              "firstName": "Alejandro Gomes",
-              "lastName": "Rodríguez"
+              "name": "goalDifference",
+              "displayValue": "5"
             },
             {
-              "id": 747767,
-              "name": "Loïs Openda",
-              "unavailability": {
-                "injuryId": 130,
-                "lastUpdated": "2026-12-29T23:59:49Z",
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Loïs",
-              "lastName": "Openda"
+              "name": "totalGoals",
+              "displayValue": "20"
             },
             {
-              "id": 1081025,
-              "name": "Mads Bidstrup",
-              "unavailability": {
-                "injuryId": 21,
-                "lastUpdated": "2026-12-20T20:50:07Z",
-                "type": "injury",
-                "expectedReturn": "Early January 2027"
-              },
-              "firstName": "Mads",
-              "lastName": "Bidstrup"
+              "name": "goalAssists",
+              "displayValue": "15"
             },
             {
-              "id": 266105,
-              "name": "Clinton Mata",
-              "unavailability": {
-                "injuryId": 87,
-                "lastUpdated": "2026-12-20T20:50:36Z",
-                "type": "injury",
-                "expectedReturn": "Early January 2027"
-              },
-              "firstName": "Clinton",
-              "lastName": "Mata"
-            },
-            {
-              "id": 1113724,
-              "name": "Tyler Morton",
-              "unavailability": {
-                "injuryId": 47,
-                "lastUpdated": "2026-11-17T15:31:45Z",
-                "type": "injury",
-                "expectedReturn": "Early February 2027"
-              },
-              "firstName": "Tyler",
-              "lastName": "Morton"
-            },
-            {
-              "id": 1037539,
-              "name": "Pavel Šulc",
-              "unavailability": {
-                "injuryId": 70,
-                "lastUpdated": "2026-10-25T11:09:40Z",
-                "type": "injury",
-                "expectedReturn": "Early January 2027"
-              },
-              "firstName": "Pavel",
-              "lastName": "Šulc"
-            },
-            {
-              "id": 1512829,
-              "name": "Mohamed Ouédraogo",
-              "unavailability": {
-                "injuryId": 76,
-                "lastUpdated": "2026-10-08T13:41:54Z",
-                "type": "injury",
-                "expectedReturn": "Late June 2027"
-              },
-              "firstName": "Mohamed",
-              "lastName": "Ouédraogo"
+              "name": "goalsConceded",
+              "displayValue": "15"
             }
           ]
         }
-      },
-      "stats": null,
-      "h2h": {
-        "summary": [
-          0,
-          0,
-          0
-        ],
-        "matches": [
-          {
-            "time": {
-              "utcTime": "2027-05-16T00:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "matchUrl": "/matches/le-mans-vs-lyon/2t4i6t#5803183",
-            "league": {
-              "name": "Ligue 1",
-              "id": "53",
-              "pageUrl": "/leagues/53/overview/ligue-1"
-            },
-            "home": {
-              "name": "Lyon",
-              "id": "9748"
-            },
-            "status": {
-              "utcTime": "2027-05-16T00:00:00.000Z",
-              "timezone": "UTC",
-              "started": false,
-              "cancelled": false,
-              "finished": false
-            },
-            "finished": false,
-            "away": {
-              "name": "Le Mans",
-              "id": "8682"
-            }
-          }
-        ]
-      },
-      "table": {
-        "leagueId": "53",
-        "url": "https://data.fotmob.com/historic/53/season/1000001834/table.fot.gz",
-        "teams": [
-          8682,
-          9748
-        ],
-        "tournamentNameForUrl": "Ligue 1",
-        "parentLeagueId": 53,
-        "countryCode": "FRA"
-      },
-      "top_players": {
-        "homeTopPlayers": [],
-        "awayTopPlayers": []
-      },
-      "team_form": [
-        [
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8592.png",
-            "linkToMatch": "/matches/marseille-vs-le-mans/2gu5dl#5802994",
-            "date": {
-              "utcTime": "2026-11-22T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8592/overview/marseille",
-            "tooltipText": {
-              "utcTime": "2026-11-22T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Marseille",
-              "homeTeamId": 8592,
-              "homeScore": "2",
-              "awayTeam": "Le Mans",
-              "awayTeamId": 8682,
-              "awayScore": "3"
-            },
-            "score": "2 - 3",
-            "home": {
-              "id": "8592",
-              "name": "Marseille",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8682",
-              "name": "Le Mans",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8639.png",
-            "linkToMatch": "/matches/lille-vs-le-mans/2hbkp3#5803004",
-            "date": {
-              "utcTime": "2026-11-28T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8639/overview/lille",
-            "tooltipText": {
-              "utcTime": "2026-11-28T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Le Mans",
-              "homeTeamId": 8682,
-              "homeScore": "2",
-              "awayTeam": "Lille",
-              "awayTeamId": 8639,
-              "awayScore": "1"
-            },
-            "score": "2 - 1",
-            "home": {
-              "id": "8682",
-              "name": "Le Mans",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "8639",
-              "name": "Lille",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6379.png",
-            "linkToMatch": "/matches/paris-fc-vs-le-mans/1vj9ip#5803013",
-            "date": {
-              "utcTime": "2026-12-05T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/6379/overview/paris-fc",
-            "tooltipText": {
-              "utcTime": "2026-12-05T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Paris FC",
-              "homeTeamId": 6379,
-              "homeScore": "0",
-              "awayTeam": "Le Mans",
-              "awayTeamId": 8682,
-              "awayScore": "0"
-            },
-            "score": "0 - 0",
-            "home": {
-              "id": "6379",
-              "name": "Paris FC",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8682",
-              "name": "Le Mans",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9746.png",
-            "linkToMatch": "/matches/le-mans-vs-le-havre/2t3pqw#5803021",
-            "date": {
-              "utcTime": "2026-12-12T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/9746/overview/le-havre",
-            "tooltipText": {
-              "utcTime": "2026-12-12T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Le Havre",
-              "homeTeamId": 9746,
-              "homeScore": "2",
-              "awayTeam": "Le Mans",
-              "awayTeamId": 8682,
-              "awayScore": "0"
-            },
-            "score": "2 - 0",
-            "home": {
-              "id": "9746",
-              "name": "Le Havre",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8682",
-              "name": "Le Mans",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/238930.png",
-            "linkToMatch": "/matches/le-mans-vs-lannion/e2zs4gg#6839086",
-            "date": {
-              "utcTime": "2026-12-19T17:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/238930/overview/lannion",
-            "tooltipText": {
-              "utcTime": "2026-12-19T17:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Lannion",
-              "homeTeamId": 238930,
-              "homeScore": "0",
-              "awayTeam": "Le Mans",
-              "awayTeamId": 8682,
-              "awayScore": "2"
-            },
-            "score": "0 - 2",
-            "home": {
-              "id": "238930",
-              "name": "Lannion",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "8682",
-              "name": "Le Mans",
-              "isOurTeam": true
-            }
-          }
-        ],
-        [
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9829.png",
-            "linkToMatch": "/matches/lyon-vs-monaco/363pdm#5803005",
-            "date": {
-              "utcTime": "2026-11-29T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/9829/overview/monaco",
-            "tooltipText": {
-              "utcTime": "2026-11-29T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Lyon",
-              "homeTeamId": 9748,
-              "homeScore": "1",
-              "awayTeam": "Monaco",
-              "awayTeamId": 9829,
-              "awayScore": "3"
-            },
-            "score": "1 - 3",
-            "home": {
-              "id": "9748",
-              "name": "Lyon",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "9829",
-              "name": "Monaco",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 1,
-            "resultString": "W",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10242.png",
-            "linkToMatch": "/matches/lyon-vs-troyes/3aytxt#5803017",
-            "date": {
-              "utcTime": "2026-12-06T14:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/10242/overview/troyes",
-            "tooltipText": {
-              "utcTime": "2026-12-06T14:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Troyes",
-              "homeTeamId": 10242,
-              "homeScore": "1",
-              "awayTeam": "Lyon",
-              "awayTeamId": 9748,
-              "awayScore": "2"
-            },
-            "score": "1 - 2",
-            "home": {
-              "id": "10242",
-              "name": "Troyes",
-              "isOurTeam": false
-            },
-            "away": {
-              "id": "9748",
-              "name": "Lyon",
-              "isOurTeam": true
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7978.png",
-            "linkToMatch": "/matches/union-stgilloise-vs-lyon/2ljprp#6112259",
-            "date": {
-              "utcTime": "2026-12-10T20:00:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/7978/overview/union-stgilloise",
-            "tooltipText": {
-              "utcTime": "2026-12-10T20:00:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Lyon",
-              "homeTeamId": 9748,
-              "homeScore": "2",
-              "awayTeam": "Union St.Gilloise",
-              "awayTeamId": 7978,
-              "awayScore": "2"
-            },
-            "score": "2 - 2",
-            "home": {
-              "id": "9748",
-              "name": "Lyon",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "7978",
-              "name": "Union St.Gilloise",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": -1,
-            "resultString": "L",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8592.png",
-            "linkToMatch": "/matches/marseille-vs-lyon/2s51f2#5803026",
-            "date": {
-              "utcTime": "2026-12-13T19:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8592/overview/marseille",
-            "tooltipText": {
-              "utcTime": "2026-12-13T19:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Lyon",
-              "homeTeamId": 9748,
-              "homeScore": "1",
-              "awayTeam": "Marseille",
-              "awayTeamId": 8592,
-              "awayScore": "2"
-            },
-            "score": "1 - 2",
-            "home": {
-              "id": "9748",
-              "name": "Lyon",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "8592",
-              "name": "Marseille",
-              "isOurTeam": false
-            }
-          },
-          {
-            "result": 0,
-            "resultString": "D",
-            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8481.png",
-            "linkToMatch": "/matches/nancy-vs-lyon/2qxjcb#6839100",
-            "date": {
-              "utcTime": "2026-12-20T13:45:00.000Z",
-              "timezone": "UTC"
-            },
-            "teamPageUrl": "/teams/8481/overview/nancy",
-            "tooltipText": {
-              "utcTime": "2026-12-20T13:45:00.000Z",
-              "timezone": "UTC",
-              "homeTeam": "Lyon",
-              "homeTeamId": 9748,
-              "homeScore": "2",
-              "awayTeam": "Nancy",
-              "awayTeamId": 8481,
-              "awayScore": "2"
-            },
-            "score": "2 - 2",
-            "home": {
-              "id": "9748",
-              "name": "Lyon",
-              "isOurTeam": true
-            },
-            "away": {
-              "id": "8481",
-              "name": "Nancy",
-              "isOurTeam": false
-            }
-          }
-        ]
       ],
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [
-          "Injuries"
-        ],
-        "penaltyShootoutEvents": null
-      }
-    },
-    "scores365": null,
-    "espn": null
+      "h2h": [
+        {
+          "title": "Le Mans vs. Lyon",
+          "summary": "LYON leads series 3-1-1",
+          "events": [
+            {
+              "id": "271365",
+              "date": "2010-05-15T19:00:00Z",
+              "competitors": [
+                {
+                  "team": "Lyon",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": true
+                },
+                {
+                  "team": "Le Mans",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "271625",
+              "date": "2009-08-08T19:00:00Z",
+              "competitors": [
+                {
+                  "team": "Le Mans",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": false
+                },
+                {
+                  "team": "Lyon",
+                  "homeAway": "away",
+                  "score": "2",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "252356",
+              "date": "2009-04-04T17:00:00Z",
+              "competitors": [
+                {
+                  "team": "Le Mans",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": false
+                },
+                {
+                  "team": "Lyon",
+                  "homeAway": "away",
+                  "score": "3",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "252159",
+              "date": "2008-11-02T20:00:00Z",
+              "competitors": [
+                {
+                  "team": "Lyon",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": true
+                },
+                {
+                  "team": "Le Mans",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "223808",
+              "date": "2008-02-16T16:10:00Z",
+              "competitors": [
+                {
+                  "team": "Le Mans",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": true
+                },
+                {
+                  "team": "Lyon",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "French Ligue 1 Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Paris Saint-Germain",
+                "id": "160",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 1.0,
+                  "pointDifferential": 19.0,
+                  "points": 35.0,
+                  "ties": 2.0,
+                  "wins": 11.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Marseille",
+                "id": "176",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 5.0,
+                  "pointDifferential": 11.0,
+                  "points": 27.0,
+                  "ties": 0.0,
+                  "wins": 9.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Paris FC",
+                "id": "6851",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 4.0,
+                  "pointDifferential": 8.0,
+                  "points": 24.0,
+                  "ties": 3.0,
+                  "wins": 7.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Lyon",
+                "id": "167",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 5.0,
+                  "pointDifferential": 5.0,
+                  "points": 23.0,
+                  "ties": 2.0,
+                  "wins": 7.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "AS Monaco",
+                "id": "174",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 3.0,
+                  "pointDifferential": 3.0,
+                  "points": 23.0,
+                  "ties": 5.0,
+                  "wins": 6.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Stade Rennais",
+                "id": "169",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 5.0,
+                  "pointDifferential": 2.0,
+                  "points": 23.0,
+                  "ties": 2.0,
+                  "wins": 7.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Lille",
+                "id": "166",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 4.0,
+                  "pointDifferential": 3.0,
+                  "points": 22.0,
+                  "ties": 4.0,
+                  "wins": 6.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Lorient",
+                "id": "273",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 4.0,
+                  "pointDifferential": 3.0,
+                  "points": 22.0,
+                  "ties": 4.0,
+                  "wins": 6.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Brest",
+                "id": "6997",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 5.0,
+                  "pointDifferential": 6.0,
+                  "points": 21.0,
+                  "ties": 3.0,
+                  "wins": 6.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Lens",
+                "id": "175",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 6.0,
+                  "pointDifferential": 5.0,
+                  "points": 20.0,
+                  "ties": 2.0,
+                  "wins": 6.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Nice",
+                "id": "2502",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 6.0,
+                  "pointDifferential": 3.0,
+                  "points": 20.0,
+                  "ties": 2.0,
+                  "wins": 6.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Toulouse",
+                "id": "179",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 4.0,
+                  "pointDifferential": 0.0,
+                  "points": 18.0,
+                  "ties": 6.0,
+                  "wins": 4.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Le Mans",
+                "id": "2697",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 5.0,
+                  "pointDifferential": -7.0,
+                  "points": 15.0,
+                  "ties": 6.0,
+                  "wins": 3.0,
+                  "rank": 13.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Troyes",
+                "id": "170",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 8.0,
+                  "pointDifferential": -11.0,
+                  "points": 14.0,
+                  "ties": 2.0,
+                  "wins": 4.0,
+                  "rank": 14.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Strasbourg",
+                "id": "180",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 9.0,
+                  "pointDifferential": -6.0,
+                  "points": 13.0,
+                  "ties": 1.0,
+                  "wins": 4.0,
+                  "rank": 15.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "AJ Auxerre",
+                "id": "172",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 7.0,
+                  "pointDifferential": -13.0,
+                  "points": 13.0,
+                  "ties": 4.0,
+                  "wins": 3.0,
+                  "rank": 16.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Angers",
+                "id": "7868",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 9.0,
+                  "pointDifferential": -17.0,
+                  "points": 11.0,
+                  "ties": 2.0,
+                  "wins": 3.0,
+                  "rank": 17.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Le Havre AC",
+                "id": "3236",
+                "stats": {
+                  "gamesPlayed": 14.0,
+                  "losses": 10.0,
+                  "pointDifferential": -14.0,
+                  "points": 8.0,
+                  "ties": 2.0,
+                  "wins": 2.0,
+                  "rank": 18.0,
+                  "overall": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Le Mans",
+          "events": [
+            {
+              "id": "401876400",
+              "date": "2026-11-22T19:45Z",
+              "opponent": "Marseille",
+              "score": "3-2",
+              "result": "W"
+            },
+            {
+              "id": "401876390",
+              "date": "2026-11-28T19:45Z",
+              "opponent": "Lille",
+              "score": "2-1",
+              "result": "W"
+            },
+            {
+              "id": "401876381",
+              "date": "2026-12-05T19:45Z",
+              "opponent": "Paris FC",
+              "score": "0-0",
+              "result": "D"
+            },
+            {
+              "id": "401876373",
+              "date": "2026-12-12T19:45Z",
+              "opponent": "Le Havre AC",
+              "score": "2-0",
+              "result": "L"
+            },
+            {
+              "id": "401937576",
+              "date": "2026-12-19T17:00Z",
+              "opponent": "Lannion",
+              "score": "2-0",
+              "result": "W"
+            }
+          ]
+        },
+        {
+          "team": "Lyon",
+          "events": [
+            {
+              "id": "401876389",
+              "date": "2026-11-29T19:45Z",
+              "opponent": "AS Monaco",
+              "score": "3-1",
+              "result": "L"
+            },
+            {
+              "id": "401876377",
+              "date": "2026-12-06T14:00Z",
+              "opponent": "Troyes",
+              "score": "2-1",
+              "result": "W"
+            },
+            {
+              "id": "401915485",
+              "date": "2026-12-10T20:00Z",
+              "opponent": "Union St.-Gilloise",
+              "score": "2-2",
+              "result": "D"
+            },
+            {
+              "id": "401876368",
+              "date": "2026-12-13T19:45Z",
+              "opponent": "Marseille",
+              "score": "2-1",
+              "result": "L"
+            },
+            {
+              "id": "401937584",
+              "date": "2026-12-20T13:45Z",
+              "opponent": "AS Nancy Lorraine",
+              "score": "2-2",
+              "result": "W"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T02:16:08.785577+00:00",
+    "missing_fields": [
+      "lineup",
+      "score",
+      "injuries"
+    ]
   }
 }
