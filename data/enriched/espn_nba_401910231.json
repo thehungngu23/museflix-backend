@@ -4,10 +4,8 @@
   "home": "Sacramento Kings",
   "away": "Brooklyn Nets",
   "sources": {
-    "fotmob": null,
     "scores365": {
       "game_id": 4773373,
-      "sport": null,
       "competition": "USA, NBA Summer League",
       "status": "Final",
       "scores": {
@@ -56,12 +54,13 @@
             "isEnded": true
           }
         ]
-      },
-      "statistics": [],
-      "lineups": {}
+      }
     },
     "espn": {
       "espn_id": "401910231",
+      "league": "nba",
+      "score": null,
+      "lineups": null,
       "statistics": [
         {
           "team": {
@@ -246,7 +245,294 @@
           "homeAway": "home"
         }
       ],
-      "lineups": [],
+      "h2h": [
+        {
+          "title": "Regular Season Series",
+          "summary": "Series starts 12/31",
+          "events": [
+            {
+              "id": "401910231",
+              "date": "2026-12-31T23:00:00Z",
+              "competitors": [
+                {
+                  "team": "Sacramento Kings",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Brooklyn Nets",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            },
+            {
+              "id": "401910780",
+              "date": "2027-03-21T19:00:00Z",
+              "competitors": [
+                {
+                  "team": "Brooklyn Nets",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Sacramento Kings",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "2026-27 Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Boston",
+                "id": "2",
+                "stats": {
+                  "gamesBehind": 0.0,
+                  "losses": 8.0,
+                  "streak": 12.0,
+                  "winPercent": 0.75,
+                  "wins": 24.0
+                }
+              },
+              {
+                "team": "Philadelphia",
+                "id": "20",
+                "stats": {
+                  "gamesBehind": 2.5,
+                  "losses": 11.0,
+                  "streak": 3.0,
+                  "winPercent": 0.6666667,
+                  "wins": 22.0
+                }
+              },
+              {
+                "team": "New York",
+                "id": "18",
+                "stats": {
+                  "gamesBehind": 8.0,
+                  "losses": 16.0,
+                  "streak": 1.0,
+                  "winPercent": 0.5,
+                  "wins": 16.0
+                }
+              },
+              {
+                "team": "Toronto",
+                "id": "28",
+                "stats": {
+                  "gamesBehind": 11.0,
+                  "losses": 19.0,
+                  "streak": 1.0,
+                  "winPercent": 0.40625,
+                  "wins": 13.0
+                }
+              },
+              {
+                "team": "Brooklyn",
+                "id": "17",
+                "stats": {
+                  "gamesBehind": 12.5,
+                  "losses": 21.0,
+                  "streak": -2.0,
+                  "winPercent": 0.36363637,
+                  "wins": 12.0
+                }
+              }
+            ]
+          },
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "LA Lakers",
+                "id": "13",
+                "stats": {
+                  "gamesBehind": 0.0,
+                  "losses": 8.0,
+                  "streak": 2.0,
+                  "winPercent": 0.75757575,
+                  "wins": 25.0
+                }
+              },
+              {
+                "team": "Phoenix",
+                "id": "21",
+                "stats": {
+                  "gamesBehind": 8.5,
+                  "losses": 16.0,
+                  "streak": 1.0,
+                  "winPercent": 0.5,
+                  "wins": 16.0
+                }
+              },
+              {
+                "team": "Golden State",
+                "id": "9",
+                "stats": {
+                  "gamesBehind": 9.0,
+                  "losses": 17.0,
+                  "streak": -1.0,
+                  "winPercent": 0.4848485,
+                  "wins": 16.0
+                }
+              },
+              {
+                "team": "LA Clippers",
+                "id": "12",
+                "stats": {
+                  "gamesBehind": 18.5,
+                  "losses": 26.0,
+                  "streak": -3.0,
+                  "winPercent": 0.1875,
+                  "wins": 6.0
+                }
+              },
+              {
+                "team": "Sacramento",
+                "id": "23",
+                "stats": {
+                  "gamesBehind": 20.0,
+                  "losses": 27.0,
+                  "streak": -5.0,
+                  "winPercent": 0.12903225,
+                  "wins": 4.0
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Sacramento Kings",
+          "events": [
+            {
+              "id": "401910153",
+              "date": "2026-12-20T23:00Z",
+              "opponent": "Miami Heat",
+              "score": "119-107",
+              "result": "L"
+            },
+            {
+              "id": "401910161",
+              "date": "2026-12-22T00:00Z",
+              "opponent": "Orlando Magic",
+              "score": "136-103",
+              "result": "L"
+            },
+            {
+              "id": "401910185",
+              "date": "2026-12-24T03:00Z",
+              "opponent": "Dallas Mavericks",
+              "score": "117-111",
+              "result": "L"
+            },
+            {
+              "id": "401910200",
+              "date": "2026-12-27T23:00Z",
+              "opponent": "Utah Jazz",
+              "score": "122-117",
+              "result": "L"
+            },
+            {
+              "id": "401910218",
+              "date": "2026-12-30T03:00Z",
+              "opponent": "Philadelphia 76ers",
+              "score": "128-85",
+              "result": "L"
+            }
+          ]
+        },
+        {
+          "team": "Brooklyn Nets",
+          "events": [
+            {
+              "id": "401910162",
+              "date": "2026-12-22T00:30Z",
+              "opponent": "Portland Trail Blazers",
+              "score": "112-95",
+              "result": "W"
+            },
+            {
+              "id": "401910176",
+              "date": "2026-12-24T00:30Z",
+              "opponent": "San Antonio Spurs",
+              "score": "94-90",
+              "result": "L"
+            },
+            {
+              "id": "401910190",
+              "date": "2026-12-26T23:00Z",
+              "opponent": "New Orleans Pelicans",
+              "score": "113-110",
+              "result": "W"
+            },
+            {
+              "id": "401910198",
+              "date": "2026-12-27T23:00Z",
+              "opponent": "New York Knicks",
+              "score": "115-106",
+              "result": "L"
+            },
+            {
+              "id": "401910217",
+              "date": "2026-12-30T03:00Z",
+              "opponent": "Portland Trail Blazers",
+              "score": "132-118",
+              "result": "L"
+            }
+          ]
+        }
+      ],
+      "injuries": [
+        {
+          "team": "Sacramento Kings",
+          "injuries": [
+            {
+              "name": "Gabe Vincent",
+              "status": "Day-To-Day",
+              "type": "Knee"
+            },
+            {
+              "name": "Leaky Black",
+              "status": "Out",
+              "type": "Foot"
+            },
+            {
+              "name": "Keegan Murray",
+              "status": "Out",
+              "type": "Ankle"
+            },
+            {
+              "name": "Ben Simmons",
+              "status": "Out",
+              "type": "Achilles"
+            }
+          ]
+        },
+        {
+          "team": "Brooklyn Nets",
+          "injuries": [
+            {
+              "name": "Nolan Traore",
+              "status": "Out",
+              "type": "Hamstring"
+            }
+          ]
+        }
+      ],
       "leaders": [
         {
           "team": {
@@ -1726,5 +2012,12 @@
         "isSameConference": false
       }
     }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:12:48.305293+00:00",
+    "missing_fields": [
+      "lineup"
+    ]
   }
 }

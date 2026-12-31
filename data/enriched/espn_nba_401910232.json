@@ -4,10 +4,8 @@
   "home": "New Orleans Pelicans",
   "away": "Los Angeles Lakers",
   "sources": {
-    "fotmob": null,
     "scores365": {
       "game_id": 4812551,
-      "sport": null,
       "competition": "USA, NBA",
       "status": "Final",
       "scores": {
@@ -56,10 +54,426 @@
             "isEnded": true
           }
         ]
-      },
-      "statistics": [],
-      "lineups": {}
+      }
     },
-    "espn": null
+    "espn": {
+      "espn_id": "401910232",
+      "league": "nba",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Los Angeles Lakers",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "streak",
+              "displayValue": "W2"
+            },
+            {
+              "name": "avgPointsAgainst",
+              "displayValue": "112.4"
+            },
+            {
+              "name": "Last Ten Games",
+              "displayValue": "7-3"
+            },
+            {
+              "name": "avgPoints",
+              "displayValue": "116.9"
+            },
+            {
+              "name": "fieldGoalPct",
+              "displayValue": "48"
+            },
+            {
+              "name": "threePointFieldGoalPct",
+              "displayValue": "36"
+            },
+            {
+              "name": "avgRebounds",
+              "displayValue": "41.8"
+            },
+            {
+              "name": "avgAssists",
+              "displayValue": "24.7"
+            },
+            {
+              "name": "avgBlocks",
+              "displayValue": "5.8"
+            },
+            {
+              "name": "avgSteals",
+              "displayValue": "10.0"
+            },
+            {
+              "name": "avgTeamTurnovers",
+              "displayValue": "0.9"
+            },
+            {
+              "name": "avgTotalTurnovers",
+              "displayValue": "16.2"
+            }
+          ]
+        },
+        {
+          "team": "New Orleans Pelicans",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "streak",
+              "displayValue": "L8"
+            },
+            {
+              "name": "avgPointsAgainst",
+              "displayValue": "118.1"
+            },
+            {
+              "name": "Last Ten Games",
+              "displayValue": "1-9"
+            },
+            {
+              "name": "avgPoints",
+              "displayValue": "111.8"
+            },
+            {
+              "name": "fieldGoalPct",
+              "displayValue": "45"
+            },
+            {
+              "name": "threePointFieldGoalPct",
+              "displayValue": "33"
+            },
+            {
+              "name": "avgRebounds",
+              "displayValue": "42.9"
+            },
+            {
+              "name": "avgAssists",
+              "displayValue": "22.6"
+            },
+            {
+              "name": "avgBlocks",
+              "displayValue": "5.2"
+            },
+            {
+              "name": "avgSteals",
+              "displayValue": "9.5"
+            },
+            {
+              "name": "avgTeamTurnovers",
+              "displayValue": "0.6"
+            },
+            {
+              "name": "avgTotalTurnovers",
+              "displayValue": "15.1"
+            }
+          ]
+        }
+      ],
+      "h2h": [
+        {
+          "title": "Regular Season Series",
+          "summary": "LAL lead series 2-0",
+          "events": [
+            {
+              "id": "401910081",
+              "date": "2026-12-03T01:00:00Z",
+              "competitors": [
+                {
+                  "team": "New Orleans Pelicans",
+                  "homeAway": "home",
+                  "score": "123",
+                  "winner": false
+                },
+                {
+                  "team": "Los Angeles Lakers",
+                  "homeAway": "away",
+                  "score": "129",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "401910114",
+              "date": "2026-12-15T03:00:00Z",
+              "competitors": [
+                {
+                  "team": "Los Angeles Lakers",
+                  "homeAway": "home",
+                  "score": "111",
+                  "winner": true
+                },
+                {
+                  "team": "New Orleans Pelicans",
+                  "homeAway": "away",
+                  "score": "103",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "401910232",
+              "date": "2027-01-01T01:00:00Z",
+              "competitors": [
+                {
+                  "team": "New Orleans Pelicans",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Los Angeles Lakers",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "2026-27 Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "LA Lakers",
+                "id": "13",
+                "stats": {
+                  "gamesBehind": 0.0,
+                  "losses": 8.0,
+                  "streak": 2.0,
+                  "winPercent": 0.75757575,
+                  "wins": 25.0
+                }
+              },
+              {
+                "team": "Phoenix",
+                "id": "21",
+                "stats": {
+                  "gamesBehind": 8.5,
+                  "losses": 16.0,
+                  "streak": 1.0,
+                  "winPercent": 0.5,
+                  "wins": 16.0
+                }
+              },
+              {
+                "team": "Golden State",
+                "id": "9",
+                "stats": {
+                  "gamesBehind": 9.0,
+                  "losses": 17.0,
+                  "streak": -1.0,
+                  "winPercent": 0.4848485,
+                  "wins": 16.0
+                }
+              },
+              {
+                "team": "LA Clippers",
+                "id": "12",
+                "stats": {
+                  "gamesBehind": 18.5,
+                  "losses": 26.0,
+                  "streak": -3.0,
+                  "winPercent": 0.1875,
+                  "wins": 6.0
+                }
+              },
+              {
+                "team": "Sacramento",
+                "id": "23",
+                "stats": {
+                  "gamesBehind": 20.0,
+                  "losses": 27.0,
+                  "streak": -5.0,
+                  "winPercent": 0.12903225,
+                  "wins": 4.0
+                }
+              }
+            ]
+          },
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "San Antonio",
+                "id": "24",
+                "stats": {
+                  "gamesBehind": 0.0,
+                  "losses": 6.0,
+                  "streak": 6.0,
+                  "winPercent": 0.82857144,
+                  "wins": 29.0
+                }
+              },
+              {
+                "team": "Houston",
+                "id": "10",
+                "stats": {
+                  "gamesBehind": 5.5,
+                  "losses": 10.0,
+                  "streak": -2.0,
+                  "winPercent": 0.6875,
+                  "wins": 22.0
+                }
+              },
+              {
+                "team": "Dallas",
+                "id": "6",
+                "stats": {
+                  "gamesBehind": 7.0,
+                  "losses": 11.0,
+                  "streak": 5.0,
+                  "winPercent": 0.6451613,
+                  "wins": 20.0
+                }
+              },
+              {
+                "team": "Memphis",
+                "id": "29",
+                "stats": {
+                  "gamesBehind": 7.0,
+                  "losses": 13.0,
+                  "streak": -2.0,
+                  "winPercent": 0.62857145,
+                  "wins": 22.0
+                }
+              },
+              {
+                "team": "New Orleans",
+                "id": "3",
+                "stats": {
+                  "gamesBehind": 20.5,
+                  "losses": 26.0,
+                  "streak": -8.0,
+                  "winPercent": 0.23529412,
+                  "wins": 8.0
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "New Orleans Pelicans",
+          "events": [
+            {
+              "id": "401910155",
+              "date": "2026-12-21T00:00Z",
+              "opponent": "San Antonio Spurs",
+              "score": "109-96",
+              "result": "L"
+            },
+            {
+              "id": "401910165",
+              "date": "2026-12-22T01:00Z",
+              "opponent": "Memphis Grizzlies",
+              "score": "102-90",
+              "result": "L"
+            },
+            {
+              "id": "401910182",
+              "date": "2026-12-24T01:00Z",
+              "opponent": "Oklahoma City Thunder",
+              "score": "108-98",
+              "result": "L"
+            },
+            {
+              "id": "401910190",
+              "date": "2026-12-26T23:00Z",
+              "opponent": "Brooklyn Nets",
+              "score": "113-110",
+              "result": "L"
+            },
+            {
+              "id": "401910207",
+              "date": "2026-12-29T00:30Z",
+              "opponent": "Toronto Raptors",
+              "score": "108-95",
+              "result": "L"
+            }
+          ]
+        },
+        {
+          "team": "Los Angeles Lakers",
+          "events": [
+            {
+              "id": "401910167",
+              "date": "2026-12-22T03:00Z",
+              "opponent": "Indiana Pacers",
+              "score": "109-108",
+              "result": "W"
+            },
+            {
+              "id": "401910184",
+              "date": "2026-12-24T03:00Z",
+              "opponent": "Denver Nuggets",
+              "score": "132-110",
+              "result": "L"
+            },
+            {
+              "id": "401909099",
+              "date": "2026-12-25T22:00Z",
+              "opponent": "Philadelphia 76ers",
+              "score": "126-104",
+              "result": "L"
+            },
+            {
+              "id": "401910206",
+              "date": "2026-12-28T02:00Z",
+              "opponent": "Memphis Grizzlies",
+              "score": "110-98",
+              "result": "W"
+            },
+            {
+              "id": "401910219",
+              "date": "2026-12-30T03:30Z",
+              "opponent": "Houston Rockets",
+              "score": "131-113",
+              "result": "W"
+            }
+          ]
+        }
+      ],
+      "injuries": [
+        {
+          "team": "New Orleans Pelicans",
+          "injuries": [
+            {
+              "name": "Michael Porter Jr.",
+              "status": "Out",
+              "type": "Illness"
+            },
+            {
+              "name": "Saddiq Bey",
+              "status": "Out",
+              "type": "Illness"
+            }
+          ]
+        },
+        {
+          "team": "Los Angeles Lakers",
+          "injuries": [
+            {
+              "name": "Cameron Carr",
+              "status": "Day-To-Day",
+              "type": "Hip"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:14:24.367182+00:00",
+    "missing_fields": [
+      "lineup"
+    ]
   }
 }

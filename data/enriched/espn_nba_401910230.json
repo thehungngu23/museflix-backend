@@ -4,10 +4,8 @@
   "home": "Minnesota Timberwolves",
   "away": "Denver Nuggets",
   "sources": {
-    "fotmob": null,
     "scores365": {
       "game_id": 4812647,
-      "sport": null,
       "competition": "USA, NBA",
       "status": "Final",
       "scores": {
@@ -56,12 +54,13 @@
             "isEnded": true
           }
         ]
-      },
-      "statistics": [],
-      "lineups": {}
+      }
     },
     "espn": {
       "espn_id": "401910230",
+      "league": "nba",
+      "score": null,
+      "lineups": null,
       "statistics": [
         {
           "team": {
@@ -246,7 +245,290 @@
           "homeAway": "home"
         }
       ],
-      "lineups": [],
+      "h2h": [
+        {
+          "title": "Regular Season Series",
+          "summary": "MIN leads series 1-0",
+          "events": [
+            {
+              "id": "401910210",
+              "date": "2026-12-29T03:30:00Z",
+              "competitors": [
+                {
+                  "team": "Denver Nuggets",
+                  "homeAway": "home",
+                  "score": "101",
+                  "winner": false
+                },
+                {
+                  "team": "Minnesota Timberwolves",
+                  "homeAway": "away",
+                  "score": "113",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "401910230",
+              "date": "2026-12-31T21:00:00Z",
+              "competitors": [
+                {
+                  "team": "Minnesota Timberwolves",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Denver Nuggets",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            },
+            {
+              "id": "401910435",
+              "date": "2027-01-28T02:30:00Z",
+              "competitors": [
+                {
+                  "team": "Minnesota Timberwolves",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Denver Nuggets",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            },
+            {
+              "id": "401910676",
+              "date": "2027-03-07T20:30:00Z",
+              "competitors": [
+                {
+                  "team": "Denver Nuggets",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Minnesota Timberwolves",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "2026-27 Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Minnesota",
+                "id": "16",
+                "stats": {
+                  "gamesBehind": 0.0,
+                  "losses": 12.0,
+                  "streak": 1.0,
+                  "winPercent": 0.64705884,
+                  "wins": 22.0
+                }
+              },
+              {
+                "team": "Denver",
+                "id": "7",
+                "stats": {
+                  "gamesBehind": 2.5,
+                  "losses": 13.0,
+                  "streak": -1.0,
+                  "winPercent": 0.58064514,
+                  "wins": 18.0
+                }
+              },
+              {
+                "team": "Oklahoma City",
+                "id": "25",
+                "stats": {
+                  "gamesBehind": 2.5,
+                  "losses": 14.0,
+                  "streak": 4.0,
+                  "winPercent": 0.57575756,
+                  "wins": 19.0
+                }
+              },
+              {
+                "team": "Portland",
+                "id": "22",
+                "stats": {
+                  "gamesBehind": 3.5,
+                  "losses": 15.0,
+                  "streak": 1.0,
+                  "winPercent": 0.54545456,
+                  "wins": 18.0
+                }
+              },
+              {
+                "team": "Utah",
+                "id": "26",
+                "stats": {
+                  "gamesBehind": 12.5,
+                  "losses": 24.0,
+                  "streak": 1.0,
+                  "winPercent": 0.27272728,
+                  "wins": 9.0
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Minnesota Timberwolves",
+          "events": [
+            {
+              "id": "401910164",
+              "date": "2026-12-22T01:00Z",
+              "opponent": "Phoenix Suns",
+              "score": "119-113",
+              "result": "L"
+            },
+            {
+              "id": "401910181",
+              "date": "2026-12-24T01:00Z",
+              "opponent": "Milwaukee Bucks",
+              "score": "104-96",
+              "result": "W"
+            },
+            {
+              "id": "401909100",
+              "date": "2026-12-26T01:00Z",
+              "opponent": "Oklahoma City Thunder",
+              "score": "114-107",
+              "result": "L"
+            },
+            {
+              "id": "401910204",
+              "date": "2026-12-28T01:30Z",
+              "opponent": "Golden State Warriors",
+              "score": "105-104",
+              "result": "L"
+            },
+            {
+              "id": "401910210",
+              "date": "2026-12-29T03:30Z",
+              "opponent": "Denver Nuggets",
+              "score": "113-101",
+              "result": "W"
+            }
+          ]
+        },
+        {
+          "team": "Denver Nuggets",
+          "events": [
+            {
+              "id": "401910168",
+              "date": "2026-12-22T03:30Z",
+              "opponent": "LA Clippers",
+              "score": "126-88",
+              "result": "W"
+            },
+            {
+              "id": "401910184",
+              "date": "2026-12-24T03:00Z",
+              "opponent": "Los Angeles Lakers",
+              "score": "132-110",
+              "result": "W"
+            },
+            {
+              "id": "401909101",
+              "date": "2026-12-26T03:30Z",
+              "opponent": "Golden State Warriors",
+              "score": "116-108",
+              "result": "W"
+            },
+            {
+              "id": "401910203",
+              "date": "2026-12-28T01:00Z",
+              "opponent": "Indiana Pacers",
+              "score": "125-102",
+              "result": "W"
+            },
+            {
+              "id": "401910210",
+              "date": "2026-12-29T03:30Z",
+              "opponent": "Minnesota Timberwolves",
+              "score": "113-101",
+              "result": "L"
+            }
+          ]
+        }
+      ],
+      "injuries": [
+        {
+          "team": "Minnesota Timberwolves",
+          "injuries": [
+            {
+              "name": "Jaylen Clark",
+              "status": "Out",
+              "type": "Hamstring"
+            },
+            {
+              "name": "Bones Hyland",
+              "status": "Out",
+              "type": "Ankle"
+            },
+            {
+              "name": "Jonathan Kuminga",
+              "status": "Out",
+              "type": "Shoulder"
+            },
+            {
+              "name": "Joan Beringer",
+              "status": "Out",
+              "type": "Knee"
+            },
+            {
+              "name": "Terrence Shannon Jr.",
+              "status": "Out",
+              "type": "Wrist"
+            }
+          ]
+        },
+        {
+          "team": "Denver Nuggets",
+          "injuries": [
+            {
+              "name": "Rui Hachimura",
+              "status": "Out",
+              "type": "Illness"
+            },
+            {
+              "name": "Derrick Jones Jr.",
+              "status": "Out",
+              "type": "Groin"
+            },
+            {
+              "name": "Trevon Brazile",
+              "status": "Out",
+              "type": "Thumb"
+            },
+            {
+              "name": "Spencer Jones",
+              "status": "Out",
+              "type": "Thumb"
+            }
+          ]
+        }
+      ],
       "leaders": [
         {
           "team": {
@@ -1301,5 +1583,12 @@
         "isSameConference": true
       }
     }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:12:46.558355+00:00",
+    "missing_fields": [
+      "lineup"
+    ]
   }
 }

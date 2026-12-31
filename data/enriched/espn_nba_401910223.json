@@ -4,10 +4,8 @@
   "home": "Phoenix Suns",
   "away": "Philadelphia 76ers",
   "sources": {
-    "fotmob": null,
     "scores365": {
       "game_id": 4812661,
-      "sport": null,
       "competition": "USA, NBA",
       "status": "Scheduled",
       "scores": {
@@ -51,12 +49,13 @@
             "isCurrent": true
           }
         ]
-      },
-      "statistics": [],
-      "lineups": {}
+      }
     },
     "espn": {
       "espn_id": "401910234",
+      "league": "nba",
+      "score": null,
+      "lineups": null,
       "statistics": [
         {
           "team": {
@@ -241,7 +240,299 @@
           "homeAway": "home"
         }
       ],
-      "lineups": [],
+      "h2h": [
+        {
+          "title": "Regular Season Series",
+          "summary": "Series starts 12/30",
+          "events": [
+            {
+              "id": "401910223",
+              "date": "2026-12-31T02:00:00Z",
+              "competitors": [
+                {
+                  "team": "Phoenix Suns",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Philadelphia 76ers",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            },
+            {
+              "id": "401910587",
+              "date": "2027-02-18T00:00:00Z",
+              "competitors": [
+                {
+                  "team": "Philadelphia 76ers",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Phoenix Suns",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "2026-27 Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Boston",
+                "id": "2",
+                "stats": {
+                  "gamesBehind": 0.0,
+                  "losses": 8.0,
+                  "streak": 12.0,
+                  "winPercent": 0.75,
+                  "wins": 24.0
+                }
+              },
+              {
+                "team": "Philadelphia",
+                "id": "20",
+                "stats": {
+                  "gamesBehind": 2.5,
+                  "losses": 11.0,
+                  "streak": 3.0,
+                  "winPercent": 0.6666667,
+                  "wins": 22.0
+                }
+              },
+              {
+                "team": "New York",
+                "id": "18",
+                "stats": {
+                  "gamesBehind": 8.0,
+                  "losses": 16.0,
+                  "streak": 1.0,
+                  "winPercent": 0.5,
+                  "wins": 16.0
+                }
+              },
+              {
+                "team": "Toronto",
+                "id": "28",
+                "stats": {
+                  "gamesBehind": 11.0,
+                  "losses": 19.0,
+                  "streak": 1.0,
+                  "winPercent": 0.40625,
+                  "wins": 13.0
+                }
+              },
+              {
+                "team": "Brooklyn",
+                "id": "17",
+                "stats": {
+                  "gamesBehind": 12.5,
+                  "losses": 21.0,
+                  "streak": -2.0,
+                  "winPercent": 0.36363637,
+                  "wins": 12.0
+                }
+              }
+            ]
+          },
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "LA Lakers",
+                "id": "13",
+                "stats": {
+                  "gamesBehind": 0.0,
+                  "losses": 8.0,
+                  "streak": 2.0,
+                  "winPercent": 0.75757575,
+                  "wins": 25.0
+                }
+              },
+              {
+                "team": "Phoenix",
+                "id": "21",
+                "stats": {
+                  "gamesBehind": 8.5,
+                  "losses": 16.0,
+                  "streak": 1.0,
+                  "winPercent": 0.5,
+                  "wins": 16.0
+                }
+              },
+              {
+                "team": "Golden State",
+                "id": "9",
+                "stats": {
+                  "gamesBehind": 9.0,
+                  "losses": 17.0,
+                  "streak": -1.0,
+                  "winPercent": 0.4848485,
+                  "wins": 16.0
+                }
+              },
+              {
+                "team": "LA Clippers",
+                "id": "12",
+                "stats": {
+                  "gamesBehind": 18.5,
+                  "losses": 26.0,
+                  "streak": -3.0,
+                  "winPercent": 0.1875,
+                  "wins": 6.0
+                }
+              },
+              {
+                "team": "Sacramento",
+                "id": "23",
+                "stats": {
+                  "gamesBehind": 20.0,
+                  "losses": 27.0,
+                  "streak": -5.0,
+                  "winPercent": 0.12903225,
+                  "wins": 4.0
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Phoenix Suns",
+          "events": [
+            {
+              "id": "401910151",
+              "date": "2026-12-20T21:00Z",
+              "opponent": "Memphis Grizzlies",
+              "score": "105-96",
+              "result": "W"
+            },
+            {
+              "id": "401910164",
+              "date": "2026-12-22T01:00Z",
+              "opponent": "Minnesota Timberwolves",
+              "score": "119-113",
+              "result": "W"
+            },
+            {
+              "id": "401910183",
+              "date": "2026-12-24T02:00Z",
+              "opponent": "Indiana Pacers",
+              "score": "111-82",
+              "result": "L"
+            },
+            {
+              "id": "401910193",
+              "date": "2026-12-27T01:00Z",
+              "opponent": "Dallas Mavericks",
+              "score": "117-109",
+              "result": "L"
+            },
+            {
+              "id": "401910209",
+              "date": "2026-12-29T02:00Z",
+              "opponent": "Golden State Warriors",
+              "score": "110-107",
+              "result": "W"
+            }
+          ]
+        },
+        {
+          "team": "Philadelphia 76ers",
+          "events": [
+            {
+              "id": "401910159",
+              "date": "2026-12-22T00:00Z",
+              "opponent": "Charlotte Hornets",
+              "score": "107-96",
+              "result": "L"
+            },
+            {
+              "id": "401910179",
+              "date": "2026-12-24T00:30Z",
+              "opponent": "Houston Rockets",
+              "score": "124-97",
+              "result": "L"
+            },
+            {
+              "id": "401909099",
+              "date": "2026-12-25T22:00Z",
+              "opponent": "Los Angeles Lakers",
+              "score": "126-104",
+              "result": "W"
+            },
+            {
+              "id": "401910205",
+              "date": "2026-12-28T02:00Z",
+              "opponent": "LA Clippers",
+              "score": "119-117",
+              "result": "W"
+            },
+            {
+              "id": "401910218",
+              "date": "2026-12-30T03:00Z",
+              "opponent": "Sacramento Kings",
+              "score": "128-85",
+              "result": "W"
+            }
+          ]
+        }
+      ],
+      "injuries": [
+        {
+          "team": "Phoenix Suns",
+          "injuries": [
+            {
+              "name": "Koa Peat",
+              "status": "Out",
+              "type": "Ankle"
+            },
+            {
+              "name": "Dillon Brooks",
+              "status": "Out",
+              "type": "Knee"
+            },
+            {
+              "name": "Mark Williams",
+              "status": "Out",
+              "type": "Shoulder"
+            }
+          ]
+        },
+        {
+          "team": "Philadelphia 76ers",
+          "injuries": [
+            {
+              "name": "Joel Embiid",
+              "status": "Out",
+              "type": "Ankle"
+            },
+            {
+              "name": "LeBron James",
+              "status": "Out",
+              "type": "Back"
+            },
+            {
+              "name": "Ariel Hukporti",
+              "status": "Out",
+              "type": "Achilles"
+            }
+          ]
+        }
+      ],
       "leaders": [
         {
           "team": {
@@ -1721,5 +2012,12 @@
         "isSameConference": false
       }
     }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:12:33.405205+00:00",
+    "missing_fields": [
+      "lineup"
+    ]
   }
 }

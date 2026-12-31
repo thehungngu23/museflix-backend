@@ -4,8 +4,419 @@
   "home": "Houston Rockets",
   "away": "Dallas Mavericks",
   "sources": {
-    "fotmob": null,
     "scores365": null,
-    "espn": null
+    "espn": {
+      "espn_id": "401910239",
+      "league": "nba",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Dallas Mavericks",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "streak",
+              "displayValue": "W5"
+            },
+            {
+              "name": "avgPointsAgainst",
+              "displayValue": "111.4"
+            },
+            {
+              "name": "Last Ten Games",
+              "displayValue": "8-2"
+            },
+            {
+              "name": "avgPoints",
+              "displayValue": "114.5"
+            },
+            {
+              "name": "fieldGoalPct",
+              "displayValue": "48"
+            },
+            {
+              "name": "threePointFieldGoalPct",
+              "displayValue": "35"
+            },
+            {
+              "name": "avgRebounds",
+              "displayValue": "43.3"
+            },
+            {
+              "name": "avgAssists",
+              "displayValue": "26.9"
+            },
+            {
+              "name": "avgBlocks",
+              "displayValue": "5.7"
+            },
+            {
+              "name": "avgSteals",
+              "displayValue": "9.5"
+            },
+            {
+              "name": "avgTeamTurnovers",
+              "displayValue": "0.8"
+            },
+            {
+              "name": "avgTotalTurnovers",
+              "displayValue": "15.5"
+            }
+          ]
+        },
+        {
+          "team": "Houston Rockets",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "streak",
+              "displayValue": "L2"
+            },
+            {
+              "name": "avgPointsAgainst",
+              "displayValue": "110.0"
+            },
+            {
+              "name": "Last Ten Games",
+              "displayValue": "5-5"
+            },
+            {
+              "name": "avgPoints",
+              "displayValue": "117.6"
+            },
+            {
+              "name": "fieldGoalPct",
+              "displayValue": "49"
+            },
+            {
+              "name": "threePointFieldGoalPct",
+              "displayValue": "37"
+            },
+            {
+              "name": "avgRebounds",
+              "displayValue": "44.8"
+            },
+            {
+              "name": "avgAssists",
+              "displayValue": "28.3"
+            },
+            {
+              "name": "avgBlocks",
+              "displayValue": "5.3"
+            },
+            {
+              "name": "avgSteals",
+              "displayValue": "7.8"
+            },
+            {
+              "name": "avgTeamTurnovers",
+              "displayValue": "0.9"
+            },
+            {
+              "name": "avgTotalTurnovers",
+              "displayValue": "14.7"
+            }
+          ]
+        }
+      ],
+      "h2h": [
+        {
+          "title": "Regular Season Series",
+          "summary": "Series tied 1-1",
+          "events": [
+            {
+              "id": "401909840",
+              "date": "2026-10-22T00:30:00Z",
+              "competitors": [
+                {
+                  "team": "Houston Rockets",
+                  "homeAway": "home",
+                  "score": "128",
+                  "winner": true
+                },
+                {
+                  "team": "Dallas Mavericks",
+                  "homeAway": "away",
+                  "score": "110",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "401909283",
+              "date": "2026-10-31T00:00:00Z",
+              "competitors": [
+                {
+                  "team": "Dallas Mavericks",
+                  "homeAway": "home",
+                  "score": "116",
+                  "winner": true
+                },
+                {
+                  "team": "Houston Rockets",
+                  "homeAway": "away",
+                  "score": "111",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "401910239",
+              "date": "2027-01-02T01:30:00Z",
+              "competitors": [
+                {
+                  "team": "Houston Rockets",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Dallas Mavericks",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            },
+            {
+              "id": "401910466",
+              "date": "2027-02-01T01:30:00Z",
+              "competitors": [
+                {
+                  "team": "Dallas Mavericks",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Houston Rockets",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "2026-27 Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "San Antonio",
+                "id": "24",
+                "stats": {
+                  "gamesBehind": 0.0,
+                  "losses": 6.0,
+                  "streak": 6.0,
+                  "winPercent": 0.82857144,
+                  "wins": 29.0
+                }
+              },
+              {
+                "team": "Houston",
+                "id": "10",
+                "stats": {
+                  "gamesBehind": 5.5,
+                  "losses": 10.0,
+                  "streak": -2.0,
+                  "winPercent": 0.6875,
+                  "wins": 22.0
+                }
+              },
+              {
+                "team": "Dallas",
+                "id": "6",
+                "stats": {
+                  "gamesBehind": 7.0,
+                  "losses": 11.0,
+                  "streak": 5.0,
+                  "winPercent": 0.6451613,
+                  "wins": 20.0
+                }
+              },
+              {
+                "team": "Memphis",
+                "id": "29",
+                "stats": {
+                  "gamesBehind": 7.0,
+                  "losses": 13.0,
+                  "streak": -2.0,
+                  "winPercent": 0.62857145,
+                  "wins": 22.0
+                }
+              },
+              {
+                "team": "New Orleans",
+                "id": "3",
+                "stats": {
+                  "gamesBehind": 20.5,
+                  "losses": 26.0,
+                  "streak": -8.0,
+                  "winPercent": 0.23529412,
+                  "wins": 8.0
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Houston Rockets",
+          "events": [
+            {
+              "id": "401910140",
+              "date": "2026-12-19T01:00Z",
+              "opponent": "Memphis Grizzlies",
+              "score": "131-104",
+              "result": "W"
+            },
+            {
+              "id": "401910150",
+              "date": "2026-12-20T20:30Z",
+              "opponent": "Toronto Raptors",
+              "score": "108-106",
+              "result": "L"
+            },
+            {
+              "id": "401910179",
+              "date": "2026-12-24T00:30Z",
+              "opponent": "Philadelphia 76ers",
+              "score": "124-97",
+              "result": "W"
+            },
+            {
+              "id": "401910195",
+              "date": "2026-12-27T20:30Z",
+              "opponent": "Oklahoma City Thunder",
+              "score": "119-102",
+              "result": "L"
+            },
+            {
+              "id": "401910219",
+              "date": "2026-12-30T03:30Z",
+              "opponent": "Los Angeles Lakers",
+              "score": "131-113",
+              "result": "L"
+            }
+          ]
+        },
+        {
+          "team": "Dallas Mavericks",
+          "events": [
+            {
+              "id": "401910147",
+              "date": "2026-12-20T01:00Z",
+              "opponent": "Chicago Bulls",
+              "score": "128-107",
+              "result": "W"
+            },
+            {
+              "id": "401910171",
+              "date": "2026-12-23T03:30Z",
+              "opponent": "Golden State Warriors",
+              "score": "128-118",
+              "result": "W"
+            },
+            {
+              "id": "401910185",
+              "date": "2026-12-24T03:00Z",
+              "opponent": "Sacramento Kings",
+              "score": "117-111",
+              "result": "W"
+            },
+            {
+              "id": "401910193",
+              "date": "2026-12-27T01:00Z",
+              "opponent": "Phoenix Suns",
+              "score": "117-109",
+              "result": "W"
+            },
+            {
+              "id": "401910214",
+              "date": "2026-12-30T01:00Z",
+              "opponent": "Miami Heat",
+              "score": "115-99",
+              "result": "W"
+            }
+          ]
+        }
+      ],
+      "injuries": [
+        {
+          "team": "Houston Rockets",
+          "injuries": [
+            {
+              "name": "Tari Eason",
+              "status": "Day-To-Day",
+              "type": "Thigh"
+            },
+            {
+              "name": "Fred VanVleet",
+              "status": "Out",
+              "type": "Knee"
+            },
+            {
+              "name": "Alperen Sengun",
+              "status": "Day-To-Day",
+              "type": "Hand"
+            },
+            {
+              "name": "Kevin Durant",
+              "status": "Out",
+              "type": "Rest"
+            },
+            {
+              "name": "Julian Phillips",
+              "status": "Day-To-Day",
+              "type": "Hamstring"
+            }
+          ]
+        },
+        {
+          "team": "Dallas Mavericks",
+          "injuries": [
+            {
+              "name": "Dereck Lively II",
+              "status": "Out",
+              "type": "Foot"
+            },
+            {
+              "name": "Cooper Flagg",
+              "status": "Day-To-Day",
+              "type": "Arm"
+            },
+            {
+              "name": "Tobi Lawal",
+              "status": "Out",
+              "type": "Ankle"
+            },
+            {
+              "name": "P.J. Washington",
+              "status": "Out",
+              "type": "Finger"
+            },
+            {
+              "name": "Kyrie Irving",
+              "status": "Out",
+              "type": "Knee"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:16:16.307480+00:00",
+    "missing_fields": [
+      "lineup",
+      "score"
+    ]
   }
 }

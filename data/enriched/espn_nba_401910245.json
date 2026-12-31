@@ -4,8 +4,443 @@
   "home": "Atlanta Hawks",
   "away": "Dallas Mavericks",
   "sources": {
-    "fotmob": null,
     "scores365": null,
-    "espn": null
+    "espn": {
+      "espn_id": "401910245",
+      "league": "nba",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Dallas Mavericks",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "streak",
+              "displayValue": "W5"
+            },
+            {
+              "name": "avgPointsAgainst",
+              "displayValue": "111.4"
+            },
+            {
+              "name": "Last Ten Games",
+              "displayValue": "8-2"
+            },
+            {
+              "name": "avgPoints",
+              "displayValue": "114.5"
+            },
+            {
+              "name": "fieldGoalPct",
+              "displayValue": "48"
+            },
+            {
+              "name": "threePointFieldGoalPct",
+              "displayValue": "35"
+            },
+            {
+              "name": "avgRebounds",
+              "displayValue": "43.3"
+            },
+            {
+              "name": "avgAssists",
+              "displayValue": "26.9"
+            },
+            {
+              "name": "avgBlocks",
+              "displayValue": "5.7"
+            },
+            {
+              "name": "avgSteals",
+              "displayValue": "9.5"
+            },
+            {
+              "name": "avgTeamTurnovers",
+              "displayValue": "0.8"
+            },
+            {
+              "name": "avgTotalTurnovers",
+              "displayValue": "15.5"
+            }
+          ]
+        },
+        {
+          "team": "Atlanta Hawks",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "streak",
+              "displayValue": "W1"
+            },
+            {
+              "name": "avgPointsAgainst",
+              "displayValue": "112.1"
+            },
+            {
+              "name": "Last Ten Games",
+              "displayValue": "5-5"
+            },
+            {
+              "name": "avgPoints",
+              "displayValue": "113.4"
+            },
+            {
+              "name": "fieldGoalPct",
+              "displayValue": "45"
+            },
+            {
+              "name": "threePointFieldGoalPct",
+              "displayValue": "33"
+            },
+            {
+              "name": "avgRebounds",
+              "displayValue": "45.3"
+            },
+            {
+              "name": "avgAssists",
+              "displayValue": "28.7"
+            },
+            {
+              "name": "avgBlocks",
+              "displayValue": "3.8"
+            },
+            {
+              "name": "avgSteals",
+              "displayValue": "9.6"
+            },
+            {
+              "name": "avgTeamTurnovers",
+              "displayValue": "0.5"
+            },
+            {
+              "name": "avgTotalTurnovers",
+              "displayValue": "14.3"
+            }
+          ]
+        }
+      ],
+      "h2h": [
+        {
+          "title": "Regular Season Series",
+          "summary": "Series starts 1/2",
+          "events": [
+            {
+              "id": "401910245",
+              "date": "2027-01-03T00:30:00Z",
+              "competitors": [
+                {
+                  "team": "Atlanta Hawks",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Dallas Mavericks",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            },
+            {
+              "id": "401910738",
+              "date": "2027-03-16T01:30:00Z",
+              "competitors": [
+                {
+                  "team": "Dallas Mavericks",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Atlanta Hawks",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "2026-27 Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "San Antonio",
+                "id": "24",
+                "stats": {
+                  "gamesBehind": 0.0,
+                  "losses": 6.0,
+                  "streak": 6.0,
+                  "winPercent": 0.82857144,
+                  "wins": 29.0
+                }
+              },
+              {
+                "team": "Houston",
+                "id": "10",
+                "stats": {
+                  "gamesBehind": 5.5,
+                  "losses": 10.0,
+                  "streak": -2.0,
+                  "winPercent": 0.6875,
+                  "wins": 22.0
+                }
+              },
+              {
+                "team": "Dallas",
+                "id": "6",
+                "stats": {
+                  "gamesBehind": 7.0,
+                  "losses": 11.0,
+                  "streak": 5.0,
+                  "winPercent": 0.6451613,
+                  "wins": 20.0
+                }
+              },
+              {
+                "team": "Memphis",
+                "id": "29",
+                "stats": {
+                  "gamesBehind": 7.0,
+                  "losses": 13.0,
+                  "streak": -2.0,
+                  "winPercent": 0.62857145,
+                  "wins": 22.0
+                }
+              },
+              {
+                "team": "New Orleans",
+                "id": "3",
+                "stats": {
+                  "gamesBehind": 20.5,
+                  "losses": 26.0,
+                  "streak": -8.0,
+                  "winPercent": 0.23529412,
+                  "wins": 8.0
+                }
+              }
+            ]
+          },
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Miami",
+                "id": "14",
+                "stats": {
+                  "gamesBehind": 0.0,
+                  "losses": 13.0,
+                  "streak": -4.0,
+                  "winPercent": 0.6060606,
+                  "wins": 20.0
+                }
+              },
+              {
+                "team": "Atlanta",
+                "id": "1",
+                "stats": {
+                  "gamesBehind": 0.5,
+                  "losses": 13.0,
+                  "streak": 1.0,
+                  "winPercent": 0.59375,
+                  "wins": 19.0
+                }
+              },
+              {
+                "team": "Orlando",
+                "id": "19",
+                "stats": {
+                  "gamesBehind": 2.5,
+                  "losses": 15.0,
+                  "streak": -1.0,
+                  "winPercent": 0.53125,
+                  "wins": 17.0
+                }
+              },
+              {
+                "team": "Charlotte",
+                "id": "30",
+                "stats": {
+                  "gamesBehind": 5.5,
+                  "losses": 18.0,
+                  "streak": 5.0,
+                  "winPercent": 0.4375,
+                  "wins": 14.0
+                }
+              },
+              {
+                "team": "Washington",
+                "id": "27",
+                "stats": {
+                  "gamesBehind": 8.0,
+                  "losses": 21.0,
+                  "streak": -1.0,
+                  "winPercent": 0.36363637,
+                  "wins": 12.0
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Atlanta Hawks",
+          "events": [
+            {
+              "id": "401910154",
+              "date": "2026-12-21T00:00Z",
+              "opponent": "Oklahoma City Thunder",
+              "score": "120-110",
+              "result": "L"
+            },
+            {
+              "id": "401910172",
+              "date": "2026-12-24T00:00Z",
+              "opponent": "Detroit Pistons",
+              "score": "129-102",
+              "result": "W"
+            },
+            {
+              "id": "401910188",
+              "date": "2026-12-26T20:30Z",
+              "opponent": "Charlotte Hornets",
+              "score": "111-107",
+              "result": "L"
+            },
+            {
+              "id": "401910202",
+              "date": "2026-12-28T00:00Z",
+              "opponent": "San Antonio Spurs",
+              "score": "132-96",
+              "result": "L"
+            },
+            {
+              "id": "401910211",
+              "date": "2026-12-30T00:00Z",
+              "opponent": "Chicago Bulls",
+              "score": "112-111",
+              "result": "W"
+            }
+          ]
+        },
+        {
+          "team": "Dallas Mavericks",
+          "events": [
+            {
+              "id": "401910147",
+              "date": "2026-12-20T01:00Z",
+              "opponent": "Chicago Bulls",
+              "score": "128-107",
+              "result": "W"
+            },
+            {
+              "id": "401910171",
+              "date": "2026-12-23T03:30Z",
+              "opponent": "Golden State Warriors",
+              "score": "128-118",
+              "result": "W"
+            },
+            {
+              "id": "401910185",
+              "date": "2026-12-24T03:00Z",
+              "opponent": "Sacramento Kings",
+              "score": "117-111",
+              "result": "W"
+            },
+            {
+              "id": "401910193",
+              "date": "2026-12-27T01:00Z",
+              "opponent": "Phoenix Suns",
+              "score": "117-109",
+              "result": "W"
+            },
+            {
+              "id": "401910214",
+              "date": "2026-12-30T01:00Z",
+              "opponent": "Miami Heat",
+              "score": "115-99",
+              "result": "W"
+            }
+          ]
+        }
+      ],
+      "injuries": [
+        {
+          "team": "Atlanta Hawks",
+          "injuries": [
+            {
+              "name": "Mouhamed Gueye",
+              "status": "Out",
+              "type": "Foot"
+            },
+            {
+              "name": "Aaron Wiggins",
+              "status": "Out",
+              "type": "Achilles"
+            },
+            {
+              "name": "Jalen Johnson",
+              "status": "Out",
+              "type": "Ankle"
+            },
+            {
+              "name": "Asa Newell",
+              "status": "Out",
+              "type": "Toe"
+            },
+            {
+              "name": "Henri Veesaar",
+              "status": "Out",
+              "type": "Knee"
+            }
+          ]
+        },
+        {
+          "team": "Dallas Mavericks",
+          "injuries": [
+            {
+              "name": "Dereck Lively II",
+              "status": "Out",
+              "type": "Foot"
+            },
+            {
+              "name": "Cooper Flagg",
+              "status": "Day-To-Day",
+              "type": "Arm"
+            },
+            {
+              "name": "Tobi Lawal",
+              "status": "Out",
+              "type": "Ankle"
+            },
+            {
+              "name": "P.J. Washington",
+              "status": "Out",
+              "type": "Finger"
+            },
+            {
+              "name": "Kyrie Irving",
+              "status": "Out",
+              "type": "Knee"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:16:40.625222+00:00",
+    "missing_fields": [
+      "lineup",
+      "score"
+    ]
   }
 }

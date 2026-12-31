@@ -4,8 +4,403 @@
   "home": "Chicago Bulls",
   "away": "Los Angeles Lakers",
   "sources": {
-    "fotmob": null,
     "scores365": null,
-    "espn": null
+    "espn": {
+      "espn_id": "401910246",
+      "league": "nba",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Los Angeles Lakers",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "streak",
+              "displayValue": "W2"
+            },
+            {
+              "name": "avgPointsAgainst",
+              "displayValue": "112.4"
+            },
+            {
+              "name": "Last Ten Games",
+              "displayValue": "7-3"
+            },
+            {
+              "name": "avgPoints",
+              "displayValue": "116.9"
+            },
+            {
+              "name": "fieldGoalPct",
+              "displayValue": "48"
+            },
+            {
+              "name": "threePointFieldGoalPct",
+              "displayValue": "36"
+            },
+            {
+              "name": "avgRebounds",
+              "displayValue": "41.8"
+            },
+            {
+              "name": "avgAssists",
+              "displayValue": "24.7"
+            },
+            {
+              "name": "avgBlocks",
+              "displayValue": "5.8"
+            },
+            {
+              "name": "avgSteals",
+              "displayValue": "10.0"
+            },
+            {
+              "name": "avgTeamTurnovers",
+              "displayValue": "0.9"
+            },
+            {
+              "name": "avgTotalTurnovers",
+              "displayValue": "16.2"
+            }
+          ]
+        },
+        {
+          "team": "Chicago Bulls",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "streak",
+              "displayValue": "L2"
+            },
+            {
+              "name": "avgPointsAgainst",
+              "displayValue": "118.5"
+            },
+            {
+              "name": "Last Ten Games",
+              "displayValue": "5-5"
+            },
+            {
+              "name": "avgPoints",
+              "displayValue": "115.4"
+            },
+            {
+              "name": "fieldGoalPct",
+              "displayValue": "46"
+            },
+            {
+              "name": "threePointFieldGoalPct",
+              "displayValue": "35"
+            },
+            {
+              "name": "avgRebounds",
+              "displayValue": "43.0"
+            },
+            {
+              "name": "avgAssists",
+              "displayValue": "28.5"
+            },
+            {
+              "name": "avgBlocks",
+              "displayValue": "5.3"
+            },
+            {
+              "name": "avgSteals",
+              "displayValue": "7.9"
+            },
+            {
+              "name": "avgTeamTurnovers",
+              "displayValue": "0.8"
+            },
+            {
+              "name": "avgTotalTurnovers",
+              "displayValue": "16.1"
+            }
+          ]
+        }
+      ],
+      "h2h": [
+        {
+          "title": "Regular Season Series",
+          "summary": "Series starts 1/2",
+          "events": [
+            {
+              "id": "401910246",
+              "date": "2027-01-03T01:00:00Z",
+              "competitors": [
+                {
+                  "team": "Chicago Bulls",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Los Angeles Lakers",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            },
+            {
+              "id": "401910580",
+              "date": "2027-02-17T03:00:00Z",
+              "competitors": [
+                {
+                  "team": "Los Angeles Lakers",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Chicago Bulls",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "2026-27 Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "LA Lakers",
+                "id": "13",
+                "stats": {
+                  "gamesBehind": 0.0,
+                  "losses": 8.0,
+                  "streak": 2.0,
+                  "winPercent": 0.75757575,
+                  "wins": 25.0
+                }
+              },
+              {
+                "team": "Phoenix",
+                "id": "21",
+                "stats": {
+                  "gamesBehind": 8.5,
+                  "losses": 16.0,
+                  "streak": 1.0,
+                  "winPercent": 0.5,
+                  "wins": 16.0
+                }
+              },
+              {
+                "team": "Golden State",
+                "id": "9",
+                "stats": {
+                  "gamesBehind": 9.0,
+                  "losses": 17.0,
+                  "streak": -1.0,
+                  "winPercent": 0.4848485,
+                  "wins": 16.0
+                }
+              },
+              {
+                "team": "LA Clippers",
+                "id": "12",
+                "stats": {
+                  "gamesBehind": 18.5,
+                  "losses": 26.0,
+                  "streak": -3.0,
+                  "winPercent": 0.1875,
+                  "wins": 6.0
+                }
+              },
+              {
+                "team": "Sacramento",
+                "id": "23",
+                "stats": {
+                  "gamesBehind": 20.0,
+                  "losses": 27.0,
+                  "streak": -5.0,
+                  "winPercent": 0.12903225,
+                  "wins": 4.0
+                }
+              }
+            ]
+          },
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Detroit",
+                "id": "8",
+                "stats": {
+                  "gamesBehind": 0.0,
+                  "losses": 13.0,
+                  "streak": 2.0,
+                  "winPercent": 0.59375,
+                  "wins": 19.0
+                }
+              },
+              {
+                "team": "Cleveland",
+                "id": "5",
+                "stats": {
+                  "gamesBehind": 4.5,
+                  "losses": 18.0,
+                  "streak": -1.0,
+                  "winPercent": 0.45454547,
+                  "wins": 15.0
+                }
+              },
+              {
+                "team": "Indiana",
+                "id": "11",
+                "stats": {
+                  "gamesBehind": 4.5,
+                  "losses": 18.0,
+                  "streak": 1.0,
+                  "winPercent": 0.45454547,
+                  "wins": 15.0
+                }
+              },
+              {
+                "team": "Chicago",
+                "id": "4",
+                "stats": {
+                  "gamesBehind": 6.0,
+                  "losses": 19.0,
+                  "streak": -2.0,
+                  "winPercent": 0.40625,
+                  "wins": 13.0
+                }
+              },
+              {
+                "team": "Milwaukee",
+                "id": "15",
+                "stats": {
+                  "gamesBehind": 15.0,
+                  "losses": 29.0,
+                  "streak": -11.0,
+                  "winPercent": 0.14705883,
+                  "wins": 5.0
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Chicago Bulls",
+          "events": [
+            {
+              "id": "401910147",
+              "date": "2026-12-20T01:00Z",
+              "opponent": "Dallas Mavericks",
+              "score": "128-107",
+              "result": "L"
+            },
+            {
+              "id": "401910163",
+              "date": "2026-12-22T00:30Z",
+              "opponent": "Miami Heat",
+              "score": "128-122",
+              "result": "L"
+            },
+            {
+              "id": "401910177",
+              "date": "2026-12-24T00:30Z",
+              "opponent": "Miami Heat",
+              "score": "143-110",
+              "result": "W"
+            },
+            {
+              "id": "401910192",
+              "date": "2026-12-27T01:00Z",
+              "opponent": "Detroit Pistons",
+              "score": "115-106",
+              "result": "L"
+            },
+            {
+              "id": "401910211",
+              "date": "2026-12-30T00:00Z",
+              "opponent": "Atlanta Hawks",
+              "score": "112-111",
+              "result": "L"
+            }
+          ]
+        },
+        {
+          "team": "Los Angeles Lakers",
+          "events": [
+            {
+              "id": "401910167",
+              "date": "2026-12-22T03:00Z",
+              "opponent": "Indiana Pacers",
+              "score": "109-108",
+              "result": "W"
+            },
+            {
+              "id": "401910184",
+              "date": "2026-12-24T03:00Z",
+              "opponent": "Denver Nuggets",
+              "score": "132-110",
+              "result": "L"
+            },
+            {
+              "id": "401909099",
+              "date": "2026-12-25T22:00Z",
+              "opponent": "Philadelphia 76ers",
+              "score": "126-104",
+              "result": "L"
+            },
+            {
+              "id": "401910206",
+              "date": "2026-12-28T02:00Z",
+              "opponent": "Memphis Grizzlies",
+              "score": "110-98",
+              "result": "W"
+            },
+            {
+              "id": "401910219",
+              "date": "2026-12-30T03:30Z",
+              "opponent": "Houston Rockets",
+              "score": "131-113",
+              "result": "W"
+            }
+          ]
+        }
+      ],
+      "injuries": [
+        {
+          "team": "Chicago Bulls",
+          "injuries": [
+            {
+              "name": "Jalen Smith",
+              "status": "Out",
+              "type": "Calf"
+            }
+          ]
+        },
+        {
+          "team": "Los Angeles Lakers",
+          "injuries": [
+            {
+              "name": "Cameron Carr",
+              "status": "Day-To-Day",
+              "type": "Hip"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:16:42.122993+00:00",
+    "missing_fields": [
+      "lineup",
+      "score"
+    ]
   }
 }

@@ -4,10 +4,8 @@
   "home": "Atlanta Hawks",
   "away": "Milwaukee Bucks",
   "sources": {
-    "fotmob": null,
     "scores365": {
       "game_id": 4812429,
-      "sport": null,
       "competition": "USA, NBA",
       "status": "Final",
       "scores": {
@@ -56,12 +54,13 @@
             "isEnded": true
           }
         ]
-      },
-      "statistics": [],
-      "lineups": {}
+      }
     },
     "espn": {
       "espn_id": "401910227",
+      "league": "nba",
+      "score": null,
+      "lineups": null,
       "statistics": [
         {
           "team": {
@@ -246,7 +245,332 @@
           "homeAway": "home"
         }
       ],
-      "lineups": [],
+      "h2h": [
+        {
+          "title": "Regular Season Series",
+          "summary": "ATL leads series 1-0",
+          "events": [
+            {
+              "id": "401909992",
+              "date": "2026-11-16T01:00:00Z",
+              "competitors": [
+                {
+                  "team": "Milwaukee Bucks",
+                  "homeAway": "home",
+                  "score": "106",
+                  "winner": false
+                },
+                {
+                  "team": "Atlanta Hawks",
+                  "homeAway": "away",
+                  "score": "113",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "401910227",
+              "date": "2026-12-31T20:00:00Z",
+              "competitors": [
+                {
+                  "team": "Atlanta Hawks",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Milwaukee Bucks",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            },
+            {
+              "id": "401910456",
+              "date": "2027-01-31T01:00:00Z",
+              "competitors": [
+                {
+                  "team": "Milwaukee Bucks",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Atlanta Hawks",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "2026-27 Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Detroit",
+                "id": "8",
+                "stats": {
+                  "gamesBehind": 0.0,
+                  "losses": 13.0,
+                  "streak": 2.0,
+                  "winPercent": 0.59375,
+                  "wins": 19.0
+                }
+              },
+              {
+                "team": "Cleveland",
+                "id": "5",
+                "stats": {
+                  "gamesBehind": 4.5,
+                  "losses": 18.0,
+                  "streak": -1.0,
+                  "winPercent": 0.45454547,
+                  "wins": 15.0
+                }
+              },
+              {
+                "team": "Indiana",
+                "id": "11",
+                "stats": {
+                  "gamesBehind": 4.5,
+                  "losses": 18.0,
+                  "streak": 1.0,
+                  "winPercent": 0.45454547,
+                  "wins": 15.0
+                }
+              },
+              {
+                "team": "Chicago",
+                "id": "4",
+                "stats": {
+                  "gamesBehind": 6.0,
+                  "losses": 19.0,
+                  "streak": -2.0,
+                  "winPercent": 0.40625,
+                  "wins": 13.0
+                }
+              },
+              {
+                "team": "Milwaukee",
+                "id": "15",
+                "stats": {
+                  "gamesBehind": 15.0,
+                  "losses": 29.0,
+                  "streak": -11.0,
+                  "winPercent": 0.14705883,
+                  "wins": 5.0
+                }
+              }
+            ]
+          },
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Miami",
+                "id": "14",
+                "stats": {
+                  "gamesBehind": 0.0,
+                  "losses": 13.0,
+                  "streak": -4.0,
+                  "winPercent": 0.6060606,
+                  "wins": 20.0
+                }
+              },
+              {
+                "team": "Atlanta",
+                "id": "1",
+                "stats": {
+                  "gamesBehind": 0.5,
+                  "losses": 13.0,
+                  "streak": 1.0,
+                  "winPercent": 0.59375,
+                  "wins": 19.0
+                }
+              },
+              {
+                "team": "Orlando",
+                "id": "19",
+                "stats": {
+                  "gamesBehind": 2.5,
+                  "losses": 15.0,
+                  "streak": -1.0,
+                  "winPercent": 0.53125,
+                  "wins": 17.0
+                }
+              },
+              {
+                "team": "Charlotte",
+                "id": "30",
+                "stats": {
+                  "gamesBehind": 5.5,
+                  "losses": 18.0,
+                  "streak": 5.0,
+                  "winPercent": 0.4375,
+                  "wins": 14.0
+                }
+              },
+              {
+                "team": "Washington",
+                "id": "27",
+                "stats": {
+                  "gamesBehind": 8.0,
+                  "losses": 21.0,
+                  "streak": -1.0,
+                  "winPercent": 0.36363637,
+                  "wins": 12.0
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Atlanta Hawks",
+          "events": [
+            {
+              "id": "401910154",
+              "date": "2026-12-21T00:00Z",
+              "opponent": "Oklahoma City Thunder",
+              "score": "120-110",
+              "result": "L"
+            },
+            {
+              "id": "401910172",
+              "date": "2026-12-24T00:00Z",
+              "opponent": "Detroit Pistons",
+              "score": "129-102",
+              "result": "W"
+            },
+            {
+              "id": "401910188",
+              "date": "2026-12-26T20:30Z",
+              "opponent": "Charlotte Hornets",
+              "score": "111-107",
+              "result": "L"
+            },
+            {
+              "id": "401910202",
+              "date": "2026-12-28T00:00Z",
+              "opponent": "San Antonio Spurs",
+              "score": "132-96",
+              "result": "L"
+            },
+            {
+              "id": "401910211",
+              "date": "2026-12-30T00:00Z",
+              "opponent": "Chicago Bulls",
+              "score": "112-111",
+              "result": "W"
+            }
+          ]
+        },
+        {
+          "team": "Milwaukee Bucks",
+          "events": [
+            {
+              "id": "401910157",
+              "date": "2026-12-21T01:00Z",
+              "opponent": "Golden State Warriors",
+              "score": "116-101",
+              "result": "L"
+            },
+            {
+              "id": "401910166",
+              "date": "2026-12-22T01:00Z",
+              "opponent": "San Antonio Spurs",
+              "score": "118-103",
+              "result": "L"
+            },
+            {
+              "id": "401910181",
+              "date": "2026-12-24T01:00Z",
+              "opponent": "Minnesota Timberwolves",
+              "score": "104-96",
+              "result": "L"
+            },
+            {
+              "id": "401910199",
+              "date": "2026-12-27T23:00Z",
+              "opponent": "Orlando Magic",
+              "score": "113-92",
+              "result": "L"
+            },
+            {
+              "id": "401910216",
+              "date": "2026-12-30T01:00Z",
+              "opponent": "Oklahoma City Thunder",
+              "score": "116-104",
+              "result": "L"
+            }
+          ]
+        }
+      ],
+      "injuries": [
+        {
+          "team": "Atlanta Hawks",
+          "injuries": [
+            {
+              "name": "Mouhamed Gueye",
+              "status": "Out",
+              "type": "Foot"
+            },
+            {
+              "name": "Aaron Wiggins",
+              "status": "Out",
+              "type": "Achilles"
+            },
+            {
+              "name": "Jalen Johnson",
+              "status": "Out",
+              "type": "Ankle"
+            },
+            {
+              "name": "Asa Newell",
+              "status": "Out",
+              "type": "Toe"
+            },
+            {
+              "name": "Henri Veesaar",
+              "status": "Out",
+              "type": "Knee"
+            }
+          ]
+        },
+        {
+          "team": "Milwaukee Bucks",
+          "injuries": [
+            {
+              "name": "Ryan Rollins",
+              "status": "Out",
+              "type": "Back"
+            },
+            {
+              "name": "Kyle Kuzma",
+              "status": "Out",
+              "type": "Abdomen"
+            },
+            {
+              "name": "Jaime Jaquez Jr.",
+              "status": "Out",
+              "type": "Ankle"
+            },
+            {
+              "name": "Myles Turner",
+              "status": "Out",
+              "type": "Knee"
+            }
+          ]
+        }
+      ],
       "leaders": [
         {
           "team": {
@@ -1760,5 +2084,12 @@
         "isSameConference": true
       }
     }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:12:41.257325+00:00",
+    "missing_fields": [
+      "lineup"
+    ]
   }
 }

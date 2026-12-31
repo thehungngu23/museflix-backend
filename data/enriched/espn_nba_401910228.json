@@ -4,10 +4,8 @@
   "home": "Cleveland Cavaliers",
   "away": "LA Clippers",
   "sources": {
-    "fotmob": null,
     "scores365": {
       "game_id": 4812666,
-      "sport": null,
       "competition": "USA, NBA",
       "status": "Scheduled",
       "scores": {
@@ -51,12 +49,13 @@
             "isCurrent": true
           }
         ]
-      },
-      "statistics": [],
-      "lineups": {}
+      }
     },
     "espn": {
       "espn_id": "401910228",
+      "league": "nba",
+      "score": null,
+      "lineups": null,
       "statistics": [
         {
           "team": {
@@ -241,7 +240,304 @@
           "homeAway": "home"
         }
       ],
-      "lineups": [],
+      "h2h": [
+        {
+          "title": "Regular Season Series",
+          "summary": "Series starts 12/31",
+          "events": [
+            {
+              "id": "401910228",
+              "date": "2026-12-31T20:00:00Z",
+              "competitors": [
+                {
+                  "team": "Cleveland Cavaliers",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "LA Clippers",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            },
+            {
+              "id": "401910712",
+              "date": "2027-03-12T03:30:00Z",
+              "competitors": [
+                {
+                  "team": "LA Clippers",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Cleveland Cavaliers",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "2026-27 Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "LA Lakers",
+                "id": "13",
+                "stats": {
+                  "gamesBehind": 0.0,
+                  "losses": 8.0,
+                  "streak": 2.0,
+                  "winPercent": 0.75757575,
+                  "wins": 25.0
+                }
+              },
+              {
+                "team": "Phoenix",
+                "id": "21",
+                "stats": {
+                  "gamesBehind": 8.5,
+                  "losses": 16.0,
+                  "streak": 1.0,
+                  "winPercent": 0.5,
+                  "wins": 16.0
+                }
+              },
+              {
+                "team": "Golden State",
+                "id": "9",
+                "stats": {
+                  "gamesBehind": 9.0,
+                  "losses": 17.0,
+                  "streak": -1.0,
+                  "winPercent": 0.4848485,
+                  "wins": 16.0
+                }
+              },
+              {
+                "team": "LA Clippers",
+                "id": "12",
+                "stats": {
+                  "gamesBehind": 18.5,
+                  "losses": 26.0,
+                  "streak": -3.0,
+                  "winPercent": 0.1875,
+                  "wins": 6.0
+                }
+              },
+              {
+                "team": "Sacramento",
+                "id": "23",
+                "stats": {
+                  "gamesBehind": 20.0,
+                  "losses": 27.0,
+                  "streak": -5.0,
+                  "winPercent": 0.12903225,
+                  "wins": 4.0
+                }
+              }
+            ]
+          },
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Detroit",
+                "id": "8",
+                "stats": {
+                  "gamesBehind": 0.0,
+                  "losses": 13.0,
+                  "streak": 2.0,
+                  "winPercent": 0.59375,
+                  "wins": 19.0
+                }
+              },
+              {
+                "team": "Cleveland",
+                "id": "5",
+                "stats": {
+                  "gamesBehind": 4.5,
+                  "losses": 18.0,
+                  "streak": -1.0,
+                  "winPercent": 0.45454547,
+                  "wins": 15.0
+                }
+              },
+              {
+                "team": "Indiana",
+                "id": "11",
+                "stats": {
+                  "gamesBehind": 4.5,
+                  "losses": 18.0,
+                  "streak": 1.0,
+                  "winPercent": 0.45454547,
+                  "wins": 15.0
+                }
+              },
+              {
+                "team": "Chicago",
+                "id": "4",
+                "stats": {
+                  "gamesBehind": 6.0,
+                  "losses": 19.0,
+                  "streak": -2.0,
+                  "winPercent": 0.40625,
+                  "wins": 13.0
+                }
+              },
+              {
+                "team": "Milwaukee",
+                "id": "15",
+                "stats": {
+                  "gamesBehind": 15.0,
+                  "losses": 29.0,
+                  "streak": -11.0,
+                  "winPercent": 0.14705883,
+                  "wins": 5.0
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Cleveland Cavaliers",
+          "events": [
+            {
+              "id": "401910152",
+              "date": "2026-12-20T23:00Z",
+              "opponent": "Utah Jazz",
+              "score": "119-115",
+              "result": "W"
+            },
+            {
+              "id": "401910160",
+              "date": "2026-12-22T00:00Z",
+              "opponent": "New York Knicks",
+              "score": "107-100",
+              "result": "W"
+            },
+            {
+              "id": "401910174",
+              "date": "2026-12-24T00:00Z",
+              "opponent": "Washington Wizards",
+              "score": "125-112",
+              "result": "W"
+            },
+            {
+              "id": "401910196",
+              "date": "2026-12-27T23:00Z",
+              "opponent": "Washington Wizards",
+              "score": "123-104",
+              "result": "W"
+            },
+            {
+              "id": "401910208",
+              "date": "2026-12-29T01:00Z",
+              "opponent": "Boston Celtics",
+              "score": "134-120",
+              "result": "L"
+            }
+          ]
+        },
+        {
+          "team": "LA Clippers",
+          "events": [
+            {
+              "id": "401910168",
+              "date": "2026-12-22T03:30Z",
+              "opponent": "Denver Nuggets",
+              "score": "126-88",
+              "result": "L"
+            },
+            {
+              "id": "401910186",
+              "date": "2026-12-24T03:30Z",
+              "opponent": "Golden State Warriors",
+              "score": "114-109",
+              "result": "W"
+            },
+            {
+              "id": "401910194",
+              "date": "2026-12-27T03:30Z",
+              "opponent": "Memphis Grizzlies",
+              "score": "122-100",
+              "result": "L"
+            },
+            {
+              "id": "401910205",
+              "date": "2026-12-28T02:00Z",
+              "opponent": "Philadelphia 76ers",
+              "score": "119-117",
+              "result": "L"
+            },
+            {
+              "id": "401910213",
+              "date": "2026-12-30T00:00Z",
+              "opponent": "Indiana Pacers",
+              "score": "120-118",
+              "result": "L"
+            }
+          ]
+        }
+      ],
+      "injuries": [
+        {
+          "team": "Cleveland Cavaliers",
+          "injuries": [
+            {
+              "name": "Jaylon Tyson",
+              "status": "Out",
+              "type": "Ankle"
+            },
+            {
+              "name": "Nae'Qwan Tomlin",
+              "status": "Out",
+              "type": "Back"
+            }
+          ]
+        },
+        {
+          "team": "LA Clippers",
+          "injuries": [
+            {
+              "name": "Baba Miller",
+              "status": "Day-To-Day",
+              "type": "Foot"
+            },
+            {
+              "name": "Keaton Wagler",
+              "status": "Day-To-Day",
+              "type": "Shoulder"
+            },
+            {
+              "name": "Darius Garland",
+              "status": "Out",
+              "type": "Ankle"
+            },
+            {
+              "name": "Bradley Beal",
+              "status": "Out",
+              "type": "Knee"
+            },
+            {
+              "name": "Jordan Miller",
+              "status": "Out",
+              "type": "Shoulder"
+            }
+          ]
+        }
+      ],
       "leaders": [
         {
           "team": {
@@ -1755,5 +2051,12 @@
         "isSameConference": false
       }
     }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:12:43.389129+00:00",
+    "missing_fields": [
+      "lineup"
+    ]
   }
 }

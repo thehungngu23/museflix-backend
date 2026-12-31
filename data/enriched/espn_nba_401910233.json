@@ -4,10 +4,8 @@
   "home": "Oklahoma City Thunder",
   "away": "Miami Heat",
   "sources": {
-    "fotmob": null,
     "scores365": {
       "game_id": 4812670,
-      "sport": null,
       "competition": "USA, NBA",
       "status": "Scheduled",
       "scores": {
@@ -51,10 +49,413 @@
             "isCurrent": true
           }
         ]
-      },
-      "statistics": [],
-      "lineups": {}
+      }
     },
-    "espn": null
+    "espn": {
+      "espn_id": "401910233",
+      "league": "nba",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Miami Heat",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "streak",
+              "displayValue": "L4"
+            },
+            {
+              "name": "avgPointsAgainst",
+              "displayValue": "117.5"
+            },
+            {
+              "name": "Last Ten Games",
+              "displayValue": "5-5"
+            },
+            {
+              "name": "avgPoints",
+              "displayValue": "117.0"
+            },
+            {
+              "name": "fieldGoalPct",
+              "displayValue": "47"
+            },
+            {
+              "name": "threePointFieldGoalPct",
+              "displayValue": "36"
+            },
+            {
+              "name": "avgRebounds",
+              "displayValue": "42.4"
+            },
+            {
+              "name": "avgAssists",
+              "displayValue": "28.8"
+            },
+            {
+              "name": "avgBlocks",
+              "displayValue": "5.1"
+            },
+            {
+              "name": "avgSteals",
+              "displayValue": "7.9"
+            },
+            {
+              "name": "avgTeamTurnovers",
+              "displayValue": "0.4"
+            },
+            {
+              "name": "avgTotalTurnovers",
+              "displayValue": "14.7"
+            }
+          ]
+        },
+        {
+          "team": "Oklahoma City Thunder",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "streak",
+              "displayValue": "W4"
+            },
+            {
+              "name": "avgPointsAgainst",
+              "displayValue": "110.2"
+            },
+            {
+              "name": "Last Ten Games",
+              "displayValue": "8-2"
+            },
+            {
+              "name": "avgPoints",
+              "displayValue": "113.5"
+            },
+            {
+              "name": "fieldGoalPct",
+              "displayValue": "47"
+            },
+            {
+              "name": "threePointFieldGoalPct",
+              "displayValue": "37"
+            },
+            {
+              "name": "avgRebounds",
+              "displayValue": "44.1"
+            },
+            {
+              "name": "avgAssists",
+              "displayValue": "23.7"
+            },
+            {
+              "name": "avgBlocks",
+              "displayValue": "4.9"
+            },
+            {
+              "name": "avgSteals",
+              "displayValue": "7.8"
+            },
+            {
+              "name": "avgTeamTurnovers",
+              "displayValue": "0.9"
+            },
+            {
+              "name": "avgTotalTurnovers",
+              "displayValue": "12.6"
+            }
+          ]
+        }
+      ],
+      "h2h": [
+        {
+          "title": "Regular Season Series",
+          "summary": "MIA leads series 1-0",
+          "events": [
+            {
+              "id": "401910030",
+              "date": "2026-11-22T23:00:00Z",
+              "competitors": [
+                {
+                  "team": "Miami Heat",
+                  "homeAway": "home",
+                  "score": "123",
+                  "winner": true
+                },
+                {
+                  "team": "Oklahoma City Thunder",
+                  "homeAway": "away",
+                  "score": "113",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "401910233",
+              "date": "2027-01-01T01:00:00Z",
+              "competitors": [
+                {
+                  "team": "Oklahoma City Thunder",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Miami Heat",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "2026-27 Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Miami",
+                "id": "14",
+                "stats": {
+                  "gamesBehind": 0.0,
+                  "losses": 13.0,
+                  "streak": -4.0,
+                  "winPercent": 0.6060606,
+                  "wins": 20.0
+                }
+              },
+              {
+                "team": "Atlanta",
+                "id": "1",
+                "stats": {
+                  "gamesBehind": 0.5,
+                  "losses": 13.0,
+                  "streak": 1.0,
+                  "winPercent": 0.59375,
+                  "wins": 19.0
+                }
+              },
+              {
+                "team": "Orlando",
+                "id": "19",
+                "stats": {
+                  "gamesBehind": 2.5,
+                  "losses": 15.0,
+                  "streak": -1.0,
+                  "winPercent": 0.53125,
+                  "wins": 17.0
+                }
+              },
+              {
+                "team": "Charlotte",
+                "id": "30",
+                "stats": {
+                  "gamesBehind": 5.5,
+                  "losses": 18.0,
+                  "streak": 5.0,
+                  "winPercent": 0.4375,
+                  "wins": 14.0
+                }
+              },
+              {
+                "team": "Washington",
+                "id": "27",
+                "stats": {
+                  "gamesBehind": 8.0,
+                  "losses": 21.0,
+                  "streak": -1.0,
+                  "winPercent": 0.36363637,
+                  "wins": 12.0
+                }
+              }
+            ]
+          },
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Minnesota",
+                "id": "16",
+                "stats": {
+                  "gamesBehind": 0.0,
+                  "losses": 12.0,
+                  "streak": 1.0,
+                  "winPercent": 0.64705884,
+                  "wins": 22.0
+                }
+              },
+              {
+                "team": "Denver",
+                "id": "7",
+                "stats": {
+                  "gamesBehind": 2.5,
+                  "losses": 13.0,
+                  "streak": -1.0,
+                  "winPercent": 0.58064514,
+                  "wins": 18.0
+                }
+              },
+              {
+                "team": "Oklahoma City",
+                "id": "25",
+                "stats": {
+                  "gamesBehind": 2.5,
+                  "losses": 14.0,
+                  "streak": 4.0,
+                  "winPercent": 0.57575756,
+                  "wins": 19.0
+                }
+              },
+              {
+                "team": "Portland",
+                "id": "22",
+                "stats": {
+                  "gamesBehind": 3.5,
+                  "losses": 15.0,
+                  "streak": 1.0,
+                  "winPercent": 0.54545456,
+                  "wins": 18.0
+                }
+              },
+              {
+                "team": "Utah",
+                "id": "26",
+                "stats": {
+                  "gamesBehind": 12.5,
+                  "losses": 24.0,
+                  "streak": 1.0,
+                  "winPercent": 0.27272728,
+                  "wins": 9.0
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Oklahoma City Thunder",
+          "events": [
+            {
+              "id": "401910170",
+              "date": "2026-12-23T01:00Z",
+              "opponent": "Detroit Pistons",
+              "score": "127-117",
+              "result": "L"
+            },
+            {
+              "id": "401910182",
+              "date": "2026-12-24T01:00Z",
+              "opponent": "New Orleans Pelicans",
+              "score": "108-98",
+              "result": "W"
+            },
+            {
+              "id": "401909100",
+              "date": "2026-12-26T01:00Z",
+              "opponent": "Minnesota Timberwolves",
+              "score": "114-107",
+              "result": "W"
+            },
+            {
+              "id": "401910195",
+              "date": "2026-12-27T20:30Z",
+              "opponent": "Houston Rockets",
+              "score": "119-102",
+              "result": "W"
+            },
+            {
+              "id": "401910216",
+              "date": "2026-12-30T01:00Z",
+              "opponent": "Milwaukee Bucks",
+              "score": "116-104",
+              "result": "W"
+            }
+          ]
+        },
+        {
+          "team": "Miami Heat",
+          "events": [
+            {
+              "id": "401910163",
+              "date": "2026-12-22T00:30Z",
+              "opponent": "Chicago Bulls",
+              "score": "128-122",
+              "result": "W"
+            },
+            {
+              "id": "401910177",
+              "date": "2026-12-24T00:30Z",
+              "opponent": "Chicago Bulls",
+              "score": "143-110",
+              "result": "L"
+            },
+            {
+              "id": "401909098",
+              "date": "2026-12-25T19:30Z",
+              "opponent": "Boston Celtics",
+              "score": "131-85",
+              "result": "L"
+            },
+            {
+              "id": "401910197",
+              "date": "2026-12-27T23:00Z",
+              "opponent": "Charlotte Hornets",
+              "score": "129-123",
+              "result": "L"
+            },
+            {
+              "id": "401910214",
+              "date": "2026-12-30T01:00Z",
+              "opponent": "Dallas Mavericks",
+              "score": "115-99",
+              "result": "L"
+            }
+          ]
+        }
+      ],
+      "injuries": [
+        {
+          "team": "Oklahoma City Thunder",
+          "injuries": [
+            {
+              "name": "Chet Holmgren",
+              "status": "Out",
+              "type": "Knee"
+            },
+            {
+              "name": "Ajay Mitchell",
+              "status": "Out",
+              "type": "Knee"
+            },
+            {
+              "name": "Jalen Williams",
+              "status": "Out",
+              "type": "Leg"
+            },
+            {
+              "name": "Thomas Sorber",
+              "status": "Out",
+              "type": "Knee"
+            },
+            {
+              "name": "Cason Wallace",
+              "status": "Out",
+              "type": "Shoulder"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:14:25.924843+00:00",
+    "missing_fields": [
+      "lineup"
+    ]
   }
 }

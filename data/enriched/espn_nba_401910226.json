@@ -4,10 +4,8 @@
   "home": "Charlotte Hornets",
   "away": "San Antonio Spurs",
   "sources": {
-    "fotmob": null,
     "scores365": {
       "game_id": 4812663,
-      "sport": null,
       "competition": "USA, NBA",
       "status": "Scheduled",
       "scores": {
@@ -51,12 +49,13 @@
             "isCurrent": true
           }
         ]
-      },
-      "statistics": [],
-      "lineups": {}
+      }
     },
     "espn": {
       "espn_id": "401910226",
+      "league": "nba",
+      "score": null,
+      "lineups": null,
       "statistics": [
         {
           "team": {
@@ -241,7 +240,299 @@
           "homeAway": "home"
         }
       ],
-      "lineups": [],
+      "h2h": [
+        {
+          "title": "Regular Season Series",
+          "summary": "Series starts 12/31",
+          "events": [
+            {
+              "id": "401910226",
+              "date": "2026-12-31T18:00:00Z",
+              "competitors": [
+                {
+                  "team": "Charlotte Hornets",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "San Antonio Spurs",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            },
+            {
+              "id": "401910433",
+              "date": "2027-01-28T01:00:00Z",
+              "competitors": [
+                {
+                  "team": "San Antonio Spurs",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Charlotte Hornets",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "2026-27 Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "San Antonio",
+                "id": "24",
+                "stats": {
+                  "gamesBehind": 0.0,
+                  "losses": 6.0,
+                  "streak": 6.0,
+                  "winPercent": 0.82857144,
+                  "wins": 29.0
+                }
+              },
+              {
+                "team": "Houston",
+                "id": "10",
+                "stats": {
+                  "gamesBehind": 5.5,
+                  "losses": 10.0,
+                  "streak": -2.0,
+                  "winPercent": 0.6875,
+                  "wins": 22.0
+                }
+              },
+              {
+                "team": "Dallas",
+                "id": "6",
+                "stats": {
+                  "gamesBehind": 7.0,
+                  "losses": 11.0,
+                  "streak": 5.0,
+                  "winPercent": 0.6451613,
+                  "wins": 20.0
+                }
+              },
+              {
+                "team": "Memphis",
+                "id": "29",
+                "stats": {
+                  "gamesBehind": 7.0,
+                  "losses": 13.0,
+                  "streak": -2.0,
+                  "winPercent": 0.62857145,
+                  "wins": 22.0
+                }
+              },
+              {
+                "team": "New Orleans",
+                "id": "3",
+                "stats": {
+                  "gamesBehind": 20.5,
+                  "losses": 26.0,
+                  "streak": -8.0,
+                  "winPercent": 0.23529412,
+                  "wins": 8.0
+                }
+              }
+            ]
+          },
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Miami",
+                "id": "14",
+                "stats": {
+                  "gamesBehind": 0.0,
+                  "losses": 13.0,
+                  "streak": -4.0,
+                  "winPercent": 0.6060606,
+                  "wins": 20.0
+                }
+              },
+              {
+                "team": "Atlanta",
+                "id": "1",
+                "stats": {
+                  "gamesBehind": 0.5,
+                  "losses": 13.0,
+                  "streak": 1.0,
+                  "winPercent": 0.59375,
+                  "wins": 19.0
+                }
+              },
+              {
+                "team": "Orlando",
+                "id": "19",
+                "stats": {
+                  "gamesBehind": 2.5,
+                  "losses": 15.0,
+                  "streak": -1.0,
+                  "winPercent": 0.53125,
+                  "wins": 17.0
+                }
+              },
+              {
+                "team": "Charlotte",
+                "id": "30",
+                "stats": {
+                  "gamesBehind": 5.5,
+                  "losses": 18.0,
+                  "streak": 5.0,
+                  "winPercent": 0.4375,
+                  "wins": 14.0
+                }
+              },
+              {
+                "team": "Washington",
+                "id": "27",
+                "stats": {
+                  "gamesBehind": 8.0,
+                  "losses": 21.0,
+                  "streak": -1.0,
+                  "winPercent": 0.36363637,
+                  "wins": 12.0
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Charlotte Hornets",
+          "events": [
+            {
+              "id": "401910159",
+              "date": "2026-12-22T00:00Z",
+              "opponent": "Philadelphia 76ers",
+              "score": "107-96",
+              "result": "W"
+            },
+            {
+              "id": "401910173",
+              "date": "2026-12-24T00:00Z",
+              "opponent": "Orlando Magic",
+              "score": "129-114",
+              "result": "W"
+            },
+            {
+              "id": "401910188",
+              "date": "2026-12-26T20:30Z",
+              "opponent": "Atlanta Hawks",
+              "score": "111-107",
+              "result": "W"
+            },
+            {
+              "id": "401910197",
+              "date": "2026-12-27T23:00Z",
+              "opponent": "Miami Heat",
+              "score": "129-123",
+              "result": "W"
+            },
+            {
+              "id": "401910212",
+              "date": "2026-12-30T00:00Z",
+              "opponent": "Orlando Magic",
+              "score": "102-79",
+              "result": "W"
+            }
+          ]
+        },
+        {
+          "team": "San Antonio Spurs",
+          "events": [
+            {
+              "id": "401910166",
+              "date": "2026-12-22T01:00Z",
+              "opponent": "Milwaukee Bucks",
+              "score": "118-103",
+              "result": "W"
+            },
+            {
+              "id": "401910176",
+              "date": "2026-12-24T00:30Z",
+              "opponent": "Brooklyn Nets",
+              "score": "94-90",
+              "result": "W"
+            },
+            {
+              "id": "401909097",
+              "date": "2026-12-25T17:00Z",
+              "opponent": "New York Knicks",
+              "score": "93-91",
+              "result": "W"
+            },
+            {
+              "id": "401910202",
+              "date": "2026-12-28T00:00Z",
+              "opponent": "Atlanta Hawks",
+              "score": "132-96",
+              "result": "W"
+            },
+            {
+              "id": "401910215",
+              "date": "2026-12-30T01:00Z",
+              "opponent": "Memphis Grizzlies",
+              "score": "123-104",
+              "result": "W"
+            }
+          ]
+        }
+      ],
+      "injuries": [
+        {
+          "team": "Charlotte Hornets",
+          "injuries": [
+            {
+              "name": "Kon Knueppel",
+              "status": "Out",
+              "type": "Hamstring"
+            },
+            {
+              "name": "Coby White",
+              "status": "Out",
+              "type": "Groin"
+            }
+          ]
+        },
+        {
+          "team": "San Antonio Spurs",
+          "injuries": [
+            {
+              "name": "Jayden Quaintance",
+              "status": "Out",
+              "type": "Knee"
+            },
+            {
+              "name": "Keldon Johnson",
+              "status": "Out",
+              "type": "Hamstring"
+            },
+            {
+              "name": "Maliq Brown",
+              "status": "Day-To-Day",
+              "type": "Lower Leg"
+            },
+            {
+              "name": "De'Aaron Fox",
+              "status": "Out",
+              "type": "Hamstring"
+            }
+          ]
+        }
+      ],
       "leaders": [
         {
           "team": {
@@ -1721,5 +2012,12 @@
         "isSameConference": false
       }
     }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:12:38.812213+00:00",
+    "missing_fields": [
+      "lineup"
+    ]
   }
 }

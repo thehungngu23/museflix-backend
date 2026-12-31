@@ -4,10 +4,12 @@
   "home": "Charlotte Hornets",
   "away": "Cleveland Cavaliers",
   "sources": {
-    "fotmob": null,
     "scores365": null,
     "espn": {
       "espn_id": "401910241",
+      "league": "nba",
+      "score": null,
+      "lineups": null,
       "statistics": [
         {
           "team": {
@@ -192,7 +194,307 @@
           "homeAway": "home"
         }
       ],
-      "lineups": [],
+      "h2h": [
+        {
+          "title": "Regular Season Series",
+          "summary": "CHA leads series 1-0",
+          "events": [
+            {
+              "id": "401909953",
+              "date": "2026-11-10T00:00:00Z",
+              "competitors": [
+                {
+                  "team": "Charlotte Hornets",
+                  "homeAway": "home",
+                  "score": "124",
+                  "winner": true
+                },
+                {
+                  "team": "Cleveland Cavaliers",
+                  "homeAway": "away",
+                  "score": "112",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "401910241",
+              "date": "2027-01-02T18:00:00Z",
+              "competitors": [
+                {
+                  "team": "Charlotte Hornets",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Cleveland Cavaliers",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            },
+            {
+              "id": "401910884",
+              "date": "2027-04-04T19:00:00Z",
+              "competitors": [
+                {
+                  "team": "Cleveland Cavaliers",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Charlotte Hornets",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "2026-27 Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Detroit",
+                "id": "8",
+                "stats": {
+                  "gamesBehind": 0.0,
+                  "losses": 13.0,
+                  "streak": 2.0,
+                  "winPercent": 0.59375,
+                  "wins": 19.0
+                }
+              },
+              {
+                "team": "Cleveland",
+                "id": "5",
+                "stats": {
+                  "gamesBehind": 4.5,
+                  "losses": 18.0,
+                  "streak": -1.0,
+                  "winPercent": 0.45454547,
+                  "wins": 15.0
+                }
+              },
+              {
+                "team": "Indiana",
+                "id": "11",
+                "stats": {
+                  "gamesBehind": 4.5,
+                  "losses": 18.0,
+                  "streak": 1.0,
+                  "winPercent": 0.45454547,
+                  "wins": 15.0
+                }
+              },
+              {
+                "team": "Chicago",
+                "id": "4",
+                "stats": {
+                  "gamesBehind": 6.0,
+                  "losses": 19.0,
+                  "streak": -2.0,
+                  "winPercent": 0.40625,
+                  "wins": 13.0
+                }
+              },
+              {
+                "team": "Milwaukee",
+                "id": "15",
+                "stats": {
+                  "gamesBehind": 15.0,
+                  "losses": 29.0,
+                  "streak": -11.0,
+                  "winPercent": 0.14705883,
+                  "wins": 5.0
+                }
+              }
+            ]
+          },
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Miami",
+                "id": "14",
+                "stats": {
+                  "gamesBehind": 0.0,
+                  "losses": 13.0,
+                  "streak": -4.0,
+                  "winPercent": 0.6060606,
+                  "wins": 20.0
+                }
+              },
+              {
+                "team": "Atlanta",
+                "id": "1",
+                "stats": {
+                  "gamesBehind": 0.5,
+                  "losses": 13.0,
+                  "streak": 1.0,
+                  "winPercent": 0.59375,
+                  "wins": 19.0
+                }
+              },
+              {
+                "team": "Orlando",
+                "id": "19",
+                "stats": {
+                  "gamesBehind": 2.5,
+                  "losses": 15.0,
+                  "streak": -1.0,
+                  "winPercent": 0.53125,
+                  "wins": 17.0
+                }
+              },
+              {
+                "team": "Charlotte",
+                "id": "30",
+                "stats": {
+                  "gamesBehind": 5.5,
+                  "losses": 18.0,
+                  "streak": 5.0,
+                  "winPercent": 0.4375,
+                  "wins": 14.0
+                }
+              },
+              {
+                "team": "Washington",
+                "id": "27",
+                "stats": {
+                  "gamesBehind": 8.0,
+                  "losses": 21.0,
+                  "streak": -1.0,
+                  "winPercent": 0.36363637,
+                  "wins": 12.0
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Charlotte Hornets",
+          "events": [
+            {
+              "id": "401910159",
+              "date": "2026-12-22T00:00Z",
+              "opponent": "Philadelphia 76ers",
+              "score": "107-96",
+              "result": "W"
+            },
+            {
+              "id": "401910173",
+              "date": "2026-12-24T00:00Z",
+              "opponent": "Orlando Magic",
+              "score": "129-114",
+              "result": "W"
+            },
+            {
+              "id": "401910188",
+              "date": "2026-12-26T20:30Z",
+              "opponent": "Atlanta Hawks",
+              "score": "111-107",
+              "result": "W"
+            },
+            {
+              "id": "401910197",
+              "date": "2026-12-27T23:00Z",
+              "opponent": "Miami Heat",
+              "score": "129-123",
+              "result": "W"
+            },
+            {
+              "id": "401910212",
+              "date": "2026-12-30T00:00Z",
+              "opponent": "Orlando Magic",
+              "score": "102-79",
+              "result": "W"
+            }
+          ]
+        },
+        {
+          "team": "Cleveland Cavaliers",
+          "events": [
+            {
+              "id": "401910152",
+              "date": "2026-12-20T23:00Z",
+              "opponent": "Utah Jazz",
+              "score": "119-115",
+              "result": "W"
+            },
+            {
+              "id": "401910160",
+              "date": "2026-12-22T00:00Z",
+              "opponent": "New York Knicks",
+              "score": "107-100",
+              "result": "W"
+            },
+            {
+              "id": "401910174",
+              "date": "2026-12-24T00:00Z",
+              "opponent": "Washington Wizards",
+              "score": "125-112",
+              "result": "W"
+            },
+            {
+              "id": "401910196",
+              "date": "2026-12-27T23:00Z",
+              "opponent": "Washington Wizards",
+              "score": "123-104",
+              "result": "W"
+            },
+            {
+              "id": "401910208",
+              "date": "2026-12-29T01:00Z",
+              "opponent": "Boston Celtics",
+              "score": "134-120",
+              "result": "L"
+            }
+          ]
+        }
+      ],
+      "injuries": [
+        {
+          "team": "Charlotte Hornets",
+          "injuries": [
+            {
+              "name": "Kon Knueppel",
+              "status": "Out",
+              "type": "Hamstring"
+            },
+            {
+              "name": "Coby White",
+              "status": "Out",
+              "type": "Groin"
+            }
+          ]
+        },
+        {
+          "team": "Cleveland Cavaliers",
+          "injuries": [
+            {
+              "name": "Jaylon Tyson",
+              "status": "Out",
+              "type": "Ankle"
+            },
+            {
+              "name": "Nae'Qwan Tomlin",
+              "status": "Out",
+              "type": "Back"
+            }
+          ]
+        }
+      ],
       "leaders": [
         {
           "team": {
@@ -812,5 +1114,13 @@
         }
       ]
     }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:16:19.821324+00:00",
+    "missing_fields": [
+      "lineup",
+      "score"
+    ]
   }
 }
