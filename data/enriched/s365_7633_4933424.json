@@ -5,7 +5,6 @@
   "away": "Toros De Sincelejo",
   "sources": {
     "fotmob": null,
-    "sofascore": null,
     "scores365": {
       "game_id": 4933424,
       "competition_id": 7633,
@@ -106,6 +105,201 @@
       "statistics": [],
       "lineups": {},
       "members": [],
+      "home_competitor": {
+        "id": 16605,
+        "name": "Tigres De Cartagena",
+        "record": {
+          "loses": 12,
+          "wins": 14
+        }
+      },
+      "away_competitor": {
+        "id": 16608,
+        "name": "Toros De Sincelejo",
+        "record": {
+          "loses": 15,
+          "wins": 12
+        }
+      },
+      "standings": {
+        "title": "LPB",
+        "headers": [
+          {
+            "key": "gamesWon",
+            "name": "W",
+            "isMajor": true
+          },
+          {
+            "key": "gamesLost",
+            "name": "L",
+            "isMajor": true
+          },
+          {
+            "key": "pct",
+            "name": "PCT",
+            "isMajor": true
+          },
+          {
+            "key": "gamesBehind",
+            "name": "GB",
+            "isMajor": true
+          },
+          {
+            "key": "homeRecord",
+            "name": "HOME",
+            "isMajor": false
+          },
+          {
+            "key": "awayRecord",
+            "name": "ROAD",
+            "isMajor": false
+          },
+          {
+            "key": "for",
+            "name": "RS",
+            "isMajor": false
+          },
+          {
+            "key": "against",
+            "name": "RA",
+            "isMajor": false
+          },
+          {
+            "key": "diff",
+            "name": "DIFF",
+            "isMajor": false
+          },
+          {
+            "key": "lastX",
+            "name": "L 10",
+            "isMajor": false
+          },
+          {
+            "key": "formattedStrike",
+            "name": "STRK",
+            "isMajor": false
+          },
+          {
+            "key": "nextMatch",
+            "name": "Next",
+            "isMajor": false
+          }
+        ],
+        "rows": [
+          {
+            "pos": 1,
+            "team": "Caimanes Barranquilla",
+            "teamId": 16607,
+            "played": 25,
+            "won": 19,
+            "drawn": 0,
+            "lost": 6,
+            "gd": 13.0,
+            "points": 35.0
+          },
+          {
+            "pos": 2,
+            "team": "Tigres De Cartagena",
+            "teamId": 16605,
+            "played": 26,
+            "won": 14,
+            "drawn": 0,
+            "lost": 12,
+            "gd": 47.0,
+            "points": 34.0
+          },
+          {
+            "pos": 3,
+            "team": "Vaqueros de Monteria",
+            "teamId": 57792,
+            "played": 24,
+            "won": 11,
+            "drawn": 0,
+            "lost": 13,
+            "gd": 40.0,
+            "points": 27.0
+          },
+          {
+            "pos": 4,
+            "team": "Toros De Sincelejo",
+            "teamId": 16608,
+            "played": 27,
+            "won": 12,
+            "drawn": 0,
+            "lost": 15,
+            "gd": 1.0,
+            "points": 22.0
+          },
+          {
+            "pos": 5,
+            "team": "Leones De Santa Marta",
+            "teamId": 16606,
+            "played": 24,
+            "won": 7,
+            "drawn": 0,
+            "lost": 17,
+            "gd": -67.0,
+            "points": 18.0
+          }
+        ]
+      },
+      "form": {
+        "home": [
+          {
+            "result": "W",
+            "opponent": "Toros De Sincelejo",
+            "score": "9 - 6"
+          },
+          {
+            "result": "L",
+            "opponent": "Toros De Sincelejo",
+            "score": "4 - 2"
+          },
+          {
+            "result": "W",
+            "opponent": "Toros De Sincelejo",
+            "score": "7 - 8"
+          },
+          {
+            "result": "W",
+            "opponent": "Vaqueros de Monteria",
+            "score": "2 - 9"
+          },
+          {
+            "result": "L",
+            "opponent": "Vaqueros de Monteria",
+            "score": "7 - 6"
+          }
+        ],
+        "away": [
+          {
+            "result": "L",
+            "opponent": "Tigres De Cartagena",
+            "score": "9 - 6"
+          },
+          {
+            "result": "W",
+            "opponent": "Tigres De Cartagena",
+            "score": "4 - 2"
+          },
+          {
+            "result": "L",
+            "opponent": "Tigres De Cartagena",
+            "score": "7 - 8"
+          },
+          {
+            "result": "L",
+            "opponent": "Vaqueros de Monteria",
+            "score": "7 - 4"
+          },
+          {
+            "result": "L",
+            "opponent": "Caimanes Barranquilla",
+            "score": "4 - 0"
+          }
+        ]
+      },
+      "last_lineups": null,
       "venue": null,
       "has_stats": false,
       "has_lineups": false

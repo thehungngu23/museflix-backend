@@ -5,7 +5,6 @@
   "away": "Ottawa Senators",
   "sources": {
     "fotmob": null,
-    "sofascore": null,
     "scores365": {
       "game_id": 4775008,
       "competition_id": 366,
@@ -47,45 +46,7 @@
         ]
       },
       "statistics": [],
-      "lineups": {
-        "home": [
-          {
-            "competitorId": 6419,
-            "id": 63981107,
-            "athleteId": 103714,
-            "name": "Boone Jenner",
-            "shortName": "B. Jenner",
-            "jerseyNumber": 22,
-            "nameForURL": "boone-jenner",
-            "imageVersion": 259,
-            "createdAt": "2021-10-11T11:10:09.52"
-          }
-        ],
-        "away": [
-          {
-            "competitorId": 6421,
-            "id": 63980566,
-            "athleteId": 103173,
-            "name": "William Eklund",
-            "shortName": "W. Eklund",
-            "jerseyNumber": 27,
-            "nameForURL": "william-eklund",
-            "imageVersion": 280,
-            "createdAt": "2021-10-11T11:09:33.77"
-          },
-          {
-            "competitorId": 6421,
-            "id": 63980421,
-            "athleteId": 103028,
-            "name": "Warren Foegele",
-            "shortName": "W. Foegele",
-            "jerseyNumber": 37,
-            "nameForURL": "warren-foegele",
-            "imageVersion": 268,
-            "createdAt": "2021-10-11T11:09:24.743"
-          }
-        ]
-      },
+      "lineups": {},
       "members": [
         {
           "competitorId": 6419,
@@ -96,7 +57,7 @@
           "jerseyNumber": 22,
           "nameForURL": "boone-jenner",
           "imageVersion": 259,
-          "createdAt": "2021-10-11T11:10:09.52"
+          "createdAt": "2021-10-11T11:10:09.52Z"
         },
         {
           "competitorId": 6421,
@@ -107,7 +68,7 @@
           "jerseyNumber": 27,
           "nameForURL": "william-eklund",
           "imageVersion": 280,
-          "createdAt": "2021-10-11T11:09:33.77"
+          "createdAt": "2021-10-11T11:09:33.77Z"
         },
         {
           "competitorId": 6421,
@@ -118,9 +79,741 @@
           "jerseyNumber": 37,
           "nameForURL": "warren-foegele",
           "imageVersion": 268,
-          "createdAt": "2021-10-11T11:09:24.743"
+          "createdAt": "2021-10-11T11:09:24.743Z"
         }
       ],
+      "home_competitor": {
+        "id": 6419,
+        "name": "Washington Capitals",
+        "record": {
+          "loses": 15,
+          "wins": 22,
+          "otl": 0
+        }
+      },
+      "away_competitor": {
+        "id": 6421,
+        "name": "Ottawa Senators",
+        "record": {
+          "loses": 11,
+          "wins": 24,
+          "otl": 5
+        }
+      },
+      "standings": {
+        "title": "NHL",
+        "headers": [
+          {
+            "key": "gamesWon",
+            "name": "W",
+            "isMajor": true
+          },
+          {
+            "key": "gamesLost",
+            "name": "L",
+            "isMajor": true
+          },
+          {
+            "key": "gamesLossOnOT",
+            "name": "OT",
+            "isMajor": true
+          },
+          {
+            "key": "points",
+            "name": "PTS",
+            "isMajor": true
+          },
+          {
+            "key": "pct",
+            "name": "PCT",
+            "isMajor": false
+          },
+          {
+            "key": "homeRecord",
+            "name": "Home",
+            "isMajor": false
+          },
+          {
+            "key": "awayRecord",
+            "name": "Away",
+            "isMajor": false
+          },
+          {
+            "key": "for",
+            "name": "GF",
+            "isMajor": false
+          },
+          {
+            "key": "against",
+            "name": "GA",
+            "isMajor": false
+          },
+          {
+            "key": "diff",
+            "name": "DIFF",
+            "isMajor": false
+          },
+          {
+            "key": "lastX",
+            "name": "L 10",
+            "isMajor": false
+          },
+          {
+            "key": "formattedStrike",
+            "name": "STRK",
+            "isMajor": false
+          },
+          {
+            "key": "nextMatch",
+            "name": "Next",
+            "isMajor": false
+          }
+        ],
+        "rows": [
+          {
+            "pos": 1,
+            "team": "Florida Panthers",
+            "teamId": 6415,
+            "played": 40,
+            "won": 24,
+            "drawn": 0,
+            "lost": 11,
+            "gd": 19.0,
+            "points": 53.0
+          },
+          {
+            "pos": 2,
+            "team": "Ottawa Senators",
+            "teamId": 6421,
+            "played": 40,
+            "won": 24,
+            "drawn": 0,
+            "lost": 11,
+            "gd": 20.0,
+            "points": 53.0
+          },
+          {
+            "pos": 3,
+            "team": "Montreal Canadiens",
+            "teamId": 15209,
+            "played": 41,
+            "won": 20,
+            "drawn": 0,
+            "lost": 13,
+            "gd": -3.0,
+            "points": 48.0
+          },
+          {
+            "pos": 4,
+            "team": "Buffalo Sabres",
+            "teamId": 6452,
+            "played": 40,
+            "won": 20,
+            "drawn": 0,
+            "lost": 14,
+            "gd": 0.0,
+            "points": 46.0
+          },
+          {
+            "pos": 5,
+            "team": "Tampa Bay Lightning",
+            "teamId": 6422,
+            "played": 40,
+            "won": 20,
+            "drawn": 0,
+            "lost": 14,
+            "gd": -4.0,
+            "points": 46.0
+          },
+          {
+            "pos": 6,
+            "team": "Boston Bruins",
+            "teamId": 6413,
+            "played": 40,
+            "won": 21,
+            "drawn": 0,
+            "lost": 18,
+            "gd": 7.0,
+            "points": 43.0
+          },
+          {
+            "pos": 7,
+            "team": "Detroit Red Wings",
+            "teamId": 6450,
+            "played": 40,
+            "won": 15,
+            "drawn": 0,
+            "lost": 20,
+            "gd": -13.0,
+            "points": 35.0
+          },
+          {
+            "pos": 8,
+            "team": "Toronto Maple Leafs",
+            "teamId": 6424,
+            "played": 42,
+            "won": 13,
+            "drawn": 0,
+            "lost": 22,
+            "gd": -24.0,
+            "points": 33.0
+          },
+          {
+            "pos": 1,
+            "team": "Carolina Hurricanes",
+            "teamId": 6456,
+            "played": 39,
+            "won": 30,
+            "drawn": 0,
+            "lost": 6,
+            "gd": 79.0,
+            "points": 63.0
+          },
+          {
+            "pos": 2,
+            "team": "New Jersey Devils",
+            "teamId": 6409,
+            "played": 41,
+            "won": 27,
+            "drawn": 0,
+            "lost": 14,
+            "gd": 36.0,
+            "points": 54.0
+          },
+          {
+            "pos": 3,
+            "team": "New York Rangers",
+            "teamId": 6393,
+            "played": 40,
+            "won": 21,
+            "drawn": 0,
+            "lost": 16,
+            "gd": -10.0,
+            "points": 45.0
+          },
+          {
+            "pos": 4,
+            "team": "New York Islanders",
+            "teamId": 6414,
+            "played": 40,
+            "won": 19,
+            "drawn": 0,
+            "lost": 14,
+            "gd": 0.0,
+            "points": 45.0
+          },
+          {
+            "pos": 5,
+            "team": "Washington Capitals",
+            "teamId": 6419,
+            "played": 37,
+            "won": 22,
+            "drawn": 0,
+            "lost": 15,
+            "gd": 15.0,
+            "points": 44.0
+          },
+          {
+            "pos": 6,
+            "team": "Columbus Blue Jackets",
+            "teamId": 6427,
+            "played": 39,
+            "won": 19,
+            "drawn": 0,
+            "lost": 18,
+            "gd": -18.0,
+            "points": 40.0
+          },
+          {
+            "pos": 7,
+            "team": "Philadelphia Flyers",
+            "teamId": 6420,
+            "played": 41,
+            "won": 15,
+            "drawn": 0,
+            "lost": 19,
+            "gd": -19.0,
+            "points": 37.0
+          },
+          {
+            "pos": 8,
+            "team": "Pittsburgh Penguins",
+            "teamId": 6410,
+            "played": 39,
+            "won": 15,
+            "drawn": 0,
+            "lost": 21,
+            "gd": -21.0,
+            "points": 33.0
+          },
+          {
+            "pos": 1,
+            "team": "Minnesota Wild",
+            "teamId": 6416,
+            "played": 41,
+            "won": 25,
+            "drawn": 0,
+            "lost": 9,
+            "gd": 28.0,
+            "points": 57.0
+          },
+          {
+            "pos": 2,
+            "team": "Colorado Avalanche",
+            "teamId": 6451,
+            "played": 38,
+            "won": 23,
+            "drawn": 0,
+            "lost": 10,
+            "gd": 38.0,
+            "points": 51.0
+          },
+          {
+            "pos": 3,
+            "team": "Nashville Predators",
+            "teamId": 6455,
+            "played": 40,
+            "won": 21,
+            "drawn": 0,
+            "lost": 10,
+            "gd": 11.0,
+            "points": 51.0
+          },
+          {
+            "pos": 4,
+            "team": "Dallas Stars",
+            "teamId": 6392,
+            "played": 38,
+            "won": 22,
+            "drawn": 0,
+            "lost": 13,
+            "gd": 12.0,
+            "points": 47.0
+          },
+          {
+            "pos": 5,
+            "team": "Utah Mammoth",
+            "teamId": 6423,
+            "played": 41,
+            "won": 21,
+            "drawn": 0,
+            "lost": 15,
+            "gd": -7.0,
+            "points": 47.0
+          },
+          {
+            "pos": 6,
+            "team": "St. Louis Blues",
+            "teamId": 6425,
+            "played": 41,
+            "won": 21,
+            "drawn": 0,
+            "lost": 16,
+            "gd": 1.0,
+            "points": 46.0
+          },
+          {
+            "pos": 7,
+            "team": "Winnipeg Jets",
+            "teamId": 6426,
+            "played": 41,
+            "won": 20,
+            "drawn": 0,
+            "lost": 16,
+            "gd": -6.0,
+            "points": 45.0
+          },
+          {
+            "pos": 8,
+            "team": "Chicago Blackhawks",
+            "teamId": 6417,
+            "played": 38,
+            "won": 14,
+            "drawn": 0,
+            "lost": 22,
+            "gd": -49.0,
+            "points": 30.0
+          },
+          {
+            "pos": 1,
+            "team": "Edmonton Oilers",
+            "teamId": 6391,
+            "played": 42,
+            "won": 29,
+            "drawn": 0,
+            "lost": 9,
+            "gd": 38.0,
+            "points": 62.0
+          },
+          {
+            "pos": 2,
+            "team": "Vegas Golden Knights",
+            "teamId": 48722,
+            "played": 41,
+            "won": 21,
+            "drawn": 0,
+            "lost": 9,
+            "gd": 16.0,
+            "points": 53.0
+          },
+          {
+            "pos": 3,
+            "team": "San Jose Sharks",
+            "teamId": 6396,
+            "played": 43,
+            "won": 21,
+            "drawn": 0,
+            "lost": 19,
+            "gd": -29.0,
+            "points": 45.0
+          },
+          {
+            "pos": 4,
+            "team": "Anaheim Ducks",
+            "teamId": 6418,
+            "played": 41,
+            "won": 19,
+            "drawn": 0,
+            "lost": 19,
+            "gd": -3.0,
+            "points": 41.0
+          },
+          {
+            "pos": 5,
+            "team": "Los Angeles Kings",
+            "teamId": 6395,
+            "played": 38,
+            "won": 18,
+            "drawn": 0,
+            "lost": 17,
+            "gd": -1.0,
+            "points": 39.0
+          },
+          {
+            "pos": 6,
+            "team": "Seattle Kraken",
+            "teamId": 68765,
+            "played": 38,
+            "won": 16,
+            "drawn": 0,
+            "lost": 15,
+            "gd": -11.0,
+            "points": 39.0
+          },
+          {
+            "pos": 7,
+            "team": "Calgary Flames",
+            "teamId": 6412,
+            "played": 40,
+            "won": 16,
+            "drawn": 0,
+            "lost": 20,
+            "gd": -39.0,
+            "points": 36.0
+          },
+          {
+            "pos": 8,
+            "team": "Vancouver Canucks",
+            "teamId": 6394,
+            "played": 42,
+            "won": 9,
+            "drawn": 0,
+            "lost": 31,
+            "gd": -63.0,
+            "points": 20.0
+          }
+        ]
+      },
+      "form": {
+        "home": [
+          {
+            "result": "W",
+            "opponent": "New York Islanders",
+            "score": "2 - 4"
+          },
+          {
+            "result": "W",
+            "opponent": "Edmonton Oilers",
+            "score": "4 - 2"
+          },
+          {
+            "result": "W",
+            "opponent": "Columbus Blue Jackets",
+            "score": "6 - 4"
+          },
+          {
+            "result": "W",
+            "opponent": "Toronto Maple Leafs",
+            "score": "0 - 3"
+          },
+          {
+            "result": "L",
+            "opponent": "St. Louis Blues",
+            "score": "2 - 5"
+          }
+        ],
+        "away": [
+          {
+            "result": "W",
+            "opponent": "Dallas Stars",
+            "score": "5 - 2"
+          },
+          {
+            "result": "L",
+            "opponent": "New York Islanders",
+            "score": "2 - 1"
+          },
+          {
+            "result": "W",
+            "opponent": "Chicago Blackhawks",
+            "score": "2 - 5"
+          },
+          {
+            "result": "L",
+            "opponent": "Chicago Blackhawks",
+            "score": "1 - 5"
+          },
+          {
+            "result": "L",
+            "opponent": "Buffalo Sabres",
+            "score": "3 - 4"
+          }
+        ]
+      },
+      "last_lineups": {
+        "home": [
+          {
+            "name": "Anthony Beauvillier",
+            "jerseyNumber": 72,
+            "starter": false,
+            "competitorId": 6419
+          },
+          {
+            "name": "Jakob Chychrun",
+            "jerseyNumber": 6,
+            "starter": true,
+            "competitorId": 6419
+          },
+          {
+            "name": "Vincent Desharnais",
+            "jerseyNumber": 73,
+            "starter": false,
+            "competitorId": 6419
+          },
+          {
+            "name": "Pierre-Luc Dubois",
+            "jerseyNumber": 80,
+            "starter": true,
+            "competitorId": 6419
+          },
+          {
+            "name": "Martin Fehervary",
+            "jerseyNumber": 42,
+            "starter": false,
+            "competitorId": 6419
+          },
+          {
+            "name": "Cole Hutson",
+            "jerseyNumber": 44,
+            "starter": false,
+            "competitorId": 6419
+          },
+          {
+            "name": "Jordan Kyrou",
+            "jerseyNumber": 25,
+            "starter": false,
+            "competitorId": 6419
+          },
+          {
+            "name": "Ryan Leonard",
+            "jerseyNumber": 9,
+            "starter": false,
+            "competitorId": 6419
+          },
+          {
+            "name": "Ivan Miroshnichenko",
+            "jerseyNumber": 63,
+            "starter": false,
+            "competitorId": 6419
+          },
+          {
+            "name": "Alex Ovechkin",
+            "jerseyNumber": 8,
+            "starter": false,
+            "competitorId": 6419
+          },
+          {
+            "name": "Aliaksei Protas",
+            "jerseyNumber": 21,
+            "starter": true,
+            "competitorId": 6419
+          },
+          {
+            "name": "Ilya Protas",
+            "jerseyNumber": 62,
+            "starter": false,
+            "competitorId": 6419
+          },
+          {
+            "name": "Matt Roy",
+            "jerseyNumber": 3,
+            "starter": true,
+            "competitorId": 6419
+          },
+          {
+            "name": "Rasmus Sandin",
+            "jerseyNumber": 38,
+            "starter": false,
+            "competitorId": 6419
+          },
+          {
+            "name": "Justin Sourdif",
+            "jerseyNumber": 34,
+            "starter": false,
+            "competitorId": 6419
+          },
+          {
+            "name": "Dylan Strome",
+            "jerseyNumber": 17,
+            "starter": false,
+            "competitorId": 6419
+          },
+          {
+            "name": "Logan Thompson",
+            "jerseyNumber": 48,
+            "starter": true,
+            "competitorId": 6419
+          },
+          {
+            "name": "Alex Tuch",
+            "jerseyNumber": 89,
+            "starter": false,
+            "competitorId": 6419
+          },
+          {
+            "name": "Tom Wilson",
+            "jerseyNumber": 43,
+            "starter": true,
+            "competitorId": 6419
+          }
+        ],
+        "away": [
+          {
+            "name": "Michael Amadio",
+            "jerseyNumber": 22,
+            "starter": true,
+            "competitorId": 6421
+          },
+          {
+            "name": "Drake Batherson",
+            "jerseyNumber": 19,
+            "starter": false,
+            "competitorId": 6421
+          },
+          {
+            "name": "Andre Burakovsky",
+            "jerseyNumber": 95,
+            "starter": false,
+            "competitorId": 6421
+          },
+          {
+            "name": "Thomas Chabot",
+            "jerseyNumber": 72,
+            "starter": true,
+            "competitorId": 6421
+          },
+          {
+            "name": "Nick Cousins",
+            "jerseyNumber": 21,
+            "starter": false,
+            "competitorId": 6421
+          },
+          {
+            "name": "Dylan Cozens",
+            "jerseyNumber": 24,
+            "starter": false,
+            "competitorId": 6421
+          },
+          {
+            "name": "Claude Giroux",
+            "jerseyNumber": 28,
+            "starter": true,
+            "competitorId": 6421
+          },
+          {
+            "name": "Ridly Greig",
+            "jerseyNumber": 71,
+            "starter": true,
+            "competitorId": 6421
+          },
+          {
+            "name": "Stephen Halliday",
+            "jerseyNumber": 34,
+            "starter": false,
+            "competitorId": 6421
+          },
+          {
+            "name": "Hayden Hodgson",
+            "jerseyNumber": 42,
+            "starter": false,
+            "competitorId": 6421
+          },
+          {
+            "name": "Tyler Kleven",
+            "jerseyNumber": 43,
+            "starter": false,
+            "competitorId": 6421
+          },
+          {
+            "name": "Nikolas Matinpalo",
+            "jerseyNumber": 33,
+            "starter": false,
+            "competitorId": 6421
+          },
+          {
+            "name": "Shane Pinto",
+            "jerseyNumber": 12,
+            "starter": false,
+            "competitorId": 6421
+          },
+          {
+            "name": "Jake Sanderson",
+            "jerseyNumber": 85,
+            "starter": false,
+            "competitorId": 6421
+          },
+          {
+            "name": "Jordan Spence",
+            "jerseyNumber": 10,
+            "starter": true,
+            "competitorId": 6421
+          },
+          {
+            "name": "Tim Stutzle",
+            "jerseyNumber": 18,
+            "starter": false,
+            "competitorId": 6421
+          },
+          {
+            "name": "Linus Ullmark",
+            "jerseyNumber": 35,
+            "starter": true,
+            "competitorId": 6421
+          },
+          {
+            "name": "Fabian Zetterlund",
+            "jerseyNumber": 20,
+            "starter": false,
+            "competitorId": 6421
+          },
+          {
+            "name": "Artem Zub",
+            "jerseyNumber": 2,
+            "starter": false,
+            "competitorId": 6421
+          }
+        ]
+      },
       "venue": {
         "id": 615,
         "name": "Capital One Arena",

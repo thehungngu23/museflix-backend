@@ -5,7 +5,6 @@
   "away": "Memphis Grizzlies",
   "sources": {
     "fotmob": null,
-    "sofascore": null,
     "scores365": {
       "game_id": 4812690,
       "competition_id": 103,
@@ -54,144 +53,7 @@
         ]
       },
       "statistics": [],
-      "lineups": {
-        "home": [
-          {
-            "competitorId": 1302,
-            "id": 56848733,
-            "athleteId": 90176,
-            "name": "Franz Wagner",
-            "shortName": "F. Wagner",
-            "jerseyNumber": 22,
-            "nameForURL": "franz-wagner",
-            "imageVersion": 316,
-            "createdAt": "2021-03-17T12:15:37.023Z"
-          },
-          {
-            "competitorId": 1302,
-            "id": 12351921,
-            "athleteId": 64447,
-            "name": "Goga Bitadze",
-            "shortName": "G. Bitadze",
-            "jerseyNumber": 35,
-            "nameForURL": "goga-bitadze",
-            "imageVersion": 336,
-            "createdAt": "2018-12-28T19:24:50.957Z"
-          },
-          {
-            "competitorId": 1302,
-            "id": 76763853,
-            "athleteId": 196563,
-            "name": "Izaiyah Nelson",
-            "shortName": "I. Nelson",
-            "jerseyNumber": 25,
-            "nameForURL": "izaiyah-nelson",
-            "imageVersion": 4,
-            "createdAt": "2024-11-05T01:05:21.86Z"
-          },
-          {
-            "competitorId": 1302,
-            "id": 4755129,
-            "athleteId": 53349,
-            "name": "Jonathan Isaac",
-            "shortName": "J. Isaac",
-            "jerseyNumber": 1,
-            "nameForURL": "jonathan-isaac",
-            "imageVersion": 308,
-            "createdAt": "2017-10-03T00:12:13.03Z"
-          },
-          {
-            "competitorId": 1302,
-            "id": 75514450,
-            "athleteId": 181618,
-            "name": "Noah Penda",
-            "shortName": "N. Penda",
-            "jerseyNumber": 93,
-            "nameForURL": "noah-penda",
-            "imageVersion": 5,
-            "createdAt": "2024-09-09T19:45:52.927Z"
-          },
-          {
-            "competitorId": 1302,
-            "id": 64267525,
-            "athleteId": 108672,
-            "name": "Paolo Banchero",
-            "shortName": "P. Banchero",
-            "jerseyNumber": 5,
-            "nameForURL": "paolo-banchero",
-            "imageVersion": 322,
-            "createdAt": "2021-11-10T02:47:26.953Z"
-          }
-        ],
-        "away": [
-          {
-            "competitorId": 1327,
-            "id": 39591748,
-            "athleteId": 71550,
-            "name": "Ty Jerome",
-            "shortName": "Jerome",
-            "jerseyNumber": 2,
-            "nameForURL": "ty-jerome",
-            "imageVersion": 311,
-            "createdAt": "2019-10-09T02:27:11.053Z"
-          },
-          {
-            "competitorId": 1327,
-            "id": 56845347,
-            "athleteId": 89924,
-            "name": "Kris Murray",
-            "shortName": "K. Murray",
-            "jerseyNumber": 17,
-            "nameForURL": "kris-murray",
-            "imageVersion": 308,
-            "createdAt": "2021-03-17T09:22:43.087Z"
-          },
-          {
-            "competitorId": 1327,
-            "id": 71090938,
-            "athleteId": 148161,
-            "name": "Quinten Post",
-            "shortName": "Q. Post",
-            "jerseyNumber": 41,
-            "nameForURL": "quinten-post",
-            "imageVersion": 303,
-            "createdAt": "2023-11-11T00:03:17.47Z"
-          },
-          {
-            "competitorId": 1327,
-            "id": 67212770,
-            "athleteId": 133059,
-            "name": "Gregory Jackson",
-            "shortName": "GG Jackson",
-            "jerseyNumber": 45,
-            "nameForURL": "gregory-jackson",
-            "imageVersion": 14,
-            "createdAt": "2022-11-09T00:02:45.917Z"
-          },
-          {
-            "competitorId": 1327,
-            "id": 71385947,
-            "athleteId": 151598,
-            "name": "Karim Lopez",
-            "shortName": "K. Lopez",
-            "jerseyNumber": 35,
-            "nameForURL": "karim-lopez",
-            "imageVersion": 8,
-            "createdAt": "2024-01-30T19:32:43.087Z"
-          },
-          {
-            "competitorId": 1327,
-            "id": 71072651,
-            "athleteId": 147571,
-            "name": "Richie Saunders",
-            "shortName": "R. Saunders",
-            "jerseyNumber": 5,
-            "nameForURL": "richie-saunders",
-            "imageVersion": 9,
-            "createdAt": "2023-11-07T03:12:17.37Z"
-          }
-        ]
-      },
+      "lineups": {},
       "members": [
         {
           "competitorId": 1302,
@@ -326,6 +188,635 @@
           "createdAt": "2023-11-07T03:12:17.37Z"
         }
       ],
+      "home_competitor": {
+        "id": 1302,
+        "name": "Orlando Magic",
+        "record": {
+          "loses": 15,
+          "wins": 17
+        }
+      },
+      "away_competitor": {
+        "id": 1327,
+        "name": "Memphis Grizzlies",
+        "record": {
+          "loses": 13,
+          "wins": 22
+        }
+      },
+      "standings": {
+        "title": "NBA",
+        "headers": [
+          {
+            "key": "gamesWon",
+            "name": "W",
+            "isMajor": true
+          },
+          {
+            "key": "gamesLost",
+            "name": "L",
+            "isMajor": true
+          },
+          {
+            "key": "pct",
+            "name": "PCT",
+            "isMajor": true
+          },
+          {
+            "key": "gamesBehind",
+            "name": "GB",
+            "isMajor": true
+          },
+          {
+            "key": "homeRecord",
+            "name": "Home",
+            "isMajor": false
+          },
+          {
+            "key": "awayRecord",
+            "name": "Away",
+            "isMajor": false
+          },
+          {
+            "key": "groupRecord",
+            "name": "DIV",
+            "isMajor": false
+          },
+          {
+            "key": "fatherGroupRecord",
+            "name": "CONF",
+            "isMajor": false
+          },
+          {
+            "key": "ppg",
+            "name": "PPG",
+            "isMajor": false
+          },
+          {
+            "key": "oppg",
+            "name": "OPPG",
+            "isMajor": false
+          },
+          {
+            "key": "diff",
+            "name": "DIFF",
+            "isMajor": false
+          },
+          {
+            "key": "lastX",
+            "name": "L 10",
+            "isMajor": false
+          },
+          {
+            "key": "formattedStrike",
+            "name": "STRK",
+            "isMajor": false
+          },
+          {
+            "key": "nextMatch",
+            "name": "Next",
+            "isMajor": false
+          }
+        ],
+        "rows": [
+          {
+            "pos": 1,
+            "team": "Boston Celtics",
+            "teamId": 1300,
+            "played": 33,
+            "won": 25,
+            "drawn": 0,
+            "lost": 8,
+            "gd": 348.0,
+            "points": 58.0
+          },
+          {
+            "pos": 2,
+            "team": "Philadelphia 76ers",
+            "teamId": 1306,
+            "played": 34,
+            "won": 22,
+            "drawn": 0,
+            "lost": 12,
+            "gd": -2.0,
+            "points": 56.0
+          },
+          {
+            "pos": 3,
+            "team": "Detroit Pistons",
+            "teamId": 1301,
+            "played": 33,
+            "won": 20,
+            "drawn": 0,
+            "lost": 13,
+            "gd": 122.0,
+            "points": 53.0
+          },
+          {
+            "pos": 4,
+            "team": "Miami Heat",
+            "teamId": 1314,
+            "played": 33,
+            "won": 20,
+            "drawn": 0,
+            "lost": 13,
+            "gd": -16.0,
+            "points": 53.0
+          },
+          {
+            "pos": 5,
+            "team": "Atlanta Hawks",
+            "teamId": 1307,
+            "played": 32,
+            "won": 19,
+            "drawn": 0,
+            "lost": 13,
+            "gd": 42.0,
+            "points": 51.0
+          },
+          {
+            "pos": 6,
+            "team": "Orlando Magic",
+            "teamId": 1302,
+            "played": 32,
+            "won": 17,
+            "drawn": 0,
+            "lost": 15,
+            "gd": 18.0,
+            "points": 49.0
+          },
+          {
+            "pos": 7,
+            "team": "New York Knicks",
+            "teamId": 1313,
+            "played": 33,
+            "won": 17,
+            "drawn": 0,
+            "lost": 16,
+            "gd": 69.0,
+            "points": 50.0
+          },
+          {
+            "pos": 8,
+            "team": "Indiana Pacers",
+            "teamId": 1309,
+            "played": 33,
+            "won": 15,
+            "drawn": 0,
+            "lost": 18,
+            "gd": 15.0,
+            "points": 48.0
+          },
+          {
+            "pos": 9,
+            "team": "Cleveland Cavaliers",
+            "teamId": 1303,
+            "played": 33,
+            "won": 15,
+            "drawn": 0,
+            "lost": 18,
+            "gd": -42.0,
+            "points": 48.0
+          },
+          {
+            "pos": 10,
+            "team": "Charlotte Hornets",
+            "teamId": 1311,
+            "played": 32,
+            "won": 14,
+            "drawn": 0,
+            "lost": 18,
+            "gd": -79.0,
+            "points": 46.0
+          },
+          {
+            "pos": 11,
+            "team": "Toronto Raptors",
+            "teamId": 1305,
+            "played": 33,
+            "won": 14,
+            "drawn": 0,
+            "lost": 19,
+            "gd": -17.0,
+            "points": 47.0
+          },
+          {
+            "pos": 12,
+            "team": "Chicago Bulls",
+            "teamId": 1310,
+            "played": 33,
+            "won": 13,
+            "drawn": 0,
+            "lost": 20,
+            "gd": -115.0,
+            "points": 46.0
+          },
+          {
+            "pos": 13,
+            "team": "Brooklyn Nets",
+            "teamId": 1308,
+            "played": 33,
+            "won": 12,
+            "drawn": 0,
+            "lost": 21,
+            "gd": -150.0,
+            "points": 45.0
+          },
+          {
+            "pos": 14,
+            "team": "Washington Wizards",
+            "teamId": 1304,
+            "played": 34,
+            "won": 12,
+            "drawn": 0,
+            "lost": 22,
+            "gd": -213.0,
+            "points": 46.0
+          },
+          {
+            "pos": 15,
+            "team": "Milwaukee Bucks",
+            "teamId": 1312,
+            "played": 34,
+            "won": 5,
+            "drawn": 0,
+            "lost": 29,
+            "gd": -375.0,
+            "points": 39.0
+          },
+          {
+            "pos": 1,
+            "team": "San Antonio Spurs",
+            "teamId": 1316,
+            "played": 35,
+            "won": 29,
+            "drawn": 0,
+            "lost": 6,
+            "gd": 374.0,
+            "points": 64.0
+          },
+          {
+            "pos": 2,
+            "team": "Los Angeles Lakers",
+            "teamId": 1317,
+            "played": 33,
+            "won": 25,
+            "drawn": 0,
+            "lost": 8,
+            "gd": 150.0,
+            "points": 58.0
+          },
+          {
+            "pos": 3,
+            "team": "Houston Rockets",
+            "teamId": 1319,
+            "played": 33,
+            "won": 22,
+            "drawn": 0,
+            "lost": 11,
+            "gd": 240.0,
+            "points": 55.0
+          },
+          {
+            "pos": 4,
+            "team": "Minnesota Timberwolves",
+            "teamId": 1328,
+            "played": 34,
+            "won": 22,
+            "drawn": 0,
+            "lost": 12,
+            "gd": 224.0,
+            "points": 56.0
+          },
+          {
+            "pos": 5,
+            "team": "Dallas Mavericks",
+            "teamId": 1321,
+            "played": 31,
+            "won": 20,
+            "drawn": 0,
+            "lost": 11,
+            "gd": 96.0,
+            "points": 51.0
+          },
+          {
+            "pos": 6,
+            "team": "Memphis Grizzlies",
+            "teamId": 1327,
+            "played": 35,
+            "won": 22,
+            "drawn": 0,
+            "lost": 13,
+            "gd": 207.0,
+            "points": 57.0
+          },
+          {
+            "pos": 7,
+            "team": "Denver Nuggets",
+            "teamId": 1323,
+            "played": 31,
+            "won": 18,
+            "drawn": 0,
+            "lost": 13,
+            "gd": 54.0,
+            "points": 49.0
+          },
+          {
+            "pos": 8,
+            "team": "Oklahoma City Thunder",
+            "teamId": 1330,
+            "played": 33,
+            "won": 19,
+            "drawn": 0,
+            "lost": 14,
+            "gd": 108.0,
+            "points": 52.0
+          },
+          {
+            "pos": 9,
+            "team": "Portland Trail Blazers",
+            "teamId": 1324,
+            "played": 33,
+            "won": 18,
+            "drawn": 0,
+            "lost": 15,
+            "gd": 72.0,
+            "points": 51.0
+          },
+          {
+            "pos": 10,
+            "team": "Phoenix Suns",
+            "teamId": 1320,
+            "played": 33,
+            "won": 17,
+            "drawn": 0,
+            "lost": 16,
+            "gd": -46.0,
+            "points": 50.0
+          },
+          {
+            "pos": 11,
+            "team": "Golden State Warriors",
+            "teamId": 1322,
+            "played": 34,
+            "won": 17,
+            "drawn": 0,
+            "lost": 17,
+            "gd": -24.0,
+            "points": 51.0
+          },
+          {
+            "pos": 12,
+            "team": "Utah Jazz",
+            "teamId": 1318,
+            "played": 34,
+            "won": 9,
+            "drawn": 0,
+            "lost": 25,
+            "gd": -188.0,
+            "points": 43.0
+          },
+          {
+            "pos": 13,
+            "team": "New Orleans Pelicans",
+            "teamId": 1315,
+            "played": 35,
+            "won": 8,
+            "drawn": 0,
+            "lost": 27,
+            "gd": -235.0,
+            "points": 43.0
+          },
+          {
+            "pos": 14,
+            "team": "Los Angeles Clippers",
+            "teamId": 1326,
+            "played": 32,
+            "won": 6,
+            "drawn": 0,
+            "lost": 26,
+            "gd": -243.0,
+            "points": 38.0
+          },
+          {
+            "pos": 15,
+            "team": "Sacramento Kings",
+            "teamId": 1325,
+            "played": 31,
+            "won": 4,
+            "drawn": 0,
+            "lost": 27,
+            "gd": -394.0,
+            "points": 35.0
+          }
+        ]
+      },
+      "form": {
+        "home": [
+          {
+            "result": "L",
+            "opponent": "Charlotte Hornets",
+            "score": "102 - 79"
+          },
+          {
+            "result": "W",
+            "opponent": "Milwaukee Bucks",
+            "score": "113 - 92"
+          },
+          {
+            "result": "W",
+            "opponent": "Toronto Raptors",
+            "score": "94 - 84"
+          },
+          {
+            "result": "L",
+            "opponent": "Charlotte Hornets",
+            "score": "114 - 129"
+          },
+          {
+            "result": "W",
+            "opponent": "Sacramento Kings",
+            "score": "136 - 103"
+          }
+        ],
+        "away": [
+          {
+            "result": "L",
+            "opponent": "San Antonio Spurs",
+            "score": "104 - 123"
+          },
+          {
+            "result": "L",
+            "opponent": "Los Angeles Lakers",
+            "score": "110 - 98"
+          },
+          {
+            "result": "W",
+            "opponent": "Los Angeles Clippers",
+            "score": "100 - 122"
+          },
+          {
+            "result": "W",
+            "opponent": "Toronto Raptors",
+            "score": "141 - 104"
+          },
+          {
+            "result": "W",
+            "opponent": "New Orleans Pelicans",
+            "score": "90 - 102"
+          }
+        ]
+      },
+      "last_lineups": {
+        "home": [
+          {
+            "name": "Desmond Bane",
+            "jerseyNumber": 3,
+            "starter": true,
+            "competitorId": 1302
+          },
+          {
+            "name": "Jalen Suggs",
+            "jerseyNumber": 4,
+            "starter": true,
+            "competitorId": 1302
+          },
+          {
+            "name": "Nikola Vucevic",
+            "jerseyNumber": 9,
+            "starter": true,
+            "competitorId": 1302
+          },
+          {
+            "name": "Wendell Carter Jr.",
+            "jerseyNumber": 34,
+            "starter": true,
+            "competitorId": 1302
+          },
+          {
+            "name": "Tristan da Silva",
+            "jerseyNumber": 23,
+            "starter": true,
+            "competitorId": 1302
+          },
+          {
+            "name": "Anthony Black",
+            "jerseyNumber": 0,
+            "starter": false,
+            "competitorId": 1302
+          },
+          {
+            "name": "Jase Richardson",
+            "jerseyNumber": 11,
+            "starter": false,
+            "competitorId": 1302
+          },
+          {
+            "name": "Jevon Carter",
+            "jerseyNumber": 2,
+            "starter": false,
+            "competitorId": 1302
+          },
+          {
+            "name": "Jamal Cain",
+            "jerseyNumber": 8,
+            "starter": false,
+            "competitorId": 1302
+          },
+          {
+            "name": "Colin Castleton",
+            "jerseyNumber": 14,
+            "starter": false,
+            "competitorId": 1302
+          },
+          {
+            "name": "Kevin Porter Jr.",
+            "jerseyNumber": 7,
+            "starter": false,
+            "competitorId": 1302
+          },
+          {
+            "name": "Alex Morales",
+            "jerseyNumber": 30,
+            "starter": false,
+            "competitorId": 1302
+          }
+        ],
+        "away": [
+          {
+            "name": "Zach Edey",
+            "jerseyNumber": 14,
+            "starter": true,
+            "competitorId": 1327
+          },
+          {
+            "name": "Cam Spencer",
+            "jerseyNumber": 24,
+            "starter": true,
+            "competitorId": 1327
+          },
+          {
+            "name": "Cedric Coward",
+            "jerseyNumber": 23,
+            "starter": true,
+            "competitorId": 1327
+          },
+          {
+            "name": "Cameron Boozer",
+            "jerseyNumber": 27,
+            "starter": true,
+            "competitorId": 1327
+          },
+          {
+            "name": "Jaylen Wells",
+            "jerseyNumber": 0,
+            "starter": true,
+            "competitorId": 1327
+          },
+          {
+            "name": "Olivier-Maxence Prosper",
+            "jerseyNumber": 18,
+            "starter": false,
+            "competitorId": 1327
+          },
+          {
+            "name": "Jerami Grant",
+            "jerseyNumber": 3,
+            "starter": false,
+            "competitorId": 1327
+          },
+          {
+            "name": "Isaiah Stewart",
+            "jerseyNumber": 28,
+            "starter": false,
+            "competitorId": 1327
+          },
+          {
+            "name": "Kris Murray",
+            "jerseyNumber": 17,
+            "starter": false,
+            "competitorId": 1327
+          },
+          {
+            "name": "Javon Small",
+            "jerseyNumber": 10,
+            "starter": false,
+            "competitorId": 1327
+          },
+          {
+            "name": "Scotty Pippen Jr.",
+            "jerseyNumber": 1,
+            "starter": false,
+            "competitorId": 1327
+          },
+          {
+            "name": "Taylor Hendricks",
+            "jerseyNumber": 22,
+            "starter": false,
+            "competitorId": 1327
+          }
+        ]
+      },
       "venue": {
         "id": 0,
         "name": "Kia Center",

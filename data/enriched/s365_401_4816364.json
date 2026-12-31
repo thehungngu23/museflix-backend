@@ -5,64 +5,905 @@
   "away": "Goyang Orions",
   "sources": {
     "fotmob": null,
-    "sofascore": null,
     "scores365": {
       "game_id": 4816364,
       "competition_id": 401,
       "competition": "South Korea, Korean Basketball League - Regular Season",
-      "status": "Scheduled",
+      "status": "Q4",
       "scores": {
-        "home": -1.0,
-        "away": -1.0,
+        "home": 79.0,
+        "away": 79.0,
         "stages": [
           {
             "id": 16,
             "name": "Q1",
             "shortName": "Q1",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 20.0,
+            "awayCompetitorScore": 27.0,
+            "isEnded": true
           },
           {
             "id": 17,
             "name": "Q2",
             "shortName": "Q2",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 25.0,
+            "awayCompetitorScore": 25.0,
+            "isEnded": true
           },
           {
             "id": 18,
             "name": "Q3",
             "shortName": "Q3",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 27.0,
+            "awayCompetitorScore": 15.0,
+            "isEnded": true
           },
           {
             "id": 19,
             "name": "Q4",
             "shortName": "Q4",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 7.0,
+            "awayCompetitorScore": 12.0,
+            "isLive": true
           },
           {
             "id": 22,
             "name": "Current Score",
             "shortName": "Score",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0,
-            "isCurrent": true
+            "homeCompetitorScore": 79.0,
+            "awayCompetitorScore": 79.0,
+            "isCurrent": true,
+            "isLive": true
           }
         ]
       },
-      "statistics": [],
-      "lineups": {},
-      "members": [],
+      "statistics": [
+        {
+          "id": 5,
+          "name": "Field Goals",
+          "competitorId": 6852,
+          "categoryId": 1,
+          "categoryName": "General",
+          "isMajor": true,
+          "value": "25/64 (39.1%)",
+          "valuePercentage": 0.45,
+          "categoryOrder": 33,
+          "order": 1,
+          "markedTeam": 2
+        },
+        {
+          "id": 9,
+          "name": "3 Pointers",
+          "competitorId": 6852,
+          "categoryId": 1,
+          "categoryName": "General",
+          "isMajor": true,
+          "value": "8/32 (25%)",
+          "valuePercentage": 0.41,
+          "categoryOrder": 33,
+          "order": 2,
+          "markedTeam": 2
+        },
+        {
+          "id": 13,
+          "name": "Free Throws",
+          "competitorId": 6852,
+          "categoryId": 1,
+          "categoryName": "General",
+          "isMajor": true,
+          "value": "21/24 (87.5%)",
+          "valuePercentage": 0.55,
+          "categoryOrder": 33,
+          "order": 3,
+          "markedTeam": 1
+        },
+        {
+          "id": 18,
+          "name": "Assists",
+          "competitorId": 6852,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "13",
+          "valuePercentage": 0.39,
+          "categoryOrder": 33,
+          "order": 4,
+          "markedTeam": 2
+        },
+        {
+          "id": 17,
+          "name": "Rebounds",
+          "competitorId": 6852,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "40",
+          "valuePercentage": 0.58,
+          "categoryOrder": 33,
+          "order": 5,
+          "markedTeam": 1
+        },
+        {
+          "id": 15,
+          "name": "Off. Rebounds",
+          "competitorId": 6852,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "17",
+          "valuePercentage": 0.74,
+          "categoryOrder": 33,
+          "order": 6,
+          "markedTeam": 1
+        },
+        {
+          "id": 16,
+          "name": "Def. Rebounds",
+          "competitorId": 6852,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "23",
+          "valuePercentage": 0.5,
+          "categoryOrder": 33,
+          "order": 7
+        },
+        {
+          "id": 19,
+          "name": "Steals",
+          "competitorId": 6852,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "4",
+          "valuePercentage": 0.36,
+          "categoryOrder": 33,
+          "order": 8,
+          "markedTeam": 2
+        },
+        {
+          "id": 21,
+          "name": "Blocks",
+          "competitorId": 6852,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "4",
+          "valuePercentage": 0.5,
+          "categoryOrder": 33,
+          "order": 9
+        },
+        {
+          "id": 20,
+          "name": "Turnovers",
+          "competitorId": 6852,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "12",
+          "valuePercentage": 0.57,
+          "categoryOrder": 33,
+          "order": 10,
+          "markedTeam": 2
+        },
+        {
+          "id": 22,
+          "name": "Personal Fouls",
+          "competitorId": 6852,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "20",
+          "valuePercentage": 0.44,
+          "categoryOrder": 33,
+          "order": 14,
+          "markedTeam": 1
+        },
+        {
+          "id": 5,
+          "name": "Field Goals",
+          "competitorId": 6853,
+          "categoryId": 1,
+          "categoryName": "General",
+          "isMajor": true,
+          "value": "29/60 (48.3%)",
+          "valuePercentage": 0.55,
+          "categoryOrder": 33,
+          "order": 1,
+          "markedTeam": 2
+        },
+        {
+          "id": 9,
+          "name": "3 Pointers",
+          "competitorId": 6853,
+          "categoryId": 1,
+          "categoryName": "General",
+          "isMajor": true,
+          "value": "9/25 (36%)",
+          "valuePercentage": 0.59,
+          "categoryOrder": 33,
+          "order": 2,
+          "markedTeam": 2
+        },
+        {
+          "id": 13,
+          "name": "Free Throws",
+          "competitorId": 6853,
+          "categoryId": 1,
+          "categoryName": "General",
+          "isMajor": true,
+          "value": "12/17 (70.6%)",
+          "valuePercentage": 0.45,
+          "categoryOrder": 33,
+          "order": 3,
+          "markedTeam": 1
+        },
+        {
+          "id": 18,
+          "name": "Assists",
+          "competitorId": 6853,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "20",
+          "valuePercentage": 0.61,
+          "categoryOrder": 33,
+          "order": 4,
+          "markedTeam": 2
+        },
+        {
+          "id": 17,
+          "name": "Rebounds",
+          "competitorId": 6853,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "29",
+          "valuePercentage": 0.42,
+          "categoryOrder": 33,
+          "order": 5,
+          "markedTeam": 1
+        },
+        {
+          "id": 15,
+          "name": "Off. Rebounds",
+          "competitorId": 6853,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "6",
+          "valuePercentage": 0.26,
+          "categoryOrder": 33,
+          "order": 6,
+          "markedTeam": 1
+        },
+        {
+          "id": 16,
+          "name": "Def. Rebounds",
+          "competitorId": 6853,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "23",
+          "valuePercentage": 0.5,
+          "categoryOrder": 33,
+          "order": 7
+        },
+        {
+          "id": 19,
+          "name": "Steals",
+          "competitorId": 6853,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "7",
+          "valuePercentage": 0.64,
+          "categoryOrder": 33,
+          "order": 8,
+          "markedTeam": 2
+        },
+        {
+          "id": 21,
+          "name": "Blocks",
+          "competitorId": 6853,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "4",
+          "valuePercentage": 0.5,
+          "categoryOrder": 33,
+          "order": 9
+        },
+        {
+          "id": 20,
+          "name": "Turnovers",
+          "competitorId": 6853,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "9",
+          "valuePercentage": 0.43,
+          "categoryOrder": 33,
+          "order": 10,
+          "markedTeam": 2
+        },
+        {
+          "id": 22,
+          "name": "Personal Fouls",
+          "competitorId": 6853,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "25",
+          "valuePercentage": 0.56,
+          "categoryOrder": 33,
+          "order": 14,
+          "markedTeam": 1
+        }
+      ],
+      "lineups": {
+        "home": [
+          {
+            "name": "Seonhyung Kim",
+            "jerseyNumber": 5,
+            "starter": true,
+            "competitorId": 6852
+          },
+          {
+            "name": "Ha Yungi",
+            "jerseyNumber": 0,
+            "starter": true,
+            "competitorId": 6852
+          },
+          {
+            "name": "Moon Jeonghyeon",
+            "jerseyNumber": 12,
+            "starter": true,
+            "competitorId": 6852
+          },
+          {
+            "name": "Paris Bass",
+            "jerseyNumber": 35,
+            "starter": true,
+            "competitorId": 6852
+          },
+          {
+            "name": "Lee Donggeun",
+            "jerseyNumber": 18,
+            "starter": true,
+            "competitorId": 6852
+          },
+          {
+            "name": "Jung Changyoung",
+            "jerseyNumber": 7,
+            "starter": false,
+            "competitorId": 6852
+          },
+          {
+            "name": "Seo Minsu",
+            "jerseyNumber": 34,
+            "starter": false,
+            "competitorId": 6852
+          },
+          {
+            "name": "Seonghyun Jeon",
+            "jerseyNumber": 23,
+            "starter": false,
+            "competitorId": 6852
+          },
+          {
+            "name": "Junhwan Kim",
+            "jerseyNumber": 17,
+            "starter": false,
+            "competitorId": 6852
+          },
+          {
+            "name": "Miguel Oczon",
+            "jerseyNumber": 8,
+            "starter": false,
+            "competitorId": 6852
+          },
+          {
+            "name": "Kang Sungwook",
+            "jerseyNumber": 77,
+            "starter": false,
+            "competitorId": 6852
+          },
+          {
+            "name": "Trey Porter",
+            "jerseyNumber": 22,
+            "starter": false,
+            "competitorId": 6852
+          }
+        ],
+        "away": [
+          {
+            "name": "Choi Seungwook",
+            "jerseyNumber": 77,
+            "starter": true,
+            "competitorId": 6853
+          },
+          {
+            "name": "Jeonghyeon Lee",
+            "jerseyNumber": 6,
+            "starter": true,
+            "competitorId": 6853
+          },
+          {
+            "name": "Johnny O'Bryant III",
+            "jerseyNumber": 0,
+            "starter": true,
+            "competitorId": 6853
+          },
+          {
+            "name": "Kevin Quiambao",
+            "jerseyNumber": 28,
+            "starter": true,
+            "competitorId": 6853
+          },
+          {
+            "name": "Kang Jihoon",
+            "jerseyNumber": 12,
+            "starter": true,
+            "competitorId": 6853
+          },
+          {
+            "name": "Jeong Heejae",
+            "jerseyNumber": 9,
+            "starter": false,
+            "competitorId": 6853
+          },
+          {
+            "name": "Lim Dongseop",
+            "jerseyNumber": 13,
+            "starter": false,
+            "competitorId": 6853
+          },
+          {
+            "name": "Jo Seokho",
+            "jerseyNumber": 1,
+            "starter": false,
+            "competitorId": 6853
+          },
+          {
+            "name": "Jongha Park",
+            "jerseyNumber": 3,
+            "starter": false,
+            "competitorId": 6853
+          },
+          {
+            "name": "Lee Geunjun",
+            "jerseyNumber": 14,
+            "starter": false,
+            "competitorId": 6853
+          },
+          {
+            "name": "Sunghee Woo",
+            "jerseyNumber": 21,
+            "starter": false,
+            "competitorId": 6853
+          },
+          {
+            "name": "Nysier Brooks",
+            "jerseyNumber": 0,
+            "starter": false,
+            "competitorId": 6853
+          }
+        ]
+      },
+      "members": [
+        {
+          "competitorId": 6852,
+          "id": 83571680,
+          "name": "Seonhyung Kim",
+          "shortName": "Kim",
+          "jerseyNumber": 5,
+          "nameForURL": "seonhyung-kim"
+        },
+        {
+          "competitorId": 6852,
+          "id": 79520571,
+          "name": "Ha Yungi",
+          "shortName": "Yungi",
+          "jerseyNumber": 0,
+          "nameForURL": "ha-yungi"
+        },
+        {
+          "competitorId": 6852,
+          "id": 79520567,
+          "name": "Moon Jeonghyeon",
+          "shortName": "Jeonghyeon",
+          "jerseyNumber": 12,
+          "nameForURL": "moon-jeonghyeon"
+        },
+        {
+          "competitorId": 6852,
+          "id": 79520569,
+          "name": "Paris Bass",
+          "shortName": "Bass",
+          "jerseyNumber": 35,
+          "nameForURL": "paris-bass"
+        },
+        {
+          "competitorId": 6852,
+          "id": 83593545,
+          "name": "Lee Donggeun",
+          "shortName": "Donggeun",
+          "jerseyNumber": 18,
+          "nameForURL": "lee-donggeun"
+        },
+        {
+          "competitorId": 6852,
+          "id": 79520566,
+          "name": "Jung Changyoung",
+          "shortName": "Changyoung",
+          "jerseyNumber": 7,
+          "nameForURL": "jung-changyoung"
+        },
+        {
+          "competitorId": 6852,
+          "id": 79520577,
+          "name": "Seo Minsu",
+          "shortName": "Minsu",
+          "jerseyNumber": 34,
+          "nameForURL": "seo-minsu"
+        },
+        {
+          "competitorId": 6852,
+          "id": 79520576,
+          "name": "Seonghyun Jeon",
+          "shortName": "Jeon",
+          "jerseyNumber": 23,
+          "nameForURL": "seonghyun-jeon"
+        },
+        {
+          "competitorId": 6852,
+          "id": 79755242,
+          "name": "Junhwan Kim",
+          "shortName": "Kim",
+          "jerseyNumber": 17,
+          "nameForURL": "junhwan-kim"
+        },
+        {
+          "competitorId": 6852,
+          "id": 79520573,
+          "name": "Miguel Oczon",
+          "shortName": "Oczon",
+          "jerseyNumber": 8,
+          "nameForURL": "miguel-oczon"
+        },
+        {
+          "competitorId": 6852,
+          "id": 79520570,
+          "name": "Kang Sungwook",
+          "shortName": "Sungwook",
+          "jerseyNumber": 77,
+          "nameForURL": "kang-sungwook"
+        },
+        {
+          "competitorId": 6852,
+          "id": 79520575,
+          "name": "Trey Porter",
+          "shortName": "Porter",
+          "jerseyNumber": 22,
+          "nameForURL": "trey-porter"
+        },
+        {
+          "competitorId": 6853,
+          "id": 79499750,
+          "name": "Choi Seungwook",
+          "shortName": "Seungwook",
+          "jerseyNumber": 77,
+          "nameForURL": "choi-seungwook"
+        },
+        {
+          "competitorId": 6853,
+          "id": 79499741,
+          "name": "Jeonghyeon Lee",
+          "shortName": "Lee",
+          "jerseyNumber": 6,
+          "nameForURL": "jeonghyeon-lee"
+        },
+        {
+          "competitorId": 6853,
+          "id": 79499744,
+          "name": "Johnny O'Bryant III",
+          "shortName": "III",
+          "jerseyNumber": 0,
+          "nameForURL": "johnny-o'bryant-iii"
+        },
+        {
+          "competitorId": 6853,
+          "id": 74803116,
+          "athleteId": 172632,
+          "name": "Kevin Quiambao",
+          "shortName": "Karl Quiambao",
+          "jerseyNumber": 28,
+          "nameForURL": "kevin-quiambao",
+          "imageVersion": 1,
+          "createdAt": "2024-07-02T18:06:36.86Z"
+        },
+        {
+          "competitorId": 6853,
+          "id": 79584021,
+          "name": "Kang Jihoon",
+          "shortName": "Jihoon",
+          "jerseyNumber": 12,
+          "nameForURL": "kang-jihoon"
+        },
+        {
+          "competitorId": 6853,
+          "id": 79499742,
+          "name": "Jeong Heejae",
+          "shortName": "Heejae",
+          "jerseyNumber": 9,
+          "nameForURL": "jeong-heejae"
+        },
+        {
+          "competitorId": 6853,
+          "id": 79499745,
+          "name": "Lim Dongseop",
+          "shortName": "Dongseop",
+          "jerseyNumber": 13,
+          "nameForURL": "lim-dongseop"
+        },
+        {
+          "competitorId": 6853,
+          "id": 79911829,
+          "name": "Jo Seokho",
+          "shortName": "Seokho",
+          "jerseyNumber": 1,
+          "nameForURL": "jo-seokho"
+        },
+        {
+          "competitorId": 6853,
+          "id": 81363403,
+          "name": "Jongha Park",
+          "shortName": "Park",
+          "jerseyNumber": 3,
+          "nameForURL": "jongha-park"
+        },
+        {
+          "competitorId": 6853,
+          "id": 79499746,
+          "name": "Lee Geunjun",
+          "shortName": "Geunjun",
+          "jerseyNumber": 14,
+          "nameForURL": "lee-geunjun"
+        },
+        {
+          "competitorId": 6853,
+          "id": 82751501,
+          "name": "Sunghee Woo",
+          "shortName": "Woo",
+          "jerseyNumber": 21,
+          "nameForURL": "sunghee-woo"
+        },
+        {
+          "competitorId": 6853,
+          "id": 85827356,
+          "name": "Nysier Brooks",
+          "shortName": "Brooks",
+          "jerseyNumber": 0,
+          "nameForURL": "nysier-brooks"
+        }
+      ],
+      "home_competitor": {
+        "id": 6852,
+        "name": "Busan KT Sonicboom",
+        "record": {
+          "loses": 14,
+          "wins": 11
+        }
+      },
+      "away_competitor": {
+        "id": 6853,
+        "name": "Goyang Orions",
+        "record": {
+          "loses": 12,
+          "wins": 12
+        }
+      },
+      "standings": {
+        "title": "Korean Basketball League - Regular Season",
+        "headers": [
+          {
+            "key": "gamePlayed",
+            "name": "P",
+            "isMajor": true
+          },
+          {
+            "key": "gamesWon",
+            "name": "W",
+            "isMajor": true
+          },
+          {
+            "key": "gamesLost",
+            "name": "L",
+            "isMajor": true
+          },
+          {
+            "key": "pct",
+            "name": "PCT",
+            "isMajor": true
+          },
+          {
+            "key": "ratio",
+            "name": "+/-",
+            "isMajor": false
+          },
+          {
+            "key": "recentForm",
+            "name": "Form",
+            "isMajor": false
+          },
+          {
+            "key": "nextMatch",
+            "name": "Next",
+            "isMajor": false
+          }
+        ],
+        "rows": [
+          {
+            "pos": 1,
+            "team": "Anyang KGC",
+            "teamId": 10727,
+            "played": 26,
+            "won": 18,
+            "drawn": 0,
+            "lost": 8,
+            "gd": 116.0,
+            "points": 0.0
+          },
+          {
+            "pos": 2,
+            "team": "Seoul Samsung Thunders",
+            "teamId": 6855,
+            "played": 25,
+            "won": 16,
+            "drawn": 0,
+            "lost": 9,
+            "gd": -3.0,
+            "points": 0.0
+          },
+          {
+            "pos": 3,
+            "team": "Incheon Elephants",
+            "teamId": 10715,
+            "played": 24,
+            "won": 14,
+            "drawn": 0,
+            "lost": 10,
+            "gd": 70.0,
+            "points": 0.0
+          },
+          {
+            "pos": 4,
+            "team": "SK Knights",
+            "teamId": 6774,
+            "played": 23,
+            "won": 12,
+            "drawn": 0,
+            "lost": 11,
+            "gd": -9.0,
+            "points": 0.0
+          },
+          {
+            "pos": 5,
+            "team": "LG Sakers",
+            "teamId": 6773,
+            "played": 26,
+            "won": 13,
+            "drawn": 0,
+            "lost": 13,
+            "gd": 22.0,
+            "points": 0.0
+          },
+          {
+            "pos": 6,
+            "team": "Goyang Orions",
+            "teamId": 6853,
+            "played": 25,
+            "won": 12,
+            "drawn": 0,
+            "lost": 12,
+            "gd": 11.0,
+            "points": 1.0
+          },
+          {
+            "pos": 7,
+            "team": "Dongbu Promy",
+            "teamId": 6776,
+            "played": 25,
+            "won": 11,
+            "drawn": 0,
+            "lost": 14,
+            "gd": -36.0,
+            "points": 0.0
+          },
+          {
+            "pos": 8,
+            "team": "Busan KT Sonicboom",
+            "teamId": 6852,
+            "played": 26,
+            "won": 11,
+            "drawn": 0,
+            "lost": 14,
+            "gd": 8.0,
+            "points": 1.0
+          },
+          {
+            "pos": 9,
+            "team": "KCC Egis",
+            "teamId": 6850,
+            "played": 26,
+            "won": 11,
+            "drawn": 0,
+            "lost": 15,
+            "gd": -55.0,
+            "points": 0.0
+          },
+          {
+            "pos": 10,
+            "team": "Mobis Phoebus",
+            "teamId": 6775,
+            "played": 26,
+            "won": 7,
+            "drawn": 0,
+            "lost": 19,
+            "gd": -124.0,
+            "points": 0.0
+          }
+        ]
+      },
+      "form": {
+        "home": [
+          {
+            "result": "W",
+            "opponent": "Dongbu Promy",
+            "score": "75 - 104"
+          },
+          {
+            "result": "W",
+            "opponent": "KCC Egis",
+            "score": "87 - 78"
+          },
+          {
+            "result": "L",
+            "opponent": "Anyang KGC",
+            "score": "70 - 85"
+          },
+          {
+            "result": "L",
+            "opponent": "Seoul Samsung Thunders",
+            "score": "82 - 76"
+          },
+          {
+            "result": "L",
+            "opponent": "LG Sakers",
+            "score": "90 - 101"
+          }
+        ],
+        "away": [
+          {
+            "result": "W",
+            "opponent": "LG Sakers",
+            "score": "66 - 80"
+          },
+          {
+            "result": "W",
+            "opponent": "Mobis Phoebus",
+            "score": "80 - 73"
+          },
+          {
+            "result": "W",
+            "opponent": "Incheon Elephants",
+            "score": "105 - 99"
+          },
+          {
+            "result": "L",
+            "opponent": "SK Knights",
+            "score": "69 - 72"
+          },
+          {
+            "result": "W",
+            "opponent": "Seoul Samsung Thunders",
+            "score": "71 - 79"
+          }
+        ]
+      },
+      "last_lineups": null,
       "venue": {
         "id": 0,
         "name": "Suwon KT Sonicboom Arena",
         "shortName": "suwon-kt-sonicboom-arena"
       },
-      "has_stats": false,
-      "has_lineups": false
+      "has_stats": true,
+      "has_lineups": true
     }
   }
 }

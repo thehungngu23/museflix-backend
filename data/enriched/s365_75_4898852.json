@@ -5,22 +5,22 @@
   "away": "Estrela da Amadora",
   "sources": {
     "fotmob": null,
-    "sofascore": null,
     "scores365": {
       "game_id": 4898852,
       "competition_id": 75,
       "competition": "Portugal, Taça de Portugal - 5th Round",
-      "status": "Scheduled",
+      "status": "Halftime",
       "scores": {
-        "home": -1.0,
-        "away": -1.0,
+        "home": 0.0,
+        "away": 0.0,
         "stages": [
           {
             "id": 7,
             "name": "Halftime",
             "shortName": "HT",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 0.0,
+            "awayCompetitorScore": 0.0,
+            "isLive": true
           },
           {
             "id": 9,
@@ -33,84 +33,988 @@
             "id": 1,
             "name": "Current",
             "shortName": "Current",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0,
-            "isCurrent": true
+            "homeCompetitorScore": 0.0,
+            "awayCompetitorScore": 0.0,
+            "isCurrent": true,
+            "isLive": true
           }
         ]
       },
-      "statistics": [],
+      "statistics": [
+        {
+          "id": 10,
+          "name": "Possession",
+          "competitorId": 14291,
+          "isMajor": true,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "isPrimary": true,
+          "order": 0,
+          "isTop": true
+        },
+        {
+          "id": 3,
+          "name": "Total Shots",
+          "competitorId": 14291,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "isMajor": true,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 1,
+          "order": 2,
+          "isTop": true
+        },
+        {
+          "id": 4,
+          "name": "Shots On Target",
+          "competitorId": 14291,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "isMajor": true,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 1,
+          "order": 3,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Corners",
+          "competitorId": 14291,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "order": 5,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Offsides",
+          "competitorId": 14291,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "order": 7,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Red Cards",
+          "competitorId": 14291,
+          "categoryId": 50,
+          "categoryName": "Discipline",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 5,
+          "order": 9,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Attacks",
+          "competitorId": 14291,
+          "value": "38",
+          "valuePercentage": 0.51,
+          "order": 10,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 5,
+          "name": "Shots Off Target",
+          "competitorId": 14291,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 1,
+          "order": 11
+        },
+        {
+          "id": 6,
+          "name": "Shots Blocked",
+          "competitorId": 14291,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 1,
+          "order": 12
+        },
+        {
+          "id": 25,
+          "name": "Hit Woodwork",
+          "competitorId": 14291,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 1,
+          "order": 13
+        },
+        {
+          "id": 13,
+          "name": "Free Kicks",
+          "competitorId": 14291,
+          "value": "7",
+          "valuePercentage": 0.64,
+          "order": 15
+        },
+        {
+          "id": 21,
+          "name": "Total Passes",
+          "competitorId": 14291,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "order": 16
+        },
+        {
+          "id": 15,
+          "name": "Throw-Ins",
+          "competitorId": 14291,
+          "categoryId": 47,
+          "categoryName": "Passes",
+          "value": "16",
+          "valuePercentage": 0.43,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 2
+        },
+        {
+          "id": 14,
+          "name": "Goal Kicks",
+          "competitorId": 14291,
+          "categoryId": 47,
+          "categoryName": "Passes",
+          "value": "3",
+          "valuePercentage": 0.5,
+          "categoryOrder": 2,
+          "order": 42
+        },
+        {
+          "id": 23,
+          "name": "Goalkeeper Saves",
+          "competitorId": 14291,
+          "categoryId": 48,
+          "categoryName": "Defense",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 3,
+          "order": 52
+        },
+        {
+          "id": 12,
+          "name": "Fouls",
+          "competitorId": 14291,
+          "categoryId": 50,
+          "categoryName": "Discipline",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 5,
+          "order": 91
+        },
+        {
+          "id": 1,
+          "name": "Yellow Cards",
+          "competitorId": 14291,
+          "categoryId": 50,
+          "categoryName": "Discipline",
+          "value": "1",
+          "valuePercentage": 0.5,
+          "categoryOrder": 5,
+          "order": 92
+        },
+        {
+          "id": 10,
+          "name": "Possession",
+          "competitorId": 67143,
+          "isMajor": true,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "isPrimary": true,
+          "order": 0,
+          "isTop": true
+        },
+        {
+          "id": 3,
+          "name": "Total Shots",
+          "competitorId": 67143,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "isMajor": true,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 1,
+          "order": 2,
+          "isTop": true
+        },
+        {
+          "id": 4,
+          "name": "Shots On Target",
+          "competitorId": 67143,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "isMajor": true,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 1,
+          "order": 3,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Corners",
+          "competitorId": 67143,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "order": 5,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Offsides",
+          "competitorId": 67143,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "order": 7,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Red Cards",
+          "competitorId": 67143,
+          "categoryId": 50,
+          "categoryName": "Discipline",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 5,
+          "order": 9,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Attacks",
+          "competitorId": 67143,
+          "value": "36",
+          "valuePercentage": 0.49,
+          "order": 10,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 5,
+          "name": "Shots Off Target",
+          "competitorId": 67143,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 1,
+          "order": 11
+        },
+        {
+          "id": 6,
+          "name": "Shots Blocked",
+          "competitorId": 67143,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 1,
+          "order": 12
+        },
+        {
+          "id": 25,
+          "name": "Hit Woodwork",
+          "competitorId": 67143,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 1,
+          "order": 13
+        },
+        {
+          "id": 13,
+          "name": "Free Kicks",
+          "competitorId": 67143,
+          "value": "4",
+          "valuePercentage": 0.36,
+          "order": 15
+        },
+        {
+          "id": 21,
+          "name": "Total Passes",
+          "competitorId": 67143,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "order": 16
+        },
+        {
+          "id": 15,
+          "name": "Throw-Ins",
+          "competitorId": 67143,
+          "categoryId": 47,
+          "categoryName": "Passes",
+          "value": "21",
+          "valuePercentage": 0.57,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 2
+        },
+        {
+          "id": 14,
+          "name": "Goal Kicks",
+          "competitorId": 67143,
+          "categoryId": 47,
+          "categoryName": "Passes",
+          "value": "3",
+          "valuePercentage": 0.5,
+          "categoryOrder": 2,
+          "order": 42
+        },
+        {
+          "id": 23,
+          "name": "Goalkeeper Saves",
+          "competitorId": 67143,
+          "categoryId": 48,
+          "categoryName": "Defense",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 3,
+          "order": 52
+        },
+        {
+          "id": 12,
+          "name": "Fouls",
+          "competitorId": 67143,
+          "categoryId": 50,
+          "categoryName": "Discipline",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 5,
+          "order": 91
+        },
+        {
+          "id": 1,
+          "name": "Yellow Cards",
+          "competitorId": 67143,
+          "categoryId": 50,
+          "categoryName": "Discipline",
+          "value": "1",
+          "valuePercentage": 0.5,
+          "categoryOrder": 5,
+          "order": 92
+        }
+      ],
       "lineups": {
-        "home": [],
+        "home": [
+          {
+            "name": "Mario Rivas",
+            "jerseyNumber": 7,
+            "starter": true,
+            "competitorId": 14291
+          },
+          {
+            "name": "Tiago Ventura",
+            "jerseyNumber": 80,
+            "starter": true,
+            "competitorId": 14291
+          },
+          {
+            "name": "Armando Lopes",
+            "jerseyNumber": 15,
+            "starter": true,
+            "competitorId": 14291
+          },
+          {
+            "name": "Beni Jetour",
+            "jerseyNumber": 16,
+            "starter": true,
+            "competitorId": 14291
+          },
+          {
+            "name": "Bilal Ouacharaf",
+            "jerseyNumber": 70,
+            "starter": true,
+            "competitorId": 14291
+          },
+          {
+            "name": "Felipe Scheibig",
+            "jerseyNumber": 25,
+            "starter": true,
+            "competitorId": 14291
+          },
+          {
+            "name": "Francisco França",
+            "jerseyNumber": 77,
+            "starter": true,
+            "competitorId": 14291
+          },
+          {
+            "name": "Henrique Martins",
+            "jerseyNumber": 6,
+            "starter": true,
+            "competitorId": 14291
+          },
+          {
+            "name": "Joao Reis Pinto",
+            "jerseyNumber": 3,
+            "starter": true,
+            "competitorId": 14291
+          },
+          {
+            "name": "Martim Nunes Duarte",
+            "jerseyNumber": 96,
+            "starter": true,
+            "competitorId": 14291
+          },
+          {
+            "name": "Samuel Vivas",
+            "jerseyNumber": 22,
+            "starter": true,
+            "competitorId": 14291
+          },
+          {
+            "name": "Eduardo Esteves",
+            "jerseyNumber": 31,
+            "starter": false,
+            "competitorId": 14291
+          },
+          {
+            "name": "Rui Rampa",
+            "jerseyNumber": 24,
+            "starter": false,
+            "competitorId": 14291
+          },
+          {
+            "name": "Enrique Nieves",
+            "jerseyNumber": 85,
+            "starter": false,
+            "competitorId": 14291
+          },
+          {
+            "name": "Filipe Cruz",
+            "jerseyNumber": 17,
+            "starter": false,
+            "competitorId": 14291
+          },
+          {
+            "name": "Afonso Peixoto",
+            "jerseyNumber": 5,
+            "starter": false,
+            "competitorId": 14291
+          },
+          {
+            "name": "Frederico  Namora",
+            "jerseyNumber": 95,
+            "starter": false,
+            "competitorId": 14291
+          },
+          {
+            "name": "Michel Costa",
+            "jerseyNumber": 10,
+            "starter": false,
+            "competitorId": 14291
+          },
+          {
+            "name": "Rodrigo Ribeiro",
+            "jerseyNumber": 20,
+            "starter": false,
+            "competitorId": 14291
+          },
+          {
+            "name": "João Costa",
+            "jerseyNumber": 11,
+            "starter": false,
+            "competitorId": 14291
+          }
+        ],
         "away": [
           {
-            "competitorId": 67143,
-            "id": 63195457,
-            "athleteId": 104755,
-            "name": "Abraham Marcus",
-            "shortName": "A. Marcus",
-            "jerseyNumber": 99,
-            "nameForURL": "a.-marcus",
-            "imageVersion": 29,
-            "createdAt": "2021-09-17T18:25:32.25"
+            "name": "Bernardo Schappo",
+            "jerseyNumber": 4,
+            "starter": true,
+            "competitorId": 67143
           },
           {
-            "competitorId": 67143,
-            "id": 70794195,
-            "athleteId": 159916,
-            "name": "Max Scholze",
-            "shortName": "Scholze",
-            "jerseyNumber": 21,
-            "nameForURL": "max-scholze",
-            "imageVersion": 19,
-            "createdAt": "2023-07-21T23:34:52.843"
+            "name": "Stefan Leković",
+            "jerseyNumber": 5,
+            "starter": true,
+            "competitorId": 67143
           },
           {
-            "competitorId": 67143,
-            "id": 62445901,
-            "athleteId": 105888,
+            "name": "Kevin Höög Jansson",
+            "jerseyNumber": 6,
+            "starter": true,
+            "competitorId": 67143
+          },
+          {
+            "name": "Ianis Stoica",
+            "jerseyNumber": 10,
+            "starter": true,
+            "competitorId": 67143
+          },
+          {
+            "name": "Lovro Zvonarek",
+            "jerseyNumber": 14,
+            "starter": true,
+            "competitorId": 67143
+          },
+          {
+            "name": "Luan Patrick",
+            "jerseyNumber": 30,
+            "starter": true,
+            "competitorId": 67143
+          },
+          {
+            "name": "Leandro Antonetti",
+            "jerseyNumber": 37,
+            "starter": true,
+            "competitorId": 67143
+          },
+          {
+            "name": "Santiago Serra",
+            "jerseyNumber": 78,
+            "starter": true,
+            "competitorId": 67143
+          },
+          {
+            "name": "Bénito",
+            "jerseyNumber": 93,
+            "starter": true,
+            "competitorId": 67143
+          },
+          {
+            "name": "Diogo Pinto",
+            "jerseyNumber": 51,
+            "starter": true,
+            "competitorId": 67143
+          },
+          {
+            "name": "Lucas Mincarelli",
+            "jerseyNumber": 3,
+            "starter": true,
+            "competitorId": 67143
+          },
+          {
+            "name": "Leo Linck",
+            "jerseyNumber": 24,
+            "starter": false,
+            "competitorId": 67143
+          },
+          {
+            "name": "Atanas Chernev",
+            "jerseyNumber": 79,
+            "starter": false,
+            "competitorId": 67143
+          },
+          {
             "name": "Jefferson Encada",
-            "shortName": "Encada",
             "jerseyNumber": 17,
-            "nameForURL": "jefferson-encada",
-            "imageVersion": 29,
-            "createdAt": "2021-09-01T16:33:15.33"
+            "starter": false,
+            "competitorId": 67143
           },
           {
-            "competitorId": 67143,
-            "id": 71146983,
-            "athleteId": 148261,
-            "name": "Jeremy Arevalo",
-            "shortName": "Arevalo",
-            "jerseyNumber": 29,
-            "nameForURL": "jeremy-arevalo",
-            "imageVersion": 33,
-            "createdAt": "2023-12-07T15:50:08.527"
+            "name": "Rafa Soares",
+            "jerseyNumber": 55,
+            "starter": false,
+            "competitorId": 67143
+          },
+          {
+            "name": "Eddy Doué",
+            "jerseyNumber": 39,
+            "starter": false,
+            "competitorId": 67143
+          },
+          {
+            "name": "Tom Moustier",
+            "jerseyNumber": 28,
+            "starter": false,
+            "competitorId": 67143
+          },
+          {
+            "name": "Abraham Marcus",
+            "jerseyNumber": 99,
+            "starter": false,
+            "competitorId": 67143
+          },
+          {
+            "name": "Alisson Souza",
+            "jerseyNumber": 80,
+            "starter": false,
+            "competitorId": 67143
+          },
+          {
+            "name": "Henrique Poniewas",
+            "jerseyNumber": 72,
+            "starter": false,
+            "competitorId": 67143
           }
         ]
       },
       "members": [
         {
-          "competitorId": 67143,
-          "id": 63195457,
-          "athleteId": 104755,
-          "name": "Abraham Marcus",
-          "shortName": "A. Marcus",
-          "jerseyNumber": 99,
-          "nameForURL": "a.-marcus",
-          "imageVersion": 29,
-          "createdAt": "2021-09-17T18:25:32.25"
+          "competitorId": 14291,
+          "id": 77001705,
+          "athleteId": 219691,
+          "name": "Mario Rivas",
+          "shortName": "Rivas",
+          "jerseyNumber": 7,
+          "nameForURL": "mario-rivas",
+          "imageVersion": 5,
+          "createdAt": "2025-02-07T23:10:21.357Z"
+        },
+        {
+          "competitorId": 14291,
+          "id": 77800882,
+          "athleteId": 244301,
+          "name": "Tiago Ventura",
+          "shortName": "Tiago Silva",
+          "jerseyNumber": 80,
+          "nameForURL": "tiago-ventura",
+          "imageVersion": 3,
+          "createdAt": "2026-03-08T02:38:32.907Z"
+        },
+        {
+          "competitorId": 14291,
+          "id": 70799701,
+          "athleteId": 157370,
+          "name": "Armando Lopes",
+          "shortName": "Lopes",
+          "jerseyNumber": 15,
+          "nameForURL": "armando-lopes",
+          "imageVersion": 7,
+          "createdAt": "2023-07-23T16:02:47.96Z"
+        },
+        {
+          "competitorId": 14291,
+          "id": 77415140,
+          "athleteId": 219978,
+          "name": "Beni Jetour",
+          "shortName": "B. Jetour",
+          "jerseyNumber": 16,
+          "nameForURL": "bernabe-muafulo-tomas",
+          "imageVersion": 5,
+          "createdAt": "2025-08-27T17:26:48.78Z"
+        },
+        {
+          "competitorId": 14291,
+          "id": 59361314,
+          "athleteId": 101132,
+          "name": "Bilal Ouacharaf",
+          "shortName": "Ouacharaf",
+          "jerseyNumber": 70,
+          "nameForURL": "bilal-ouacharaf",
+          "imageVersion": 7,
+          "createdAt": "2021-05-30T18:49:20.49Z"
+        },
+        {
+          "competitorId": 14291,
+          "id": 65869779,
+          "athleteId": 131190,
+          "name": "Felipe Scheibig",
+          "shortName": "Felipe",
+          "jerseyNumber": 25,
+          "nameForURL": "l.-felipe",
+          "imageVersion": 11,
+          "createdAt": "2022-06-08T03:56:27.207Z"
+        },
+        {
+          "competitorId": 14291,
+          "id": 67616901,
+          "athleteId": 124559,
+          "name": "Francisco França",
+          "shortName": "França",
+          "jerseyNumber": 77,
+          "nameForURL": "francisco-franca",
+          "imageVersion": 3,
+          "createdAt": "2023-01-08T17:08:46.983Z"
+        },
+        {
+          "competitorId": 14291,
+          "id": 77378668,
+          "athleteId": 219687,
+          "name": "Henrique Martins",
+          "shortName": "H. Martins",
+          "jerseyNumber": 6,
+          "nameForURL": "henrique-martins",
+          "imageVersion": 5,
+          "createdAt": "2025-08-10T13:51:17.973Z"
+        },
+        {
+          "competitorId": 14291,
+          "id": 68014457,
+          "athleteId": 157291,
+          "name": "Joao Reis Pinto",
+          "shortName": "João Reis",
+          "jerseyNumber": 3,
+          "nameForURL": "joao-reis-pinto",
+          "imageVersion": 11,
+          "createdAt": "2023-05-18T00:53:26.31Z"
+        },
+        {
+          "competitorId": 14291,
+          "id": 79606188,
+          "athleteId": 251298,
+          "name": "Martim Nunes Duarte",
+          "shortName": "Duarte",
+          "jerseyNumber": 96,
+          "nameForURL": "martim-nunes-duarte",
+          "imageVersion": 1,
+          "createdAt": "2026-10-12T16:15:37.95Z"
+        },
+        {
+          "competitorId": 14291,
+          "id": 78663003,
+          "athleteId": 244297,
+          "name": "Samuel Vivas",
+          "shortName": "Samuel",
+          "jerseyNumber": 22,
+          "nameForURL": "samuel-vivas",
+          "imageVersion": 3,
+          "createdAt": "2026-08-09T14:08:35.35Z"
+        },
+        {
+          "competitorId": 14291,
+          "id": 78663342,
+          "athleteId": 244302,
+          "name": "Eduardo Esteves",
+          "shortName": "Esteves",
+          "jerseyNumber": 31,
+          "nameForURL": "eduardo-esteves",
+          "imageVersion": 3,
+          "createdAt": "2026-08-09T14:18:38.687Z"
+        },
+        {
+          "competitorId": 14291,
+          "id": 71690925,
+          "athleteId": 189194,
+          "name": "Rui Rampa",
+          "shortName": "Rampa",
+          "jerseyNumber": 24,
+          "nameForURL": "rui-rampa",
+          "imageVersion": 9,
+          "createdAt": "2024-03-09T21:15:15.237Z"
+        },
+        {
+          "competitorId": 14291,
+          "id": 75514592,
+          "athleteId": 181642,
+          "name": "Enrique Nieves",
+          "shortName": "Nieves",
+          "jerseyNumber": 85,
+          "nameForURL": "enrique-nieves",
+          "imageVersion": 4,
+          "createdAt": "2024-09-09T23:21:02.923Z"
+        },
+        {
+          "competitorId": 14291,
+          "id": 75419087,
+          "athleteId": 178142,
+          "name": "Filipe Cruz",
+          "shortName": "Cruz",
+          "jerseyNumber": 17,
+          "nameForURL": "filipe-cruz",
+          "imageVersion": 11,
+          "createdAt": "2024-08-08T20:44:33.24Z"
+        },
+        {
+          "competitorId": 14291,
+          "id": 77391413,
+          "athleteId": 219196,
+          "name": "Afonso Peixoto",
+          "shortName": "A. Peixoto",
+          "jerseyNumber": 5,
+          "nameForURL": "afonso-peixoto",
+          "imageVersion": 5,
+          "createdAt": "2025-08-17T09:31:09.527Z"
+        },
+        {
+          "competitorId": 14291,
+          "id": 70781441,
+          "athleteId": 136281,
+          "name": "Frederico  Namora",
+          "shortName": "F. Namora",
+          "jerseyNumber": 95,
+          "nameForURL": "frederico-namora",
+          "imageVersion": 35,
+          "createdAt": "2023-07-15T17:09:56.273Z"
+        },
+        {
+          "competitorId": 14291,
+          "id": 69852997,
+          "athleteId": 148629,
+          "name": "Michel Costa",
+          "shortName": "Costa",
+          "jerseyNumber": 10,
+          "nameForURL": "michel-costa",
+          "imageVersion": 17,
+          "createdAt": "2023-06-25T20:40:54.8Z"
+        },
+        {
+          "competitorId": 14291,
+          "id": 75514957,
+          "athleteId": 203007,
+          "name": "Rodrigo Ribeiro",
+          "shortName": "R. Ribeiro",
+          "jerseyNumber": 20,
+          "nameForURL": "rodrigo-ribeiro",
+          "imageVersion": 5,
+          "createdAt": "2024-09-10T12:38:34.36Z"
+        },
+        {
+          "competitorId": 14291,
+          "id": 73985522,
+          "athleteId": 178063,
+          "name": "João Costa",
+          "shortName": "Costa",
+          "jerseyNumber": 11,
+          "nameForURL": "joao-costa",
+          "imageVersion": 23,
+          "createdAt": "2024-06-29T15:44:35.427Z"
         },
         {
           "competitorId": 67143,
-          "id": 70794195,
-          "athleteId": 159916,
-          "name": "Max Scholze",
-          "shortName": "Scholze",
-          "jerseyNumber": 21,
-          "nameForURL": "max-scholze",
-          "imageVersion": 19,
-          "createdAt": "2023-07-21T23:34:52.843"
+          "id": 58475076,
+          "athleteId": 105936,
+          "name": "Bernardo Schappo",
+          "shortName": "Schappo",
+          "jerseyNumber": 4,
+          "nameForURL": "bernardo-schappo",
+          "imageVersion": 33,
+          "createdAt": "2021-05-03T00:24:05.71Z"
+        },
+        {
+          "competitorId": 67143,
+          "id": 65824827,
+          "athleteId": 113267,
+          "name": "Stefan Leković",
+          "shortName": "Leković",
+          "jerseyNumber": 5,
+          "nameForURL": "stefan-lekovic",
+          "imageVersion": 33,
+          "createdAt": "2022-06-01T19:23:19.21Z"
+        },
+        {
+          "competitorId": 67143,
+          "id": 70882174,
+          "athleteId": 138115,
+          "name": "Kevin Höög Jansson",
+          "shortName": "K. Höög Jansson",
+          "jerseyNumber": 6,
+          "nameForURL": "kevin-hoog-jansson",
+          "imageVersion": 7,
+          "createdAt": "2023-08-21T16:18:49.62Z"
+        },
+        {
+          "competitorId": 67143,
+          "id": 6741396,
+          "athleteId": 56071,
+          "name": "Ianis Stoica",
+          "shortName": "Stoica",
+          "jerseyNumber": 10,
+          "nameForURL": "ianis-stoica",
+          "imageVersion": 36,
+          "createdAt": "2018-02-13T10:36:26.707Z"
+        },
+        {
+          "competitorId": 67143,
+          "id": 58880750,
+          "athleteId": 97114,
+          "name": "Lovro Zvonarek",
+          "shortName": "L. Zvonarek",
+          "jerseyNumber": 14,
+          "nameForURL": "lovro-zvonarek",
+          "imageVersion": 27,
+          "createdAt": "2021-05-12T13:49:17.013Z"
+        },
+        {
+          "competitorId": 67143,
+          "id": 40742149,
+          "athleteId": 72065,
+          "name": "Luan Patrick",
+          "shortName": "Patrick",
+          "jerseyNumber": 30,
+          "nameForURL": "luan-patrick",
+          "imageVersion": 41,
+          "createdAt": "2019-10-26T19:08:55.803Z"
+        },
+        {
+          "competitorId": 67143,
+          "id": 67170074,
+          "athleteId": 122877,
+          "name": "Leandro Antonetti",
+          "shortName": "L. Antonetti",
+          "jerseyNumber": 37,
+          "nameForURL": "leandro-antonetti",
+          "imageVersion": 21,
+          "createdAt": "2022-10-30T12:03:06.527Z"
+        },
+        {
+          "competitorId": 67143,
+          "id": 77153726,
+          "athleteId": 203349,
+          "name": "Santiago Serra",
+          "shortName": "Serra",
+          "jerseyNumber": 78,
+          "nameForURL": "santiago-serra",
+          "imageVersion": 11,
+          "createdAt": "2025-05-04T12:17:24.153Z"
+        },
+        {
+          "competitorId": 67143,
+          "id": 78460765,
+          "athleteId": 243718,
+          "name": "Bénito",
+          "shortName": "Bénito",
+          "jerseyNumber": 93,
+          "nameForURL": "benito",
+          "imageVersion": 11,
+          "createdAt": "2026-08-03T14:58:53.32Z"
+        },
+        {
+          "competitorId": 67143,
+          "id": 67947671,
+          "athleteId": 131015,
+          "name": "Diogo Pinto",
+          "shortName": "Pinto",
+          "jerseyNumber": 51,
+          "nameForURL": "diogo-pinto",
+          "imageVersion": 28,
+          "createdAt": "2023-04-20T17:49:49.183Z"
+        },
+        {
+          "competitorId": 67143,
+          "id": 70861660,
+          "athleteId": 136772,
+          "name": "Lucas Mincarelli",
+          "shortName": "L. Mincarelli",
+          "jerseyNumber": 3,
+          "nameForURL": "lucas-mincarelli",
+          "imageVersion": 25,
+          "createdAt": "2023-08-13T12:23:39.71Z"
+        },
+        {
+          "competitorId": 67143,
+          "id": 58229167,
+          "athleteId": 91510,
+          "name": "Leo Linck",
+          "shortName": "L. Linck",
+          "jerseyNumber": 24,
+          "nameForURL": "l.-linck",
+          "imageVersion": 26,
+          "createdAt": "2021-04-20T23:29:13.497Z"
+        },
+        {
+          "competitorId": 67143,
+          "id": 70880002,
+          "athleteId": 159705,
+          "name": "Atanas Chernev",
+          "shortName": "A. Chernev",
+          "jerseyNumber": 79,
+          "nameForURL": "atanas-chernev",
+          "imageVersion": 22,
+          "createdAt": "2023-08-20T14:52:04.75Z"
         },
         {
           "competitorId": 67143,
@@ -121,20 +1025,109 @@
           "jerseyNumber": 17,
           "nameForURL": "jefferson-encada",
           "imageVersion": 29,
-          "createdAt": "2021-09-01T16:33:15.33"
+          "createdAt": "2021-09-01T16:33:15.33Z"
         },
         {
           "competitorId": 67143,
-          "id": 71146983,
-          "athleteId": 148261,
-          "name": "Jeremy Arevalo",
-          "shortName": "Arevalo",
-          "jerseyNumber": 29,
-          "nameForURL": "jeremy-arevalo",
-          "imageVersion": 33,
-          "createdAt": "2023-12-07T15:50:08.527"
+          "id": 103744,
+          "athleteId": 40924,
+          "name": "Rafa Soares",
+          "shortName": "Soares",
+          "jerseyNumber": 55,
+          "nameForURL": "rafa-soares",
+          "imageVersion": 41
+        },
+        {
+          "competitorId": 67143,
+          "id": 77692187,
+          "athleteId": 232108,
+          "name": "Eddy Doué",
+          "shortName": "Doué",
+          "jerseyNumber": 39,
+          "nameForURL": "e.-doue",
+          "imageVersion": 15,
+          "createdAt": "2026-01-25T16:59:08.87Z"
+        },
+        {
+          "competitorId": 67143,
+          "id": 75401497,
+          "athleteId": 177482,
+          "name": "Tom Moustier",
+          "shortName": "T. Moustier",
+          "jerseyNumber": 28,
+          "nameForURL": "tom-moustier",
+          "imageVersion": 15,
+          "createdAt": "2024-08-02T14:49:51.477Z"
+        },
+        {
+          "competitorId": 67143,
+          "id": 63195457,
+          "athleteId": 104755,
+          "name": "Abraham Marcus",
+          "shortName": "A. Marcus",
+          "jerseyNumber": 99,
+          "nameForURL": "a.-marcus",
+          "imageVersion": 29,
+          "createdAt": "2021-09-17T18:25:32.25Z"
+        },
+        {
+          "competitorId": 67143,
+          "id": 77480140,
+          "athleteId": 222797,
+          "name": "Alisson Souza",
+          "shortName": "Souza",
+          "jerseyNumber": 80,
+          "nameForURL": "alisson-souza",
+          "imageVersion": 3,
+          "createdAt": "2025-09-21T13:39:23.783Z"
+        },
+        {
+          "competitorId": 67143,
+          "id": 77711559,
+          "athleteId": 232518,
+          "name": "Henrique Poniewas",
+          "shortName": "Poniewas",
+          "jerseyNumber": 72,
+          "nameForURL": "henrique-poniewas",
+          "imageVersion": 3,
+          "createdAt": "2026-01-31T20:42:16.223Z"
+        },
+        {
+          "competitorId": 14291,
+          "id": 77539672,
+          "athleteId": 226692,
+          "name": "Pedro Miguel",
+          "shortName": "Miguel",
+          "jerseyNumber": -1,
+          "nameForURL": "pedro-miguel",
+          "imageVersion": 3,
+          "createdAt": "2025-10-25T09:25:19.08Z"
+        },
+        {
+          "competitorId": 67143,
+          "id": 3194328,
+          "athleteId": 46160,
+          "name": "Pepa",
+          "shortName": "Pepa",
+          "jerseyNumber": -1,
+          "nameForURL": "pepa",
+          "imageVersion": 7,
+          "createdAt": "2016-11-30T15:07:07.38Z"
         }
       ],
+      "home_competitor": {
+        "id": 14291,
+        "name": "Felgueiras 1932",
+        "record": null
+      },
+      "away_competitor": {
+        "id": 67143,
+        "name": "Estrela da Amadora",
+        "record": null
+      },
+      "standings": null,
+      "form": null,
+      "last_lineups": null,
       "venue": {
         "id": 11537,
         "name": "Estádio Dr. Machado de Matos",
@@ -144,7 +1137,7 @@
         "countryCode": "PT"
       },
       "has_stats": true,
-      "has_lineups": false
+      "has_lineups": true
     }
   }
 }

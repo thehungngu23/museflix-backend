@@ -5,64 +5,995 @@
   "away": "New Zealand Breakers",
   "sources": {
     "fotmob": null,
-    "sofascore": null,
     "scores365": {
       "game_id": 4761813,
       "competition_id": 5486,
       "competition": "Australia, NBL",
-      "status": "Scheduled",
+      "status": "Final",
       "scores": {
-        "home": -1.0,
-        "away": -1.0,
+        "home": 83.0,
+        "away": 104.0,
         "stages": [
           {
             "id": 16,
             "name": "Q1",
             "shortName": "Q1",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 31.0,
+            "awayCompetitorScore": 19.0,
+            "isEnded": true
           },
           {
             "id": 17,
             "name": "Q2",
             "shortName": "Q2",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 17.0,
+            "awayCompetitorScore": 29.0,
+            "isEnded": true
           },
           {
             "id": 18,
             "name": "Q3",
             "shortName": "Q3",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 25.0,
+            "awayCompetitorScore": 28.0,
+            "isEnded": true
           },
           {
             "id": 19,
             "name": "Q4",
             "shortName": "Q4",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 10.0,
+            "awayCompetitorScore": 28.0,
+            "isEnded": true
           },
           {
             "id": 22,
             "name": "Current Score",
             "shortName": "Score",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0,
-            "isCurrent": true
+            "homeCompetitorScore": 83.0,
+            "awayCompetitorScore": 104.0,
+            "isCurrent": true,
+            "isEnded": true
           }
         ]
       },
-      "statistics": [],
-      "lineups": {},
-      "members": [],
+      "statistics": [
+        {
+          "id": 5,
+          "name": "Field Goals",
+          "competitorId": 14026,
+          "categoryId": 1,
+          "categoryName": "General",
+          "isMajor": true,
+          "value": "30/71 (42.3%)",
+          "valuePercentage": 0.44,
+          "categoryOrder": 33,
+          "order": 1,
+          "markedTeam": 2
+        },
+        {
+          "id": 9,
+          "name": "3 Pointers",
+          "competitorId": 14026,
+          "categoryId": 1,
+          "categoryName": "General",
+          "isMajor": true,
+          "value": "14/40 (35%)",
+          "valuePercentage": 0.56,
+          "categoryOrder": 33,
+          "order": 2,
+          "markedTeam": 1
+        },
+        {
+          "id": 13,
+          "name": "Free Throws",
+          "competitorId": 14026,
+          "categoryId": 1,
+          "categoryName": "General",
+          "isMajor": true,
+          "value": "9/10 (90%)",
+          "valuePercentage": 0.54,
+          "categoryOrder": 33,
+          "order": 3,
+          "markedTeam": 1
+        },
+        {
+          "id": 18,
+          "name": "Assists",
+          "competitorId": 14026,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "19",
+          "valuePercentage": 0.54,
+          "categoryOrder": 33,
+          "order": 4,
+          "markedTeam": 1
+        },
+        {
+          "id": 17,
+          "name": "Rebounds",
+          "competitorId": 14026,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "24",
+          "valuePercentage": 0.34,
+          "categoryOrder": 33,
+          "order": 5,
+          "markedTeam": 2
+        },
+        {
+          "id": 15,
+          "name": "Off. Rebounds",
+          "competitorId": 14026,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "5",
+          "valuePercentage": 0.29,
+          "categoryOrder": 33,
+          "order": 6,
+          "markedTeam": 2
+        },
+        {
+          "id": 16,
+          "name": "Def. Rebounds",
+          "competitorId": 14026,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "19",
+          "valuePercentage": 0.36,
+          "categoryOrder": 33,
+          "order": 7,
+          "markedTeam": 2
+        },
+        {
+          "id": 19,
+          "name": "Steals",
+          "competitorId": 14026,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "6",
+          "valuePercentage": 0.5,
+          "categoryOrder": 33,
+          "order": 8
+        },
+        {
+          "id": 21,
+          "name": "Blocks",
+          "competitorId": 14026,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "5",
+          "valuePercentage": 0.71,
+          "categoryOrder": 33,
+          "order": 9,
+          "markedTeam": 1
+        },
+        {
+          "id": 20,
+          "name": "Turnovers",
+          "competitorId": 14026,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "8",
+          "valuePercentage": 0.44,
+          "categoryOrder": 33,
+          "order": 10,
+          "markedTeam": 1
+        },
+        {
+          "id": 22,
+          "name": "Personal Fouls",
+          "competitorId": 14026,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "20",
+          "valuePercentage": 0.57,
+          "categoryOrder": 33,
+          "order": 14,
+          "markedTeam": 2
+        },
+        {
+          "id": 5,
+          "name": "Field Goals",
+          "competitorId": 12003,
+          "categoryId": 1,
+          "categoryName": "General",
+          "isMajor": true,
+          "value": "39/71 (54.9%)",
+          "valuePercentage": 0.56,
+          "categoryOrder": 33,
+          "order": 1,
+          "markedTeam": 2
+        },
+        {
+          "id": 9,
+          "name": "3 Pointers",
+          "competitorId": 12003,
+          "categoryId": 1,
+          "categoryName": "General",
+          "isMajor": true,
+          "value": "5/18 (27.8%)",
+          "valuePercentage": 0.44,
+          "categoryOrder": 33,
+          "order": 2,
+          "markedTeam": 1
+        },
+        {
+          "id": 13,
+          "name": "Free Throws",
+          "competitorId": 12003,
+          "categoryId": 1,
+          "categoryName": "General",
+          "isMajor": true,
+          "value": "21/27 (77.8%)",
+          "valuePercentage": 0.46,
+          "categoryOrder": 33,
+          "order": 3,
+          "markedTeam": 1
+        },
+        {
+          "id": 18,
+          "name": "Assists",
+          "competitorId": 12003,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "16",
+          "valuePercentage": 0.46,
+          "categoryOrder": 33,
+          "order": 4,
+          "markedTeam": 1
+        },
+        {
+          "id": 17,
+          "name": "Rebounds",
+          "competitorId": 12003,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "46",
+          "valuePercentage": 0.66,
+          "categoryOrder": 33,
+          "order": 5,
+          "markedTeam": 2
+        },
+        {
+          "id": 15,
+          "name": "Off. Rebounds",
+          "competitorId": 12003,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "12",
+          "valuePercentage": 0.71,
+          "categoryOrder": 33,
+          "order": 6,
+          "markedTeam": 2
+        },
+        {
+          "id": 16,
+          "name": "Def. Rebounds",
+          "competitorId": 12003,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "34",
+          "valuePercentage": 0.64,
+          "categoryOrder": 33,
+          "order": 7,
+          "markedTeam": 2
+        },
+        {
+          "id": 19,
+          "name": "Steals",
+          "competitorId": 12003,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "6",
+          "valuePercentage": 0.5,
+          "categoryOrder": 33,
+          "order": 8
+        },
+        {
+          "id": 21,
+          "name": "Blocks",
+          "competitorId": 12003,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "2",
+          "valuePercentage": 0.29,
+          "categoryOrder": 33,
+          "order": 9,
+          "markedTeam": 1
+        },
+        {
+          "id": 20,
+          "name": "Turnovers",
+          "competitorId": 12003,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "10",
+          "valuePercentage": 0.56,
+          "categoryOrder": 33,
+          "order": 10,
+          "markedTeam": 1
+        },
+        {
+          "id": 22,
+          "name": "Personal Fouls",
+          "competitorId": 12003,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "15",
+          "valuePercentage": 0.43,
+          "categoryOrder": 33,
+          "order": 14,
+          "markedTeam": 2
+        }
+      ],
+      "lineups": {
+        "home": [
+          {
+            "name": "Jaylon Brown",
+            "jerseyNumber": 3,
+            "starter": true,
+            "competitorId": 14026
+          },
+          {
+            "name": "Jaylin Galloway",
+            "jerseyNumber": 6,
+            "starter": true,
+            "competitorId": 14026
+          },
+          {
+            "name": "Jack McVeigh",
+            "jerseyNumber": 9,
+            "starter": true,
+            "competitorId": 14026
+          },
+          {
+            "name": "Luke Paul",
+            "jerseyNumber": 10,
+            "starter": true,
+            "competitorId": 14026
+          },
+          {
+            "name": "Keanu Pinder",
+            "jerseyNumber": 25,
+            "starter": true,
+            "competitorId": 14026
+          },
+          {
+            "name": "Lloyd McVeigh",
+            "jerseyNumber": 1,
+            "starter": false,
+            "competitorId": 14026
+          },
+          {
+            "name": "Reyne Smith",
+            "jerseyNumber": 2,
+            "starter": false,
+            "competitorId": 14026
+          },
+          {
+            "name": "Brody Nunn",
+            "jerseyNumber": 5,
+            "starter": false,
+            "competitorId": 14026
+          },
+          {
+            "name": "Shaun Bruce",
+            "jerseyNumber": 7,
+            "starter": false,
+            "competitorId": 14026
+          },
+          {
+            "name": "Kyrin Galloway",
+            "jerseyNumber": 14,
+            "starter": false,
+            "competitorId": 14026
+          },
+          {
+            "name": "Luca Yates",
+            "jerseyNumber": 19,
+            "starter": false,
+            "competitorId": 14026
+          },
+          {
+            "name": "Walter Brown",
+            "jerseyNumber": 22,
+            "starter": false,
+            "competitorId": 14026
+          },
+          {
+            "name": "Jonah Bolden",
+            "jerseyNumber": 43,
+            "starter": false,
+            "competitorId": 14026
+          }
+        ],
+        "away": [
+          {
+            "name": "Izayah Le'afa",
+            "jerseyNumber": 2,
+            "starter": true,
+            "competitorId": 12003
+          },
+          {
+            "name": "Sam Mennenga",
+            "jerseyNumber": 3,
+            "starter": true,
+            "competitorId": 12003
+          },
+          {
+            "name": "Reuben Te Rangi",
+            "jerseyNumber": 7,
+            "starter": true,
+            "competitorId": 12003
+          },
+          {
+            "name": "Skylar Mays",
+            "jerseyNumber": 17,
+            "starter": true,
+            "competitorId": 12003
+          },
+          {
+            "name": "Josiah-Jordan James",
+            "jerseyNumber": 30,
+            "starter": true,
+            "competitorId": 12003
+          },
+          {
+            "name": "Carlin Davison",
+            "jerseyNumber": 21,
+            "starter": false,
+            "competitorId": 12003
+          },
+          {
+            "name": "Preston Le Gassick",
+            "jerseyNumber": 1,
+            "starter": false,
+            "competitorId": 12003
+          },
+          {
+            "name": "Charles Bediako",
+            "jerseyNumber": 8,
+            "starter": false,
+            "competitorId": 12003
+          },
+          {
+            "name": "Mojave King",
+            "jerseyNumber": 9,
+            "starter": false,
+            "competitorId": 12003
+          },
+          {
+            "name": "Tobias Cameron",
+            "jerseyNumber": 11,
+            "starter": false,
+            "competitorId": 12003
+          },
+          {
+            "name": "Kael Robinson",
+            "jerseyNumber": 21,
+            "starter": false,
+            "competitorId": 12003
+          }
+        ]
+      },
+      "members": [
+        {
+          "competitorId": 14026,
+          "id": 39205773,
+          "athleteId": 70818,
+          "name": "Jaylon Brown",
+          "shortName": "J. Brown",
+          "jerseyNumber": 3,
+          "nameForURL": "jaylon-brown",
+          "imageVersion": 14,
+          "createdAt": "2019-09-29T12:39:30.703Z"
+        },
+        {
+          "competitorId": 14026,
+          "id": 70982504,
+          "athleteId": 145599,
+          "name": "Jaylin Galloway",
+          "shortName": "J. Galloway",
+          "jerseyNumber": 6,
+          "nameForURL": "jaylin-galloway",
+          "imageVersion": 13,
+          "createdAt": "2023-09-30T10:35:26.43Z"
+        },
+        {
+          "competitorId": 14026,
+          "id": 71005317,
+          "athleteId": 145936,
+          "name": "Jack McVeigh",
+          "shortName": "J. McVeigh",
+          "jerseyNumber": 9,
+          "nameForURL": "jack-mcveigh",
+          "imageVersion": 15,
+          "createdAt": "2023-10-06T08:44:40.97Z"
+        },
+        {
+          "competitorId": 14026,
+          "id": 83498342,
+          "athleteId": 275065,
+          "name": "Luke Paul",
+          "shortName": "L. Paul",
+          "jerseyNumber": 10,
+          "nameForURL": "luke-paul",
+          "imageVersion": 1,
+          "createdAt": "2026-12-12T13:14:07.69Z"
+        },
+        {
+          "competitorId": 14026,
+          "id": 67844600,
+          "athleteId": 129634,
+          "name": "Keanu Pinder",
+          "shortName": "K. Pinder",
+          "jerseyNumber": 25,
+          "nameForURL": "keanu-pinder",
+          "imageVersion": 7,
+          "createdAt": "2023-03-12T18:51:03.93Z"
+        },
+        {
+          "competitorId": 14026,
+          "id": 77464012,
+          "athleteId": 226187,
+          "name": "Lloyd McVeigh",
+          "shortName": "L. McVeigh",
+          "jerseyNumber": 1,
+          "nameForURL": "lloyd-mcveigh",
+          "imageVersion": 3,
+          "createdAt": "2025-09-14T07:57:55.92Z"
+        },
+        {
+          "competitorId": 14026,
+          "id": 67227705,
+          "athleteId": 124386,
+          "name": "Reyne Smith",
+          "shortName": "R. Smith",
+          "jerseyNumber": 2,
+          "nameForURL": "reyne-smith",
+          "imageVersion": 11,
+          "createdAt": "2022-11-12T00:12:59.44Z"
+        },
+        {
+          "competitorId": 14026,
+          "id": 75514912,
+          "athleteId": 181664,
+          "name": "Brody Nunn",
+          "shortName": "B. Nunn",
+          "jerseyNumber": 5,
+          "nameForURL": "brody-nunn",
+          "imageVersion": 5,
+          "createdAt": "2024-09-10T12:06:54.63Z"
+        },
+        {
+          "competitorId": 14026,
+          "id": 70982509,
+          "athleteId": 145598,
+          "name": "Shaun Bruce",
+          "shortName": "S. Bruce",
+          "jerseyNumber": 7,
+          "nameForURL": "shaun-bruce",
+          "imageVersion": 11,
+          "createdAt": "2023-09-30T10:35:26.77Z"
+        },
+        {
+          "competitorId": 14026,
+          "id": 70985090,
+          "athleteId": 146035,
+          "name": "Kyrin Galloway",
+          "shortName": "K. Galloway",
+          "jerseyNumber": 14,
+          "nameForURL": "kyrin-galloway",
+          "imageVersion": 9,
+          "createdAt": "2023-10-01T03:10:43.23Z"
+        },
+        {
+          "competitorId": 14026,
+          "id": 71016483,
+          "athleteId": 146014,
+          "name": "Luca Yates",
+          "shortName": "L. Yates",
+          "jerseyNumber": 19,
+          "nameForURL": "luca-yates",
+          "imageVersion": 11,
+          "createdAt": "2023-10-12T08:41:22.013Z"
+        },
+        {
+          "competitorId": 14026,
+          "id": 70851549,
+          "athleteId": 136315,
+          "name": "Walter Brown",
+          "shortName": "W. Brown",
+          "jerseyNumber": 22,
+          "nameForURL": "walter-brown",
+          "imageVersion": 18,
+          "createdAt": "2023-08-09T14:35:12.89Z"
+        },
+        {
+          "competitorId": 14026,
+          "id": 4906499,
+          "athleteId": 53191,
+          "name": "Jonah Bolden",
+          "shortName": "J. Bolden",
+          "jerseyNumber": 43,
+          "nameForURL": "jonah-bolden",
+          "imageVersion": 13,
+          "createdAt": "2017-10-12T18:03:07.397Z"
+        },
+        {
+          "competitorId": 12003,
+          "id": 70851505,
+          "athleteId": 136310,
+          "name": "Izayah Le'afa",
+          "shortName": "I. Le'afa",
+          "jerseyNumber": 2,
+          "nameForURL": "izayah-le'afa",
+          "imageVersion": 20,
+          "createdAt": "2023-08-09T14:04:16.78Z"
+        },
+        {
+          "competitorId": 12003,
+          "id": 64334952,
+          "athleteId": 109266,
+          "name": "Sam Mennenga",
+          "shortName": "S. Mennenga",
+          "jerseyNumber": 3,
+          "nameForURL": "sam-mennenga",
+          "imageVersion": 20,
+          "createdAt": "2021-11-21T23:06:01.523Z"
+        },
+        {
+          "competitorId": 12003,
+          "id": 70851561,
+          "athleteId": 136317,
+          "name": "Reuben Te Rangi",
+          "shortName": "R. Rangi",
+          "jerseyNumber": 7,
+          "nameForURL": "reuben-te-rangi",
+          "imageVersion": 20,
+          "createdAt": "2023-08-09T14:44:12.05Z"
+        },
+        {
+          "competitorId": 12003,
+          "id": 53962551,
+          "athleteId": 85975,
+          "name": "Skylar Mays",
+          "shortName": "S. Mays",
+          "jerseyNumber": 17,
+          "nameForURL": "skylar-mays",
+          "imageVersion": 326,
+          "createdAt": "2020-12-12T02:43:32.323Z"
+        },
+        {
+          "competitorId": 12003,
+          "id": 56844794,
+          "athleteId": 89483,
+          "name": "Josiah-Jordan James",
+          "shortName": "J. James",
+          "jerseyNumber": 30,
+          "nameForURL": "josiah-jordan-james",
+          "imageVersion": 14,
+          "createdAt": "2021-03-17T08:58:10.153Z"
+        },
+        {
+          "competitorId": 12003,
+          "id": 71916884,
+          "athleteId": 172398,
+          "name": "Carlin Davison",
+          "shortName": "C. Davison",
+          "jerseyNumber": 21,
+          "nameForURL": "carlin-davison",
+          "imageVersion": 9,
+          "createdAt": "2024-03-30T06:42:19.887Z"
+        },
+        {
+          "competitorId": 12003,
+          "id": 84057720,
+          "athleteId": 275718,
+          "name": "Preston Le Gassick",
+          "shortName": "P. Le Gassick",
+          "jerseyNumber": 1,
+          "nameForURL": "preston-le-gassick",
+          "imageVersion": 1,
+          "createdAt": "2026-12-17T17:39:42.987Z"
+        },
+        {
+          "competitorId": 12003,
+          "id": 64267238,
+          "athleteId": 108739,
+          "name": "Charles Bediako",
+          "shortName": "C. Bediako",
+          "jerseyNumber": 8,
+          "nameForURL": "charles-bediako",
+          "imageVersion": 25,
+          "createdAt": "2021-11-10T02:08:42.99Z"
+        },
+        {
+          "competitorId": 12003,
+          "id": 68061350,
+          "athleteId": 133069,
+          "name": "Mojave King",
+          "shortName": "M. King",
+          "jerseyNumber": 9,
+          "nameForURL": "mojave-king",
+          "imageVersion": 12,
+          "createdAt": "2023-06-06T15:21:42.73Z"
+        },
+        {
+          "competitorId": 12003,
+          "id": 57007884,
+          "athleteId": 90334,
+          "name": "Tobias Cameron",
+          "shortName": "T. Cameron",
+          "jerseyNumber": 11,
+          "nameForURL": "tobias-cameron",
+          "imageVersion": 5,
+          "createdAt": "2021-03-21T09:47:56.833Z"
+        },
+        {
+          "competitorId": 12003,
+          "id": 84058119,
+          "athleteId": 275719,
+          "name": "Kael Robinson",
+          "shortName": "K.  Robinson",
+          "jerseyNumber": 21,
+          "nameForURL": "kael-robinson",
+          "imageVersion": 1,
+          "createdAt": "2026-12-17T17:43:22.743Z"
+        },
+        {
+          "competitorId": 14026,
+          "id": 71002698,
+          "athleteId": 230720,
+          "name": "Adam Forde",
+          "shortName": "Forde",
+          "imageVersion": 1,
+          "createdAt": "2023-10-05T08:49:57.38Z"
+        },
+        {
+          "competitorId": 12003,
+          "id": 77671497,
+          "athleteId": 231333,
+          "name": "Petteri Koponen",
+          "shortName": "Koponen",
+          "imageVersion": 1,
+          "createdAt": "2026-01-13T16:58:57.653Z"
+        }
+      ],
+      "home_competitor": {
+        "id": 14026,
+        "name": "Cairns Taipans",
+        "record": {
+          "loses": 11,
+          "wins": 13
+        }
+      },
+      "away_competitor": {
+        "id": 12003,
+        "name": "New Zealand Breakers",
+        "record": {
+          "loses": 14,
+          "wins": 7
+        }
+      },
+      "standings": {
+        "title": "NBL",
+        "headers": [
+          {
+            "key": "gamePlayed",
+            "name": "P",
+            "isMajor": true
+          },
+          {
+            "key": "gamesWon",
+            "name": "W",
+            "isMajor": true
+          },
+          {
+            "key": "gamesLost",
+            "name": "L",
+            "isMajor": true
+          },
+          {
+            "key": "pct",
+            "name": "PCT",
+            "isMajor": true
+          },
+          {
+            "key": "ratio",
+            "name": "+/-",
+            "isMajor": false
+          },
+          {
+            "key": "recentForm",
+            "name": "Form",
+            "isMajor": false
+          },
+          {
+            "key": "nextMatch",
+            "name": "Next",
+            "isMajor": false
+          }
+        ],
+        "rows": [
+          {
+            "pos": 1,
+            "team": "Sydney Kings",
+            "teamId": 14023,
+            "played": 22,
+            "won": 14,
+            "drawn": 0,
+            "lost": 8,
+            "gd": 170.0,
+            "points": 0.0
+          },
+          {
+            "pos": 2,
+            "team": "Melbourne United",
+            "teamId": 14022,
+            "played": 22,
+            "won": 13,
+            "drawn": 0,
+            "lost": 9,
+            "gd": 118.0,
+            "points": 0.0
+          },
+          {
+            "pos": 3,
+            "team": "Tasmania Jackjumpers",
+            "teamId": 69016,
+            "played": 19,
+            "won": 11,
+            "drawn": 0,
+            "lost": 8,
+            "gd": 33.0,
+            "points": 0.0
+          },
+          {
+            "pos": 4,
+            "team": "ADELAIDE 36ers",
+            "teamId": 14021,
+            "played": 22,
+            "won": 12,
+            "drawn": 0,
+            "lost": 10,
+            "gd": 5.0,
+            "points": 0.0
+          },
+          {
+            "pos": 5,
+            "team": "Cairns Taipans",
+            "teamId": 14026,
+            "played": 24,
+            "won": 13,
+            "drawn": 0,
+            "lost": 11,
+            "gd": -91.0,
+            "points": 0.0
+          },
+          {
+            "pos": 6,
+            "team": "Perth Wildcats",
+            "teamId": 12004,
+            "played": 20,
+            "won": 10,
+            "drawn": 0,
+            "lost": 10,
+            "gd": -31.0,
+            "points": 0.0
+          },
+          {
+            "pos": 7,
+            "team": "Illawarra Hawks",
+            "teamId": 56883,
+            "played": 23,
+            "won": 11,
+            "drawn": 0,
+            "lost": 12,
+            "gd": -78.0,
+            "points": 0.0
+          },
+          {
+            "pos": 8,
+            "team": "Brisbane Bullets",
+            "teamId": 30779,
+            "played": 22,
+            "won": 9,
+            "drawn": 0,
+            "lost": 13,
+            "gd": -103.0,
+            "points": 0.0
+          },
+          {
+            "pos": 9,
+            "team": "South East Melbourne",
+            "teamId": 56884,
+            "played": 21,
+            "won": 8,
+            "drawn": 0,
+            "lost": 13,
+            "gd": -12.0,
+            "points": 0.0
+          },
+          {
+            "pos": 10,
+            "team": "New Zealand Breakers",
+            "teamId": 12003,
+            "played": 21,
+            "won": 7,
+            "drawn": 0,
+            "lost": 14,
+            "gd": -11.0,
+            "points": 0.0
+          }
+        ]
+      },
+      "form": {
+        "home": [
+          {
+            "result": "L",
+            "opponent": "New Zealand Breakers",
+            "score": "83 - 104"
+          },
+          {
+            "result": "L",
+            "opponent": "Brisbane Bullets",
+            "score": "104 - 88"
+          },
+          {
+            "result": "W",
+            "opponent": "Melbourne United",
+            "score": "91 - 99"
+          },
+          {
+            "result": "W",
+            "opponent": "Perth Wildcats",
+            "score": "113 - 108"
+          },
+          {
+            "result": "L",
+            "opponent": "Sydney Kings",
+            "score": "97 - 70"
+          }
+        ],
+        "away": [
+          {
+            "result": "W",
+            "opponent": "Cairns Taipans",
+            "score": "83 - 104"
+          },
+          {
+            "result": "L",
+            "opponent": "Illawarra Hawks",
+            "score": "105 - 94"
+          },
+          {
+            "result": "W",
+            "opponent": "Brisbane Bullets",
+            "score": "98 - 86"
+          },
+          {
+            "result": "L",
+            "opponent": "Sydney Kings",
+            "score": "81 - 87"
+          },
+          {
+            "result": "L",
+            "opponent": "Melbourne United",
+            "score": "99 - 107"
+          }
+        ]
+      },
+      "last_lineups": null,
       "venue": {
         "id": 0,
         "name": "Cairns Convention Centre",
-        "shortName": "cairns-convention-centre"
+        "shortName": "cairns-convention-centre",
+        "attendance": 4870
       },
-      "has_stats": false,
-      "has_lineups": false
+      "has_stats": true,
+      "has_lineups": true
     }
   }
 }

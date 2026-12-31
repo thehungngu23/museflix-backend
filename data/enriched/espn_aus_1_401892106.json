@@ -1664,7 +1664,6 @@
         "penaltyShootoutEvents": null
       }
     },
-    "sofascore": null,
     "scores365": {
       "game_id": 4773495,
       "competition_id": 151,
@@ -1701,13 +1700,483 @@
       "statistics": [],
       "lineups": {},
       "members": [],
+      "home_competitor": {
+        "id": 2206,
+        "name": "Sydney FC",
+        "record": null
+      },
+      "away_competitor": {
+        "id": 6048,
+        "name": "Brisbane Roar FC",
+        "record": null
+      },
+      "standings": {
+        "title": "A-League",
+        "headers": [
+          {
+            "key": "gamePlayed",
+            "name": "P",
+            "isMajor": true
+          },
+          {
+            "key": "goals",
+            "name": "F:A",
+            "isMajor": true
+          },
+          {
+            "key": "ratio",
+            "name": "+/-",
+            "isMajor": true
+          },
+          {
+            "key": "points",
+            "name": "PTS",
+            "isMajor": true
+          },
+          {
+            "key": "gamesWon",
+            "name": "W",
+            "isMajor": false
+          },
+          {
+            "key": "gamesEven",
+            "name": "D",
+            "isMajor": false
+          },
+          {
+            "key": "gamesLost",
+            "name": "L",
+            "isMajor": false
+          },
+          {
+            "key": "recentForm",
+            "name": "Form",
+            "isMajor": false
+          },
+          {
+            "key": "nextMatch",
+            "name": "Next",
+            "isMajor": false
+          }
+        ],
+        "rows": [
+          {
+            "pos": 1,
+            "team": "Wellington Phoenix",
+            "teamId": 2207,
+            "played": 9,
+            "won": 6,
+            "drawn": 1,
+            "lost": 2,
+            "gd": 10.0,
+            "points": 19.0
+          },
+          {
+            "pos": 2,
+            "team": "Western Sydney Wanderers",
+            "teamId": 9949,
+            "played": 9,
+            "won": 5,
+            "drawn": 2,
+            "lost": 2,
+            "gd": 5.0,
+            "points": 17.0
+          },
+          {
+            "pos": 3,
+            "team": "Melbourne City",
+            "teamId": 7550,
+            "played": 9,
+            "won": 5,
+            "drawn": 2,
+            "lost": 2,
+            "gd": 5.0,
+            "points": 17.0
+          },
+          {
+            "pos": 4,
+            "team": "Sydney FC",
+            "teamId": 2206,
+            "played": 9,
+            "won": 4,
+            "drawn": 4,
+            "lost": 1,
+            "gd": 5.0,
+            "points": 16.0
+          },
+          {
+            "pos": 5,
+            "team": "Macarthur Fc",
+            "teamId": 67689,
+            "played": 9,
+            "won": 4,
+            "drawn": 3,
+            "lost": 2,
+            "gd": 3.0,
+            "points": 15.0
+          },
+          {
+            "pos": 6,
+            "team": "Brisbane Roar FC",
+            "teamId": 6048,
+            "played": 8,
+            "won": 4,
+            "drawn": 2,
+            "lost": 2,
+            "gd": -1.0,
+            "points": 14.0
+          },
+          {
+            "pos": 7,
+            "team": "Auckland FC",
+            "teamId": 82188,
+            "played": 9,
+            "won": 3,
+            "drawn": 3,
+            "lost": 3,
+            "gd": -2.0,
+            "points": 12.0
+          },
+          {
+            "pos": 8,
+            "team": "Perth Glory FC",
+            "teamId": 2204,
+            "played": 9,
+            "won": 3,
+            "drawn": 1,
+            "lost": 5,
+            "gd": 2.0,
+            "points": 10.0
+          },
+          {
+            "pos": 9,
+            "team": "Melbourne Victory",
+            "teamId": 2202,
+            "played": 9,
+            "won": 1,
+            "drawn": 6,
+            "lost": 2,
+            "gd": -1.0,
+            "points": 9.0
+          },
+          {
+            "pos": 10,
+            "team": "Central Coast Mariners",
+            "teamId": 2201,
+            "played": 10,
+            "won": 1,
+            "drawn": 3,
+            "lost": 6,
+            "gd": -12.0,
+            "points": 6.0
+          },
+          {
+            "pos": 11,
+            "team": "Adelaide United FC",
+            "teamId": 2200,
+            "played": 9,
+            "won": 1,
+            "drawn": 2,
+            "lost": 6,
+            "gd": -7.0,
+            "points": 5.0
+          },
+          {
+            "pos": 12,
+            "team": "Newcastle Jets FC",
+            "teamId": 2203,
+            "played": 7,
+            "won": 0,
+            "drawn": 3,
+            "lost": 4,
+            "gd": -7.0,
+            "points": 3.0
+          }
+        ]
+      },
+      "form": {
+        "home": [
+          {
+            "result": "D",
+            "opponent": "Macarthur Fc",
+            "score": "1 - 1"
+          },
+          {
+            "result": "W",
+            "opponent": "Perth Glory FC",
+            "score": "2 - 1"
+          },
+          {
+            "result": "W",
+            "opponent": "Auckland FC",
+            "score": "0 - 1"
+          },
+          {
+            "result": "D",
+            "opponent": "Melbourne Victory",
+            "score": "2 - 2"
+          },
+          {
+            "result": "D",
+            "opponent": "Brisbane Roar FC",
+            "score": "0 - 0"
+          }
+        ],
+        "away": [
+          {
+            "result": "L",
+            "opponent": "Perth Glory FC",
+            "score": "1 - 3"
+          },
+          {
+            "result": "L",
+            "opponent": "Western Sydney Wanderers",
+            "score": "0 - 3"
+          },
+          {
+            "result": "W",
+            "opponent": "Adelaide United FC",
+            "score": "0 - 1"
+          },
+          {
+            "result": "W",
+            "opponent": "Central Coast Mariners",
+            "score": "0 - 1"
+          },
+          {
+            "result": "D",
+            "opponent": "Sydney FC",
+            "score": "0 - 0"
+          }
+        ]
+      },
+      "last_lineups": {
+        "home": [
+          {
+            "name": "Harrison Meares",
+            "jerseyNumber": 12,
+            "starter": true,
+            "competitorId": 2206
+          },
+          {
+            "name": "Ben Garuccio",
+            "jerseyNumber": 17,
+            "starter": true,
+            "competitorId": 2206
+          },
+          {
+            "name": "Jordan Courtney-Perkins",
+            "jerseyNumber": 4,
+            "starter": true,
+            "competitorId": 2206
+          },
+          {
+            "name": "Alexandar Popovic",
+            "jerseyNumber": 41,
+            "starter": true,
+            "competitorId": 2206
+          },
+          {
+            "name": "Rhyan Grant",
+            "jerseyNumber": 23,
+            "starter": true,
+            "competitorId": 2206
+          },
+          {
+            "name": "Wataru Kamijo",
+            "jerseyNumber": 8,
+            "starter": true,
+            "competitorId": 2206
+          },
+          {
+            "name": "Rhys Youlley",
+            "jerseyNumber": 36,
+            "starter": true,
+            "competitorId": 2206
+          },
+          {
+            "name": "Akol Akon",
+            "jerseyNumber": 7,
+            "starter": true,
+            "competitorId": 2206
+          },
+          {
+            "name": "Tiago Quintal",
+            "jerseyNumber": 20,
+            "starter": true,
+            "competitorId": 2206
+          },
+          {
+            "name": "Al Hassan Touré",
+            "jerseyNumber": 35,
+            "starter": true,
+            "competitorId": 2206
+          },
+          {
+            "name": "Oriola Sunday",
+            "jerseyNumber": 9,
+            "starter": true,
+            "competitorId": 2206
+          },
+          {
+            "name": "Jacob Farrell",
+            "jerseyNumber": 5,
+            "starter": false,
+            "competitorId": 2206
+          },
+          {
+            "name": "Takahiro Sekine",
+            "jerseyNumber": 14,
+            "starter": false,
+            "competitorId": 2206
+          },
+          {
+            "name": "Jake Hollman",
+            "jerseyNumber": 15,
+            "starter": false,
+            "competitorId": 2206
+          },
+          {
+            "name": "Joseph Lacey",
+            "jerseyNumber": 29,
+            "starter": false,
+            "competitorId": 2206
+          },
+          {
+            "name": "Gabriel Popovic",
+            "jerseyNumber": 16,
+            "starter": false,
+            "competitorId": 2206
+          },
+          {
+            "name": "Gus Hoefsloot",
+            "jerseyNumber": 1,
+            "starter": false,
+            "competitorId": 2206
+          },
+          {
+            "name": "James Overy",
+            "jerseyNumber": 2,
+            "starter": false,
+            "competitorId": 2206
+          }
+        ],
+        "away": [
+          {
+            "name": "George Plusnin",
+            "jerseyNumber": 40,
+            "starter": true,
+            "competitorId": 6048
+          },
+          {
+            "name": "Joel King",
+            "jerseyNumber": 16,
+            "starter": true,
+            "competitorId": 6048
+          },
+          {
+            "name": "Tom Aldred",
+            "jerseyNumber": 5,
+            "starter": true,
+            "competitorId": 6048
+          },
+          {
+            "name": "Tate Russell",
+            "jerseyNumber": 13,
+            "starter": true,
+            "competitorId": 6048
+          },
+          {
+            "name": "Milorad Stajić",
+            "jerseyNumber": 77,
+            "starter": true,
+            "competitorId": 6048
+          },
+          {
+            "name": "Sabit Ngor",
+            "jerseyNumber": 19,
+            "starter": true,
+            "competitorId": 6048
+          },
+          {
+            "name": "Tae-Hee Nam",
+            "jerseyNumber": 10,
+            "starter": true,
+            "competitorId": 6048
+          },
+          {
+            "name": "Tyrese Francois",
+            "jerseyNumber": 8,
+            "starter": true,
+            "competitorId": 6048
+          },
+          {
+            "name": "Noah Maieroni",
+            "jerseyNumber": 6,
+            "starter": true,
+            "competitorId": 6048
+          },
+          {
+            "name": "Marko Ilic",
+            "jerseyNumber": 11,
+            "starter": true,
+            "competitorId": 6048
+          },
+          {
+            "name": "Nathan Amanatidis",
+            "jerseyNumber": 22,
+            "starter": true,
+            "competitorId": 6048
+          },
+          {
+            "name": "Dimitri Valkanis",
+            "jerseyNumber": 3,
+            "starter": false,
+            "competitorId": 6048
+          },
+          {
+            "name": "Jordan Lauton",
+            "jerseyNumber": 44,
+            "starter": false,
+            "competitorId": 6048
+          },
+          {
+            "name": "Emin Durakovic",
+            "jerseyNumber": 14,
+            "starter": false,
+            "competitorId": 6048
+          },
+          {
+            "name": "Max Court",
+            "jerseyNumber": 21,
+            "starter": false,
+            "competitorId": 6048
+          },
+          {
+            "name": "Virgiliu Postolachi",
+            "jerseyNumber": 9,
+            "starter": false,
+            "competitorId": 6048
+          },
+          {
+            "name": "Dean Bouzanis",
+            "jerseyNumber": 1,
+            "starter": false,
+            "competitorId": 6048
+          },
+          {
+            "name": "Jacob Nasso",
+            "jerseyNumber": 2,
+            "starter": false,
+            "competitorId": 6048
+          }
+        ]
+      },
       "venue": {
         "id": 7670,
         "name": "Allianz Stadium",
         "shortName": "allianz-stadium",
-        "capacity": 41507,
-        "country": 3,
-        "countryCode": "IT"
+        "capacity": 41507
       },
       "has_stats": true,
       "has_lineups": false

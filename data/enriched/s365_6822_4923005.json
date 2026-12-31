@@ -5,15 +5,14 @@
   "away": "Zakho",
   "sources": {
     "fotmob": null,
-    "sofascore": null,
     "scores365": {
       "game_id": 4923005,
       "competition_id": 6822,
       "competition": "Iraq, Iraqi League",
-      "status": "Scheduled",
+      "status": "1st Half",
       "scores": {
-        "home": -1.0,
-        "away": -1.0,
+        "home": 1.0,
+        "away": 1.0,
         "stages": [
           {
             "id": 7,
@@ -33,22 +32,1343 @@
             "id": 1,
             "name": "Current",
             "shortName": "Current",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0,
-            "isCurrent": true
+            "homeCompetitorScore": 1.0,
+            "awayCompetitorScore": 1.0,
+            "isCurrent": true,
+            "isLive": true
           }
         ]
       },
-      "statistics": [],
-      "lineups": {},
-      "members": [],
+      "statistics": [
+        {
+          "id": 10,
+          "name": "Possession",
+          "competitorId": 15981,
+          "isMajor": true,
+          "value": "33%",
+          "valuePercentage": 0.33,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 3,
+          "name": "Total Shots",
+          "competitorId": 15981,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "isMajor": true,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 1,
+          "order": 2,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 4,
+          "name": "Shots On Target",
+          "competitorId": 15981,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "isMajor": true,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 1,
+          "order": 3,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Corners",
+          "competitorId": 15981,
+          "value": "2",
+          "valuePercentage": 1.0,
+          "order": 5,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Offsides",
+          "competitorId": 15981,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "order": 7,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Red Cards",
+          "competitorId": 15981,
+          "categoryId": 50,
+          "categoryName": "Discipline",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 5,
+          "order": 9,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Attacks",
+          "competitorId": 15981,
+          "value": "17",
+          "valuePercentage": 0.59,
+          "order": 10,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 5,
+          "name": "Shots Off Target",
+          "competitorId": 15981,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 1,
+          "order": 11
+        },
+        {
+          "id": 13,
+          "name": "Free Kicks",
+          "competitorId": 15981,
+          "value": "4",
+          "valuePercentage": 0.33,
+          "order": 15
+        },
+        {
+          "id": 15,
+          "name": "Throw-Ins",
+          "competitorId": 15981,
+          "categoryId": 47,
+          "categoryName": "Passes",
+          "value": "7",
+          "valuePercentage": 0.64,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 1
+        },
+        {
+          "id": 14,
+          "name": "Goal Kicks",
+          "competitorId": 15981,
+          "categoryId": 47,
+          "categoryName": "Passes",
+          "value": "2",
+          "valuePercentage": 1.0,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 1
+        },
+        {
+          "id": 1,
+          "name": "Yellow Cards",
+          "competitorId": 15981,
+          "categoryId": 50,
+          "categoryName": "Discipline",
+          "value": "2",
+          "valuePercentage": 1.0,
+          "categoryOrder": 5,
+          "order": 92,
+          "markedTeam": 2
+        },
+        {
+          "id": 10,
+          "name": "Possession",
+          "competitorId": 11273,
+          "isMajor": true,
+          "value": "67%",
+          "valuePercentage": 0.67,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 3,
+          "name": "Total Shots",
+          "competitorId": 11273,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "isMajor": true,
+          "value": "1",
+          "valuePercentage": 1.0,
+          "categoryOrder": 1,
+          "order": 2,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 4,
+          "name": "Shots On Target",
+          "competitorId": 11273,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "isMajor": true,
+          "value": "1",
+          "valuePercentage": 1.0,
+          "categoryOrder": 1,
+          "order": 3,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Corners",
+          "competitorId": 11273,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "order": 5,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Offsides",
+          "competitorId": 11273,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "order": 7,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Red Cards",
+          "competitorId": 11273,
+          "categoryId": 50,
+          "categoryName": "Discipline",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 5,
+          "order": 9,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Attacks",
+          "competitorId": 11273,
+          "value": "12",
+          "valuePercentage": 0.41,
+          "order": 10,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 5,
+          "name": "Shots Off Target",
+          "competitorId": 11273,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 1,
+          "order": 11
+        },
+        {
+          "id": 13,
+          "name": "Free Kicks",
+          "competitorId": 11273,
+          "value": "8",
+          "valuePercentage": 0.67,
+          "order": 15
+        },
+        {
+          "id": 15,
+          "name": "Throw-Ins",
+          "competitorId": 11273,
+          "categoryId": 47,
+          "categoryName": "Passes",
+          "value": "4",
+          "valuePercentage": 0.36,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 1
+        },
+        {
+          "id": 14,
+          "name": "Goal Kicks",
+          "competitorId": 11273,
+          "categoryId": 47,
+          "categoryName": "Passes",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 1
+        },
+        {
+          "id": 1,
+          "name": "Yellow Cards",
+          "competitorId": 11273,
+          "categoryId": 50,
+          "categoryName": "Discipline",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 5,
+          "order": 92,
+          "markedTeam": 2
+        }
+      ],
+      "lineups": {
+        "home": [
+          {
+            "name": "Jaafer Shenaishil",
+            "jerseyNumber": 22,
+            "starter": true,
+            "competitorId": 15981
+          },
+          {
+            "name": "Hussien Fahem",
+            "jerseyNumber": 6,
+            "starter": true,
+            "competitorId": 15981
+          },
+          {
+            "name": "Naude Zeguei",
+            "jerseyNumber": 24,
+            "starter": true,
+            "competitorId": 15981
+          },
+          {
+            "name": "Moussa Alaa",
+            "jerseyNumber": 40,
+            "starter": true,
+            "competitorId": 15981
+          },
+          {
+            "name": "Muamal Rashed",
+            "jerseyNumber": 28,
+            "starter": true,
+            "competitorId": 15981
+          },
+          {
+            "name": "Amir Fayyad",
+            "jerseyNumber": 17,
+            "starter": true,
+            "competitorId": 15981
+          },
+          {
+            "name": "Alioune Faye",
+            "jerseyNumber": 19,
+            "starter": true,
+            "competitorId": 15981
+          },
+          {
+            "name": "Elie Sou",
+            "jerseyNumber": 20,
+            "starter": true,
+            "competitorId": 15981
+          },
+          {
+            "name": "Suhaib Raad",
+            "jerseyNumber": 14,
+            "starter": true,
+            "competitorId": 15981
+          },
+          {
+            "name": "Ibrahima Tandia",
+            "jerseyNumber": 91,
+            "starter": true,
+            "competitorId": 15981
+          },
+          {
+            "name": "Mamadou Soro Nanga",
+            "jerseyNumber": 9,
+            "starter": true,
+            "competitorId": 15981
+          },
+          {
+            "name": "Mohsin Sami",
+            "jerseyNumber": 44,
+            "starter": false,
+            "competitorId": 15981
+          },
+          {
+            "name": "Mohammed Mustafa",
+            "jerseyNumber": 25,
+            "starter": false,
+            "competitorId": 15981
+          },
+          {
+            "name": "Ameer Hasan",
+            "jerseyNumber": 27,
+            "starter": false,
+            "competitorId": 15981
+          },
+          {
+            "name": "Yannick Zakri",
+            "jerseyNumber": 80,
+            "starter": false,
+            "competitorId": 15981
+          },
+          {
+            "name": "Mahdi Abbas",
+            "jerseyNumber": 55,
+            "starter": false,
+            "competitorId": 15981
+          },
+          {
+            "name": "Rasol Ahmed",
+            "jerseyNumber": 66,
+            "starter": false,
+            "competitorId": 15981
+          },
+          {
+            "name": "Sajjad Alaa",
+            "jerseyNumber": 26,
+            "starter": false,
+            "competitorId": 15981
+          },
+          {
+            "name": "Haidar Ali",
+            "jerseyNumber": 18,
+            "starter": false,
+            "competitorId": 15981
+          },
+          {
+            "name": "Hamzah Al-Balahi",
+            "jerseyNumber": 13,
+            "starter": false,
+            "competitorId": 15981
+          }
+        ],
+        "away": [
+          {
+            "name": "Emad Issa",
+            "jerseyNumber": 28,
+            "starter": true,
+            "competitorId": 11273
+          },
+          {
+            "name": "Mustafa Maan",
+            "jerseyNumber": 34,
+            "starter": true,
+            "competitorId": 11273
+          },
+          {
+            "name": "Akam Hashem",
+            "jerseyNumber": 5,
+            "starter": true,
+            "competitorId": 11273
+          },
+          {
+            "name": "Lucas Dias",
+            "jerseyNumber": 27,
+            "starter": true,
+            "competitorId": 11273
+          },
+          {
+            "name": "Muqtada Hassan",
+            "jerseyNumber": 32,
+            "starter": true,
+            "competitorId": 11273
+          },
+          {
+            "name": "Sipho Mbule",
+            "jerseyNumber": 23,
+            "starter": true,
+            "competitorId": 11273
+          },
+          {
+            "name": "Haron Ahmed Zubair",
+            "jerseyNumber": 10,
+            "starter": true,
+            "competitorId": 11273
+          },
+          {
+            "name": "Achref Habbassi",
+            "jerseyNumber": 18,
+            "starter": true,
+            "competitorId": 11273
+          },
+          {
+            "name": "Ali Jasim",
+            "jerseyNumber": 77,
+            "starter": true,
+            "competitorId": 11273
+          },
+          {
+            "name": "Sherko Karim",
+            "jerseyNumber": 7,
+            "starter": true,
+            "competitorId": 11273
+          },
+          {
+            "name": "Ziad Ahmed",
+            "jerseyNumber": 99,
+            "starter": true,
+            "competitorId": 11273
+          },
+          {
+            "name": "Hogr Ali",
+            "jerseyNumber": 22,
+            "starter": false,
+            "competitorId": 11273
+          },
+          {
+            "name": "Hassan Abbas Madlool",
+            "jerseyNumber": 13,
+            "starter": false,
+            "competitorId": 11273
+          },
+          {
+            "name": "Conté",
+            "jerseyNumber": 15,
+            "starter": false,
+            "competitorId": 11273
+          },
+          {
+            "name": "Mohammed Ghaleb",
+            "jerseyNumber": 2,
+            "starter": false,
+            "competitorId": 11273
+          },
+          {
+            "name": "Shivan Jameel",
+            "jerseyNumber": 4,
+            "starter": false,
+            "competitorId": 11273
+          },
+          {
+            "name": "Sidad Haji",
+            "jerseyNumber": 80,
+            "starter": false,
+            "competitorId": 11273
+          },
+          {
+            "name": "Amjad Attwan",
+            "jerseyNumber": 14,
+            "starter": false,
+            "competitorId": 11273
+          },
+          {
+            "name": "Mohammed Ali Abbood",
+            "jerseyNumber": 25,
+            "starter": false,
+            "competitorId": 11273
+          },
+          {
+            "name": "Hamid Haji",
+            "jerseyNumber": 19,
+            "starter": false,
+            "competitorId": 11273
+          }
+        ]
+      },
+      "members": [
+        {
+          "competitorId": 15981,
+          "id": 70954266,
+          "athleteId": 140844,
+          "name": "Jaafer Shenaishil",
+          "shortName": "Shenaishil",
+          "jerseyNumber": 22,
+          "nameForURL": "jaafer-shenaishil",
+          "imageVersion": 11,
+          "createdAt": "2023-09-20T18:35:06.52Z"
+        },
+        {
+          "competitorId": 15981,
+          "id": 75437886,
+          "athleteId": 178766,
+          "name": "Hussien Fahem",
+          "shortName": "Fahem",
+          "jerseyNumber": 6,
+          "nameForURL": "hussien-fahem",
+          "imageVersion": 13,
+          "createdAt": "2024-08-15T12:30:29.433Z"
+        },
+        {
+          "competitorId": 15981,
+          "id": 70791200,
+          "athleteId": 135219,
+          "name": "Naude Zeguei",
+          "shortName": "Zeguei",
+          "jerseyNumber": 24,
+          "nameForURL": "naude-zeguei",
+          "imageVersion": 11,
+          "createdAt": "2023-07-20T10:44:31.177Z"
+        },
+        {
+          "competitorId": 15981,
+          "id": 76869401,
+          "athleteId": 194159,
+          "name": "Moussa Alaa",
+          "shortName": "Mousa Alaa",
+          "jerseyNumber": 40,
+          "nameForURL": "moussa-alaa",
+          "imageVersion": 16,
+          "createdAt": "2024-12-16T10:52:06.12Z"
+        },
+        {
+          "competitorId": 15981,
+          "id": 63304248,
+          "athleteId": 102419,
+          "name": "Muamal Rashed",
+          "shortName": "Rashed",
+          "jerseyNumber": 28,
+          "nameForURL": "muamal-rashed",
+          "imageVersion": 19,
+          "createdAt": "2021-09-19T12:47:46.02Z"
+        },
+        {
+          "competitorId": 15981,
+          "id": 75431339,
+          "athleteId": 178418,
+          "name": "Amir Fayyad",
+          "shortName": "Fayyad",
+          "jerseyNumber": 17,
+          "nameForURL": "amir-fayyad",
+          "imageVersion": 9,
+          "createdAt": "2024-08-11T16:09:04.75Z"
+        },
+        {
+          "competitorId": 15981,
+          "id": 77501079,
+          "athleteId": 223780,
+          "name": "Alioune Faye",
+          "shortName": "Faye",
+          "jerseyNumber": 19,
+          "nameForURL": "alioune-faye",
+          "imageVersion": 11,
+          "createdAt": "2025-10-03T14:28:54.76Z"
+        },
+        {
+          "competitorId": 15981,
+          "id": 76144522,
+          "athleteId": 182993,
+          "name": "Elie Sou",
+          "shortName": "Sou",
+          "jerseyNumber": 20,
+          "nameForURL": "elie-sou",
+          "imageVersion": 9,
+          "createdAt": "2024-09-22T16:56:59.43Z"
+        },
+        {
+          "competitorId": 15981,
+          "id": 54653508,
+          "athleteId": 87060,
+          "name": "Suhaib Raad",
+          "shortName": "Raad",
+          "jerseyNumber": 14,
+          "nameForURL": "suhaib-raad",
+          "imageVersion": 19,
+          "createdAt": "2021-01-06T22:44:02.743Z"
+        },
+        {
+          "competitorId": 15981,
+          "id": 583907,
+          "athleteId": 69127,
+          "name": "Ibrahima Tandia",
+          "shortName": "Tandia",
+          "jerseyNumber": 91,
+          "nameForURL": "ibrahima-tandia",
+          "imageVersion": 16,
+          "createdAt": "2014-11-07T19:22:36.307Z"
+        },
+        {
+          "competitorId": 15981,
+          "id": 76713543,
+          "athleteId": 188270,
+          "name": "Mamadou Soro Nanga",
+          "shortName": "M. Soro Nanga",
+          "jerseyNumber": 9,
+          "nameForURL": "m.-soro-nanga",
+          "imageVersion": 9,
+          "createdAt": "2024-11-01T16:26:11.633Z"
+        },
+        {
+          "competitorId": 15981,
+          "id": 63176243,
+          "athleteId": 102297,
+          "name": "Mohsin Sami",
+          "shortName": "Sami",
+          "jerseyNumber": 44,
+          "nameForURL": "mohsin-sami",
+          "imageVersion": 5,
+          "createdAt": "2021-09-17T13:09:53.437Z"
+        },
+        {
+          "competitorId": 15981,
+          "id": 70949756,
+          "athleteId": 140400,
+          "name": "Mohammed Mustafa",
+          "shortName": "Mustafa",
+          "jerseyNumber": 25,
+          "nameForURL": "mohammed-mustafa",
+          "imageVersion": 15,
+          "createdAt": "2023-09-18T15:47:18.913Z"
+        },
+        {
+          "competitorId": 15981,
+          "id": 55717136,
+          "athleteId": 88287,
+          "name": "Ameer Hasan",
+          "shortName": "Hasan",
+          "jerseyNumber": 27,
+          "nameForURL": "ahmed-kony",
+          "imageVersion": 18,
+          "createdAt": "2021-02-19T20:17:29.013Z"
+        },
+        {
+          "competitorId": 15981,
+          "id": 67051183,
+          "athleteId": 121475,
+          "name": "Yannick Zakri",
+          "shortName": "Zakri",
+          "jerseyNumber": 80,
+          "nameForURL": "yannick-zakri",
+          "imageVersion": 15,
+          "createdAt": "2022-10-10T16:34:49.19Z"
+        },
+        {
+          "competitorId": 15981,
+          "id": 77664303,
+          "athleteId": 231421,
+          "name": "Mahdi Abbas",
+          "shortName": "Abbas",
+          "jerseyNumber": 55,
+          "nameForURL": "mahdi-abbas",
+          "imageVersion": 7,
+          "createdAt": "2026-01-10T11:13:02.453Z"
+        },
+        {
+          "competitorId": 15981,
+          "id": 85371960,
+          "athleteId": 276168,
+          "name": "Rasol Ahmed",
+          "shortName": "Ahmed",
+          "jerseyNumber": 66,
+          "nameForURL": "rasol-ahmed",
+          "imageVersion": 5,
+          "createdAt": "2026-12-26T15:08:43.367Z"
+        },
+        {
+          "competitorId": 15981,
+          "id": 70954237,
+          "athleteId": 140840,
+          "name": "Sajjad Alaa",
+          "shortName": "Alaa",
+          "jerseyNumber": 26,
+          "nameForURL": "sajjad-alaa",
+          "imageVersion": 13,
+          "createdAt": "2023-09-20T18:19:11.467Z"
+        },
+        {
+          "competitorId": 15981,
+          "id": 77283883,
+          "athleteId": 206022,
+          "name": "Haidar Ali",
+          "shortName": "Ali",
+          "jerseyNumber": 18,
+          "nameForURL": "haidar-ali",
+          "imageVersion": 11,
+          "createdAt": "2025-06-20T16:08:40.72Z"
+        },
+        {
+          "competitorId": 15981,
+          "id": 48974434,
+          "athleteId": 221169,
+          "name": "Hamzah Al-Balahi",
+          "shortName": "Al-Balahi",
+          "jerseyNumber": 13,
+          "nameForURL": "hamzah-al-balahi",
+          "imageVersion": 13,
+          "createdAt": "2020-03-09T17:25:26.767Z"
+        },
+        {
+          "competitorId": 11273,
+          "id": 54538879,
+          "athleteId": 86788,
+          "name": "Emad Issa",
+          "shortName": "Issa",
+          "jerseyNumber": 28,
+          "nameForURL": "emad-issa",
+          "imageVersion": 12,
+          "createdAt": "2021-01-01T09:05:50.693Z"
+        },
+        {
+          "competitorId": 11273,
+          "id": 6731653,
+          "athleteId": 83268,
+          "name": "Mustafa Maan",
+          "shortName": "Maan",
+          "jerseyNumber": 34,
+          "nameForURL": "mustafa-maan",
+          "imageVersion": 19,
+          "createdAt": "2018-02-12T14:27:17.237Z"
+        },
+        {
+          "competitorId": 11273,
+          "id": 54547103,
+          "athleteId": 87211,
+          "name": "Akam Hashem",
+          "shortName": "Hashem",
+          "jerseyNumber": 5,
+          "nameForURL": "akam-hashem",
+          "imageVersion": 21,
+          "createdAt": "2021-01-02T13:45:46.137Z"
+        },
+        {
+          "competitorId": 11273,
+          "id": 17060435,
+          "athleteId": 67041,
+          "name": "Lucas Dias",
+          "shortName": "Dias",
+          "jerseyNumber": 27,
+          "nameForURL": "lucas-dias",
+          "imageVersion": 17,
+          "createdAt": "2019-05-05T18:31:31.547Z"
+        },
+        {
+          "competitorId": 11273,
+          "id": 76952718,
+          "athleteId": 195934,
+          "name": "Muqtada Hassan",
+          "shortName": "Hassan",
+          "jerseyNumber": 32,
+          "nameForURL": "muqtada-hassan",
+          "imageVersion": 7,
+          "createdAt": "2025-01-19T11:28:02.273Z"
+        },
+        {
+          "competitorId": 11273,
+          "id": 50586773,
+          "athleteId": 90562,
+          "name": "Sipho Mbule",
+          "shortName": "S. Mbule",
+          "jerseyNumber": 23,
+          "nameForURL": "sipho-mbule",
+          "imageVersion": 17,
+          "createdAt": "2020-08-16T15:11:40.553Z"
+        },
+        {
+          "competitorId": 11273,
+          "id": 54538900,
+          "athleteId": 86809,
+          "name": "Haron Ahmed Zubair",
+          "shortName": "Haron .A",
+          "jerseyNumber": 10,
+          "nameForURL": "haron-ahmed",
+          "imageVersion": 12,
+          "createdAt": "2021-01-01T09:05:51.43Z"
+        },
+        {
+          "competitorId": 11273,
+          "id": 67987424,
+          "athleteId": 135134,
+          "name": "Achref Habbassi",
+          "shortName": "Achref Habbasi",
+          "jerseyNumber": 18,
+          "nameForURL": "achref-habbassi",
+          "imageVersion": 17,
+          "createdAt": "2023-05-06T14:41:09.287Z"
+        },
+        {
+          "competitorId": 11273,
+          "id": 52570827,
+          "athleteId": 82681,
+          "name": "Ali Jasim",
+          "shortName": "Jasim",
+          "jerseyNumber": 77,
+          "nameForURL": "ali-jassim",
+          "imageVersion": 59,
+          "createdAt": "2020-10-25T10:05:07.617Z"
+        },
+        {
+          "competitorId": 11273,
+          "id": 480360,
+          "athleteId": 27453,
+          "name": "Sherko Karim",
+          "shortName": "Sherko",
+          "jerseyNumber": 7,
+          "nameForURL": "sherko-karim",
+          "imageVersion": 22,
+          "createdAt": "2014-04-03T12:39:29.177Z"
+        },
+        {
+          "competitorId": 11273,
+          "id": 63358847,
+          "athleteId": 102466,
+          "name": "Ziad Ahmed",
+          "shortName": "Ahmed",
+          "jerseyNumber": 99,
+          "nameForURL": "ziad-ahmed",
+          "imageVersion": 16,
+          "createdAt": "2021-09-20T15:17:59.387Z"
+        },
+        {
+          "competitorId": 11273,
+          "id": 78018737,
+          "athleteId": 240547,
+          "name": "Hogr Ali",
+          "shortName": "Ali",
+          "jerseyNumber": 22,
+          "nameForURL": "hogr-ali",
+          "imageVersion": 3,
+          "createdAt": "2026-06-23T00:11:50.46Z"
+        },
+        {
+          "competitorId": 11273,
+          "id": 63363974,
+          "athleteId": 102468,
+          "name": "Hassan Abbas Madlool",
+          "shortName": "Hasan Abbas",
+          "jerseyNumber": 13,
+          "nameForURL": "hassan-abbas-madlool",
+          "imageVersion": 18,
+          "createdAt": "2021-09-20T17:21:36.507Z"
+        },
+        {
+          "competitorId": 11273,
+          "id": 52969928,
+          "athleteId": 84598,
+          "name": "Conté",
+          "shortName": "Conté",
+          "jerseyNumber": 15,
+          "nameForURL": "conte",
+          "imageVersion": 10,
+          "createdAt": "2020-11-07T17:15:11.223Z"
+        },
+        {
+          "competitorId": 11273,
+          "id": 71050377,
+          "athleteId": 144889,
+          "name": "Mohammed Ghaleb",
+          "shortName": "Ghaleb",
+          "jerseyNumber": 2,
+          "nameForURL": "mohammed-ghaleb",
+          "imageVersion": 8,
+          "createdAt": "2023-10-27T19:47:39.367Z"
+        },
+        {
+          "competitorId": 11273,
+          "id": 63598753,
+          "athleteId": 102666,
+          "name": "Shivan Jameel",
+          "shortName": "Jameel",
+          "jerseyNumber": 4,
+          "nameForURL": "shivan-jameel",
+          "imageVersion": 12,
+          "createdAt": "2021-09-25T12:42:41.877Z"
+        },
+        {
+          "competitorId": 11273,
+          "id": 71027156,
+          "athleteId": 143715,
+          "name": "Sidad Haji",
+          "shortName": "Haji",
+          "jerseyNumber": 80,
+          "nameForURL": "sidad-haji",
+          "imageVersion": 10,
+          "createdAt": "2023-10-18T15:49:25.16Z"
+        },
+        {
+          "competitorId": 11273,
+          "id": 3132300,
+          "athleteId": 48054,
+          "name": "Amjad Attwan",
+          "shortName": "Attwan",
+          "jerseyNumber": 14,
+          "nameForURL": "amjad-attwan",
+          "imageVersion": 19,
+          "createdAt": "2016-08-08T00:06:10.04Z"
+        },
+        {
+          "competitorId": 11273,
+          "id": 52805216,
+          "athleteId": 83310,
+          "name": "Mohammed Ali Abbood",
+          "shortName": "M. Ali",
+          "jerseyNumber": 25,
+          "nameForURL": "mohammed-ali-abbood",
+          "imageVersion": 22,
+          "createdAt": "2020-11-01T17:23:33.083Z"
+        },
+        {
+          "competitorId": 11273,
+          "id": 63782582,
+          "athleteId": 102860,
+          "name": "Hamid Haji",
+          "shortName": "Haji",
+          "jerseyNumber": 19,
+          "nameForURL": "hamid-haji",
+          "imageVersion": 12,
+          "createdAt": "2021-10-01T14:45:08.32Z"
+        },
+        {
+          "competitorId": 15981,
+          "id": 55212490,
+          "athleteId": 87759,
+          "name": "Ahmed Khalaf",
+          "shortName": "Khalaf",
+          "jerseyNumber": 0,
+          "nameForURL": "ahmed-khalaf",
+          "imageVersion": 3,
+          "createdAt": "2021-01-29T19:58:21.58Z"
+        },
+        {
+          "competitorId": 11273,
+          "id": 59145171,
+          "athleteId": 94902,
+          "name": "Hussam Al-Saed",
+          "shortName": "Al-Saed",
+          "jerseyNumber": 0,
+          "nameForURL": "hossam-al-din-al-sayed",
+          "imageVersion": 4,
+          "createdAt": "2021-05-21T17:01:45.133Z"
+        }
+      ],
+      "home_competitor": {
+        "id": 15981,
+        "name": "Karkh SC",
+        "record": null
+      },
+      "away_competitor": {
+        "id": 11273,
+        "name": "Zakho",
+        "record": null
+      },
+      "standings": {
+        "title": "Iraqi League",
+        "headers": [
+          {
+            "key": "gamePlayed",
+            "name": "P",
+            "isMajor": true
+          },
+          {
+            "key": "goals",
+            "name": "F:A",
+            "isMajor": true
+          },
+          {
+            "key": "ratio",
+            "name": "+/-",
+            "isMajor": true
+          },
+          {
+            "key": "points",
+            "name": "PTS",
+            "isMajor": true
+          },
+          {
+            "key": "gamesWon",
+            "name": "W",
+            "isMajor": false
+          },
+          {
+            "key": "gamesEven",
+            "name": "D",
+            "isMajor": false
+          },
+          {
+            "key": "gamesLost",
+            "name": "L",
+            "isMajor": false
+          },
+          {
+            "key": "recentForm",
+            "name": "Form",
+            "isMajor": false
+          },
+          {
+            "key": "nextMatch",
+            "name": "Next",
+            "isMajor": false
+          }
+        ],
+        "rows": [
+          {
+            "pos": 1,
+            "team": "Al Karma",
+            "teamId": 78842,
+            "played": 18,
+            "won": 11,
+            "drawn": 4,
+            "lost": 3,
+            "gd": 13.0,
+            "points": 37.0
+          },
+          {
+            "pos": 2,
+            "team": "Al Zawraa Baghdad",
+            "teamId": 8248,
+            "played": 19,
+            "won": 11,
+            "drawn": 4,
+            "lost": 4,
+            "gd": 13.0,
+            "points": 37.0
+          },
+          {
+            "pos": 3,
+            "team": "Newroz",
+            "teamId": 67500,
+            "played": 19,
+            "won": 8,
+            "drawn": 8,
+            "lost": 3,
+            "gd": 10.0,
+            "points": 32.0
+          },
+          {
+            "pos": 4,
+            "team": "Mina'a Basra",
+            "teamId": 11674,
+            "played": 19,
+            "won": 8,
+            "drawn": 6,
+            "lost": 5,
+            "gd": 4.0,
+            "points": 30.0
+          },
+          {
+            "pos": 5,
+            "team": "Al Naft",
+            "teamId": 11275,
+            "played": 19,
+            "won": 8,
+            "drawn": 6,
+            "lost": 5,
+            "gd": 4.0,
+            "points": 30.0
+          },
+          {
+            "pos": 6,
+            "team": "Duhok",
+            "teamId": 11272,
+            "played": 19,
+            "won": 6,
+            "drawn": 10,
+            "lost": 3,
+            "gd": 8.0,
+            "points": 28.0
+          },
+          {
+            "pos": 7,
+            "team": "Erbil FC",
+            "teamId": 8254,
+            "played": 19,
+            "won": 7,
+            "drawn": 7,
+            "lost": 5,
+            "gd": 7.0,
+            "points": 28.0
+          },
+          {
+            "pos": 8,
+            "team": "Al Shorta Baghdad",
+            "teamId": 8246,
+            "played": 19,
+            "won": 6,
+            "drawn": 9,
+            "lost": 4,
+            "gd": 5.0,
+            "points": 27.0
+          },
+          {
+            "pos": 9,
+            "team": "Al Julan",
+            "teamId": 67505,
+            "played": 19,
+            "won": 7,
+            "drawn": 6,
+            "lost": 6,
+            "gd": 4.0,
+            "points": 27.0
+          },
+          {
+            "pos": 10,
+            "team": "Quwa Al Jawiya",
+            "teamId": 11283,
+            "played": 19,
+            "won": 6,
+            "drawn": 8,
+            "lost": 5,
+            "gd": 4.0,
+            "points": 26.0
+          },
+          {
+            "pos": 11,
+            "team": "Gas Alshimal",
+            "teamId": 73672,
+            "played": 18,
+            "won": 5,
+            "drawn": 9,
+            "lost": 4,
+            "gd": 0.0,
+            "points": 24.0
+          },
+          {
+            "pos": 12,
+            "team": "Al Mosoul",
+            "teamId": 67503,
+            "played": 19,
+            "won": 6,
+            "drawn": 5,
+            "lost": 8,
+            "gd": -4.0,
+            "points": 23.0
+          },
+          {
+            "pos": 13,
+            "team": "Al Talaba Baghdad",
+            "teamId": 8244,
+            "played": 19,
+            "won": 4,
+            "drawn": 10,
+            "lost": 5,
+            "gd": -4.0,
+            "points": 22.0
+          },
+          {
+            "pos": 14,
+            "team": "Zakho",
+            "teamId": 11273,
+            "played": 19,
+            "won": 4,
+            "drawn": 9,
+            "lost": 6,
+            "gd": -4.0,
+            "points": 21.0
+          },
+          {
+            "pos": 15,
+            "team": "Al Kahrabaa",
+            "teamId": 11279,
+            "played": 19,
+            "won": 4,
+            "drawn": 9,
+            "lost": 6,
+            "gd": -4.0,
+            "points": 21.0
+          },
+          {
+            "pos": 16,
+            "team": "Diyala",
+            "teamId": 69086,
+            "played": 18,
+            "won": 4,
+            "drawn": 8,
+            "lost": 6,
+            "gd": -5.0,
+            "points": 20.0
+          },
+          {
+            "pos": 17,
+            "team": "Al Garaf",
+            "teamId": 78841,
+            "played": 18,
+            "won": 3,
+            "drawn": 7,
+            "lost": 8,
+            "gd": -11.0,
+            "points": 16.0
+          },
+          {
+            "pos": 18,
+            "team": "Karkh SC",
+            "teamId": 15981,
+            "played": 19,
+            "won": 3,
+            "drawn": 6,
+            "lost": 10,
+            "gd": -9.0,
+            "points": 15.0
+          },
+          {
+            "pos": 19,
+            "team": "Naft Maysan",
+            "teamId": 8250,
+            "played": 18,
+            "won": 2,
+            "drawn": 8,
+            "lost": 8,
+            "gd": -13.0,
+            "points": 14.0
+          },
+          {
+            "pos": 20,
+            "team": "Karbalaa",
+            "teamId": 8243,
+            "played": 18,
+            "won": 2,
+            "drawn": 5,
+            "lost": 11,
+            "gd": -18.0,
+            "points": 11.0
+          }
+        ]
+      },
+      "form": {
+        "home": [
+          {
+            "result": "D",
+            "opponent": "Newroz",
+            "score": "1 - 1"
+          },
+          {
+            "result": "L",
+            "opponent": "Mina'a Basra",
+            "score": "0 - 2"
+          },
+          {
+            "result": "D",
+            "opponent": "Diyala",
+            "score": "1 - 1"
+          },
+          {
+            "result": "L",
+            "opponent": "Al Zawraa Baghdad",
+            "score": "0 - 1"
+          },
+          {
+            "result": "L",
+            "opponent": "Gas Alshimal",
+            "score": "1 - 0"
+          }
+        ],
+        "away": [
+          {
+            "result": "D",
+            "opponent": "Duhok",
+            "score": "1 - 1"
+          },
+          {
+            "result": "D",
+            "opponent": "Al Garaf",
+            "score": "1 - 1"
+          },
+          {
+            "result": "D",
+            "opponent": "Quwa Al Jawiya",
+            "score": "0 - 0"
+          },
+          {
+            "result": "W",
+            "opponent": "Karbalaa",
+            "score": "3 - 0"
+          },
+          {
+            "result": "D",
+            "opponent": "Al Shorta Baghdad",
+            "score": "1 - 1"
+          }
+        ]
+      },
+      "last_lineups": null,
       "venue": {
         "id": 0,
         "name": "Captain Sharar Haider Stadium",
         "shortName": "captain-sharar-haider-stadium"
       },
       "has_stats": true,
-      "has_lineups": false
+      "has_lineups": true
     }
   }
 }
