@@ -20,6 +20,17 @@ Sua 31/12/2026 (lane B):
   khong ghi de null len du lieu that. FotMob da co lineup/stats thi khong
   hut lai (day la phan ton thoi gian nhat, 31 phut/792 tran).
 - In SUMMARY dem nguon co du lieu that + bong ro theo giai cuoi luot.
+- 31/12 toi (lane BXH, Sep xac nhan): ghi table.rows THAT tu trang
+  giai FotMob (table[0].data.table.all, hoac data.tables[] khi giai
+  chia nhom/Apertura-Clausura) vao sources.fotmob.table, chuan hoa
+  pos/team/teamId/played/won/drawn/lost/gd/points/scoresStr. Truoc
+  day table chi metadata {leagueId,url,teams,tournamentNameForUrl}
+  nen consumer BXH fail-closed an het. Chi ghi khi ca hai doi cua
+  tran co mat trong cung mot bang theo id va bang da co tran da
+  (played>0); thieu thi giu nguyen metadata, khong bia hang/diem.
+  File cu da co lineup/stats thi chi backfill rows tu trang giai
+  (cache theo giai, uu tien parentLeagueId vi leagueId giai con
+  tra 404), khong hut lai lineup/stats/scores365, khong doi keo.
 Chi lấp hụt, khong doi keo/bo cuc.
 """
 import collections
@@ -377,6 +388,71 @@ def get_365(wid, home, away, pool, sport=None):
 
 
 # ------------------------------------------------------------------- FotMob
+def _fotmob_table_rows(props, team_ids, want_league_id=None):
+    """Rows BXH that tu trang giai FotMob, hoac None fail-closed.
+
+    Shape that 31/12 (mau Coventry, Premier League 47): props.table
+    la list block, block.data.table.all = [{name,shortName,id,played,
+    wins,draws,losses,scoresStr,goalConDiff,pts,idx}]. Giai chia
+    nhom thi block.data.tables[] = [{leagueId,leagueName,table:{all}}]
+    (vd Liga MX Femenil: Clausura/Apertura). Chi nhan bang chua ca
+    hai team id cua tran va da co tran da (played>0 o it nhat 1 dong;
+    bang chua khoi tranh toan 0 thi bo, BXH chua co y nghia).
+    Uu tien bang co leagueId trung table.leagueId cua tran.
+    Tra (rows chuan hoa, ten giai) hoac None.
+    """
+    try:
+        want_ids = {int(t) for t in (team_ids or []) if t is not None}
+    except (TypeError, ValueError):
+        return None
+    if len(want_ids) < 2 or not isinstance(props, dict):
+        return None
+    candidates = []
+    for block in props.get("table") or []:
+        data = (block or {}).get("data") or {}
+        tbl = data.get("table") or {}
+        if isinstance(tbl, dict) and tbl.get("all"):
+            candidates.append((data.get("leagueId"),
+                               data.get("leagueName"), tbl["all"]))
+        for group in data.get("tables") or []:
+            gtbl = (group or {}).get("table") or {}
+            if isinstance(gtbl, dict) and gtbl.get("all"):
+                candidates.append((group.get("leagueId"),
+                                   group.get("leagueName"), gtbl["all"]))
+    if want_league_id is not None:
+        # Co bang dung leagueId cua tran (vd Clausura) thi chi lay
+        # bang do; chua khoi tranh thi fail-closed, khong lay nham
+        # bang giai doan khac (Apertura) lam BXH truoc tran.
+        exact = [c for c in candidates
+                 if str(c[0]) == str(want_league_id)]
+        if exact:
+            candidates = exact
+    for _lid, league_name, raw_rows in candidates:
+        rows = []
+        for r in raw_rows:
+            if not isinstance(r, dict) or not r.get("name"):
+                continue
+            try:
+                row = {
+                    "pos": int(r["idx"]), "team": r["name"],
+                    "teamId": int(r["id"]), "played": int(r["played"]),
+                    "won": int(r["wins"]), "drawn": int(r["draws"]),
+                    "lost": int(r["losses"]), "gd": int(r["goalConDiff"]),
+                    "points": int(r["pts"]),
+                }
+            except (KeyError, TypeError, ValueError):
+                continue
+            if r.get("scoresStr"):
+                row["scoresStr"] = r["scoresStr"]
+            rows.append(row)
+        ids = {row["teamId"] for row in rows}
+        if (len(rows) >= 2 and want_ids <= ids
+                and any(row["played"] > 0 for row in rows)):
+            rows.sort(key=lambda row: row["pos"])
+            return rows, league_name
+    return None
+
+
 class FotMobFetcher:
     def __init__(self, fotmob):
         self.fotmob = fotmob
@@ -400,6 +476,83 @@ class FotMobFetcher:
                 self._league_cache[key] = {}
         return self._league_cache[key]
 
+    def _league_rows(self, lid, team_ids, want_league_id=None):
+        """Rows BXH tu trang giai lid (cache), thu mua hien tai truoc.
+        Tra (rows, ten giai, mua) hoac None."""
+        if lid is None:
+            return None
+        try:
+            lid = int(lid)
+        except (TypeError, ValueError):
+            return None
+        for season in ("2026/2027", "2026"):
+            got = _fotmob_table_rows(self._league(lid, season), team_ids,
+                                     want_league_id)
+            if got:
+                return got[0], got[1], season
+        return None
+
+    def _with_table_rows(self, table, team_ids, league_props=None,
+                         season=None):
+        """Gan rows that vao table metadata neu lay duoc; khong thi
+        giu nguyen metadata (consumer an BXH fail-closed)."""
+        table = dict(table or {})
+        if table.get("rows"):
+            return table
+        want = table.get("leagueId")
+        got = None
+        if league_props:
+            hit = _fotmob_table_rows(league_props, team_ids, want)
+            if hit:
+                got = (hit[0], hit[1], season)
+        if not got:
+            # parentLeagueId la id trang giai that; leagueId giai con
+            # (vd Premiership 937650, Clausura 964745) tra 404.
+            seen = set()
+            for lid in (table.get("parentLeagueId"), want):
+                if lid is None or str(lid) in seen:
+                    continue
+                seen.add(str(lid))
+                got = self._league_rows(lid, team_ids, want)
+                if got:
+                    break
+        if got:
+            rows, league_name, got_season = got
+            table["rows"] = rows
+            table["title"] = (league_name
+                              or table.get("tournamentNameForUrl"))
+            if got_season:
+                table["season"] = got_season
+        return table
+
+    def backfill_table(self, old_fm, home, away):
+        """File cu da co FotMob nhung table chi metadata: chi them
+        rows that, giu nguyen lineup/stats/h2h/events cu. Lay khong
+        duoc thi tra nguyen old_fm (khong ghi de du lieu that)."""
+        if self.fotmob is None or not old_fm:
+            return old_fm
+        table = old_fm.get("table") or {}
+        if table.get("rows"):
+            return old_fm
+        lineup = old_fm.get("lineup") or {}
+        team_ids = table.get("teams") or [
+            (lineup.get("homeTeam") or {}).get("id"),
+            (lineup.get("awayTeam") or {}).get("id")]
+        new_table = self._with_table_rows(table, team_ids)
+        if not new_table.get("rows"):
+            # Duong cuoi: hut lai tran nay, chi lay table cua ban moi
+            # va chi khi dung match_id cu (khong lay nham tran khac).
+            fresh = self.get(home, away)
+            if (fresh and (fresh.get("table") or {}).get("rows")
+                    and (not old_fm.get("match_id")
+                         or fresh.get("match_id") == old_fm.get("match_id"))):
+                new_table = fresh["table"]
+        if not new_table.get("rows"):
+            return old_fm
+        merged = dict(old_fm)
+        merged["table"] = new_table
+        return merged
+
     def get(self, home, away):
         if self.fotmob is None:
             return None
@@ -408,15 +561,19 @@ class FotMobFetcher:
             if df is None or df.empty:
                 return None
             fid = None
+            found_props = None
+            found_season = None
             for idx in range(min(3, len(df))):
                 lid = int(df.iloc[idx]["league_id"])
                 for ss in ("2026/2027", "2026"):
+                    props = self._league(lid, ss)
                     fid = next((int(mt.get("id")) for mt in reversed(
-                        self._league(lid, ss).get("fixtures", {}).get("allMatches", []))
+                        props.get("fixtures", {}).get("allMatches", []))
                         if is_team_match(home, (mt.get("home") or {}).get("name", ""))
                         and is_team_match(away, (mt.get("away") or {}).get("name", ""))),
                         None)
                     if fid:
+                        found_props, found_season = props, ss
                         break
                 if fid:
                     break
@@ -425,9 +582,18 @@ class FotMobFetcher:
             raw = self.fotmob.request_match_details(fid)
             c = (raw.json() if hasattr(raw, "json") and callable(raw.json)
                  else dict(raw)).get("content", {})
-            return {"match_id": fid, "lineup": c.get("lineup", {}),
+            table = c.get("table", {}) or {}
+            lineup = c.get("lineup", {}) or {}
+            team_ids = table.get("teams") or [
+                (lineup.get("homeTeam") or {}).get("id"),
+                (lineup.get("awayTeam") or {}).get("id")]
+            # Trang giai da nap de tim fixture co san bang BXH, tai
+            # dung luon, khong ton them request khi khop.
+            table = self._with_table_rows(table, team_ids, found_props,
+                                          found_season)
+            return {"match_id": fid, "lineup": lineup,
                     "stats": c.get("stats", {}), "h2h": c.get("h2h", {}),
-                    "table": c.get("table", {}),
+                    "table": table,
                     "top_players": c.get("matchFacts", {}).get("topPlayers", {}),
                     "team_form": c.get("matchFacts", {}).get("teamForm", []),
                     "events": c.get("matchFacts", {}).get("events", {})}
@@ -488,13 +654,33 @@ def main():
             old_sources = {k: v for k, v in old_sources.items()
                            if k in ("fotmob", "scores365")}
             h, a = normalize_name(m["home"]), normalize_name(m["away"])
-            if has_deep(old_sources):
+            old_fm = old_sources.get("fotmob")
+            # BXH FotMob: file da sau (has_deep) van phai backfill
+            # table.rows neu chua co, keo skip vinh vien khong bao
+            # gio co rows. Chi ghi lai khi them duoc rows that, giu
+            # nguyen scores365 cu, khong hut lai nguon nao khac.
+            backfilled = None
+            if (sp in ("football", "soccer") and old_fm
+                    and not (old_fm.get("table") or {}).get("rows")
+                    and has_deep(old_sources)):
+                merged = fm.backfill_table(old_fm, h, a)
+                if (merged.get("table") or {}).get("rows"):
+                    backfilled = merged
+            if backfilled is not None:
+                sources = {"fotmob": backfilled,
+                           "scores365": old_sources.get("scores365")}
+                fused = {"web_match_id": wid, "sport": sp, "home": h,
+                         "away": a, "sources": sources}
+                with open(op, "w", encoding="utf-8") as f:
+                    json.dump(fused, f, ensure_ascii=False, indent=2)
+                up += 1
+            elif has_deep(old_sources):
                 sources = old_sources
                 sk += 1
             else:
-                old_fm = old_sources.get("fotmob")
-                new_fm = old_fm if (old_fm and (old_fm.get("lineup")
-                                                or old_fm.get("stats"))) \
+                new_fm = fm.backfill_table(old_fm, h, a) \
+                    if (old_fm and (old_fm.get("lineup")
+                                    or old_fm.get("stats"))) \
                     else (fm.get(h, a) if sp in ("football", "soccer") else None)
                 sources = {
                     "fotmob": new_fm or old_fm,
@@ -511,6 +697,9 @@ def main():
                 if sources.get(name):
                     counts[name] += 1
                     by_sport[sp][name] += 1
+            if ((sources.get("fotmob") or {}).get("table") or {}).get("rows"):
+                counts["fotmob_table_rows"] += 1
+                by_sport[sp]["fotmob_table_rows"] += 1
             if sp == "basketball" and sources.get("scores365"):
                 s3 = sources["scores365"]
                 bb_by_comp[BASKETBALL_COMPETITIONS.get(s3.get("competition_id"))
