@@ -4,127 +4,426 @@
   "home": "Dundee",
   "away": "Dundee United",
   "sources": {
-    "fotmob": {
-      "match_id": 5794073,
-      "lineup": {
-        "matchId": 5794073,
-        "lineupType": "standard",
-        "availableFilters": [
-          "match"
-        ],
-        "homeTeam": {
-          "id": 9938,
-          "name": "Dundee United",
-          "unavailable": [
+    "scores365": null,
+    "espn": {
+      "espn_id": "401878290",
+      "league": "sco.1",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Dundee",
+          "homeAway": "home",
+          "statistics": [
             {
-              "id": 1052340,
-              "name": "Lyall Cameron",
-              "unavailability": {
-                "injuryId": 42,
-                "lastUpdated": "2026-12-23T18:42:38Z",
-                "type": "injury",
-                "expectedReturn": "Late March 2027"
-              },
-              "firstName": "Lyall",
-              "lastName": "Cameron"
+              "name": "goalDifference",
+              "displayValue": "-12"
             },
             {
-              "id": 863652,
-              "name": "Neil Farrugia",
-              "unavailability": {
-                "injuryId": 94,
-                "lastUpdated": "2026-11-27T13:11:31Z",
-                "type": "injury",
-                "expectedReturn": "Early January 2027"
-              },
-              "firstName": "Neil",
-              "lastName": "Farrugia"
+              "name": "totalGoals",
+              "displayValue": "25"
             },
             {
-              "id": 843138,
-              "name": "Will Ferry",
-              "unavailability": {
-                "injuryId": 87,
-                "lastUpdated": "2026-10-23T22:01:26Z",
-                "type": "injury",
-                "expectedReturn": "About 1-2 weeks"
-              },
-              "firstName": "Will",
-              "lastName": "Ferry"
+              "name": "goalAssists",
+              "displayValue": "12"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "37"
             }
           ]
         },
-        "awayTeam": {
-          "id": 8284,
-          "name": "Dundee FC",
-          "unavailable": [
+        {
+          "team": "Dundee United",
+          "homeAway": "away",
+          "statistics": [
             {
-              "id": 504176,
-              "name": "Bradley Halliday",
-              "unavailability": {
-                "injuryId": 42,
-                "lastUpdated": "2026-11-29T10:31:31Z",
-                "type": "injury",
-                "expectedReturn": "Late December 2026"
-              },
-              "firstName": "Bradley",
-              "lastName": "Halliday"
+              "name": "goalDifference",
+              "displayValue": "-3"
             },
             {
-              "id": 1052338,
-              "name": "Finlay Robertson",
-              "unavailability": {
-                "injuryId": 76,
-                "lastUpdated": "2026-10-11T11:18:56Z",
-                "type": "injury",
-                "expectedReturn": "Out for season"
-              },
-              "firstName": "Finlay",
-              "lastName": "Robertson"
+              "name": "totalGoals",
+              "displayValue": "27"
             },
             {
-              "id": 244035,
-              "name": "Simon Murray",
-              "unavailability": {
-                "injuryId": 76,
-                "lastUpdated": "2026-10-11T11:17:24Z",
-                "type": "injury",
-                "expectedReturn": "Out for season"
-              },
-              "firstName": "Simon",
-              "lastName": "Murray"
+              "name": "goalAssists",
+              "displayValue": "19"
+            },
+            {
+              "name": "goalsConceded",
+              "displayValue": "30"
             }
           ]
         }
-      },
-      "stats": null,
-      "h2h": false,
+      ],
+      "h2h": [
+        {
+          "title": "Dundee vs. Dundee United",
+          "summary": "Series tied 2-2-1",
+          "events": [
+            {
+              "id": "401878404",
+              "date": "2026-08-22T16:45:00Z",
+              "competitors": [
+                {
+                  "team": "Dundee United",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "Dundee",
+                  "homeAway": "away",
+                  "score": "2",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "401867698",
+              "date": "2026-04-26T13:00:00Z",
+              "competitors": [
+                {
+                  "team": "Dundee United",
+                  "homeAway": "home",
+                  "score": "3",
+                  "winner": true
+                },
+                {
+                  "team": "Dundee",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "742512",
+              "date": "2026-03-15T14:00:00Z",
+              "competitors": [
+                {
+                  "team": "Dundee",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": false
+                },
+                {
+                  "team": "Dundee United",
+                  "homeAway": "away",
+                  "score": "2",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "742457",
+              "date": "2026-01-03T15:00:00Z",
+              "competitors": [
+                {
+                  "team": "Dundee United",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "Dundee",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "742355",
+              "date": "2025-08-31T13:00:00Z",
+              "competitors": [
+                {
+                  "team": "Dundee",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "Dundee United",
+                  "homeAway": "away",
+                  "score": "2",
+                  "winner": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "table": {
-        "leagueId": "937650",
-        "url": "https://data.fotmob.com/tables.ext.937650.fot.gz",
-        "teams": [
-          9938,
-          8284
-        ],
-        "tournamentNameForUrl": "Premiership",
-        "parentLeagueId": 64,
-        "countryCode": "SCO"
+        "header": "Scottish Premiership Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Rangers",
+                "id": "257",
+                "stats": {
+                  "gamesPlayed": 20.0,
+                  "losses": 1.0,
+                  "pointDifferential": 28.0,
+                  "points": 51.0,
+                  "ties": 3.0,
+                  "wins": 16.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Celtic",
+                "id": "256",
+                "stats": {
+                  "gamesPlayed": 20.0,
+                  "losses": 3.0,
+                  "pointDifferential": 29.0,
+                  "points": 47.0,
+                  "ties": 2.0,
+                  "wins": 15.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Heart of Midlothian",
+                "id": "262",
+                "stats": {
+                  "gamesPlayed": 20.0,
+                  "losses": 5.0,
+                  "pointDifferential": 23.0,
+                  "points": 39.0,
+                  "ties": 3.0,
+                  "wins": 12.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Dundee United",
+                "id": "264",
+                "stats": {
+                  "gamesPlayed": 20.0,
+                  "losses": 7.0,
+                  "pointDifferential": -4.0,
+                  "points": 29.0,
+                  "ties": 5.0,
+                  "wins": 8.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Falkirk",
+                "id": "254",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 8.0,
+                  "pointDifferential": 3.0,
+                  "points": 27.0,
+                  "ties": 6.0,
+                  "wins": 7.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Dundee",
+                "id": "261",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 12.0,
+                  "pointDifferential": -15.0,
+                  "points": 23.0,
+                  "ties": 2.0,
+                  "wins": 7.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Motherwell",
+                "id": "266",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 9.0,
+                  "pointDifferential": -6.0,
+                  "points": 22.0,
+                  "ties": 7.0,
+                  "wins": 5.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "St Johnstone",
+                "id": "267",
+                "stats": {
+                  "gamesPlayed": 20.0,
+                  "losses": 8.0,
+                  "pointDifferential": -7.0,
+                  "points": 22.0,
+                  "ties": 7.0,
+                  "wins": 5.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Aberdeen",
+                "id": "263",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 11.0,
+                  "pointDifferential": -9.0,
+                  "points": 22.0,
+                  "ties": 4.0,
+                  "wins": 6.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Hibernian",
+                "id": "258",
+                "stats": {
+                  "gamesPlayed": 20.0,
+                  "losses": 11.0,
+                  "pointDifferential": -8.0,
+                  "points": 21.0,
+                  "ties": 3.0,
+                  "wins": 6.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Kilmarnock",
+                "id": "260",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 12.0,
+                  "pointDifferential": -16.0,
+                  "points": 21.0,
+                  "ties": 3.0,
+                  "wins": 6.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "St Mirren",
+                "id": "250",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 12.0,
+                  "pointDifferential": -18.0,
+                  "points": 21.0,
+                  "ties": 3.0,
+                  "wins": 6.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              }
+            ]
+          }
+        ]
       },
-      "top_players": {
-        "homeTopPlayers": [],
-        "awayTopPlayers": []
-      },
-      "team_form": null,
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [
-          "Injuries"
-        ],
-        "penaltyShootoutEvents": null
-      }
-    },
-    "scores365": null,
-    "espn": null
+      "form": [
+        {
+          "team": "Dundee",
+          "events": [
+            {
+              "id": "401878318",
+              "date": "2026-12-05T15:00Z",
+              "opponent": "Falkirk",
+              "score": "1-0",
+              "result": "W"
+            },
+            {
+              "id": "401878310",
+              "date": "2026-12-12T15:00Z",
+              "opponent": "Kilmarnock",
+              "score": "3-1",
+              "result": "L"
+            },
+            {
+              "id": "401878305",
+              "date": "2026-12-19T15:00Z",
+              "opponent": "Motherwell",
+              "score": "2-0",
+              "result": "L"
+            },
+            {
+              "id": "401878301",
+              "date": "2026-12-26T15:00Z",
+              "opponent": "St Mirren",
+              "score": "3-2",
+              "result": "W"
+            },
+            {
+              "id": "401878292",
+              "date": "2026-12-30T19:45Z",
+              "opponent": "Rangers",
+              "score": "3-0",
+              "result": "L"
+            }
+          ]
+        },
+        {
+          "team": "Dundee United",
+          "events": [
+            {
+              "id": "401878320",
+              "date": "2026-12-05T15:00Z",
+              "opponent": "Aberdeen",
+              "score": "2-1",
+              "result": "W"
+            },
+            {
+              "id": "401878313",
+              "date": "2026-12-12T15:00Z",
+              "opponent": "St Mirren",
+              "score": "2-0",
+              "result": "L"
+            },
+            {
+              "id": "401878307",
+              "date": "2026-12-19T15:00Z",
+              "opponent": "Kilmarnock",
+              "score": "1-0",
+              "result": "W"
+            },
+            {
+              "id": "401878300",
+              "date": "2026-12-26T15:00Z",
+              "opponent": "Falkirk",
+              "score": "1-0",
+              "result": "W"
+            },
+            {
+              "id": "401878295",
+              "date": "2026-12-30T19:45Z",
+              "opponent": "Celtic",
+              "score": "2-1",
+              "result": "L"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:16:35.626225+00:00",
+    "missing_fields": [
+      "lineup",
+      "score",
+      "injuries"
+    ]
   }
 }

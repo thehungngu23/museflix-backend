@@ -4,10 +4,8 @@
   "home": "Dallas Stars",
   "away": "New York Rangers",
   "sources": {
-    "fotmob": null,
     "scores365": {
       "game_id": 4774537,
-      "sport": null,
       "competition": "USA, NHL",
       "status": "Final",
       "scores": {
@@ -48,12 +46,13 @@
             "isEnded": true
           }
         ]
-      },
-      "statistics": [],
-      "lineups": {}
+      }
     },
     "espn": {
       "espn_id": "401910239",
+      "league": "nhl",
+      "score": null,
+      "lineups": null,
       "statistics": [
         {
           "team": {
@@ -238,7 +237,369 @@
           "homeAway": "home"
         }
       ],
-      "lineups": [],
+      "h2h": [
+        {
+          "title": "Regular Season Series",
+          "summary": "Series starts 12/31",
+          "events": [
+            {
+              "id": "401893041",
+              "date": "2027-01-01T02:00:00Z",
+              "competitors": [
+                {
+                  "team": "Dallas Stars",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "New York Rangers",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            },
+            {
+              "id": "401893165",
+              "date": "2027-01-17T23:00:00Z",
+              "competitors": [
+                {
+                  "team": "New York Rangers",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Dallas Stars",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": null,
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Carolina",
+                "id": "7",
+                "stats": {
+                  "otLosses": 3.0,
+                  "losses": 6.0,
+                  "points": 63.0,
+                  "wins": 30.0
+                }
+              },
+              {
+                "team": "New Jersey",
+                "id": "11",
+                "stats": {
+                  "otLosses": 0.0,
+                  "losses": 14.0,
+                  "points": 54.0,
+                  "wins": 27.0
+                }
+              },
+              {
+                "team": "NY Rangers",
+                "id": "13",
+                "stats": {
+                  "otLosses": 3.0,
+                  "losses": 16.0,
+                  "points": 45.0,
+                  "wins": 21.0
+                }
+              },
+              {
+                "team": "NY Islanders",
+                "id": "12",
+                "stats": {
+                  "otLosses": 7.0,
+                  "losses": 14.0,
+                  "points": 45.0,
+                  "wins": 19.0
+                }
+              },
+              {
+                "team": "Washington",
+                "id": "23",
+                "stats": {
+                  "otLosses": 0.0,
+                  "losses": 15.0,
+                  "points": 44.0,
+                  "wins": 22.0
+                }
+              },
+              {
+                "team": "Columbus",
+                "id": "29",
+                "stats": {
+                  "otLosses": 2.0,
+                  "losses": 18.0,
+                  "points": 40.0,
+                  "wins": 19.0
+                }
+              },
+              {
+                "team": "Philadelphia",
+                "id": "15",
+                "stats": {
+                  "otLosses": 7.0,
+                  "losses": 19.0,
+                  "points": 37.0,
+                  "wins": 15.0
+                }
+              },
+              {
+                "team": "Pittsburgh",
+                "id": "16",
+                "stats": {
+                  "otLosses": 3.0,
+                  "losses": 21.0,
+                  "points": 33.0,
+                  "wins": 15.0
+                }
+              }
+            ]
+          },
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Minnesota",
+                "id": "30",
+                "stats": {
+                  "otLosses": 7.0,
+                  "losses": 9.0,
+                  "points": 57.0,
+                  "wins": 25.0
+                }
+              },
+              {
+                "team": "Colorado",
+                "id": "17",
+                "stats": {
+                  "otLosses": 5.0,
+                  "losses": 10.0,
+                  "points": 51.0,
+                  "wins": 23.0
+                }
+              },
+              {
+                "team": "Nashville",
+                "id": "27",
+                "stats": {
+                  "otLosses": 9.0,
+                  "losses": 10.0,
+                  "points": 51.0,
+                  "wins": 21.0
+                }
+              },
+              {
+                "team": "Dallas",
+                "id": "9",
+                "stats": {
+                  "otLosses": 3.0,
+                  "losses": 13.0,
+                  "points": 47.0,
+                  "wins": 22.0
+                }
+              },
+              {
+                "team": "Utah",
+                "id": "129764",
+                "stats": {
+                  "otLosses": 5.0,
+                  "losses": 15.0,
+                  "points": 47.0,
+                  "wins": 21.0
+                }
+              },
+              {
+                "team": "St. Louis",
+                "id": "19",
+                "stats": {
+                  "otLosses": 4.0,
+                  "losses": 16.0,
+                  "points": 46.0,
+                  "wins": 21.0
+                }
+              },
+              {
+                "team": "Winnipeg",
+                "id": "28",
+                "stats": {
+                  "otLosses": 5.0,
+                  "losses": 16.0,
+                  "points": 45.0,
+                  "wins": 20.0
+                }
+              },
+              {
+                "team": "Chicago",
+                "id": "4",
+                "stats": {
+                  "otLosses": 2.0,
+                  "losses": 22.0,
+                  "points": 30.0,
+                  "wins": 14.0
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Dallas Stars",
+          "events": [
+            {
+              "id": "401892968",
+              "date": "2026-12-20T00:00Z",
+              "opponent": "Winnipeg Jets",
+              "score": "4-2",
+              "result": "L"
+            },
+            {
+              "id": "401892973",
+              "date": "2026-12-20T22:00Z",
+              "opponent": "Winnipeg Jets",
+              "score": "5-3",
+              "result": "W"
+            },
+            {
+              "id": "401892990",
+              "date": "2026-12-23T01:00Z",
+              "opponent": "Calgary Flames",
+              "score": "5-2",
+              "result": "W"
+            },
+            {
+              "id": "401893008",
+              "date": "2026-12-28T00:00Z",
+              "opponent": "Montreal Canadiens",
+              "score": "3-2 OT",
+              "result": "L"
+            },
+            {
+              "id": "401893020",
+              "date": "2026-12-30T00:00Z",
+              "opponent": "Ottawa Senators",
+              "score": "5-2",
+              "result": "L"
+            }
+          ]
+        },
+        {
+          "team": "New York Rangers",
+          "events": [
+            {
+              "id": "401892955",
+              "date": "2026-12-19T00:00Z",
+              "opponent": "Nashville Predators",
+              "score": "5-1",
+              "result": "L"
+            },
+            {
+              "id": "401892975",
+              "date": "2026-12-21T00:00Z",
+              "opponent": "New York Islanders",
+              "score": "4-3 OT",
+              "result": "L"
+            },
+            {
+              "id": "401892985",
+              "date": "2026-12-23T00:00Z",
+              "opponent": "New Jersey Devils",
+              "score": "3-2",
+              "result": "W"
+            },
+            {
+              "id": "401893007",
+              "date": "2026-12-27T22:00Z",
+              "opponent": "St. Louis Blues",
+              "score": "4-2",
+              "result": "W"
+            },
+            {
+              "id": "401893022",
+              "date": "2026-12-30T00:00Z",
+              "opponent": "Detroit Red Wings",
+              "score": "5-4",
+              "result": "W"
+            }
+          ]
+        }
+      ],
+      "injuries": [
+        {
+          "team": "Dallas Stars",
+          "injuries": [
+            {
+              "name": "Casey DeSmith",
+              "status": "Day-To-Day",
+              "type": "Personal"
+            },
+            {
+              "name": "Jason Robertson",
+              "status": "Injured Reserve",
+              "type": "Lower Body"
+            },
+            {
+              "name": "Tyler Seguin",
+              "status": "Injured Reserve",
+              "type": "Lower Body"
+            },
+            {
+              "name": "Mikko Rantanen",
+              "status": "Injured Reserve",
+              "type": "Finger"
+            },
+            {
+              "name": "Radek Faksa",
+              "status": "Injured Reserve",
+              "type": "Lower Body"
+            }
+          ]
+        },
+        {
+          "team": "New York Rangers",
+          "injuries": [
+            {
+              "name": "Eeli Tolvanen",
+              "status": "Injured Reserve",
+              "type": "Lower Body"
+            },
+            {
+              "name": "Oliver Bjorkstrand",
+              "status": "Injured Reserve",
+              "type": "Upper Body"
+            },
+            {
+              "name": "Alberts Smits",
+              "status": "Injured Reserve",
+              "type": "Upper Body"
+            },
+            {
+              "name": "Joe Veleno",
+              "status": "Injured Reserve",
+              "type": "Lower Body"
+            },
+            {
+              "name": "Igor Shesterkin",
+              "status": "Injured Reserve",
+              "type": "Knee"
+            }
+          ]
+        }
+      ],
       "leaders": [
         {
           "team": {
@@ -1293,5 +1654,12 @@
         "isSameConference": true
       }
     }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:14:34.420306+00:00",
+    "missing_fields": [
+      "lineup"
+    ]
   }
 }

@@ -4,10 +4,8 @@
   "home": "Tampa Bay Lightning",
   "away": "Montreal Canadiens",
   "sources": {
-    "fotmob": null,
     "scores365": {
       "game_id": 4774790,
-      "sport": null,
       "competition": "USA, NHL",
       "status": "Final",
       "scores": {
@@ -48,10 +46,431 @@
             "isEnded": true
           }
         ]
-      },
-      "statistics": [],
-      "lineups": {}
+      }
     },
-    "espn": null
+    "espn": {
+      "espn_id": "401893037",
+      "league": "nhl",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Montreal Canadiens",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "avgGoalsAgainst",
+              "displayValue": "3.00"
+            },
+            {
+              "name": "avgShotsAgainst",
+              "displayValue": "27.2"
+            },
+            {
+              "name": "penaltyKillPct",
+              "displayValue": "78.8"
+            },
+            {
+              "name": "powerPlayGoalsAgainst",
+              "displayValue": "29"
+            },
+            {
+              "name": "shortHandedGoalsAgainst",
+              "displayValue": "0"
+            },
+            {
+              "name": "avgGoals",
+              "displayValue": "2.88"
+            },
+            {
+              "name": "avgShots",
+              "displayValue": "27.4"
+            },
+            {
+              "name": "powerPlayGoals",
+              "displayValue": "19"
+            },
+            {
+              "name": "powerPlayPct",
+              "displayValue": "16.5"
+            },
+            {
+              "name": "shortHandedGoals",
+              "displayValue": "1"
+            },
+            {
+              "name": "penaltyMinutes",
+              "displayValue": "413"
+            }
+          ]
+        },
+        {
+          "team": "Tampa Bay Lightning",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "avgGoalsAgainst",
+              "displayValue": "3.03"
+            },
+            {
+              "name": "avgShotsAgainst",
+              "displayValue": "25.8"
+            },
+            {
+              "name": "penaltyKillPct",
+              "displayValue": "78.1"
+            },
+            {
+              "name": "powerPlayGoalsAgainst",
+              "displayValue": "25"
+            },
+            {
+              "name": "shortHandedGoalsAgainst",
+              "displayValue": "0"
+            },
+            {
+              "name": "avgGoals",
+              "displayValue": "3.05"
+            },
+            {
+              "name": "avgShots",
+              "displayValue": "28.1"
+            },
+            {
+              "name": "powerPlayGoals",
+              "displayValue": "23"
+            },
+            {
+              "name": "powerPlayPct",
+              "displayValue": "18.7"
+            },
+            {
+              "name": "shortHandedGoals",
+              "displayValue": "1"
+            },
+            {
+              "name": "penaltyMinutes",
+              "displayValue": "511"
+            }
+          ]
+        }
+      ],
+      "h2h": [
+        {
+          "title": "Regular Season Series",
+          "summary": "TB leads series 1-0",
+          "events": [
+            {
+              "id": "401892840",
+              "date": "2026-12-03T00:30:00Z",
+              "competitors": [
+                {
+                  "team": "Montreal Canadiens",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": false
+                },
+                {
+                  "team": "Tampa Bay Lightning",
+                  "homeAway": "away",
+                  "score": "2",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "401893037",
+              "date": "2026-12-31T19:00:00Z",
+              "competitors": [
+                {
+                  "team": "Tampa Bay Lightning",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Montreal Canadiens",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            },
+            {
+              "id": "401893552",
+              "date": "2027-03-18T23:00:00Z",
+              "competitors": [
+                {
+                  "team": "Montreal Canadiens",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Tampa Bay Lightning",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            },
+            {
+              "id": "401893708",
+              "date": "2027-04-08T23:00:00Z",
+              "competitors": [
+                {
+                  "team": "Tampa Bay Lightning",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Montreal Canadiens",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": null,
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Ottawa",
+                "id": "14",
+                "stats": {
+                  "otLosses": 5.0,
+                  "losses": 11.0,
+                  "points": 53.0,
+                  "wins": 24.0
+                }
+              },
+              {
+                "team": "Florida",
+                "id": "26",
+                "stats": {
+                  "otLosses": 5.0,
+                  "losses": 11.0,
+                  "points": 51.0,
+                  "wins": 23.0
+                }
+              },
+              {
+                "team": "Montreal",
+                "id": "10",
+                "stats": {
+                  "otLosses": 8.0,
+                  "losses": 13.0,
+                  "points": 48.0,
+                  "wins": 20.0
+                }
+              },
+              {
+                "team": "Tampa Bay",
+                "id": "20",
+                "stats": {
+                  "otLosses": 6.0,
+                  "losses": 14.0,
+                  "points": 46.0,
+                  "wins": 20.0
+                }
+              },
+              {
+                "team": "Buffalo",
+                "id": "2",
+                "stats": {
+                  "otLosses": 5.0,
+                  "losses": 14.0,
+                  "points": 45.0,
+                  "wins": 20.0
+                }
+              },
+              {
+                "team": "Boston",
+                "id": "1",
+                "stats": {
+                  "otLosses": 1.0,
+                  "losses": 17.0,
+                  "points": 43.0,
+                  "wins": 21.0
+                }
+              },
+              {
+                "team": "Detroit",
+                "id": "5",
+                "stats": {
+                  "otLosses": 5.0,
+                  "losses": 20.0,
+                  "points": 35.0,
+                  "wins": 15.0
+                }
+              },
+              {
+                "team": "Toronto",
+                "id": "21",
+                "stats": {
+                  "otLosses": 7.0,
+                  "losses": 21.0,
+                  "points": 33.0,
+                  "wins": 13.0
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Tampa Bay Lightning",
+          "events": [
+            {
+              "id": "401892971",
+              "date": "2026-12-20T22:00Z",
+              "opponent": "Detroit Red Wings",
+              "score": "4-1",
+              "result": "L"
+            },
+            {
+              "id": "401892983",
+              "date": "2026-12-23T00:00Z",
+              "opponent": "St. Louis Blues",
+              "score": "2-1 SO",
+              "result": "L"
+            },
+            {
+              "id": "401892994",
+              "date": "2026-12-26T23:00Z",
+              "opponent": "Florida Panthers",
+              "score": "4-1",
+              "result": "L"
+            },
+            {
+              "id": "401893016",
+              "date": "2026-12-29T00:00Z",
+              "opponent": "Carolina Hurricanes",
+              "score": "6-2",
+              "result": "L"
+            },
+            {
+              "id": "401893021",
+              "date": "2026-12-30T00:00Z",
+              "opponent": "Nashville Predators",
+              "score": "5-4 SO",
+              "result": "L"
+            }
+          ]
+        },
+        {
+          "team": "Montreal Canadiens",
+          "events": [
+            {
+              "id": "401892967",
+              "date": "2026-12-20T00:00Z",
+              "opponent": "Minnesota Wild",
+              "score": "4-3 OT",
+              "result": "W"
+            },
+            {
+              "id": "401892987",
+              "date": "2026-12-23T00:00Z",
+              "opponent": "Columbus Blue Jackets",
+              "score": "4-3 OT",
+              "result": "L"
+            },
+            {
+              "id": "401892997",
+              "date": "2026-12-27T00:00Z",
+              "opponent": "Toronto Maple Leafs",
+              "score": "3-2 OT",
+              "result": "W"
+            },
+            {
+              "id": "401893008",
+              "date": "2026-12-28T00:00Z",
+              "opponent": "Dallas Stars",
+              "score": "3-2 OT",
+              "result": "W"
+            },
+            {
+              "id": "401893019",
+              "date": "2026-12-30T00:00Z",
+              "opponent": "Columbus Blue Jackets",
+              "score": "4-3",
+              "result": "L"
+            }
+          ]
+        }
+      ],
+      "injuries": [
+        {
+          "team": "Tampa Bay Lightning",
+          "injuries": [
+            {
+              "name": "Jake Guentzel",
+              "status": "Day-To-Day",
+              "type": "Head"
+            },
+            {
+              "name": "Brandon Hagel",
+              "status": "Day-To-Day",
+              "type": "Lower Body"
+            },
+            {
+              "name": "Charle-Edouard D'Astous",
+              "status": "Day-To-Day",
+              "type": "Undisclosed"
+            },
+            {
+              "name": "Nikita Kucherov",
+              "status": "Suspension",
+              "type": "Suspension"
+            },
+            {
+              "name": "Sam O'Reilly",
+              "status": "Injured Reserve",
+              "type": "Upper Body"
+            }
+          ]
+        },
+        {
+          "team": "Montreal Canadiens",
+          "injuries": [
+            {
+              "name": "Ivan Demidov",
+              "status": "Injured Reserve",
+              "type": "Ankle"
+            },
+            {
+              "name": "Dylan Larkin",
+              "status": "Injured Reserve",
+              "type": "Lower Body"
+            },
+            {
+              "name": "Juraj Slafkovsky",
+              "status": "Out",
+              "type": "Lower Body"
+            },
+            {
+              "name": "Kaiden Guhle",
+              "status": "Injured Reserve",
+              "type": "Upper Body"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:13:05.852375+00:00",
+    "missing_fields": [
+      "lineup"
+    ]
   }
 }

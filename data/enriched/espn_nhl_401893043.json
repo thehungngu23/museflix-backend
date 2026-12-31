@@ -4,8 +4,470 @@
   "home": "Chicago Blackhawks",
   "away": "Boston Bruins",
   "sources": {
-    "fotmob": null,
     "scores365": null,
-    "espn": null
+    "espn": {
+      "espn_id": "401893043",
+      "league": "nhl",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Boston Bruins",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "avgGoalsAgainst",
+              "displayValue": "3.13"
+            },
+            {
+              "name": "avgShotsAgainst",
+              "displayValue": "28.7"
+            },
+            {
+              "name": "penaltyKillPct",
+              "displayValue": "77.9"
+            },
+            {
+              "name": "powerPlayGoalsAgainst",
+              "displayValue": "29"
+            },
+            {
+              "name": "shortHandedGoalsAgainst",
+              "displayValue": "0"
+            },
+            {
+              "name": "avgGoals",
+              "displayValue": "3.36"
+            },
+            {
+              "name": "avgShots",
+              "displayValue": "26.6"
+            },
+            {
+              "name": "powerPlayGoals",
+              "displayValue": "28"
+            },
+            {
+              "name": "powerPlayPct",
+              "displayValue": "23.9"
+            },
+            {
+              "name": "shortHandedGoals",
+              "displayValue": "0"
+            },
+            {
+              "name": "penaltyMinutes",
+              "displayValue": "506"
+            }
+          ]
+        },
+        {
+          "team": "Chicago Blackhawks",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "avgGoalsAgainst",
+              "displayValue": "3.76"
+            },
+            {
+              "name": "avgShotsAgainst",
+              "displayValue": "29.5"
+            },
+            {
+              "name": "penaltyKillPct",
+              "displayValue": "82.2"
+            },
+            {
+              "name": "powerPlayGoalsAgainst",
+              "displayValue": "21"
+            },
+            {
+              "name": "shortHandedGoalsAgainst",
+              "displayValue": "0"
+            },
+            {
+              "name": "avgGoals",
+              "displayValue": "2.50"
+            },
+            {
+              "name": "avgShots",
+              "displayValue": "23.2"
+            },
+            {
+              "name": "powerPlayGoals",
+              "displayValue": "21"
+            },
+            {
+              "name": "powerPlayPct",
+              "displayValue": "20.2"
+            },
+            {
+              "name": "shortHandedGoals",
+              "displayValue": "2"
+            },
+            {
+              "name": "penaltyMinutes",
+              "displayValue": "343"
+            }
+          ]
+        }
+      ],
+      "h2h": [
+        {
+          "title": "Regular Season Series",
+          "summary": "BOS leads series 1-0",
+          "events": [
+            {
+              "id": "401892614",
+              "date": "2026-10-31T17:00:00Z",
+              "competitors": [
+                {
+                  "team": "Boston Bruins",
+                  "homeAway": "home",
+                  "score": "5",
+                  "winner": true
+                },
+                {
+                  "team": "Chicago Blackhawks",
+                  "homeAway": "away",
+                  "score": "4",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "401893043",
+              "date": "2027-01-01T20:00:00Z",
+              "competitors": [
+                {
+                  "team": "Chicago Blackhawks",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Boston Bruins",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": null,
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Ottawa",
+                "id": "14",
+                "stats": {
+                  "otLosses": 5.0,
+                  "losses": 11.0,
+                  "points": 53.0,
+                  "wins": 24.0
+                }
+              },
+              {
+                "team": "Florida",
+                "id": "26",
+                "stats": {
+                  "otLosses": 5.0,
+                  "losses": 11.0,
+                  "points": 51.0,
+                  "wins": 23.0
+                }
+              },
+              {
+                "team": "Montreal",
+                "id": "10",
+                "stats": {
+                  "otLosses": 8.0,
+                  "losses": 13.0,
+                  "points": 48.0,
+                  "wins": 20.0
+                }
+              },
+              {
+                "team": "Tampa Bay",
+                "id": "20",
+                "stats": {
+                  "otLosses": 6.0,
+                  "losses": 14.0,
+                  "points": 46.0,
+                  "wins": 20.0
+                }
+              },
+              {
+                "team": "Buffalo",
+                "id": "2",
+                "stats": {
+                  "otLosses": 5.0,
+                  "losses": 14.0,
+                  "points": 45.0,
+                  "wins": 20.0
+                }
+              },
+              {
+                "team": "Boston",
+                "id": "1",
+                "stats": {
+                  "otLosses": 1.0,
+                  "losses": 17.0,
+                  "points": 43.0,
+                  "wins": 21.0
+                }
+              },
+              {
+                "team": "Detroit",
+                "id": "5",
+                "stats": {
+                  "otLosses": 5.0,
+                  "losses": 20.0,
+                  "points": 35.0,
+                  "wins": 15.0
+                }
+              },
+              {
+                "team": "Toronto",
+                "id": "21",
+                "stats": {
+                  "otLosses": 7.0,
+                  "losses": 21.0,
+                  "points": 33.0,
+                  "wins": 13.0
+                }
+              }
+            ]
+          },
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Minnesota",
+                "id": "30",
+                "stats": {
+                  "otLosses": 7.0,
+                  "losses": 9.0,
+                  "points": 57.0,
+                  "wins": 25.0
+                }
+              },
+              {
+                "team": "Colorado",
+                "id": "17",
+                "stats": {
+                  "otLosses": 5.0,
+                  "losses": 10.0,
+                  "points": 51.0,
+                  "wins": 23.0
+                }
+              },
+              {
+                "team": "Nashville",
+                "id": "27",
+                "stats": {
+                  "otLosses": 9.0,
+                  "losses": 10.0,
+                  "points": 51.0,
+                  "wins": 21.0
+                }
+              },
+              {
+                "team": "Dallas",
+                "id": "9",
+                "stats": {
+                  "otLosses": 3.0,
+                  "losses": 13.0,
+                  "points": 47.0,
+                  "wins": 22.0
+                }
+              },
+              {
+                "team": "Utah",
+                "id": "129764",
+                "stats": {
+                  "otLosses": 5.0,
+                  "losses": 15.0,
+                  "points": 47.0,
+                  "wins": 21.0
+                }
+              },
+              {
+                "team": "St. Louis",
+                "id": "19",
+                "stats": {
+                  "otLosses": 4.0,
+                  "losses": 16.0,
+                  "points": 46.0,
+                  "wins": 21.0
+                }
+              },
+              {
+                "team": "Winnipeg",
+                "id": "28",
+                "stats": {
+                  "otLosses": 5.0,
+                  "losses": 16.0,
+                  "points": 45.0,
+                  "wins": 20.0
+                }
+              },
+              {
+                "team": "Chicago",
+                "id": "4",
+                "stats": {
+                  "otLosses": 2.0,
+                  "losses": 22.0,
+                  "points": 30.0,
+                  "wins": 14.0
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Chicago Blackhawks",
+          "events": [
+            {
+              "id": "401892917",
+              "date": "2026-12-13T00:00Z",
+              "opponent": "Utah Mammoth",
+              "score": "7-1",
+              "result": "L"
+            },
+            {
+              "id": "401891810",
+              "date": "2026-12-18T18:00Z",
+              "opponent": "Ottawa Senators",
+              "score": "5-1",
+              "result": "W"
+            },
+            {
+              "id": "401891811",
+              "date": "2026-12-20T13:00Z",
+              "opponent": "Ottawa Senators",
+              "score": "5-2",
+              "result": "L"
+            },
+            {
+              "id": "401893005",
+              "date": "2026-12-27T20:00Z",
+              "opponent": "Philadelphia Flyers",
+              "score": "3-1",
+              "result": "W"
+            },
+            {
+              "id": "401893024",
+              "date": "2026-12-30T01:00Z",
+              "opponent": "Vegas Golden Knights",
+              "score": "5-2",
+              "result": "L"
+            }
+          ]
+        },
+        {
+          "team": "Boston Bruins",
+          "events": [
+            {
+              "id": "401892961",
+              "date": "2026-12-19T17:00Z",
+              "opponent": "New Jersey Devils",
+              "score": "5-2",
+              "result": "L"
+            },
+            {
+              "id": "401892970",
+              "date": "2026-12-20T18:00Z",
+              "opponent": "Philadelphia Flyers",
+              "score": "4-1",
+              "result": "L"
+            },
+            {
+              "id": "401892984",
+              "date": "2026-12-23T00:00Z",
+              "opponent": "New York Islanders",
+              "score": "5-2",
+              "result": "L"
+            },
+            {
+              "id": "401892995",
+              "date": "2026-12-27T00:00Z",
+              "opponent": "New York Islanders",
+              "score": "5-2",
+              "result": "W"
+            },
+            {
+              "id": "401893009",
+              "date": "2026-12-28T00:00Z",
+              "opponent": "New Jersey Devils",
+              "score": "4-1",
+              "result": "W"
+            }
+          ]
+        }
+      ],
+      "injuries": [
+        {
+          "team": "Chicago Blackhawks",
+          "injuries": [
+            {
+              "name": "Patrick Kane",
+              "status": "Day-To-Day",
+              "type": "Foot"
+            },
+            {
+              "name": "Bowen Byram",
+              "status": "Injured Reserve",
+              "type": "Upper Body"
+            },
+            {
+              "name": "Connor Bedard",
+              "status": "Injured Reserve",
+              "type": "Shoulder"
+            }
+          ]
+        },
+        {
+          "team": "Boston Bruins",
+          "injuries": [
+            {
+              "name": "Will Borgen",
+              "status": "Injured Reserve",
+              "type": "Undisclosed"
+            },
+            {
+              "name": "Hampus Lindholm",
+              "status": "Injured Reserve",
+              "type": "Upper Body"
+            },
+            {
+              "name": "Nikita Zadorov",
+              "status": "Injured Reserve",
+              "type": "Forearm"
+            },
+            {
+              "name": "Elias Lindholm",
+              "status": "Injured Reserve",
+              "type": "Wrist"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:14:37.829979+00:00",
+    "missing_fields": [
+      "lineup",
+      "score"
+    ]
   }
 }

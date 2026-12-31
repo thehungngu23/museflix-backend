@@ -4,113 +4,8 @@
   "home": "Rangers",
   "away": "Dundee",
   "sources": {
-    "fotmob": {
-      "match_id": 5794092,
-      "lineup": {
-        "matchId": 5794092,
-        "lineupType": "standard",
-        "availableFilters": [
-          "match"
-        ],
-        "homeTeam": {
-          "id": 8284,
-          "name": "Dundee FC",
-          "unavailable": [
-            {
-              "id": 504176,
-              "name": "Bradley Halliday",
-              "unavailability": {
-                "injuryId": 42,
-                "lastUpdated": "2026-11-29T10:31:31Z",
-                "type": "injury",
-                "expectedReturn": "Late December 2026"
-              },
-              "firstName": "Bradley",
-              "lastName": "Halliday"
-            },
-            {
-              "id": 1052338,
-              "name": "Finlay Robertson",
-              "unavailability": {
-                "injuryId": 76,
-                "lastUpdated": "2026-10-11T11:18:56Z",
-                "type": "injury",
-                "expectedReturn": "Out for season"
-              },
-              "firstName": "Finlay",
-              "lastName": "Robertson"
-            },
-            {
-              "id": 244035,
-              "name": "Simon Murray",
-              "unavailability": {
-                "injuryId": 76,
-                "lastUpdated": "2026-10-11T11:17:24Z",
-                "type": "injury",
-                "expectedReturn": "Out for season"
-              },
-              "firstName": "Simon",
-              "lastName": "Murray"
-            }
-          ]
-        },
-        "awayTeam": {
-          "id": 8548,
-          "name": "Rangers",
-          "unavailable": [
-            {
-              "id": 982246,
-              "name": "Daniel Neil",
-              "unavailability": {
-                "injuryId": 20,
-                "lastUpdated": "2026-12-14T10:54:11Z",
-                "type": "injury",
-                "expectedReturn": "Early February 2027"
-              },
-              "firstName": "Daniel",
-              "lastName": "Neil"
-            },
-            {
-              "id": 1244356,
-              "name": "Daisuke Yokota",
-              "unavailability": {
-                "injuryId": 47,
-                "lastUpdated": "2026-12-21T10:27:59Z",
-                "type": "injury",
-                "expectedReturn": "Late December 2026"
-              },
-              "firstName": "Daisuke",
-              "lastName": "Yokota"
-            },
-            {
-              "id": 1356310,
-              "name": "Youssef Chermiti",
-              "unavailability": {
-                "injuryId": 76,
-                "lastUpdated": "2026-08-11T19:01:37Z",
-                "type": "injury",
-                "expectedReturn": "Late April 2027"
-              },
-              "firstName": "Youssef",
-              "lastName": "Chermiti"
-            }
-          ]
-        }
-      },
-      "stats": null,
-      "h2h": false,
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [
-          "Injuries"
-        ],
-        "penaltyShootoutEvents": null
-      }
-    },
     "scores365": {
       "game_id": 4741597,
-      "sport": null,
       "competition": "Scotland, Scottish Premiership",
       "status": "Ended",
       "scores": {
@@ -143,10 +38,876 @@
             "isEnded": true
           }
         ]
-      },
-      "statistics": [],
-      "lineups": {}
+      }
     },
-    "espn": null
+    "espn": {
+      "espn_id": "401878292",
+      "league": "sco.1",
+      "score": {
+        "home": "3",
+        "away": "0",
+        "status": "STATUS_FULL_TIME"
+      },
+      "lineups": [
+        {
+          "team": "Rangers",
+          "homeAway": "home",
+          "formation": "3-5-1-1",
+          "roster": [
+            {
+              "name": "Ivor Pandur",
+              "jersey": "1",
+              "position": "G",
+              "starter": true,
+              "formationPlace": "1"
+            },
+            {
+              "name": "Emmanuel Fernandez",
+              "jersey": "37",
+              "position": "CD",
+              "starter": true,
+              "formationPlace": "5"
+            },
+            {
+              "name": "Tuur Rommens",
+              "jersey": "25",
+              "position": "CD-L",
+              "starter": true,
+              "formationPlace": "4"
+            },
+            {
+              "name": "Olwethu Makhanya",
+              "jersey": "24",
+              "position": "CD-R",
+              "starter": true,
+              "formationPlace": "6"
+            },
+            {
+              "name": "Nicolas Raskin",
+              "jersey": "43",
+              "position": "CM-L",
+              "starter": true,
+              "formationPlace": "8"
+            },
+            {
+              "name": "Tochi Phil Chukwuani",
+              "jersey": "42",
+              "position": "CM-R",
+              "starter": true,
+              "formationPlace": "7"
+            },
+            {
+              "name": "James Penrice",
+              "jersey": "29",
+              "position": "AM",
+              "starter": true,
+              "formationPlace": "11"
+            },
+            {
+              "name": "Djeidi Gassama",
+              "jersey": "23",
+              "position": "LM",
+              "starter": true,
+              "formationPlace": "3"
+            },
+            {
+              "name": "Badredine Bouanani",
+              "jersey": "26",
+              "position": "RM",
+              "starter": true,
+              "formationPlace": "2"
+            },
+            {
+              "name": "Ryan Naderi",
+              "jersey": "20",
+              "position": "F",
+              "starter": true,
+              "formationPlace": "9"
+            },
+            {
+              "name": "Kim Min-Su",
+              "jersey": "10",
+              "position": "RCF",
+              "starter": true,
+              "formationPlace": "10"
+            },
+            {
+              "name": "Vanja Dragojevic",
+              "jersey": "22",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Kevin Kelsy",
+              "jersey": "19",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Ben Godfrey",
+              "jersey": "4",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Lawrence Shankland",
+              "jersey": "7",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Cameron Devlin",
+              "jersey": "14",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Ross McCrorie",
+              "jersey": "2",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Findlay Curtis",
+              "jersey": "52",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Liam Kelly",
+              "jersey": "31",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Bojan Miovski",
+              "jersey": "28",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            }
+          ]
+        },
+        {
+          "team": "Dundee",
+          "homeAway": "away",
+          "formation": "5-3-2",
+          "roster": [
+            {
+              "name": "Owen Goodman",
+              "jersey": "1",
+              "position": "G",
+              "starter": true,
+              "formationPlace": "1"
+            },
+            {
+              "name": "Joe Wright",
+              "jersey": "26",
+              "position": "CD",
+              "starter": true,
+              "formationPlace": "5"
+            },
+            {
+              "name": "Idris Odutayo",
+              "jersey": "3",
+              "position": "CD-L",
+              "starter": true,
+              "formationPlace": "4"
+            },
+            {
+              "name": "Ryan Astley",
+              "jersey": "4",
+              "position": "CD-R",
+              "starter": true,
+              "formationPlace": "6"
+            },
+            {
+              "name": "Imari Samuels",
+              "jersey": "12",
+              "position": "LB",
+              "starter": true,
+              "formationPlace": "3"
+            },
+            {
+              "name": "Drey Wright",
+              "jersey": "7",
+              "position": "RB",
+              "starter": true,
+              "formationPlace": "2"
+            },
+            {
+              "name": "Callum Jones",
+              "jersey": "28",
+              "position": "CM",
+              "starter": true,
+              "formationPlace": "8"
+            },
+            {
+              "name": "Ethan Hamilton",
+              "jersey": "48",
+              "position": "CM-L",
+              "starter": true,
+              "formationPlace": "11"
+            },
+            {
+              "name": "Ryan Finnigan",
+              "jersey": "8",
+              "position": "CM-R",
+              "starter": true,
+              "formationPlace": "7"
+            },
+            {
+              "name": "Bradley Fink",
+              "jersey": "21",
+              "position": "CF-L",
+              "starter": true,
+              "formationPlace": "9"
+            },
+            {
+              "name": "Ashley Hay",
+              "jersey": "11",
+              "position": "CF-R",
+              "starter": true,
+              "formationPlace": "10"
+            },
+            {
+              "name": "Alan Forrest",
+              "jersey": "14",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Joe Westley",
+              "jersey": "19",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Kieran O'Hara",
+              "jersey": "13",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Zan Besir",
+              "jersey": "17",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Matai Akinmboni",
+              "jersey": "6",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Charley Oosenbrugh",
+              "jersey": "52",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Ethan Crombie",
+              "jersey": "99",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Joe Bevan",
+              "jersey": "27",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Bobby Wales",
+              "jersey": "9",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            }
+          ]
+        }
+      ],
+      "statistics": [
+        {
+          "team": "Rangers",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "foulsCommitted",
+              "displayValue": "9"
+            },
+            {
+              "name": "yellowCards",
+              "displayValue": "2"
+            },
+            {
+              "name": "redCards",
+              "displayValue": "0"
+            },
+            {
+              "name": "offsides",
+              "displayValue": "1"
+            },
+            {
+              "name": "wonCorners",
+              "displayValue": "13"
+            },
+            {
+              "name": "saves",
+              "displayValue": "0"
+            },
+            {
+              "name": "possessionPct",
+              "displayValue": "79.3"
+            },
+            {
+              "name": "totalShots",
+              "displayValue": "23"
+            },
+            {
+              "name": "shotsOnTarget",
+              "displayValue": "5"
+            },
+            {
+              "name": "shotPct",
+              "displayValue": "0.2"
+            },
+            {
+              "name": "penaltyKickGoals",
+              "displayValue": "0"
+            },
+            {
+              "name": "penaltyKickShots",
+              "displayValue": "0"
+            },
+            {
+              "name": "accuratePasses",
+              "displayValue": "539"
+            },
+            {
+              "name": "totalPasses",
+              "displayValue": "597"
+            },
+            {
+              "name": "passPct",
+              "displayValue": "0.9"
+            },
+            {
+              "name": "crossPct",
+              "displayValue": "0.0"
+            },
+            {
+              "name": "longballPct",
+              "displayValue": "0.0"
+            },
+            {
+              "name": "blockedShots",
+              "displayValue": "7"
+            },
+            {
+              "name": "effectiveTackles",
+              "displayValue": "7"
+            },
+            {
+              "name": "totalTackles",
+              "displayValue": "8"
+            },
+            {
+              "name": "tacklePct",
+              "displayValue": "0.9"
+            },
+            {
+              "name": "effectiveClearance",
+              "displayValue": "0"
+            },
+            {
+              "name": "totalClearance",
+              "displayValue": "11"
+            }
+          ]
+        },
+        {
+          "team": "Dundee",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "foulsCommitted",
+              "displayValue": "10"
+            },
+            {
+              "name": "yellowCards",
+              "displayValue": "2"
+            },
+            {
+              "name": "redCards",
+              "displayValue": "1"
+            },
+            {
+              "name": "offsides",
+              "displayValue": "1"
+            },
+            {
+              "name": "wonCorners",
+              "displayValue": "1"
+            },
+            {
+              "name": "saves",
+              "displayValue": "2"
+            },
+            {
+              "name": "possessionPct",
+              "displayValue": "20.7"
+            },
+            {
+              "name": "totalShots",
+              "displayValue": "1"
+            },
+            {
+              "name": "shotsOnTarget",
+              "displayValue": "0"
+            },
+            {
+              "name": "shotPct",
+              "displayValue": "0.0"
+            },
+            {
+              "name": "penaltyKickGoals",
+              "displayValue": "0"
+            },
+            {
+              "name": "penaltyKickShots",
+              "displayValue": "0"
+            },
+            {
+              "name": "accuratePasses",
+              "displayValue": "90"
+            },
+            {
+              "name": "totalPasses",
+              "displayValue": "159"
+            },
+            {
+              "name": "passPct",
+              "displayValue": "0.6"
+            },
+            {
+              "name": "crossPct",
+              "displayValue": "0.0"
+            },
+            {
+              "name": "longballPct",
+              "displayValue": "0.0"
+            },
+            {
+              "name": "blockedShots",
+              "displayValue": "1"
+            },
+            {
+              "name": "effectiveTackles",
+              "displayValue": "8"
+            },
+            {
+              "name": "totalTackles",
+              "displayValue": "13"
+            },
+            {
+              "name": "tacklePct",
+              "displayValue": "0.6"
+            },
+            {
+              "name": "effectiveClearance",
+              "displayValue": "0"
+            },
+            {
+              "name": "totalClearance",
+              "displayValue": "41"
+            }
+          ]
+        }
+      ],
+      "h2h": [
+        {
+          "title": "Rangers vs. Dundee",
+          "summary": "RAN leads series 3-0-2",
+          "events": [
+            {
+              "id": "401878366",
+              "date": "2026-10-17T19:00:00Z",
+              "competitors": [
+                {
+                  "team": "Dundee",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": false
+                },
+                {
+                  "team": "Rangers",
+                  "homeAway": "away",
+                  "score": "2",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "742473",
+              "date": "2026-01-25T15:00:00Z",
+              "competitors": [
+                {
+                  "team": "Rangers",
+                  "homeAway": "home",
+                  "score": "3",
+                  "winner": true
+                },
+                {
+                  "team": "Dundee",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "742404",
+              "date": "2025-11-09T15:00:00Z",
+              "competitors": [
+                {
+                  "team": "Dundee",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": false
+                },
+                {
+                  "team": "Rangers",
+                  "homeAway": "away",
+                  "score": "3",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "742346",
+              "date": "2025-08-09T16:45:00Z",
+              "competitors": [
+                {
+                  "team": "Rangers",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": false
+                },
+                {
+                  "team": "Dundee",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "710102",
+              "date": "2025-03-29T17:30:00Z",
+              "competitors": [
+                {
+                  "team": "Dundee",
+                  "homeAway": "home",
+                  "score": "3",
+                  "winner": false
+                },
+                {
+                  "team": "Rangers",
+                  "homeAway": "away",
+                  "score": "4",
+                  "winner": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "Scottish Premiership Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Rangers",
+                "id": "257",
+                "stats": {
+                  "gamesPlayed": 20.0,
+                  "losses": 1.0,
+                  "pointDifferential": 28.0,
+                  "points": 51.0,
+                  "ties": 3.0,
+                  "wins": 16.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Celtic",
+                "id": "256",
+                "stats": {
+                  "gamesPlayed": 20.0,
+                  "losses": 3.0,
+                  "pointDifferential": 29.0,
+                  "points": 47.0,
+                  "ties": 2.0,
+                  "wins": 15.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Heart of Midlothian",
+                "id": "262",
+                "stats": {
+                  "gamesPlayed": 20.0,
+                  "losses": 5.0,
+                  "pointDifferential": 23.0,
+                  "points": 39.0,
+                  "ties": 3.0,
+                  "wins": 12.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Dundee United",
+                "id": "264",
+                "stats": {
+                  "gamesPlayed": 20.0,
+                  "losses": 7.0,
+                  "pointDifferential": -4.0,
+                  "points": 29.0,
+                  "ties": 5.0,
+                  "wins": 8.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Falkirk",
+                "id": "254",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 8.0,
+                  "pointDifferential": 3.0,
+                  "points": 27.0,
+                  "ties": 6.0,
+                  "wins": 7.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Dundee",
+                "id": "261",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 12.0,
+                  "pointDifferential": -15.0,
+                  "points": 23.0,
+                  "ties": 2.0,
+                  "wins": 7.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Motherwell",
+                "id": "266",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 9.0,
+                  "pointDifferential": -6.0,
+                  "points": 22.0,
+                  "ties": 7.0,
+                  "wins": 5.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "St Johnstone",
+                "id": "267",
+                "stats": {
+                  "gamesPlayed": 20.0,
+                  "losses": 8.0,
+                  "pointDifferential": -7.0,
+                  "points": 22.0,
+                  "ties": 7.0,
+                  "wins": 5.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Aberdeen",
+                "id": "263",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 11.0,
+                  "pointDifferential": -9.0,
+                  "points": 22.0,
+                  "ties": 4.0,
+                  "wins": 6.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Hibernian",
+                "id": "258",
+                "stats": {
+                  "gamesPlayed": 20.0,
+                  "losses": 11.0,
+                  "pointDifferential": -8.0,
+                  "points": 21.0,
+                  "ties": 3.0,
+                  "wins": 6.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Kilmarnock",
+                "id": "260",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 12.0,
+                  "pointDifferential": -16.0,
+                  "points": 21.0,
+                  "ties": 3.0,
+                  "wins": 6.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "St Mirren",
+                "id": "250",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 12.0,
+                  "pointDifferential": -18.0,
+                  "points": 21.0,
+                  "ties": 3.0,
+                  "wins": 6.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Rangers",
+          "events": [
+            {
+              "id": "401878322",
+              "date": "2026-12-02T19:45Z",
+              "opponent": "Dundee United",
+              "score": "3-0",
+              "result": "W"
+            },
+            {
+              "id": "401878317",
+              "date": "2026-12-07T20:00Z",
+              "opponent": "Hibernian",
+              "score": "2-1",
+              "result": "W"
+            },
+            {
+              "id": "401920022",
+              "date": "2026-12-13T15:00Z",
+              "opponent": "Hibernian",
+              "score": "3-1",
+              "result": "W"
+            },
+            {
+              "id": "401878304",
+              "date": "2026-12-20T14:30Z",
+              "opponent": "Heart of Midlothian",
+              "score": "4-1",
+              "result": "W"
+            },
+            {
+              "id": "401878298",
+              "date": "2026-12-26T17:45Z",
+              "opponent": "Kilmarnock",
+              "score": "4-1",
+              "result": "W"
+            }
+          ]
+        },
+        {
+          "team": "Dundee",
+          "events": [
+            {
+              "id": "401878326",
+              "date": "2026-12-02T19:45Z",
+              "opponent": "Celtic",
+              "score": "3-1",
+              "result": "L"
+            },
+            {
+              "id": "401878318",
+              "date": "2026-12-05T15:00Z",
+              "opponent": "Falkirk",
+              "score": "1-0",
+              "result": "W"
+            },
+            {
+              "id": "401878310",
+              "date": "2026-12-12T15:00Z",
+              "opponent": "Kilmarnock",
+              "score": "3-1",
+              "result": "L"
+            },
+            {
+              "id": "401878305",
+              "date": "2026-12-19T15:00Z",
+              "opponent": "Motherwell",
+              "score": "2-0",
+              "result": "L"
+            },
+            {
+              "id": "401878301",
+              "date": "2026-12-26T15:00Z",
+              "opponent": "St Mirren",
+              "score": "3-2",
+              "result": "W"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:12:09.755731+00:00",
+    "missing_fields": [
+      "injuries"
+    ]
   }
 }

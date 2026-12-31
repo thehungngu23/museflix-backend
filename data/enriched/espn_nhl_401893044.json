@@ -4,8 +4,470 @@
   "home": "Anaheim Ducks",
   "away": "New Jersey Devils",
   "sources": {
-    "fotmob": null,
     "scores365": null,
-    "espn": null
+    "espn": {
+      "espn_id": "401893044",
+      "league": "nhl",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "New Jersey Devils",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "avgGoalsAgainst",
+              "displayValue": "2.93"
+            },
+            {
+              "name": "avgShotsAgainst",
+              "displayValue": "25.8"
+            },
+            {
+              "name": "penaltyKillPct",
+              "displayValue": "75.2"
+            },
+            {
+              "name": "powerPlayGoalsAgainst",
+              "displayValue": "25"
+            },
+            {
+              "name": "shortHandedGoalsAgainst",
+              "displayValue": "0"
+            },
+            {
+              "name": "avgGoals",
+              "displayValue": "3.76"
+            },
+            {
+              "name": "avgShots",
+              "displayValue": "30.9"
+            },
+            {
+              "name": "powerPlayGoals",
+              "displayValue": "26"
+            },
+            {
+              "name": "powerPlayPct",
+              "displayValue": "20.3"
+            },
+            {
+              "name": "shortHandedGoals",
+              "displayValue": "4"
+            },
+            {
+              "name": "penaltyMinutes",
+              "displayValue": "297"
+            }
+          ]
+        },
+        {
+          "team": "Anaheim Ducks",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "avgGoalsAgainst",
+              "displayValue": "3.63"
+            },
+            {
+              "name": "avgShotsAgainst",
+              "displayValue": "25.8"
+            },
+            {
+              "name": "penaltyKillPct",
+              "displayValue": "75.0"
+            },
+            {
+              "name": "powerPlayGoalsAgainst",
+              "displayValue": "33"
+            },
+            {
+              "name": "shortHandedGoalsAgainst",
+              "displayValue": "0"
+            },
+            {
+              "name": "avgGoals",
+              "displayValue": "3.56"
+            },
+            {
+              "name": "avgShots",
+              "displayValue": "27.0"
+            },
+            {
+              "name": "powerPlayGoals",
+              "displayValue": "37"
+            },
+            {
+              "name": "powerPlayPct",
+              "displayValue": "30.1"
+            },
+            {
+              "name": "shortHandedGoals",
+              "displayValue": "4"
+            },
+            {
+              "name": "penaltyMinutes",
+              "displayValue": "418"
+            }
+          ]
+        }
+      ],
+      "h2h": [
+        {
+          "title": "Regular Season Series",
+          "summary": "NJ leads series 1-0",
+          "events": [
+            {
+              "id": "401892555",
+              "date": "2026-10-22T23:00:00Z",
+              "competitors": [
+                {
+                  "team": "New Jersey Devils",
+                  "homeAway": "home",
+                  "score": "4",
+                  "winner": true
+                },
+                {
+                  "team": "Anaheim Ducks",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "401893044",
+              "date": "2027-01-01T21:00:00Z",
+              "competitors": [
+                {
+                  "team": "Anaheim Ducks",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "New Jersey Devils",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": null,
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Carolina",
+                "id": "7",
+                "stats": {
+                  "otLosses": 3.0,
+                  "losses": 6.0,
+                  "points": 63.0,
+                  "wins": 30.0
+                }
+              },
+              {
+                "team": "New Jersey",
+                "id": "11",
+                "stats": {
+                  "otLosses": 0.0,
+                  "losses": 14.0,
+                  "points": 54.0,
+                  "wins": 27.0
+                }
+              },
+              {
+                "team": "NY Rangers",
+                "id": "13",
+                "stats": {
+                  "otLosses": 3.0,
+                  "losses": 16.0,
+                  "points": 45.0,
+                  "wins": 21.0
+                }
+              },
+              {
+                "team": "NY Islanders",
+                "id": "12",
+                "stats": {
+                  "otLosses": 7.0,
+                  "losses": 14.0,
+                  "points": 45.0,
+                  "wins": 19.0
+                }
+              },
+              {
+                "team": "Washington",
+                "id": "23",
+                "stats": {
+                  "otLosses": 0.0,
+                  "losses": 15.0,
+                  "points": 44.0,
+                  "wins": 22.0
+                }
+              },
+              {
+                "team": "Columbus",
+                "id": "29",
+                "stats": {
+                  "otLosses": 2.0,
+                  "losses": 18.0,
+                  "points": 40.0,
+                  "wins": 19.0
+                }
+              },
+              {
+                "team": "Philadelphia",
+                "id": "15",
+                "stats": {
+                  "otLosses": 7.0,
+                  "losses": 19.0,
+                  "points": 37.0,
+                  "wins": 15.0
+                }
+              },
+              {
+                "team": "Pittsburgh",
+                "id": "16",
+                "stats": {
+                  "otLosses": 3.0,
+                  "losses": 21.0,
+                  "points": 33.0,
+                  "wins": 15.0
+                }
+              }
+            ]
+          },
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Edmonton",
+                "id": "6",
+                "stats": {
+                  "otLosses": 4.0,
+                  "losses": 9.0,
+                  "points": 60.0,
+                  "wins": 28.0
+                }
+              },
+              {
+                "team": "Vegas",
+                "id": "37",
+                "stats": {
+                  "otLosses": 11.0,
+                  "losses": 9.0,
+                  "points": 53.0,
+                  "wins": 21.0
+                }
+              },
+              {
+                "team": "San Jose",
+                "id": "18",
+                "stats": {
+                  "otLosses": 3.0,
+                  "losses": 19.0,
+                  "points": 45.0,
+                  "wins": 21.0
+                }
+              },
+              {
+                "team": "Anaheim",
+                "id": "25",
+                "stats": {
+                  "otLosses": 3.0,
+                  "losses": 19.0,
+                  "points": 41.0,
+                  "wins": 19.0
+                }
+              },
+              {
+                "team": "Seattle",
+                "id": "124292",
+                "stats": {
+                  "otLosses": 7.0,
+                  "losses": 14.0,
+                  "points": 39.0,
+                  "wins": 16.0
+                }
+              },
+              {
+                "team": "Los Angeles",
+                "id": "8",
+                "stats": {
+                  "otLosses": 3.0,
+                  "losses": 17.0,
+                  "points": 37.0,
+                  "wins": 17.0
+                }
+              },
+              {
+                "team": "Calgary",
+                "id": "3",
+                "stats": {
+                  "otLosses": 4.0,
+                  "losses": 20.0,
+                  "points": 36.0,
+                  "wins": 16.0
+                }
+              },
+              {
+                "team": "Vancouver",
+                "id": "22",
+                "stats": {
+                  "otLosses": 2.0,
+                  "losses": 31.0,
+                  "points": 18.0,
+                  "wins": 8.0
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Anaheim Ducks",
+          "events": [
+            {
+              "id": "401892958",
+              "date": "2026-12-19T01:00Z",
+              "opponent": "Minnesota Wild",
+              "score": "3-2",
+              "result": "L"
+            },
+            {
+              "id": "401892976",
+              "date": "2026-12-21T00:00Z",
+              "opponent": "Edmonton Oilers",
+              "score": "3-2",
+              "result": "L"
+            },
+            {
+              "id": "401892993",
+              "date": "2026-12-23T02:30Z",
+              "opponent": "Vegas Golden Knights",
+              "score": "3-1",
+              "result": "W"
+            },
+            {
+              "id": "401893011",
+              "date": "2026-12-28T01:00Z",
+              "opponent": "Colorado Avalanche",
+              "score": "4-3",
+              "result": "W"
+            },
+            {
+              "id": "401893029",
+              "date": "2026-12-30T03:00Z",
+              "opponent": "Toronto Maple Leafs",
+              "score": "5-2",
+              "result": "L"
+            }
+          ]
+        },
+        {
+          "team": "New Jersey Devils",
+          "events": [
+            {
+              "id": "401892974",
+              "date": "2026-12-21T00:00Z",
+              "opponent": "Nashville Predators",
+              "score": "3-2",
+              "result": "L"
+            },
+            {
+              "id": "401892985",
+              "date": "2026-12-23T00:00Z",
+              "opponent": "New York Rangers",
+              "score": "3-2",
+              "result": "L"
+            },
+            {
+              "id": "401892996",
+              "date": "2026-12-27T00:00Z",
+              "opponent": "Buffalo Sabres",
+              "score": "5-1",
+              "result": "L"
+            },
+            {
+              "id": "401893009",
+              "date": "2026-12-28T00:00Z",
+              "opponent": "Boston Bruins",
+              "score": "4-1",
+              "result": "L"
+            },
+            {
+              "id": "401893027",
+              "date": "2026-12-30T02:00Z",
+              "opponent": "Utah Mammoth",
+              "score": "5-2",
+              "result": "L"
+            }
+          ]
+        }
+      ],
+      "injuries": [
+        {
+          "team": "Anaheim Ducks",
+          "injuries": [
+            {
+              "name": "Ville Husso",
+              "status": "Out",
+              "type": "Lower Body"
+            },
+            {
+              "name": "Troy Terry",
+              "status": "Injured Reserve",
+              "type": "Lower Body"
+            },
+            {
+              "name": "Jeff Malott",
+              "status": "Injured Reserve",
+              "type": "Lower Body"
+            },
+            {
+              "name": "Tim Washe",
+              "status": "Injured Reserve",
+              "type": "Hamstring"
+            }
+          ]
+        },
+        {
+          "team": "New Jersey Devils",
+          "injuries": [
+            {
+              "name": "Anton Silaev",
+              "status": "Injured Reserve",
+              "type": "Concussion"
+            },
+            {
+              "name": "Luke Hughes",
+              "status": "Day-To-Day",
+              "type": "Lower Body"
+            },
+            {
+              "name": "Brett Pesce",
+              "status": "Injured Reserve",
+              "type": "Neck"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:14:39.416465+00:00",
+    "missing_fields": [
+      "lineup",
+      "score"
+    ]
   }
 }

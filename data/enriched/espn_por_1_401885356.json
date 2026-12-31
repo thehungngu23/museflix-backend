@@ -4,113 +4,8 @@
   "home": "Estoril",
   "away": "Alverca",
   "sources": {
-    "fotmob": {
-      "match_id": 5887871,
-      "lineup": {
-        "matchId": 5887871,
-        "lineupType": "standard",
-        "availableFilters": [
-          "match"
-        ],
-        "homeTeam": {
-          "id": 9780,
-          "name": "Alverca",
-          "unavailable": [
-            {
-              "id": 940443,
-              "name": "Nabili Touaizi",
-              "unavailability": {
-                "injuryId": 6,
-                "lastUpdated": "2026-12-30T09:11:21Z",
-                "type": "injury",
-                "expectedReturn": "Day to day"
-              },
-              "firstName": "Nabili",
-              "lastName": "Touaizi"
-            },
-            {
-              "id": 319796,
-              "name": "Zé Rafael",
-              "unavailability": {
-                "injuryId": 87,
-                "lastUpdated": "2026-12-28T11:54:13Z",
-                "type": "injury",
-                "expectedReturn": "Day to day"
-              },
-              "firstName": "Zé",
-              "lastName": "Rafael"
-            },
-            {
-              "id": 1487920,
-              "name": "Bastien Meupiyou",
-              "unavailability": {
-                "injuryId": 6,
-                "lastUpdated": "2026-12-28T11:54:37Z",
-                "type": "injury",
-                "expectedReturn": "Day to day"
-              },
-              "firstName": "Bastien",
-              "lastName": "Meupiyou"
-            },
-            {
-              "id": 1158933,
-              "name": "Sabit Abdulai",
-              "unavailability": {
-                "injuryId": 14,
-                "lastUpdated": "2026-12-28T11:54:57Z",
-                "type": "injury",
-                "expectedReturn": "Day to day"
-              },
-              "firstName": "Sabit",
-              "lastName": "Abdulai"
-            }
-          ]
-        },
-        "awayTeam": {
-          "id": 7842,
-          "name": "Estoril",
-          "unavailable": [
-            {
-              "id": 1418044,
-              "name": "Isra Salazar",
-              "unavailability": {
-                "injuryId": 71,
-                "lastUpdated": "2026-12-28T11:55:55Z",
-                "type": "injury",
-                "expectedReturn": "Day to day"
-              },
-              "firstName": "Isra",
-              "lastName": "Salazar"
-            },
-            {
-              "id": 1413282,
-              "name": "Fabrício Garcia",
-              "unavailability": {
-                "injuryId": 71,
-                "lastUpdated": "2026-12-28T11:56:14Z",
-                "type": "injury",
-                "expectedReturn": "Day to day"
-              },
-              "firstName": "Fabrício",
-              "lastName": "Garcia"
-            }
-          ]
-        }
-      },
-      "stats": null,
-      "h2h": false,
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [
-          "Injuries"
-        ],
-        "penaltyShootoutEvents": null
-      }
-    },
     "scores365": {
       "game_id": 4771129,
-      "sport": null,
       "competition": "International, Club Friendlies",
       "status": "Ended",
       "scores": {
@@ -142,10 +37,988 @@
             "isEnded": true
           }
         ]
-      },
-      "statistics": [],
-      "lineups": {}
+      }
     },
-    "espn": null
+    "espn": {
+      "espn_id": "401885356",
+      "league": "por.1",
+      "score": {
+        "home": "1",
+        "away": "1",
+        "status": "STATUS_FULL_TIME"
+      },
+      "lineups": [
+        {
+          "team": "Estoril",
+          "homeAway": "home",
+          "formation": "3-4-2-1",
+          "roster": [
+            {
+              "name": "Martin Turk",
+              "jersey": "16",
+              "position": "G",
+              "starter": true,
+              "formationPlace": "1"
+            },
+            {
+              "name": "Xavier Sintes",
+              "jersey": "6",
+              "position": "CD",
+              "starter": true,
+              "formationPlace": "5"
+            },
+            {
+              "name": "Samuel Amissah",
+              "jersey": "35",
+              "position": "CD-L",
+              "starter": true,
+              "formationPlace": "4"
+            },
+            {
+              "name": "Stelios Andreou",
+              "jersey": "25",
+              "position": "CD-R",
+              "starter": true,
+              "formationPlace": "6"
+            },
+            {
+              "name": "Jordan Holsgrove",
+              "jersey": "10",
+              "position": "CM-L",
+              "starter": true,
+              "formationPlace": "8"
+            },
+            {
+              "name": "Antef Tsoungui",
+              "jersey": "5",
+              "position": "CM-R",
+              "starter": true,
+              "formationPlace": "7"
+            },
+            {
+              "name": "Axel Camblan",
+              "jersey": "9",
+              "position": "LM",
+              "starter": true,
+              "formationPlace": "3"
+            },
+            {
+              "name": "Ricard Sánchez",
+              "jersey": "2",
+              "position": "RM",
+              "starter": true,
+              "formationPlace": "2"
+            },
+            {
+              "name": "Yanis Begraoui",
+              "jersey": "14",
+              "position": "F",
+              "starter": true,
+              "formationPlace": "9"
+            },
+            {
+              "name": "João Carvalho",
+              "jersey": "12",
+              "position": "CF-L",
+              "starter": true,
+              "formationPlace": "11"
+            },
+            {
+              "name": "Rafik Guitane",
+              "jersey": "99",
+              "position": "CF-R",
+              "starter": true,
+              "formationPlace": "10"
+            },
+            {
+              "name": "Joel Robles",
+              "jersey": "1",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Isma Sierra",
+              "jersey": "15",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Nail Omerovic",
+              "jersey": "11",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Tiago Brito",
+              "jersey": "90",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "André Lacximicant",
+              "jersey": "7",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Pedro Carvalho",
+              "jersey": "22",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Jan Montes",
+              "jersey": "24",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Luís Gomes",
+              "jersey": "80",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Fernando Medrano",
+              "jersey": "3",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Tiago Parente",
+              "jersey": "19",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Kelian Baruti Liamba",
+              "jersey": "48",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Peixinho",
+              "jersey": "17",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            }
+          ]
+        },
+        {
+          "team": "Alverca",
+          "homeAway": "away",
+          "formation": "3-4-3",
+          "roster": [
+            {
+              "name": "Matheus Mendes",
+              "jersey": "31",
+              "position": "G",
+              "starter": true,
+              "formationPlace": "1"
+            },
+            {
+              "name": "Sergi Gómez",
+              "jersey": "21",
+              "position": "CD",
+              "starter": true,
+              "formationPlace": "5"
+            },
+            {
+              "name": "Julián Martinez",
+              "jersey": "3",
+              "position": "CD-L",
+              "starter": true,
+              "formationPlace": "4"
+            },
+            {
+              "name": "Steven Baseya",
+              "jersey": "14",
+              "position": "CD-R",
+              "starter": true,
+              "formationPlace": "6"
+            },
+            {
+              "name": "Rayan Lucas",
+              "jersey": "35",
+              "position": "CM-L",
+              "starter": true,
+              "formationPlace": "8"
+            },
+            {
+              "name": "Ian Luccas",
+              "jersey": "25",
+              "position": "CM-R",
+              "starter": true,
+              "formationPlace": "7"
+            },
+            {
+              "name": "Isaac James",
+              "jersey": "12",
+              "position": "LM",
+              "starter": true,
+              "formationPlace": "3"
+            },
+            {
+              "name": "Diogo Spencer",
+              "jersey": "20",
+              "position": "RM",
+              "starter": true,
+              "formationPlace": "2"
+            },
+            {
+              "name": "Dawda Camara",
+              "jersey": "19",
+              "position": "F",
+              "starter": true,
+              "formationPlace": "9"
+            },
+            {
+              "name": "Figueiredo",
+              "jersey": "22",
+              "position": "CF-L",
+              "starter": true,
+              "formationPlace": "11"
+            },
+            {
+              "name": "Chiquinho",
+              "jersey": "10",
+              "position": "CF-R",
+              "starter": true,
+              "formationPlace": "10"
+            },
+            {
+              "name": "André Vidigal",
+              "jersey": "7",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Chissumba",
+              "jersey": "55",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Zakaria Kessary",
+              "jersey": "18",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Yahya Bojang",
+              "jersey": "4",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Noah Raveyre",
+              "jersey": "1",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Matheus França",
+              "jersey": "26",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Vasco Moreira",
+              "jersey": "8",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Samy Jr. Merheg",
+              "jersey": "17",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Mofe Jemide",
+              "jersey": "24",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Jhonatan",
+              "jersey": "91",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Toni Tamarit",
+              "jersey": "27",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Vivaldo Semedo",
+              "jersey": "9",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            }
+          ]
+        }
+      ],
+      "statistics": [
+        {
+          "team": "Estoril",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "foulsCommitted",
+              "displayValue": "7"
+            },
+            {
+              "name": "yellowCards",
+              "displayValue": "1"
+            },
+            {
+              "name": "redCards",
+              "displayValue": "0"
+            },
+            {
+              "name": "offsides",
+              "displayValue": "2"
+            },
+            {
+              "name": "wonCorners",
+              "displayValue": "5"
+            },
+            {
+              "name": "saves",
+              "displayValue": "3"
+            },
+            {
+              "name": "possessionPct",
+              "displayValue": "50.8"
+            },
+            {
+              "name": "totalShots",
+              "displayValue": "13"
+            },
+            {
+              "name": "shotsOnTarget",
+              "displayValue": "4"
+            },
+            {
+              "name": "shotPct",
+              "displayValue": "0.3"
+            },
+            {
+              "name": "penaltyKickGoals",
+              "displayValue": "0"
+            },
+            {
+              "name": "penaltyKickShots",
+              "displayValue": "0"
+            },
+            {
+              "name": "accuratePasses",
+              "displayValue": "363"
+            },
+            {
+              "name": "totalPasses",
+              "displayValue": "465"
+            },
+            {
+              "name": "passPct",
+              "displayValue": "0.8"
+            },
+            {
+              "name": "accurateCrosses",
+              "displayValue": "1"
+            },
+            {
+              "name": "totalCrosses",
+              "displayValue": "12"
+            },
+            {
+              "name": "crossPct",
+              "displayValue": "0.1"
+            },
+            {
+              "name": "totalLongBalls",
+              "displayValue": "66"
+            },
+            {
+              "name": "accurateLongBalls",
+              "displayValue": "28"
+            },
+            {
+              "name": "longballPct",
+              "displayValue": "0.4"
+            },
+            {
+              "name": "blockedShots",
+              "displayValue": "2"
+            },
+            {
+              "name": "effectiveTackles",
+              "displayValue": "11"
+            },
+            {
+              "name": "totalTackles",
+              "displayValue": "15"
+            },
+            {
+              "name": "tacklePct",
+              "displayValue": "0.7"
+            },
+            {
+              "name": "interceptions",
+              "displayValue": "7"
+            },
+            {
+              "name": "effectiveClearance",
+              "displayValue": "33"
+            },
+            {
+              "name": "totalClearance",
+              "displayValue": "33"
+            }
+          ]
+        },
+        {
+          "team": "Alverca",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "foulsCommitted",
+              "displayValue": "16"
+            },
+            {
+              "name": "yellowCards",
+              "displayValue": "1"
+            },
+            {
+              "name": "redCards",
+              "displayValue": "0"
+            },
+            {
+              "name": "offsides",
+              "displayValue": "1"
+            },
+            {
+              "name": "wonCorners",
+              "displayValue": "6"
+            },
+            {
+              "name": "saves",
+              "displayValue": "3"
+            },
+            {
+              "name": "possessionPct",
+              "displayValue": "49.2"
+            },
+            {
+              "name": "totalShots",
+              "displayValue": "12"
+            },
+            {
+              "name": "shotsOnTarget",
+              "displayValue": "4"
+            },
+            {
+              "name": "shotPct",
+              "displayValue": "0.3"
+            },
+            {
+              "name": "penaltyKickGoals",
+              "displayValue": "0"
+            },
+            {
+              "name": "penaltyKickShots",
+              "displayValue": "0"
+            },
+            {
+              "name": "accuratePasses",
+              "displayValue": "337"
+            },
+            {
+              "name": "totalPasses",
+              "displayValue": "437"
+            },
+            {
+              "name": "passPct",
+              "displayValue": "0.8"
+            },
+            {
+              "name": "accurateCrosses",
+              "displayValue": "3"
+            },
+            {
+              "name": "totalCrosses",
+              "displayValue": "27"
+            },
+            {
+              "name": "crossPct",
+              "displayValue": "0.1"
+            },
+            {
+              "name": "totalLongBalls",
+              "displayValue": "72"
+            },
+            {
+              "name": "accurateLongBalls",
+              "displayValue": "24"
+            },
+            {
+              "name": "longballPct",
+              "displayValue": "0.3"
+            },
+            {
+              "name": "blockedShots",
+              "displayValue": "5"
+            },
+            {
+              "name": "effectiveTackles",
+              "displayValue": "12"
+            },
+            {
+              "name": "totalTackles",
+              "displayValue": "17"
+            },
+            {
+              "name": "tacklePct",
+              "displayValue": "0.7"
+            },
+            {
+              "name": "interceptions",
+              "displayValue": "13"
+            },
+            {
+              "name": "effectiveClearance",
+              "displayValue": "21"
+            },
+            {
+              "name": "totalClearance",
+              "displayValue": "21"
+            }
+          ]
+        }
+      ],
+      "h2h": [
+        {
+          "title": "Estoril vs. Alverca",
+          "summary": "EPF leads series 1-0-1",
+          "events": [
+            {
+              "id": "750536",
+              "date": "2026-05-10T19:30:00Z",
+              "competitors": [
+                {
+                  "team": "Alverca",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": false
+                },
+                {
+                  "team": "Estoril",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "750384",
+              "date": "2025-12-27T20:30:00Z",
+              "competitors": [
+                {
+                  "team": "Estoril",
+                  "homeAway": "home",
+                  "score": "4",
+                  "winner": true
+                },
+                {
+                  "team": "Alverca",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "Portuguese Primeira Liga Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "FC Porto",
+                "id": "437",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 0.0,
+                  "pointDifferential": 28.0,
+                  "points": 46.0,
+                  "ties": 1.0,
+                  "wins": 15.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Benfica",
+                "id": "1929",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 1.0,
+                  "pointDifferential": 34.0,
+                  "points": 43.0,
+                  "ties": 1.0,
+                  "wins": 14.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Sporting CP",
+                "id": "2250",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 3.0,
+                  "pointDifferential": 16.0,
+                  "points": 33.0,
+                  "ties": 3.0,
+                  "wins": 10.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Santa Clara",
+                "id": "12215",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 3.0,
+                  "pointDifferential": 12.0,
+                  "points": 29.0,
+                  "ties": 5.0,
+                  "wins": 8.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Braga",
+                "id": "2994",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 5.0,
+                  "pointDifferential": 5.0,
+                  "points": 27.0,
+                  "ties": 3.0,
+                  "wins": 8.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Gil Vicente",
+                "id": "3699",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 5.0,
+                  "pointDifferential": 1.0,
+                  "points": 25.0,
+                  "ties": 4.0,
+                  "wins": 7.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Arouca",
+                "id": "15784",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 4.0,
+                  "pointDifferential": 4.0,
+                  "points": 24.0,
+                  "ties": 6.0,
+                  "wins": 6.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Académico de Viseu",
+                "id": "21607",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 6.0,
+                  "pointDifferential": -2.0,
+                  "points": 21.0,
+                  "ties": 3.0,
+                  "wins": 6.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Alverca",
+                "id": "21613",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 7.0,
+                  "pointDifferential": 0.0,
+                  "points": 19.0,
+                  "ties": 4.0,
+                  "wins": 5.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "FC Famalicao",
+                "id": "12698",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 6.0,
+                  "pointDifferential": -2.0,
+                  "points": 18.0,
+                  "ties": 6.0,
+                  "wins": 4.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "C.D. Nacional",
+                "id": "3472",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 9.0,
+                  "pointDifferential": -12.0,
+                  "points": 17.0,
+                  "ties": 2.0,
+                  "wins": 5.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Moreirense",
+                "id": "3696",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 7.0,
+                  "pointDifferential": -9.0,
+                  "points": 16.0,
+                  "ties": 4.0,
+                  "wins": 4.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Vitória de Guimaraes",
+                "id": "5309",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 6.0,
+                  "pointDifferential": 0.0,
+                  "points": 15.0,
+                  "ties": 6.0,
+                  "wins": 3.0,
+                  "rank": 13.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Estrela",
+                "id": "21610",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 7.0,
+                  "pointDifferential": -9.0,
+                  "points": 15.0,
+                  "ties": 6.0,
+                  "wins": 3.0,
+                  "rank": 14.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Casa Pia",
+                "id": "21581",
+                "stats": {
+                  "gamesPlayed": 16.0,
+                  "losses": 8.0,
+                  "pointDifferential": -15.0,
+                  "points": 12.0,
+                  "ties": 6.0,
+                  "wins": 2.0,
+                  "rank": 15.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Rio Ave",
+                "id": "3822",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 9.0,
+                  "pointDifferential": -17.0,
+                  "points": 12.0,
+                  "ties": 3.0,
+                  "wins": 3.0,
+                  "rank": 16.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Maritimo",
+                "id": "552",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 10.0,
+                  "pointDifferential": -17.0,
+                  "points": 9.0,
+                  "ties": 3.0,
+                  "wins": 2.0,
+                  "rank": 17.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Estoril",
+                "id": "12216",
+                "stats": {
+                  "gamesPlayed": 15.0,
+                  "losses": 10.0,
+                  "pointDifferential": -17.0,
+                  "points": 7.0,
+                  "ties": 4.0,
+                  "wins": 1.0,
+                  "rank": 18.0,
+                  "overall": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Estoril",
+          "events": [
+            {
+              "id": "401931806",
+              "date": "2026-11-21T16:00Z",
+              "opponent": "Felgueiras 1932",
+              "score": "3-2",
+              "result": "L"
+            },
+            {
+              "id": "401885390",
+              "date": "2026-11-29T18:00Z",
+              "opponent": "Gil Vicente",
+              "score": "4-1",
+              "result": "L"
+            },
+            {
+              "id": "401885381",
+              "date": "2026-12-06T18:00Z",
+              "opponent": "Vitória de Guimaraes",
+              "score": "0-0",
+              "result": "D"
+            },
+            {
+              "id": "401885373",
+              "date": "2026-12-12T15:30Z",
+              "opponent": "Santa Clara",
+              "score": "2-0",
+              "result": "W"
+            },
+            {
+              "id": "401885358",
+              "date": "2026-12-22T20:45Z",
+              "opponent": "Sporting CP",
+              "score": "3-1",
+              "result": "L"
+            }
+          ]
+        },
+        {
+          "team": "Alverca",
+          "events": [
+            {
+              "id": "401885402",
+              "date": "2026-11-07T18:00Z",
+              "opponent": "Casa Pia",
+              "score": "1-1",
+              "result": "D"
+            },
+            {
+              "id": "401885393",
+              "date": "2026-11-28T18:00Z",
+              "opponent": "Académico de Viseu",
+              "score": "2-1",
+              "result": "W"
+            },
+            {
+              "id": "401885384",
+              "date": "2026-12-07T20:15Z",
+              "opponent": "Moreirense",
+              "score": "4-2",
+              "result": "W"
+            },
+            {
+              "id": "401885367",
+              "date": "2026-12-13T18:00Z",
+              "opponent": "Vitória de Guimaraes",
+              "score": "2-1",
+              "result": "L"
+            },
+            {
+              "id": "401885366",
+              "date": "2026-12-19T18:00Z",
+              "opponent": "Gil Vicente",
+              "score": "1-0",
+              "result": "L"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:12:06.469278+00:00",
+    "missing_fields": [
+      "injuries"
+    ]
   }
 }

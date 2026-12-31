@@ -4,8 +4,436 @@
   "home": "Tampa Bay Lightning",
   "away": "Buffalo Sabres",
   "sources": {
-    "fotmob": null,
     "scores365": null,
-    "espn": null
+    "espn": {
+      "espn_id": "401893049",
+      "league": "nhl",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Buffalo Sabres",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "avgGoalsAgainst",
+              "displayValue": "3.23"
+            },
+            {
+              "name": "avgShotsAgainst",
+              "displayValue": "27.6"
+            },
+            {
+              "name": "penaltyKillPct",
+              "displayValue": "76.5"
+            },
+            {
+              "name": "powerPlayGoalsAgainst",
+              "displayValue": "28"
+            },
+            {
+              "name": "shortHandedGoalsAgainst",
+              "displayValue": "0"
+            },
+            {
+              "name": "avgGoals",
+              "displayValue": "3.28"
+            },
+            {
+              "name": "avgShots",
+              "displayValue": "27.1"
+            },
+            {
+              "name": "powerPlayGoals",
+              "displayValue": "16"
+            },
+            {
+              "name": "powerPlayPct",
+              "displayValue": "13.6"
+            },
+            {
+              "name": "shortHandedGoals",
+              "displayValue": "2"
+            },
+            {
+              "name": "penaltyMinutes",
+              "displayValue": "309"
+            }
+          ]
+        },
+        {
+          "team": "Tampa Bay Lightning",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "avgGoalsAgainst",
+              "displayValue": "3.03"
+            },
+            {
+              "name": "avgShotsAgainst",
+              "displayValue": "25.8"
+            },
+            {
+              "name": "penaltyKillPct",
+              "displayValue": "78.1"
+            },
+            {
+              "name": "powerPlayGoalsAgainst",
+              "displayValue": "25"
+            },
+            {
+              "name": "shortHandedGoalsAgainst",
+              "displayValue": "0"
+            },
+            {
+              "name": "avgGoals",
+              "displayValue": "3.05"
+            },
+            {
+              "name": "avgShots",
+              "displayValue": "28.1"
+            },
+            {
+              "name": "powerPlayGoals",
+              "displayValue": "23"
+            },
+            {
+              "name": "powerPlayPct",
+              "displayValue": "18.7"
+            },
+            {
+              "name": "shortHandedGoals",
+              "displayValue": "1"
+            },
+            {
+              "name": "penaltyMinutes",
+              "displayValue": "511"
+            }
+          ]
+        }
+      ],
+      "h2h": [
+        {
+          "title": "Regular Season Series",
+          "summary": "Series tied 1-1",
+          "events": [
+            {
+              "id": "401892690",
+              "date": "2026-11-12T00:00:00Z",
+              "competitors": [
+                {
+                  "team": "Buffalo Sabres",
+                  "homeAway": "home",
+                  "score": "3",
+                  "winner": false
+                },
+                {
+                  "team": "Tampa Bay Lightning",
+                  "homeAway": "away",
+                  "score": "8",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "401892769",
+              "date": "2026-11-22T22:00:00Z",
+              "competitors": [
+                {
+                  "team": "Tampa Bay Lightning",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": false
+                },
+                {
+                  "team": "Buffalo Sabres",
+                  "homeAway": "away",
+                  "score": "6",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "401893049",
+              "date": "2027-01-03T00:00:00Z",
+              "competitors": [
+                {
+                  "team": "Tampa Bay Lightning",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Buffalo Sabres",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            },
+            {
+              "id": "401893688",
+              "date": "2027-04-05T23:00:00Z",
+              "competitors": [
+                {
+                  "team": "Buffalo Sabres",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Tampa Bay Lightning",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": null,
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Ottawa",
+                "id": "14",
+                "stats": {
+                  "otLosses": 5.0,
+                  "losses": 11.0,
+                  "points": 53.0,
+                  "wins": 24.0
+                }
+              },
+              {
+                "team": "Florida",
+                "id": "26",
+                "stats": {
+                  "otLosses": 5.0,
+                  "losses": 11.0,
+                  "points": 51.0,
+                  "wins": 23.0
+                }
+              },
+              {
+                "team": "Montreal",
+                "id": "10",
+                "stats": {
+                  "otLosses": 8.0,
+                  "losses": 13.0,
+                  "points": 48.0,
+                  "wins": 20.0
+                }
+              },
+              {
+                "team": "Tampa Bay",
+                "id": "20",
+                "stats": {
+                  "otLosses": 6.0,
+                  "losses": 14.0,
+                  "points": 46.0,
+                  "wins": 20.0
+                }
+              },
+              {
+                "team": "Buffalo",
+                "id": "2",
+                "stats": {
+                  "otLosses": 5.0,
+                  "losses": 14.0,
+                  "points": 45.0,
+                  "wins": 20.0
+                }
+              },
+              {
+                "team": "Boston",
+                "id": "1",
+                "stats": {
+                  "otLosses": 1.0,
+                  "losses": 17.0,
+                  "points": 43.0,
+                  "wins": 21.0
+                }
+              },
+              {
+                "team": "Detroit",
+                "id": "5",
+                "stats": {
+                  "otLosses": 5.0,
+                  "losses": 20.0,
+                  "points": 35.0,
+                  "wins": 15.0
+                }
+              },
+              {
+                "team": "Toronto",
+                "id": "21",
+                "stats": {
+                  "otLosses": 7.0,
+                  "losses": 21.0,
+                  "points": 33.0,
+                  "wins": 13.0
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Tampa Bay Lightning",
+          "events": [
+            {
+              "id": "401892971",
+              "date": "2026-12-20T22:00Z",
+              "opponent": "Detroit Red Wings",
+              "score": "4-1",
+              "result": "L"
+            },
+            {
+              "id": "401892983",
+              "date": "2026-12-23T00:00Z",
+              "opponent": "St. Louis Blues",
+              "score": "2-1 SO",
+              "result": "L"
+            },
+            {
+              "id": "401892994",
+              "date": "2026-12-26T23:00Z",
+              "opponent": "Florida Panthers",
+              "score": "4-1",
+              "result": "L"
+            },
+            {
+              "id": "401893016",
+              "date": "2026-12-29T00:00Z",
+              "opponent": "Carolina Hurricanes",
+              "score": "6-2",
+              "result": "L"
+            },
+            {
+              "id": "401893021",
+              "date": "2026-12-30T00:00Z",
+              "opponent": "Nashville Predators",
+              "score": "5-4 SO",
+              "result": "L"
+            }
+          ]
+        },
+        {
+          "team": "Buffalo Sabres",
+          "events": [
+            {
+              "id": "401892954",
+              "date": "2026-12-19T00:30Z",
+              "opponent": "Montreal Canadiens",
+              "score": "4-3 OT",
+              "result": "W"
+            },
+            {
+              "id": "401892972",
+              "date": "2026-12-20T23:00Z",
+              "opponent": "Los Angeles Kings",
+              "score": "5-2",
+              "result": "W"
+            },
+            {
+              "id": "401892986",
+              "date": "2026-12-23T00:00Z",
+              "opponent": "Pittsburgh Penguins",
+              "score": "4-3",
+              "result": "W"
+            },
+            {
+              "id": "401892996",
+              "date": "2026-12-27T00:00Z",
+              "opponent": "New Jersey Devils",
+              "score": "5-1",
+              "result": "W"
+            },
+            {
+              "id": "401893013",
+              "date": "2026-12-29T00:00Z",
+              "opponent": "Detroit Red Wings",
+              "score": "6-2",
+              "result": "L"
+            }
+          ]
+        }
+      ],
+      "injuries": [
+        {
+          "team": "Tampa Bay Lightning",
+          "injuries": [
+            {
+              "name": "Jake Guentzel",
+              "status": "Day-To-Day",
+              "type": "Head"
+            },
+            {
+              "name": "Brandon Hagel",
+              "status": "Day-To-Day",
+              "type": "Lower Body"
+            },
+            {
+              "name": "Charle-Edouard D'Astous",
+              "status": "Day-To-Day",
+              "type": "Undisclosed"
+            },
+            {
+              "name": "Nikita Kucherov",
+              "status": "Suspension",
+              "type": "Suspension"
+            },
+            {
+              "name": "Sam O'Reilly",
+              "status": "Injured Reserve",
+              "type": "Upper Body"
+            }
+          ]
+        },
+        {
+          "team": "Buffalo Sabres",
+          "injuries": [
+            {
+              "name": "Josh Norris",
+              "status": "Injured Reserve",
+              "type": "Lower Body"
+            },
+            {
+              "name": "Jack Quinn",
+              "status": "Out",
+              "type": "Undisclosed"
+            },
+            {
+              "name": "Mattias Samuelsson",
+              "status": "Injured Reserve",
+              "type": "Lower Body"
+            },
+            {
+              "name": "Noah Ostlund",
+              "status": "Injured Reserve",
+              "type": "Lower Body"
+            },
+            {
+              "name": "Matt Grzelcyk",
+              "status": "Injured Reserve",
+              "type": "Lower Body"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:16:55.308252+00:00",
+    "missing_fields": [
+      "lineup",
+      "score"
+    ]
   }
 }

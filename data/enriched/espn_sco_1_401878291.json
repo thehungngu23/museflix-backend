@@ -4,135 +4,875 @@
   "home": "St Johnstone",
   "away": "Heart of Midlothian",
   "sources": {
-    "fotmob": {
-      "match_id": 5794085,
-      "lineup": {
-        "matchId": 5794085,
-        "lineupType": "standard",
-        "availableFilters": [
-          "match"
-        ],
-        "homeTeam": {
-          "id": 9860,
-          "name": "Heart of Midlothian",
-          "unavailable": [
+    "scores365": null,
+    "espn": {
+      "espn_id": "401878291",
+      "league": "sco.1",
+      "score": {
+        "home": "0",
+        "away": "0",
+        "status": "STATUS_FULL_TIME"
+      },
+      "lineups": [
+        {
+          "team": "St Johnstone",
+          "homeAway": "home",
+          "formation": "4-2-3-1",
+          "roster": [
             {
-              "id": 1437937,
-              "name": "Ageu",
-              "unavailability": {
-                "injuryId": 87,
-                "lastUpdated": "2026-12-04T22:25:32Z",
-                "type": "injury",
-                "expectedReturn": "About 1-2 weeks"
-              },
-              "firstName": "",
-              "lastName": "Ageu"
+              "name": "Toby Steward",
+              "jersey": "1",
+              "position": "G",
+              "starter": true,
+              "formationPlace": "1"
             },
             {
-              "id": 675041,
-              "name": "Calvin Miller",
-              "unavailability": {
-                "injuryId": 140,
-                "lastUpdated": "2026-11-04T20:16:47Z",
-                "type": "injury",
-                "expectedReturn": "Early January 2027"
-              },
-              "firstName": "Calvin",
-              "lastName": "Miller"
+              "name": "Bozo Mikulic",
+              "jersey": "6",
+              "position": "CD-L",
+              "starter": true,
+              "formationPlace": "6"
             },
             {
-              "id": 673609,
-              "name": "Harry Milne",
-              "unavailability": {
-                "injuryId": 76,
-                "lastUpdated": "2026-10-23T10:35:09Z",
-                "type": "injury",
-                "expectedReturn": "Out for season"
-              },
-              "firstName": "Harry",
-              "lastName": "Milne"
+              "name": "Cheick Diabaté",
+              "jersey": "3",
+              "position": "CD-R",
+              "starter": true,
+              "formationPlace": "5"
             },
             {
-              "id": 522130,
-              "name": "Craig Halkett",
-              "unavailability": {
-                "injuryId": 73,
-                "lastUpdated": "2026-12-11T00:21:49Z",
-                "type": "injury",
-                "expectedReturn": "Late December 2026"
-              },
-              "firstName": "Craig",
-              "lastName": "Halkett"
+              "name": "Enes Alic",
+              "jersey": "2",
+              "position": "LB",
+              "starter": true,
+              "formationPlace": "3"
+            },
+            {
+              "name": "Daniel Finlayson",
+              "jersey": "19",
+              "position": "RB",
+              "starter": true,
+              "formationPlace": "2"
+            },
+            {
+              "name": "Josh Campbell",
+              "jersey": "32",
+              "position": "AM",
+              "starter": true,
+              "formationPlace": "10"
+            },
+            {
+              "name": "Macauley Tait",
+              "jersey": "25",
+              "position": "LM",
+              "starter": true,
+              "formationPlace": "4"
+            },
+            {
+              "name": "Reece McAlear",
+              "jersey": "42",
+              "position": "RM",
+              "starter": true,
+              "formationPlace": "8"
+            },
+            {
+              "name": "Josh Fowler",
+              "jersey": "9",
+              "position": "F",
+              "starter": true,
+              "formationPlace": "9"
+            },
+            {
+              "name": "Joel Cotterill",
+              "jersey": "30",
+              "position": "AM-L",
+              "starter": true,
+              "formationPlace": "11"
+            },
+            {
+              "name": "Taylor Steven",
+              "jersey": "7",
+              "position": "AM-R",
+              "starter": true,
+              "formationPlace": "7"
+            },
+            {
+              "name": "Matty Foulds",
+              "jersey": "14",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Kai Fotheringham",
+              "jersey": "18",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Liam Smith",
+              "jersey": "33",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Danny Schmidt",
+              "jersey": "22",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "James Gullan",
+              "jersey": "10",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Logan Chalmers",
+              "jersey": "23",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Ruari Paton",
+              "jersey": "99",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Jason Holt",
+              "jersey": "8",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Ross Sinclair",
+              "jersey": "20",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
             }
           ]
         },
-        "awayTeam": {
-          "id": 8467,
-          "name": "St. Johnstone",
-          "unavailable": [
+        {
+          "team": "Heart of Midlothian",
+          "homeAway": "away",
+          "formation": "4-4-2",
+          "roster": [
             {
-              "id": 302012,
-              "name": "Samuel Stanton",
-              "unavailability": {
-                "injuryId": 6,
-                "lastUpdated": "2026-12-21T10:20:09Z",
-                "type": "injury",
-                "expectedReturn": "Doubtful"
-              },
-              "firstName": "Samuel",
-              "lastName": "Stanton"
+              "name": "Beau Reus",
+              "jersey": "1",
+              "position": "G",
+              "starter": true,
+              "formationPlace": "1"
             },
             {
-              "id": 1078767,
-              "name": "Morgan Boyes",
-              "unavailability": {
-                "injuryId": 101,
-                "lastUpdated": "2026-12-21T10:18:18Z",
-                "type": "injury",
-                "expectedReturn": "Early January 2027"
-              },
-              "firstName": "Morgan",
-              "lastName": "Boyes"
+              "name": "Stuart Findlay",
+              "jersey": "17",
+              "position": "CD-L",
+              "starter": true,
+              "formationPlace": "6"
             },
             {
-              "id": 1685337,
-              "name": "Unax Álvarez",
-              "unavailability": {
-                "injuryId": 101,
-                "lastUpdated": "2026-12-21T10:18:26Z",
-                "type": "injury",
-                "expectedReturn": "Late December 2026"
-              },
-              "firstName": "Unax",
-              "lastName": "Álvarez"
+              "name": "Jamie McCart",
+              "jersey": "5",
+              "position": "CD-R",
+              "starter": true,
+              "formationPlace": "5"
             },
             {
-              "id": 1420196,
-              "name": "Zach Mitchell",
-              "unavailability": {
-                "injuryId": 76,
-                "lastUpdated": "2026-10-01T15:52:07Z",
-                "type": "injury",
-                "expectedReturn": "Out for season"
-              },
-              "firstName": "Zach",
-              "lastName": "Mitchell"
+              "name": "Stephen Kingsley",
+              "jersey": "3",
+              "position": "LB",
+              "starter": true,
+              "formationPlace": "3"
+            },
+            {
+              "name": "Jordi Altena",
+              "jersey": "23",
+              "position": "RB",
+              "starter": true,
+              "formationPlace": "2"
+            },
+            {
+              "name": "Laurent Mendy",
+              "jersey": "78",
+              "position": "CM-L",
+              "starter": true,
+              "formationPlace": "8"
+            },
+            {
+              "name": "Oisin McEntee",
+              "jersey": "6",
+              "position": "CM-R",
+              "starter": true,
+              "formationPlace": "4"
+            },
+            {
+              "name": "Severin Sabri Guendouz",
+              "jersey": "19",
+              "position": "LM",
+              "starter": true,
+              "formationPlace": "11"
+            },
+            {
+              "name": "Sabah Kerjota",
+              "jersey": "29",
+              "position": "RM",
+              "starter": true,
+              "formationPlace": "7"
+            },
+            {
+              "name": "Cláudio Braga",
+              "jersey": "10",
+              "position": "CF-L",
+              "starter": true,
+              "formationPlace": "9"
+            },
+            {
+              "name": "Pierre Landry Kabore",
+              "jersey": "11",
+              "position": "CF-R",
+              "starter": true,
+              "formationPlace": "10"
+            },
+            {
+              "name": "Ryan Fulton",
+              "jersey": "30",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "James Wilson",
+              "jersey": "21",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Malachi Walcott",
+              "jersey": "64",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Christian Borchgrevink",
+              "jersey": "2",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Tómas Magnússon",
+              "jersey": "22",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Leart Kabashi",
+              "jersey": "20",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Amadou Ba-Sy",
+              "jersey": "77",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Tom Renaud",
+              "jersey": "12",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
+            },
+            {
+              "name": "Jerome Williams",
+              "jersey": "9",
+              "position": "SUB",
+              "starter": false,
+              "formationPlace": "0"
             }
           ]
         }
+      ],
+      "statistics": [
+        {
+          "team": "St Johnstone",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "foulsCommitted",
+              "displayValue": "8"
+            },
+            {
+              "name": "yellowCards",
+              "displayValue": "2"
+            },
+            {
+              "name": "redCards",
+              "displayValue": "0"
+            },
+            {
+              "name": "offsides",
+              "displayValue": "1"
+            },
+            {
+              "name": "wonCorners",
+              "displayValue": "2"
+            },
+            {
+              "name": "saves",
+              "displayValue": "5"
+            },
+            {
+              "name": "possessionPct",
+              "displayValue": "44.8"
+            },
+            {
+              "name": "totalShots",
+              "displayValue": "10"
+            },
+            {
+              "name": "shotsOnTarget",
+              "displayValue": "5"
+            },
+            {
+              "name": "shotPct",
+              "displayValue": "0.5"
+            },
+            {
+              "name": "penaltyKickGoals",
+              "displayValue": "0"
+            },
+            {
+              "name": "penaltyKickShots",
+              "displayValue": "0"
+            },
+            {
+              "name": "accuratePasses",
+              "displayValue": "268"
+            },
+            {
+              "name": "totalPasses",
+              "displayValue": "377"
+            },
+            {
+              "name": "passPct",
+              "displayValue": "0.7"
+            },
+            {
+              "name": "crossPct",
+              "displayValue": "0.0"
+            },
+            {
+              "name": "longballPct",
+              "displayValue": "0.0"
+            },
+            {
+              "name": "blockedShots",
+              "displayValue": "4"
+            },
+            {
+              "name": "effectiveTackles",
+              "displayValue": "9"
+            },
+            {
+              "name": "totalTackles",
+              "displayValue": "11"
+            },
+            {
+              "name": "tacklePct",
+              "displayValue": "0.8"
+            },
+            {
+              "name": "effectiveClearance",
+              "displayValue": "0"
+            },
+            {
+              "name": "totalClearance",
+              "displayValue": "34"
+            }
+          ]
+        },
+        {
+          "team": "Heart of Midlothian",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "foulsCommitted",
+              "displayValue": "15"
+            },
+            {
+              "name": "yellowCards",
+              "displayValue": "1"
+            },
+            {
+              "name": "redCards",
+              "displayValue": "0"
+            },
+            {
+              "name": "offsides",
+              "displayValue": "1"
+            },
+            {
+              "name": "wonCorners",
+              "displayValue": "7"
+            },
+            {
+              "name": "saves",
+              "displayValue": "5"
+            },
+            {
+              "name": "possessionPct",
+              "displayValue": "55.2"
+            },
+            {
+              "name": "totalShots",
+              "displayValue": "14"
+            },
+            {
+              "name": "shotsOnTarget",
+              "displayValue": "5"
+            },
+            {
+              "name": "shotPct",
+              "displayValue": "0.4"
+            },
+            {
+              "name": "penaltyKickGoals",
+              "displayValue": "0"
+            },
+            {
+              "name": "penaltyKickShots",
+              "displayValue": "0"
+            },
+            {
+              "name": "accuratePasses",
+              "displayValue": "380"
+            },
+            {
+              "name": "totalPasses",
+              "displayValue": "461"
+            },
+            {
+              "name": "passPct",
+              "displayValue": "0.8"
+            },
+            {
+              "name": "crossPct",
+              "displayValue": "0.0"
+            },
+            {
+              "name": "longballPct",
+              "displayValue": "0.0"
+            },
+            {
+              "name": "blockedShots",
+              "displayValue": "3"
+            },
+            {
+              "name": "effectiveTackles",
+              "displayValue": "16"
+            },
+            {
+              "name": "totalTackles",
+              "displayValue": "21"
+            },
+            {
+              "name": "tacklePct",
+              "displayValue": "0.8"
+            },
+            {
+              "name": "effectiveClearance",
+              "displayValue": "0"
+            },
+            {
+              "name": "totalClearance",
+              "displayValue": "46"
+            }
+          ]
+        }
+      ],
+      "h2h": [
+        {
+          "title": "St Johnstone vs. Heart of Midlothian",
+          "summary": "HOM leads series 5-0",
+          "events": [
+            {
+              "id": "401878395",
+              "date": "2026-08-29T14:00:00Z",
+              "competitors": [
+                {
+                  "team": "Heart of Midlothian",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": true
+                },
+                {
+                  "team": "St Johnstone",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "735381",
+              "date": "2025-05-14T18:45:00Z",
+              "competitors": [
+                {
+                  "team": "Heart of Midlothian",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": true
+                },
+                {
+                  "team": "St Johnstone",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "710083",
+              "date": "2025-02-23T12:00:00Z",
+              "competitors": [
+                {
+                  "team": "St Johnstone",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": false
+                },
+                {
+                  "team": "Heart of Midlothian",
+                  "homeAway": "away",
+                  "score": "2",
+                  "winner": true
+                }
+              ]
+            },
+            {
+              "id": "710026",
+              "date": "2024-12-22T15:00:00Z",
+              "competitors": [
+                {
+                  "team": "Heart of Midlothian",
+                  "homeAway": "home",
+                  "score": "2",
+                  "winner": true
+                },
+                {
+                  "team": "St Johnstone",
+                  "homeAway": "away",
+                  "score": "1",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "709986",
+              "date": "2024-11-02T15:00:00Z",
+              "competitors": [
+                {
+                  "team": "St Johnstone",
+                  "homeAway": "home",
+                  "score": "1",
+                  "winner": false
+                },
+                {
+                  "team": "Heart of Midlothian",
+                  "homeAway": "away",
+                  "score": "2",
+                  "winner": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": "Scottish Premiership Standings",
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Rangers",
+                "id": "257",
+                "stats": {
+                  "gamesPlayed": 20.0,
+                  "losses": 1.0,
+                  "pointDifferential": 28.0,
+                  "points": 51.0,
+                  "ties": 3.0,
+                  "wins": 16.0,
+                  "rank": 1.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Celtic",
+                "id": "256",
+                "stats": {
+                  "gamesPlayed": 20.0,
+                  "losses": 3.0,
+                  "pointDifferential": 29.0,
+                  "points": 47.0,
+                  "ties": 2.0,
+                  "wins": 15.0,
+                  "rank": 2.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Heart of Midlothian",
+                "id": "262",
+                "stats": {
+                  "gamesPlayed": 20.0,
+                  "losses": 5.0,
+                  "pointDifferential": 23.0,
+                  "points": 39.0,
+                  "ties": 3.0,
+                  "wins": 12.0,
+                  "rank": 3.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Dundee United",
+                "id": "264",
+                "stats": {
+                  "gamesPlayed": 20.0,
+                  "losses": 7.0,
+                  "pointDifferential": -4.0,
+                  "points": 29.0,
+                  "ties": 5.0,
+                  "wins": 8.0,
+                  "rank": 4.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Falkirk",
+                "id": "254",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 8.0,
+                  "pointDifferential": 3.0,
+                  "points": 27.0,
+                  "ties": 6.0,
+                  "wins": 7.0,
+                  "rank": 5.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Dundee",
+                "id": "261",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 12.0,
+                  "pointDifferential": -15.0,
+                  "points": 23.0,
+                  "ties": 2.0,
+                  "wins": 7.0,
+                  "rank": 6.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Motherwell",
+                "id": "266",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 9.0,
+                  "pointDifferential": -6.0,
+                  "points": 22.0,
+                  "ties": 7.0,
+                  "wins": 5.0,
+                  "rank": 7.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "St Johnstone",
+                "id": "267",
+                "stats": {
+                  "gamesPlayed": 20.0,
+                  "losses": 8.0,
+                  "pointDifferential": -7.0,
+                  "points": 22.0,
+                  "ties": 7.0,
+                  "wins": 5.0,
+                  "rank": 8.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Aberdeen",
+                "id": "263",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 11.0,
+                  "pointDifferential": -9.0,
+                  "points": 22.0,
+                  "ties": 4.0,
+                  "wins": 6.0,
+                  "rank": 9.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Hibernian",
+                "id": "258",
+                "stats": {
+                  "gamesPlayed": 20.0,
+                  "losses": 11.0,
+                  "pointDifferential": -8.0,
+                  "points": 21.0,
+                  "ties": 3.0,
+                  "wins": 6.0,
+                  "rank": 10.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "Kilmarnock",
+                "id": "260",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 12.0,
+                  "pointDifferential": -16.0,
+                  "points": 21.0,
+                  "ties": 3.0,
+                  "wins": 6.0,
+                  "rank": 11.0,
+                  "overall": null
+                }
+              },
+              {
+                "team": "St Mirren",
+                "id": "250",
+                "stats": {
+                  "gamesPlayed": 21.0,
+                  "losses": 12.0,
+                  "pointDifferential": -18.0,
+                  "points": 21.0,
+                  "ties": 3.0,
+                  "wins": 6.0,
+                  "rank": 12.0,
+                  "overall": null
+                }
+              }
+            ]
+          }
+        ]
       },
-      "stats": null,
-      "h2h": false,
-      "events": {
-        "ongoing": true,
-        "events": [],
-        "eventTypes": [
-          "Injuries"
-        ],
-        "penaltyShootoutEvents": null
-      }
-    },
-    "scores365": null,
-    "espn": null
+      "form": [
+        {
+          "team": "St Johnstone",
+          "events": [
+            {
+              "id": "401878331",
+              "date": "2026-11-28T15:00Z",
+              "opponent": "Dundee United",
+              "score": "7-2",
+              "result": "W"
+            },
+            {
+              "id": "401878321",
+              "date": "2026-12-02T19:45Z",
+              "opponent": "St Mirren",
+              "score": "4-1",
+              "result": "L"
+            },
+            {
+              "id": "401878319",
+              "date": "2026-12-05T15:00Z",
+              "opponent": "Celtic",
+              "score": "5-1",
+              "result": "L"
+            },
+            {
+              "id": "401878306",
+              "date": "2026-12-19T15:00Z",
+              "opponent": "Hibernian",
+              "score": "2-2",
+              "result": "D"
+            },
+            {
+              "id": "401878297",
+              "date": "2026-12-26T15:00Z",
+              "opponent": "Aberdeen",
+              "score": "3-2",
+              "result": "L"
+            }
+          ]
+        },
+        {
+          "team": "Heart of Midlothian",
+          "events": [
+            {
+              "id": "401915793",
+              "date": "2026-12-10T20:00Z",
+              "opponent": "Borac Banja Luka",
+              "score": "1-0",
+              "result": "W"
+            },
+            {
+              "id": "401878311",
+              "date": "2026-12-13T15:00Z",
+              "opponent": "Motherwell",
+              "score": "3-0",
+              "result": "W"
+            },
+            {
+              "id": "401915617",
+              "date": "2026-12-17T20:00Z",
+              "opponent": "Pafos",
+              "score": "2-0",
+              "result": "W"
+            },
+            {
+              "id": "401878304",
+              "date": "2026-12-20T14:30Z",
+              "opponent": "Rangers",
+              "score": "4-1",
+              "result": "L"
+            },
+            {
+              "id": "401878299",
+              "date": "2026-12-27T12:00Z",
+              "opponent": "Hibernian",
+              "score": "1-0",
+              "result": "W"
+            }
+          ]
+        }
+      ],
+      "injuries": null
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:12:08.215603+00:00",
+    "missing_fields": [
+      "injuries"
+    ]
   }
 }

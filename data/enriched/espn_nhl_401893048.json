@@ -4,8 +4,411 @@
   "home": "Florida Panthers",
   "away": "Montreal Canadiens",
   "sources": {
-    "fotmob": null,
     "scores365": null,
-    "espn": null
+    "espn": {
+      "espn_id": "401893048",
+      "league": "nhl",
+      "score": null,
+      "lineups": null,
+      "statistics": [
+        {
+          "team": "Montreal Canadiens",
+          "homeAway": "away",
+          "statistics": [
+            {
+              "name": "avgGoalsAgainst",
+              "displayValue": "3.00"
+            },
+            {
+              "name": "avgShotsAgainst",
+              "displayValue": "27.2"
+            },
+            {
+              "name": "penaltyKillPct",
+              "displayValue": "78.8"
+            },
+            {
+              "name": "powerPlayGoalsAgainst",
+              "displayValue": "29"
+            },
+            {
+              "name": "shortHandedGoalsAgainst",
+              "displayValue": "0"
+            },
+            {
+              "name": "avgGoals",
+              "displayValue": "2.88"
+            },
+            {
+              "name": "avgShots",
+              "displayValue": "27.4"
+            },
+            {
+              "name": "powerPlayGoals",
+              "displayValue": "19"
+            },
+            {
+              "name": "powerPlayPct",
+              "displayValue": "16.5"
+            },
+            {
+              "name": "shortHandedGoals",
+              "displayValue": "1"
+            },
+            {
+              "name": "penaltyMinutes",
+              "displayValue": "413"
+            }
+          ]
+        },
+        {
+          "team": "Florida Panthers",
+          "homeAway": "home",
+          "statistics": [
+            {
+              "name": "avgGoalsAgainst",
+              "displayValue": "2.85"
+            },
+            {
+              "name": "avgShotsAgainst",
+              "displayValue": "26.1"
+            },
+            {
+              "name": "penaltyKillPct",
+              "displayValue": "82.3"
+            },
+            {
+              "name": "powerPlayGoalsAgainst",
+              "displayValue": "26"
+            },
+            {
+              "name": "shortHandedGoalsAgainst",
+              "displayValue": "0"
+            },
+            {
+              "name": "avgGoals",
+              "displayValue": "3.33"
+            },
+            {
+              "name": "avgShots",
+              "displayValue": "29.7"
+            },
+            {
+              "name": "powerPlayGoals",
+              "displayValue": "35"
+            },
+            {
+              "name": "powerPlayPct",
+              "displayValue": "23.5"
+            },
+            {
+              "name": "shortHandedGoals",
+              "displayValue": "2"
+            },
+            {
+              "name": "penaltyMinutes",
+              "displayValue": "548"
+            }
+          ]
+        }
+      ],
+      "h2h": [
+        {
+          "title": "Regular Season Series",
+          "summary": "MTL leads series 1-0",
+          "events": [
+            {
+              "id": "401892860",
+              "date": "2026-12-05T18:00:00Z",
+              "competitors": [
+                {
+                  "team": "Montreal Canadiens",
+                  "homeAway": "home",
+                  "score": "4",
+                  "winner": true
+                },
+                {
+                  "team": "Florida Panthers",
+                  "homeAway": "away",
+                  "score": "2",
+                  "winner": false
+                }
+              ]
+            },
+            {
+              "id": "401893048",
+              "date": "2027-01-02T18:00:00Z",
+              "competitors": [
+                {
+                  "team": "Florida Panthers",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Montreal Canadiens",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            },
+            {
+              "id": "401893538",
+              "date": "2027-03-16T23:00:00Z",
+              "competitors": [
+                {
+                  "team": "Montreal Canadiens",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Florida Panthers",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            },
+            {
+              "id": "401893693",
+              "date": "2027-04-06T23:15:00Z",
+              "competitors": [
+                {
+                  "team": "Florida Panthers",
+                  "homeAway": "home",
+                  "score": "0",
+                  "winner": null
+                },
+                {
+                  "team": "Montreal Canadiens",
+                  "homeAway": "away",
+                  "score": "0",
+                  "winner": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "table": {
+        "header": null,
+        "groups": [
+          {
+            "name": null,
+            "entries": [
+              {
+                "team": "Ottawa",
+                "id": "14",
+                "stats": {
+                  "otLosses": 5.0,
+                  "losses": 11.0,
+                  "points": 53.0,
+                  "wins": 24.0
+                }
+              },
+              {
+                "team": "Florida",
+                "id": "26",
+                "stats": {
+                  "otLosses": 5.0,
+                  "losses": 11.0,
+                  "points": 51.0,
+                  "wins": 23.0
+                }
+              },
+              {
+                "team": "Montreal",
+                "id": "10",
+                "stats": {
+                  "otLosses": 8.0,
+                  "losses": 13.0,
+                  "points": 48.0,
+                  "wins": 20.0
+                }
+              },
+              {
+                "team": "Tampa Bay",
+                "id": "20",
+                "stats": {
+                  "otLosses": 6.0,
+                  "losses": 14.0,
+                  "points": 46.0,
+                  "wins": 20.0
+                }
+              },
+              {
+                "team": "Buffalo",
+                "id": "2",
+                "stats": {
+                  "otLosses": 5.0,
+                  "losses": 14.0,
+                  "points": 45.0,
+                  "wins": 20.0
+                }
+              },
+              {
+                "team": "Boston",
+                "id": "1",
+                "stats": {
+                  "otLosses": 1.0,
+                  "losses": 17.0,
+                  "points": 43.0,
+                  "wins": 21.0
+                }
+              },
+              {
+                "team": "Detroit",
+                "id": "5",
+                "stats": {
+                  "otLosses": 5.0,
+                  "losses": 20.0,
+                  "points": 35.0,
+                  "wins": 15.0
+                }
+              },
+              {
+                "team": "Toronto",
+                "id": "21",
+                "stats": {
+                  "otLosses": 7.0,
+                  "losses": 21.0,
+                  "points": 33.0,
+                  "wins": 13.0
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "form": [
+        {
+          "team": "Florida Panthers",
+          "events": [
+            {
+              "id": "401892931",
+              "date": "2026-12-16T00:00Z",
+              "opponent": "Boston Bruins",
+              "score": "4-3 OT",
+              "result": "L"
+            },
+            {
+              "id": "401892962",
+              "date": "2026-12-19T18:00Z",
+              "opponent": "Calgary Flames",
+              "score": "4-1",
+              "result": "W"
+            },
+            {
+              "id": "401892979",
+              "date": "2026-12-22T00:00Z",
+              "opponent": "St. Louis Blues",
+              "score": "7-5",
+              "result": "L"
+            },
+            {
+              "id": "401892994",
+              "date": "2026-12-26T23:00Z",
+              "opponent": "Tampa Bay Lightning",
+              "score": "4-1",
+              "result": "W"
+            },
+            {
+              "id": "401893014",
+              "date": "2026-12-29T00:00Z",
+              "opponent": "Nashville Predators",
+              "score": "3-2 OT",
+              "result": "W"
+            }
+          ]
+        },
+        {
+          "team": "Montreal Canadiens",
+          "events": [
+            {
+              "id": "401892967",
+              "date": "2026-12-20T00:00Z",
+              "opponent": "Minnesota Wild",
+              "score": "4-3 OT",
+              "result": "W"
+            },
+            {
+              "id": "401892987",
+              "date": "2026-12-23T00:00Z",
+              "opponent": "Columbus Blue Jackets",
+              "score": "4-3 OT",
+              "result": "L"
+            },
+            {
+              "id": "401892997",
+              "date": "2026-12-27T00:00Z",
+              "opponent": "Toronto Maple Leafs",
+              "score": "3-2 OT",
+              "result": "W"
+            },
+            {
+              "id": "401893008",
+              "date": "2026-12-28T00:00Z",
+              "opponent": "Dallas Stars",
+              "score": "3-2 OT",
+              "result": "W"
+            },
+            {
+              "id": "401893019",
+              "date": "2026-12-30T00:00Z",
+              "opponent": "Columbus Blue Jackets",
+              "score": "4-3",
+              "result": "L"
+            }
+          ]
+        }
+      ],
+      "injuries": [
+        {
+          "team": "Florida Panthers",
+          "injuries": [
+            {
+              "name": "Jonah Gadjovich",
+              "status": "Injured Reserve",
+              "type": "Neck"
+            }
+          ]
+        },
+        {
+          "team": "Montreal Canadiens",
+          "injuries": [
+            {
+              "name": "Ivan Demidov",
+              "status": "Injured Reserve",
+              "type": "Ankle"
+            },
+            {
+              "name": "Dylan Larkin",
+              "status": "Injured Reserve",
+              "type": "Lower Body"
+            },
+            {
+              "name": "Juraj Slafkovsky",
+              "status": "Out",
+              "type": "Lower Body"
+            },
+            {
+              "name": "Kaiden Guhle",
+              "status": "Injured Reserve",
+              "type": "Upper Body"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "enricher": "v2-365scores-espn-only",
+    "scanned_at": "2026-12-31T00:16:26.800494+00:00",
+    "missing_fields": [
+      "lineup",
+      "score"
+    ]
   }
 }
