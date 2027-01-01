@@ -9,46 +9,51 @@
       "game_id": 4851803,
       "competition_id": 5623,
       "competition": "USA, NBA G League - Regular Season",
-      "status": "Scheduled",
+      "status": "Final",
       "scores": {
-        "home": -1.0,
-        "away": -1.0,
+        "home": 123.0,
+        "away": 116.0,
         "stages": [
           {
             "id": 16,
             "name": "Q1",
             "shortName": "Q1",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 30.0,
+            "awayCompetitorScore": 33.0,
+            "isEnded": true
           },
           {
             "id": 17,
             "name": "Q2",
             "shortName": "Q2",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 27.0,
+            "awayCompetitorScore": 26.0,
+            "isEnded": true
           },
           {
             "id": 18,
             "name": "Q3",
             "shortName": "Q3",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 34.0,
+            "awayCompetitorScore": 32.0,
+            "isEnded": true
           },
           {
             "id": 19,
             "name": "Q4",
             "shortName": "Q4",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 32.0,
+            "awayCompetitorScore": 25.0,
+            "isEnded": true
           },
           {
             "id": 22,
             "name": "Current Score",
             "shortName": "Score",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0,
-            "isCurrent": true
+            "homeCompetitorScore": 123.0,
+            "awayCompetitorScore": 116.0,
+            "isCurrent": true,
+            "isEnded": true
           }
         ]
       },
@@ -60,14 +65,14 @@
         "name": "Westchester Knicks",
         "record": {
           "loses": 2,
-          "wins": 2
+          "wins": 3
         }
       },
       "away_competitor": {
         "id": 50555,
         "name": "Osceola Magic",
         "record": {
-          "loses": 2,
+          "loses": 3,
           "wins": 1
         }
       },
@@ -152,6 +157,17 @@
           },
           {
             "pos": 5,
+            "team": "Westchester Knicks",
+            "teamId": 22793,
+            "played": 5,
+            "won": 3,
+            "drawn": 0,
+            "lost": 2,
+            "gd": 2.0,
+            "points": 2.0
+          },
+          {
+            "pos": 6,
             "team": "Cleveland Charge",
             "teamId": 17537,
             "played": 5,
@@ -162,7 +178,18 @@
             "points": 0.0
           },
           {
-            "pos": 6,
+            "pos": 7,
+            "team": "Laketown Squadron",
+            "teamId": 69215,
+            "played": 4,
+            "won": 2,
+            "drawn": 0,
+            "lost": 2,
+            "gd": -2.0,
+            "points": 2.0
+          },
+          {
+            "pos": 8,
             "team": "Windy City Bulls",
             "teamId": 44956,
             "played": 4,
@@ -173,18 +200,7 @@
             "points": 0.0
           },
           {
-            "pos": 7,
-            "team": "Westchester Knicks",
-            "teamId": 22793,
-            "played": 4,
-            "won": 2,
-            "drawn": 0,
-            "lost": 2,
-            "gd": -5.0,
-            "points": 0.0
-          },
-          {
-            "pos": 8,
+            "pos": 9,
             "team": "Motor City Cruise",
             "teamId": 45026,
             "played": 5,
@@ -195,7 +211,7 @@
             "points": 0.0
           },
           {
-            "pos": 9,
+            "pos": 10,
             "team": "Greensboro Swarm",
             "teamId": 44957,
             "played": 5,
@@ -206,7 +222,7 @@
             "points": 0.0
           },
           {
-            "pos": 10,
+            "pos": 11,
             "team": "Capital City Go-Go",
             "teamId": 55089,
             "played": 5,
@@ -217,26 +233,15 @@
             "points": 0.0
           },
           {
-            "pos": 11,
+            "pos": 12,
             "team": "Osceola Magic",
             "teamId": 50555,
-            "played": 3,
+            "played": 4,
             "won": 1,
             "drawn": 0,
-            "lost": 2,
-            "gd": -21.0,
-            "points": 0.0
-          },
-          {
-            "pos": 12,
-            "team": "Laketown Squadron",
-            "teamId": 69215,
-            "played": 3,
-            "won": 1,
-            "drawn": 0,
-            "lost": 2,
-            "gd": -13.0,
-            "points": 0.0
+            "lost": 3,
+            "gd": -28.0,
+            "points": 1.0
           },
           {
             "pos": 13,
@@ -264,12 +269,12 @@
             "pos": 15,
             "team": "Wisconsin Herd",
             "teamId": 50557,
-            "played": 4,
+            "played": 5,
             "won": 1,
             "drawn": 0,
-            "lost": 3,
-            "gd": -83.0,
-            "points": 0.0
+            "lost": 4,
+            "gd": -94.0,
+            "points": 1.0
           },
           {
             "pos": 16,
@@ -452,6 +457,16 @@
       "form": {
         "home": [
           {
+            "result": "W",
+            "opponent": "Osceola Magic",
+            "score": "123 - 116"
+          },
+          {
+            "result": "L",
+            "opponent": "Long Island Nets",
+            "score": "100 - 118"
+          },
+          {
             "result": "L",
             "opponent": "Long Island Nets",
             "score": "109 - 116"
@@ -465,19 +480,14 @@
             "result": "W",
             "opponent": "Iowa Wolves",
             "score": "103 - 114"
-          },
-          {
-            "result": "L",
-            "opponent": "Long Island Nets",
-            "score": "128 - 117"
-          },
-          {
-            "result": "L",
-            "opponent": "Delaware Blue Coats",
-            "score": "113 - 114"
           }
         ],
         "away": [
+          {
+            "result": "L",
+            "opponent": "Westchester Knicks",
+            "score": "123 - 116"
+          },
           {
             "result": "W",
             "opponent": "Grand Rapids Gold",
@@ -497,11 +507,6 @@
             "result": "L",
             "opponent": "Rio Grande Valley Vipers",
             "score": "106 - 121"
-          },
-          {
-            "result": "W",
-            "opponent": "Rio Grande Valley Vipers",
-            "score": "124 - 105"
           }
         ]
       },
@@ -509,7 +514,8 @@
       "venue": {
         "id": 0,
         "name": "Westchester County Center",
-        "shortName": "westchester-county-center"
+        "shortName": "westchester-county-center",
+        "attendance": 2151
       },
       "has_stats": false,
       "has_lineups": false

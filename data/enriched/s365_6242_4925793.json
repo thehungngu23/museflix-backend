@@ -9,7 +9,7 @@
       "game_id": 4925793,
       "competition_id": 6242,
       "competition": "Qatar, Amir Cup - Qualifications",
-      "status": "2nd Half",
+      "status": "Ended",
       "scores": {
         "home": 2.0,
         "away": 1.0,
@@ -26,8 +26,9 @@
             "id": 9,
             "name": "End of 90 Minutes",
             "shortName": "90 Min.",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 2.0,
+            "awayCompetitorScore": 1.0,
+            "isEnded": true
           },
           {
             "id": 1,
@@ -36,7 +37,7 @@
             "homeCompetitorScore": 2.0,
             "awayCompetitorScore": 1.0,
             "isCurrent": true,
-            "isLive": true
+            "isEnded": true
           }
         ]
       },
@@ -46,8 +47,8 @@
           "name": "Possession",
           "competitorId": 7078,
           "isMajor": true,
-          "value": "47%",
-          "valuePercentage": 0.47,
+          "value": "44%",
+          "valuePercentage": 0.44,
           "isPrimary": true,
           "order": 0,
           "markedTeam": 2,
@@ -86,16 +87,17 @@
           "name": "Corners",
           "competitorId": 7078,
           "value": "1",
-          "valuePercentage": 0.5,
+          "valuePercentage": 0.25,
           "order": 5,
+          "markedTeam": 2,
           "isTop": true
         },
         {
           "id": 9,
           "name": "Offsides",
           "competitorId": 7078,
-          "value": "1",
-          "valuePercentage": 1.0,
+          "value": "2",
+          "valuePercentage": 0.67,
           "order": 7,
           "markedTeam": 2,
           "isTop": true
@@ -106,18 +108,19 @@
           "competitorId": 7078,
           "categoryId": 50,
           "categoryName": "Discipline",
-          "value": "0",
-          "valuePercentage": 0.0,
+          "value": "1",
+          "valuePercentage": 1.0,
           "categoryOrder": 5,
           "order": 9,
+          "markedTeam": 2,
           "isTop": true
         },
         {
           "id": 11,
           "name": "Attacks",
           "competitorId": 7078,
-          "value": "63",
-          "valuePercentage": 0.48,
+          "value": "71",
+          "valuePercentage": 0.45,
           "order": 10,
           "markedTeam": 2,
           "isTop": true
@@ -138,8 +141,8 @@
           "id": 13,
           "name": "Free Kicks",
           "competitorId": 7078,
-          "value": "7",
-          "valuePercentage": 0.64,
+          "value": "9",
+          "valuePercentage": 0.56,
           "order": 15
         },
         {
@@ -148,8 +151,8 @@
           "competitorId": 7078,
           "categoryId": 47,
           "categoryName": "Passes",
-          "value": "16",
-          "valuePercentage": 0.43,
+          "value": "18",
+          "valuePercentage": 0.42,
           "categoryOrder": 2,
           "order": 38,
           "markedTeam": 2
@@ -160,8 +163,8 @@
           "competitorId": 7078,
           "categoryId": 47,
           "categoryName": "Passes",
-          "value": "8",
-          "valuePercentage": 0.8,
+          "value": "11",
+          "valuePercentage": 0.85,
           "categoryOrder": 2,
           "order": 42,
           "markedTeam": 1
@@ -182,8 +185,8 @@
           "name": "Possession",
           "competitorId": 57283,
           "isMajor": true,
-          "value": "53%",
-          "valuePercentage": 0.53,
+          "value": "56%",
+          "valuePercentage": 0.56,
           "isPrimary": true,
           "order": 0,
           "markedTeam": 2,
@@ -221,17 +224,18 @@
           "id": 8,
           "name": "Corners",
           "competitorId": 57283,
-          "value": "1",
-          "valuePercentage": 0.5,
+          "value": "3",
+          "valuePercentage": 0.75,
           "order": 5,
+          "markedTeam": 2,
           "isTop": true
         },
         {
           "id": 9,
           "name": "Offsides",
           "competitorId": 57283,
-          "value": "0",
-          "valuePercentage": 0.0,
+          "value": "1",
+          "valuePercentage": 0.33,
           "order": 7,
           "markedTeam": 2,
           "isTop": true
@@ -246,14 +250,15 @@
           "valuePercentage": 0.0,
           "categoryOrder": 5,
           "order": 9,
+          "markedTeam": 2,
           "isTop": true
         },
         {
           "id": 11,
           "name": "Attacks",
           "competitorId": 57283,
-          "value": "68",
-          "valuePercentage": 0.52,
+          "value": "86",
+          "valuePercentage": 0.55,
           "order": 10,
           "markedTeam": 2,
           "isTop": true
@@ -274,8 +279,8 @@
           "id": 13,
           "name": "Free Kicks",
           "competitorId": 57283,
-          "value": "4",
-          "valuePercentage": 0.36,
+          "value": "7",
+          "valuePercentage": 0.44,
           "order": 15
         },
         {
@@ -284,8 +289,8 @@
           "competitorId": 57283,
           "categoryId": 47,
           "categoryName": "Passes",
-          "value": "21",
-          "valuePercentage": 0.57,
+          "value": "25",
+          "valuePercentage": 0.58,
           "categoryOrder": 2,
           "order": 38,
           "markedTeam": 2
@@ -297,7 +302,7 @@
           "categoryId": 47,
           "categoryName": "Passes",
           "value": "2",
-          "valuePercentage": 0.2,
+          "valuePercentage": 0.15,
           "categoryOrder": 2,
           "order": 42,
           "markedTeam": 1
