@@ -9,46 +9,51 @@
       "game_id": 4851801,
       "competition_id": 5623,
       "competition": "USA, NBA G League - Regular Season",
-      "status": "Scheduled",
+      "status": "Final",
       "scores": {
-        "home": -1.0,
-        "away": -1.0,
+        "home": 117.0,
+        "away": 121.0,
         "stages": [
           {
             "id": 16,
             "name": "Q1",
             "shortName": "Q1",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 29.0,
+            "awayCompetitorScore": 34.0,
+            "isEnded": true
           },
           {
             "id": 17,
             "name": "Q2",
             "shortName": "Q2",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 29.0,
+            "awayCompetitorScore": 26.0,
+            "isEnded": true
           },
           {
             "id": 18,
             "name": "Q3",
             "shortName": "Q3",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 34.0,
+            "awayCompetitorScore": 23.0,
+            "isEnded": true
           },
           {
             "id": 19,
             "name": "Q4",
             "shortName": "Q4",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 25.0,
+            "awayCompetitorScore": 38.0,
+            "isEnded": true
           },
           {
             "id": 22,
             "name": "Current Score",
             "shortName": "Score",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0,
-            "isCurrent": true
+            "homeCompetitorScore": 117.0,
+            "awayCompetitorScore": 121.0,
+            "isCurrent": true,
+            "isEnded": true
           }
         ]
       },
@@ -59,7 +64,7 @@
         "id": 50559,
         "name": "San Diego Clippers",
         "record": {
-          "loses": 3,
+          "loses": 4,
           "wins": 1
         }
       },
@@ -68,7 +73,7 @@
         "name": "Austin Spurs",
         "record": {
           "loses": 1,
-          "wins": 3
+          "wins": 4
         }
       },
       "standings": {
@@ -284,6 +289,17 @@
           },
           {
             "pos": 1,
+            "team": "Austin Spurs",
+            "teamId": 22794,
+            "played": 5,
+            "won": 4,
+            "drawn": 0,
+            "lost": 1,
+            "gd": 17.0,
+            "points": 0.0
+          },
+          {
+            "pos": 2,
             "team": "Salt Lake City Stars",
             "teamId": 45027,
             "played": 4,
@@ -294,7 +310,7 @@
             "points": 0.0
           },
           {
-            "pos": 2,
+            "pos": 3,
             "team": "Mexico City Capitanes",
             "teamId": 69216,
             "played": 4,
@@ -302,17 +318,6 @@
             "drawn": 0,
             "lost": 1,
             "gd": 19.0,
-            "points": 0.0
-          },
-          {
-            "pos": 3,
-            "team": "Austin Spurs",
-            "teamId": 22794,
-            "played": 4,
-            "won": 3,
-            "drawn": 0,
-            "lost": 1,
-            "gd": 13.0,
             "points": 0.0
           },
           {
@@ -440,17 +445,27 @@
             "pos": 15,
             "team": "San Diego Clippers",
             "teamId": 50559,
-            "played": 4,
+            "played": 5,
             "won": 1,
             "drawn": 0,
-            "lost": 3,
-            "gd": -15.0,
+            "lost": 4,
+            "gd": -19.0,
             "points": 0.0
           }
         ]
       },
       "form": {
         "home": [
+          {
+            "result": "L",
+            "opponent": "Austin Spurs",
+            "score": "117 - 121"
+          },
+          {
+            "result": "L",
+            "opponent": "Austin Spurs",
+            "score": "108 - 111"
+          },
           {
             "result": "W",
             "opponent": "Coachella Valley Lakers",
@@ -465,19 +480,19 @@
             "result": "L",
             "opponent": "Greensboro Swarm",
             "score": "121 - 116"
-          },
-          {
-            "result": "W",
-            "opponent": "Rip City Remix",
-            "score": "109 - 136"
-          },
-          {
-            "result": "L",
-            "opponent": "Rip City Remix",
-            "score": "119 - 123"
           }
         ],
         "away": [
+          {
+            "result": "W",
+            "opponent": "San Diego Clippers",
+            "score": "117 - 121"
+          },
+          {
+            "result": "W",
+            "opponent": "San Diego Clippers",
+            "score": "108 - 111"
+          },
           {
             "result": "W",
             "opponent": "Stockton Kings",
@@ -492,16 +507,6 @@
             "result": "L",
             "opponent": "Coachella Valley Lakers",
             "score": "83 - 97"
-          },
-          {
-            "result": "W",
-            "opponent": "Texas Legends",
-            "score": "115 - 102"
-          },
-          {
-            "result": "L",
-            "opponent": "Texas Legends",
-            "score": "100 - 107"
           }
         ]
       },
@@ -509,7 +514,8 @@
       "venue": {
         "id": 0,
         "name": "Frontwave Arena",
-        "shortName": "frontwave-arena"
+        "shortName": "frontwave-arena",
+        "attendance": 1326
       },
       "has_stats": false,
       "has_lineups": false

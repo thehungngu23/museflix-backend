@@ -9,10 +9,10 @@
       "game_id": 4934434,
       "competition_id": 6896,
       "competition": "Bangladesh, Premier League",
-      "status": "Scheduled",
+      "status": "1st Half",
       "scores": {
-        "home": -1.0,
-        "away": -1.0,
+        "home": 0.0,
+        "away": 0.0,
         "stages": [
           {
             "id": 7,
@@ -32,28 +32,130 @@
             "id": 1,
             "name": "Current",
             "shortName": "Current",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0,
-            "isCurrent": true
+            "homeCompetitorScore": 0.0,
+            "awayCompetitorScore": 0.0,
+            "isCurrent": true,
+            "isLive": true
           }
         ]
       },
-      "statistics": [],
-      "lineups": {},
-      "members": [],
-      "home_competitor": {
-        "id": 54568,
-        "name": "Fakirapool Young Men",
-        "record": null
-      },
-      "away_competitor": {
-        "id": 99346,
-        "name": "Chattogram",
-        "record": null
-      },
-      "standings": null,
-      "form": null,
-      "last_lineups": {
+      "statistics": [
+        {
+          "id": 10,
+          "name": "Possession",
+          "competitorId": 54568,
+          "isMajor": true,
+          "value": "50%",
+          "valuePercentage": 0.5,
+          "isPrimary": true,
+          "order": 0,
+          "isTop": true
+        },
+        {
+          "id": 3,
+          "name": "Total Shots",
+          "competitorId": 54568,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "isMajor": true,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 1,
+          "order": 2,
+          "isTop": true
+        },
+        {
+          "id": 4,
+          "name": "Shots On Target",
+          "competitorId": 54568,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "isMajor": true,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 1,
+          "order": 3,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Corners",
+          "competitorId": 54568,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "order": 5,
+          "isTop": true
+        },
+        {
+          "id": 5,
+          "name": "Shots Off Target",
+          "competitorId": 54568,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 1,
+          "order": 11
+        },
+        {
+          "id": 10,
+          "name": "Possession",
+          "competitorId": 99346,
+          "isMajor": true,
+          "value": "50%",
+          "valuePercentage": 0.5,
+          "isPrimary": true,
+          "order": 0,
+          "isTop": true
+        },
+        {
+          "id": 3,
+          "name": "Total Shots",
+          "competitorId": 99346,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "isMajor": true,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 1,
+          "order": 2,
+          "isTop": true
+        },
+        {
+          "id": 4,
+          "name": "Shots On Target",
+          "competitorId": 99346,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "isMajor": true,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 1,
+          "order": 3,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Corners",
+          "competitorId": 99346,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "order": 5,
+          "isTop": true
+        },
+        {
+          "id": 5,
+          "name": "Shots Off Target",
+          "competitorId": 99346,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 1,
+          "order": 11
+        }
+      ],
+      "lineups": {
         "home": [
           {
             "name": "R. Mia",
@@ -64,6 +166,12 @@
           {
             "name": "M. Islam",
             "jerseyNumber": 77,
+            "starter": true,
+            "competitorId": 54568
+          },
+          {
+            "name": "Mohamed Ganto",
+            "jerseyNumber": 3,
             "starter": true,
             "competitorId": 54568
           },
@@ -80,20 +188,14 @@
             "competitorId": 54568
           },
           {
-            "name": "Mohamed Ganto",
-            "jerseyNumber": 3,
-            "starter": true,
-            "competitorId": 54568
-          },
-          {
-            "name": "Sagor Hossain",
-            "jerseyNumber": 7,
-            "starter": true,
-            "competitorId": 54568
-          },
-          {
             "name": "Proshanto Roy",
             "jerseyNumber": 27,
+            "starter": true,
+            "competitorId": 54568
+          },
+          {
+            "name": "M. Mia",
+            "jerseyNumber": 15,
             "starter": true,
             "competitorId": 54568
           },
@@ -104,8 +206,8 @@
             "competitorId": 54568
           },
           {
-            "name": "M. Mia",
-            "jerseyNumber": 15,
+            "name": "Sagor Hossain",
+            "jerseyNumber": 7,
             "starter": true,
             "competitorId": 54568
           },
@@ -122,26 +224,14 @@
             "competitorId": 54568
           },
           {
-            "name": "Ridoy Hawladar",
-            "jerseyNumber": 26,
-            "starter": false,
-            "competitorId": 54568
-          },
-          {
-            "name": "Sabbir Hossain",
-            "jerseyNumber": 84,
-            "starter": false,
-            "competitorId": 54568
-          },
-          {
-            "name": "S. Islam",
-            "jerseyNumber": 70,
-            "starter": false,
-            "competitorId": 54568
-          },
-          {
             "name": "Tamim Ahammed",
             "jerseyNumber": 30,
+            "starter": false,
+            "competitorId": 54568
+          },
+          {
+            "name": "M. Al Amin",
+            "jerseyNumber": 17,
             "starter": false,
             "competitorId": 54568
           },
@@ -164,14 +254,20 @@
             "competitorId": 54568
           },
           {
+            "name": "Ridoy Hawladar",
+            "jerseyNumber": 26,
+            "starter": false,
+            "competitorId": 54568
+          },
+          {
             "name": "T. Anik",
             "jerseyNumber": 98,
             "starter": false,
             "competitorId": 54568
           },
           {
-            "name": "Saif Hossain",
-            "jerseyNumber": 20,
+            "name": "Sabbir Hossain",
+            "jerseyNumber": 84,
             "starter": false,
             "competitorId": 54568
           },
@@ -188,22 +284,589 @@
             "competitorId": 54568
           },
           {
+            "name": "S. Islam",
+            "jerseyNumber": 70,
+            "starter": false,
+            "competitorId": 54568
+          },
+          {
             "name": "M. Zisan",
             "jerseyNumber": 40,
             "starter": false,
             "competitorId": 54568
           }
         ],
-        "away": []
+        "away": [
+          {
+            "name": "S. Kumar Ray",
+            "jerseyNumber": 1,
+            "starter": true,
+            "competitorId": 99346
+          },
+          {
+            "name": "M. Hasan Mithu",
+            "jerseyNumber": 4,
+            "starter": true,
+            "competitorId": 99346
+          },
+          {
+            "name": "Diwakar Chaudhary",
+            "jerseyNumber": 5,
+            "starter": true,
+            "competitorId": 99346
+          },
+          {
+            "name": "M. Alam",
+            "jerseyNumber": 2,
+            "starter": true,
+            "competitorId": 99346
+          },
+          {
+            "name": "R. Islam Dukhu",
+            "jerseyNumber": 44,
+            "starter": true,
+            "competitorId": 99346
+          },
+          {
+            "name": "Aashish Sonam",
+            "jerseyNumber": 14,
+            "starter": true,
+            "competitorId": 99346
+          },
+          {
+            "name": "Mostafa Kahraba",
+            "jerseyNumber": 98,
+            "starter": true,
+            "competitorId": 99346
+          },
+          {
+            "name": "S. Hossain Sayem",
+            "jerseyNumber": 24,
+            "starter": true,
+            "competitorId": 99346
+          },
+          {
+            "name": "M. Habib Ullah",
+            "jerseyNumber": 27,
+            "starter": true,
+            "competitorId": 99346
+          },
+          {
+            "name": "R. Onwrebe",
+            "jerseyNumber": 9,
+            "starter": true,
+            "competitorId": 99346
+          },
+          {
+            "name": "Kenta Hara",
+            "jerseyNumber": 7,
+            "starter": true,
+            "competitorId": 99346
+          },
+          {
+            "name": "S. Ahmed",
+            "jerseyNumber": 21,
+            "starter": false,
+            "competitorId": 99346
+          },
+          {
+            "name": "K. Alam",
+            "jerseyNumber": 26,
+            "starter": false,
+            "competitorId": 99346
+          },
+          {
+            "name": "A. Ataul",
+            "jerseyNumber": 45,
+            "starter": false,
+            "competitorId": 99346
+          },
+          {
+            "name": "K. Dabanka",
+            "jerseyNumber": 6,
+            "starter": false,
+            "competitorId": 99346
+          },
+          {
+            "name": "A. Dipu",
+            "jerseyNumber": 66,
+            "starter": false,
+            "competitorId": 99346
+          },
+          {
+            "name": "Radowan Hasan",
+            "jerseyNumber": 47,
+            "starter": false,
+            "competitorId": 99346
+          },
+          {
+            "name": "R. Hossain",
+            "jerseyNumber": 18,
+            "starter": false,
+            "competitorId": 99346
+          },
+          {
+            "name": "A. Rahman",
+            "jerseyNumber": 49,
+            "starter": false,
+            "competitorId": 99346
+          },
+          {
+            "name": "Sumon Reza",
+            "jerseyNumber": 20,
+            "starter": false,
+            "competitorId": 99346
+          },
+          {
+            "name": "I. Farhad",
+            "jerseyNumber": 30,
+            "starter": false,
+            "competitorId": 99346
+          }
+        ]
       },
+      "members": [
+        {
+          "competitorId": 54568,
+          "id": 79319338,
+          "name": "R. Mia",
+          "shortName": "Mia",
+          "jerseyNumber": 1,
+          "jerseyNumStr": "1",
+          "nameForURL": "r.-mia"
+        },
+        {
+          "competitorId": 54568,
+          "id": 79755138,
+          "name": "M. Islam",
+          "shortName": "Islam",
+          "jerseyNumber": 77,
+          "jerseyNumStr": "77",
+          "nameForURL": "m.-islam"
+        },
+        {
+          "competitorId": 54568,
+          "id": 79319434,
+          "name": "Mohamed Ganto",
+          "shortName": "Ganto",
+          "jerseyNumber": 3,
+          "jerseyNumStr": "3",
+          "nameForURL": "mohamed-ganto"
+        },
+        {
+          "competitorId": 54568,
+          "id": 79319319,
+          "name": "Raficul Islam",
+          "shortName": "Islam",
+          "jerseyNumber": 5,
+          "jerseyNumStr": "5",
+          "nameForURL": "raficul-islam"
+        },
+        {
+          "competitorId": 54568,
+          "id": 79319318,
+          "name": "Mohamed Fofana",
+          "shortName": "Fofana",
+          "jerseyNumber": 33,
+          "jerseyNumStr": "33",
+          "nameForURL": "mohamed-fofana"
+        },
+        {
+          "competitorId": 54568,
+          "id": 79495325,
+          "name": "Proshanto Roy",
+          "shortName": "Roy",
+          "jerseyNumber": 27,
+          "jerseyNumStr": "27",
+          "nameForURL": "proshanto-roy"
+        },
+        {
+          "competitorId": 54568,
+          "id": 19640215,
+          "name": "M. Mia",
+          "shortName": "Mia",
+          "jerseyNumber": 15,
+          "jerseyNumStr": "15",
+          "nameForURL": "m.-mia"
+        },
+        {
+          "competitorId": 54568,
+          "id": 79319326,
+          "name": "Dosso Sidik",
+          "shortName": "Sidik",
+          "jerseyNumber": 6,
+          "jerseyNumStr": "6",
+          "nameForURL": "dosso-sidik"
+        },
+        {
+          "competitorId": 54568,
+          "id": 79319337,
+          "name": "Sagor Hossain",
+          "shortName": "Hossain",
+          "jerseyNumber": 7,
+          "jerseyNumStr": "7",
+          "nameForURL": "sagor-hossain"
+        },
+        {
+          "competitorId": 54568,
+          "id": 79319325,
+          "name": "Mohamed Riyad",
+          "shortName": "Riyad",
+          "jerseyNumber": 25,
+          "jerseyNumStr": "25",
+          "nameForURL": "mohamed-riyad"
+        },
+        {
+          "competitorId": 54568,
+          "id": 66629230,
+          "name": "B. Ouattara",
+          "shortName": "Ouattara",
+          "jerseyNumber": 69,
+          "jerseyNumStr": "69",
+          "nameForURL": "b.-ouattara"
+        },
+        {
+          "competitorId": 54568,
+          "id": 79319322,
+          "name": "Tamim Ahammed",
+          "shortName": "Ahammed",
+          "jerseyNumber": 30,
+          "jerseyNumStr": "30",
+          "nameForURL": "tamim-ahammed"
+        },
+        {
+          "competitorId": 54568,
+          "id": 79324048,
+          "name": "M. Al Amin",
+          "shortName": "Amin",
+          "jerseyNumber": 17,
+          "jerseyNumStr": "17",
+          "nameForURL": "m.-al-amin"
+        },
+        {
+          "competitorId": 54568,
+          "id": 79319925,
+          "name": "H. Babu",
+          "shortName": "Babu",
+          "jerseyNumber": 24,
+          "jerseyNumStr": "24",
+          "nameForURL": "h.-babu"
+        },
+        {
+          "competitorId": 54568,
+          "id": 79495261,
+          "name": "S. Farchi",
+          "shortName": "Farchi",
+          "jerseyNumber": 32,
+          "jerseyNumStr": "32",
+          "nameForURL": "s.-farchi"
+        },
+        {
+          "competitorId": 54568,
+          "id": 79495262,
+          "name": "Jiaul Hasan",
+          "shortName": "Hasan",
+          "jerseyNumber": 88,
+          "jerseyNumStr": "88",
+          "nameForURL": "jiaul-hasan"
+        },
+        {
+          "competitorId": 54568,
+          "id": 79319530,
+          "name": "Ridoy Hawladar",
+          "shortName": "Hawladar",
+          "jerseyNumber": 26,
+          "jerseyNumStr": "26",
+          "nameForURL": "ridoy-hawladar"
+        },
+        {
+          "competitorId": 54568,
+          "id": 79495316,
+          "name": "T. Anik",
+          "shortName": "Anik",
+          "jerseyNumber": 98,
+          "jerseyNumStr": "98",
+          "nameForURL": "t.-anik"
+        },
+        {
+          "competitorId": 54568,
+          "id": 79557953,
+          "name": "Sabbir Hossain",
+          "shortName": "Hossain",
+          "jerseyNumber": 84,
+          "jerseyNumStr": "84",
+          "nameForURL": "sabbir-hossain"
+        },
+        {
+          "competitorId": 54568,
+          "id": 79319867,
+          "name": "Rifath Hossain",
+          "shortName": "Hossain",
+          "jerseyNumber": 66,
+          "jerseyNumStr": "66",
+          "nameForURL": "rifath-hossain"
+        },
+        {
+          "competitorId": 54568,
+          "id": 79495319,
+          "name": "Rafiqul Islam",
+          "shortName": "Islam",
+          "jerseyNumber": 21,
+          "jerseyNumStr": "21",
+          "nameForURL": "rafiqul-islam"
+        },
+        {
+          "competitorId": 54568,
+          "id": 79557960,
+          "name": "S. Islam",
+          "shortName": "Islam",
+          "jerseyNumber": 70,
+          "jerseyNumStr": "70",
+          "nameForURL": "s.-islam"
+        },
+        {
+          "competitorId": 54568,
+          "id": 79495263,
+          "name": "M. Zisan",
+          "shortName": "Zisan",
+          "jerseyNumber": 40,
+          "jerseyNumStr": "40",
+          "nameForURL": "m.-zisan"
+        },
+        {
+          "competitorId": 99346,
+          "id": 85933167,
+          "name": "S. Kumar Ray",
+          "shortName": "Ray",
+          "jerseyNumber": 1,
+          "jerseyNumStr": "1",
+          "nameForURL": "s.-kumar-ray"
+        },
+        {
+          "competitorId": 99346,
+          "id": 85933166,
+          "name": "M. Hasan Mithu",
+          "shortName": "Mithu",
+          "jerseyNumber": 4,
+          "jerseyNumStr": "4",
+          "nameForURL": "m.-hasan-mithu"
+        },
+        {
+          "competitorId": 99346,
+          "id": 85933174,
+          "name": "Diwakar Chaudhary",
+          "shortName": "Chaudhary",
+          "jerseyNumber": 5,
+          "jerseyNumStr": "5",
+          "nameForURL": "diwakar-chaudhary"
+        },
+        {
+          "competitorId": 99346,
+          "id": 85933163,
+          "name": "M. Alam",
+          "shortName": "Alam",
+          "jerseyNumber": 2,
+          "jerseyNumStr": "2",
+          "nameForURL": "m.-alam"
+        },
+        {
+          "competitorId": 99346,
+          "id": 85469406,
+          "name": "R. Islam Dukhu",
+          "shortName": "Dukhu",
+          "jerseyNumber": 44,
+          "jerseyNumStr": "44",
+          "nameForURL": "r.-islam-dukhu"
+        },
+        {
+          "competitorId": 99346,
+          "id": 85933169,
+          "name": "Aashish Sonam",
+          "shortName": "Sonam",
+          "jerseyNumber": 14,
+          "jerseyNumStr": "14",
+          "nameForURL": "aashish-sonam"
+        },
+        {
+          "competitorId": 99346,
+          "id": 85933162,
+          "name": "Mostafa Kahraba",
+          "shortName": "Kahraba",
+          "jerseyNumber": 98,
+          "jerseyNumStr": "98",
+          "nameForURL": "mostafa-kahraba"
+        },
+        {
+          "competitorId": 99346,
+          "id": 83637637,
+          "name": "S. Hossain Sayem",
+          "shortName": "Sayem",
+          "jerseyNumber": 24,
+          "jerseyNumStr": "24",
+          "nameForURL": "s.-hossain-sayem"
+        },
+        {
+          "competitorId": 99346,
+          "id": 85933164,
+          "name": "M. Habib Ullah",
+          "shortName": "Ullah",
+          "jerseyNumber": 27,
+          "jerseyNumStr": "27",
+          "nameForURL": "m.-habib-ullah"
+        },
+        {
+          "competitorId": 99346,
+          "id": 85933168,
+          "name": "R. Onwrebe",
+          "shortName": "Onwrebe",
+          "jerseyNumber": 9,
+          "jerseyNumStr": "9",
+          "nameForURL": "r.-onwrebe"
+        },
+        {
+          "competitorId": 99346,
+          "id": 85933165,
+          "name": "Kenta Hara",
+          "shortName": "Hara",
+          "jerseyNumber": 7,
+          "jerseyNumStr": "7",
+          "nameForURL": "kenta-hara"
+        },
+        {
+          "competitorId": 99346,
+          "id": 85933634,
+          "name": "S. Ahmed",
+          "shortName": "Ahmed",
+          "jerseyNumber": 21,
+          "jerseyNumStr": "21",
+          "nameForURL": "s.-ahmed"
+        },
+        {
+          "competitorId": 99346,
+          "id": 85933635,
+          "name": "K. Alam",
+          "shortName": "Alam",
+          "jerseyNumber": 26,
+          "jerseyNumStr": "26",
+          "nameForURL": "k.-alam"
+        },
+        {
+          "competitorId": 99346,
+          "id": 85933636,
+          "name": "A. Ataul",
+          "shortName": "Ataul",
+          "jerseyNumber": 45,
+          "jerseyNumStr": "45",
+          "nameForURL": "a.-ataul"
+        },
+        {
+          "competitorId": 99346,
+          "id": 83637653,
+          "name": "K. Dabanka",
+          "shortName": "Dabanka",
+          "jerseyNumber": 6,
+          "jerseyNumStr": "6",
+          "nameForURL": "k.-dabanka"
+        },
+        {
+          "competitorId": 99346,
+          "id": 85933637,
+          "name": "A. Dipu",
+          "shortName": "Dipu",
+          "jerseyNumber": 66,
+          "jerseyNumStr": "66",
+          "nameForURL": "a.-dipu"
+        },
+        {
+          "competitorId": 99346,
+          "id": 85933638,
+          "name": "Radowan Hasan",
+          "shortName": "Hasan",
+          "jerseyNumber": 47,
+          "jerseyNumStr": "47",
+          "nameForURL": "radowan-hasan"
+        },
+        {
+          "competitorId": 99346,
+          "id": 85933639,
+          "name": "R. Hossain",
+          "shortName": "Hossain",
+          "jerseyNumber": 18,
+          "jerseyNumStr": "18",
+          "nameForURL": "r.-hossain"
+        },
+        {
+          "competitorId": 99346,
+          "id": 85933640,
+          "name": "A. Rahman",
+          "shortName": "Rahman",
+          "jerseyNumber": 49,
+          "jerseyNumStr": "49",
+          "nameForURL": "a.-rahman"
+        },
+        {
+          "competitorId": 99346,
+          "id": 71105694,
+          "athleteId": 146795,
+          "name": "Sumon Reza",
+          "shortName": "Reza",
+          "jerseyNumber": 20,
+          "jerseyNumStr": "20",
+          "nameForURL": "sumon-reza",
+          "imageVersion": 2,
+          "createdAt": "2023-11-17T22:49:41.46Z"
+        },
+        {
+          "competitorId": 99346,
+          "id": 85933641,
+          "name": "I. Farhad",
+          "shortName": "Farhad",
+          "jerseyNumber": 30,
+          "jerseyNumStr": "30",
+          "nameForURL": "i.-farhad"
+        },
+        {
+          "competitorId": 54568,
+          "id": 79319328,
+          "name": "Swpan Kumar Das",
+          "shortName": "Das",
+          "jerseyNumber": 0,
+          "jerseyNumStr": "0",
+          "nameForURL": "swpan-kumar-das"
+        },
+        {
+          "competitorId": 99346,
+          "id": 85933170,
+          "name": "Shahadat Hossain",
+          "shortName": "Hossain",
+          "jerseyNumber": 0,
+          "jerseyNumStr": "0",
+          "nameForURL": "shahadat-hossain"
+        }
+      ],
+      "home_competitor": {
+        "id": 54568,
+        "name": "Fakirapool Young Men",
+        "record": null
+      },
+      "away_competitor": {
+        "id": 99346,
+        "name": "Chattogram",
+        "record": null
+      },
+      "standings": null,
+      "form": null,
+      "last_lineups": null,
       "venue": {
         "id": 14125,
         "name": "Chandpur District Stadium",
         "shortName": "chandpur-district-stadium",
-        "capacity": 30000
+        "capacity": 30000,
+        "country": 219,
+        "countryCode": "Ban"
       },
-      "has_stats": false,
-      "has_lineups": false
+      "has_stats": true,
+      "has_lineups": true
     }
   }
 }

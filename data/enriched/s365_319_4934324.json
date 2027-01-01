@@ -9,19 +9,11 @@
       "game_id": 4934324,
       "competition_id": 319,
       "competition": "WTA, Brisbane, Hard - Qualifications",
-      "status": "Set 2",
+      "status": "Ended",
       "scores": {
         "home": 1.0,
-        "away": 0.0,
+        "away": 2.0,
         "stages": [
-          {
-            "id": 34,
-            "name": "Game",
-            "shortName": "Game",
-            "homeCompetitorScore": 40.0,
-            "awayCompetitorScore": 0.0,
-            "isLive": true
-          },
           {
             "id": 27,
             "name": "Set 1",
@@ -37,27 +29,29 @@
             "id": 28,
             "name": "Set 2",
             "shortName": "S2",
-            "homeCompetitorScore": 1.0,
-            "awayCompetitorScore": 2.0,
-            "time": "19'",
-            "isLive": true
+            "homeCompetitorScore": 2.0,
+            "awayCompetitorScore": 6.0,
+            "time": "38'",
+            "isEnded": true
           },
           {
             "id": 29,
             "name": "Set 3",
             "shortName": "S3",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 2.0,
+            "awayCompetitorScore": 6.0,
+            "time": "44'",
+            "isEnded": true
           },
           {
             "id": 35,
             "name": "Sets",
             "shortName": "Sets",
             "homeCompetitorScore": 1.0,
-            "awayCompetitorScore": 0.0,
-            "time": "01:37",
+            "awayCompetitorScore": 2.0,
+            "time": "02:40",
             "isCurrent": true,
-            "isLive": true
+            "isEnded": true
           }
         ]
       },
@@ -69,11 +63,11 @@
           "categoryId": 1,
           "categoryName": "Serves",
           "isMajor": true,
-          "value": "4",
-          "valuePercentage": 0.57,
+          "value": "6",
+          "valuePercentage": 0.43,
           "categoryOrder": 23,
           "order": 1,
-          "markedTeam": 1
+          "markedTeam": 2
         },
         {
           "id": 4,
@@ -83,9 +77,10 @@
           "categoryName": "Returns",
           "isMajor": true,
           "value": "2",
-          "valuePercentage": 0.5,
+          "valuePercentage": 0.25,
           "categoryOrder": 24,
-          "order": 1
+          "order": 1,
+          "markedTeam": 2
         },
         {
           "id": 9,
@@ -93,8 +88,8 @@
           "competitorId": 30496,
           "categoryId": 4,
           "categoryName": "Games",
-          "value": "5",
-          "valuePercentage": 0.45,
+          "value": "8",
+          "valuePercentage": 0.4,
           "categoryOrder": 26,
           "order": 1,
           "markedTeam": 2
@@ -105,8 +100,8 @@
           "competitorId": 30496,
           "categoryId": 3,
           "categoryName": "Points",
-          "value": "61/126 (49%)",
-          "valuePercentage": 0.49,
+          "value": "95/214 (45%)",
+          "valuePercentage": 0.45,
           "categoryOrder": 25,
           "order": 1,
           "markedTeam": 2
@@ -118,7 +113,7 @@
           "categoryId": 1,
           "categoryName": "Serves",
           "isMajor": true,
-          "value": "3",
+          "value": "5",
           "valuePercentage": 1.0,
           "categoryOrder": 23,
           "order": 2,
@@ -130,8 +125,8 @@
           "competitorId": 30496,
           "categoryId": 3,
           "categoryName": "Points",
-          "value": "5",
-          "valuePercentage": 0.33,
+          "value": "6",
+          "valuePercentage": 0.38,
           "categoryOrder": 25,
           "order": 2,
           "markedTeam": 2
@@ -143,9 +138,10 @@
           "categoryId": 4,
           "categoryName": "Games",
           "value": "3",
-          "valuePercentage": 0.5,
+          "valuePercentage": 0.43,
           "categoryOrder": 26,
-          "order": 2
+          "order": 2,
+          "markedTeam": 2
         },
         {
           "id": 15,
@@ -153,8 +149,8 @@
           "competitorId": 30496,
           "categoryId": 2,
           "categoryName": "Returns",
-          "value": "14/39 (36%)",
-          "valuePercentage": 0.48,
+          "value": "21/71 (30%)",
+          "valuePercentage": 0.42,
           "categoryOrder": 24,
           "order": 2,
           "markedTeam": 2
@@ -165,8 +161,8 @@
           "competitorId": 30496,
           "categoryId": 3,
           "categoryName": "Points",
-          "value": "43/77 (56%)",
-          "valuePercentage": 0.47,
+          "value": "64/125 (51%)",
+          "valuePercentage": 0.44,
           "categoryOrder": 25,
           "order": 3,
           "markedTeam": 2
@@ -177,11 +173,11 @@
           "competitorId": 30496,
           "categoryId": 2,
           "categoryName": "Returns",
-          "value": "3/8 (38%)",
-          "valuePercentage": 0.46,
+          "value": "9/17 (53%)",
+          "valuePercentage": 0.51,
           "categoryOrder": 24,
           "order": 3,
-          "markedTeam": 2
+          "markedTeam": 1
         },
         {
           "id": 21,
@@ -190,9 +186,10 @@
           "categoryId": 4,
           "categoryName": "Games",
           "value": "2",
-          "valuePercentage": 0.5,
+          "valuePercentage": 0.25,
           "categoryOrder": 26,
-          "order": 3
+          "order": 3,
+          "markedTeam": 2
         },
         {
           "id": 12,
@@ -200,11 +197,11 @@
           "competitorId": 30496,
           "categoryId": 1,
           "categoryName": "Serves",
-          "value": "30",
-          "valuePercentage": 0.54,
+          "value": "45",
+          "valuePercentage": 0.49,
           "categoryOrder": 23,
           "order": 4,
-          "markedTeam": 1
+          "markedTeam": 2
         },
         {
           "id": 22,
@@ -212,10 +209,11 @@
           "competitorId": 30496,
           "categoryId": 4,
           "categoryName": "Games",
-          "value": "8/16 (50%)",
-          "valuePercentage": 0.5,
+          "value": "11/29 (38%)",
+          "valuePercentage": 0.38,
           "categoryOrder": 26,
-          "order": 4
+          "order": 4,
+          "markedTeam": 2
         },
         {
           "id": 13,
@@ -223,8 +221,8 @@
           "competitorId": 30496,
           "categoryId": 1,
           "categoryName": "Serves",
-          "value": "8",
-          "valuePercentage": 0.62,
+          "value": "17",
+          "valuePercentage": 0.71,
           "categoryOrder": 23,
           "order": 5,
           "markedTeam": 1
@@ -246,8 +244,8 @@
           "competitorId": 30496,
           "categoryId": 1,
           "categoryName": "Serves",
-          "value": "11",
-          "valuePercentage": 1.0,
+          "value": "16",
+          "valuePercentage": 0.84,
           "categoryOrder": 23,
           "order": 6,
           "markedTeam": 1
@@ -259,11 +257,11 @@
           "categoryId": 1,
           "categoryName": "Serves",
           "isMajor": true,
-          "value": "3",
-          "valuePercentage": 0.43,
+          "value": "8",
+          "valuePercentage": 0.57,
           "categoryOrder": 23,
           "order": 1,
-          "markedTeam": 1
+          "markedTeam": 2
         },
         {
           "id": 4,
@@ -272,10 +270,11 @@
           "categoryId": 2,
           "categoryName": "Returns",
           "isMajor": true,
-          "value": "2",
-          "valuePercentage": 0.5,
+          "value": "6",
+          "valuePercentage": 0.75,
           "categoryOrder": 24,
-          "order": 1
+          "order": 1,
+          "markedTeam": 2
         },
         {
           "id": 9,
@@ -283,8 +282,8 @@
           "competitorId": 44664,
           "categoryId": 4,
           "categoryName": "Games",
-          "value": "6",
-          "valuePercentage": 0.55,
+          "value": "12",
+          "valuePercentage": 0.6,
           "categoryOrder": 26,
           "order": 1,
           "markedTeam": 2
@@ -295,8 +294,8 @@
           "competitorId": 44664,
           "categoryId": 3,
           "categoryName": "Points",
-          "value": "65/126 (51%)",
-          "valuePercentage": 0.51,
+          "value": "119/214 (55%)",
+          "valuePercentage": 0.55,
           "categoryOrder": 25,
           "order": 1,
           "markedTeam": 2
@@ -321,7 +320,7 @@
           "categoryId": 3,
           "categoryName": "Points",
           "value": "10",
-          "valuePercentage": 0.67,
+          "valuePercentage": 0.62,
           "categoryOrder": 25,
           "order": 2,
           "markedTeam": 2
@@ -332,10 +331,11 @@
           "competitorId": 44664,
           "categoryId": 4,
           "categoryName": "Games",
-          "value": "3",
-          "valuePercentage": 0.5,
+          "value": "4",
+          "valuePercentage": 0.57,
           "categoryOrder": 26,
-          "order": 2
+          "order": 2,
+          "markedTeam": 2
         },
         {
           "id": 15,
@@ -343,8 +343,8 @@
           "competitorId": 44664,
           "categoryId": 2,
           "categoryName": "Returns",
-          "value": "19/49 (39%)",
-          "valuePercentage": 0.52,
+          "value": "32/77 (42%)",
+          "valuePercentage": 0.58,
           "categoryOrder": 24,
           "order": 2,
           "markedTeam": 2
@@ -355,8 +355,8 @@
           "competitorId": 44664,
           "categoryId": 3,
           "categoryName": "Points",
-          "value": "31/49 (63%)",
-          "valuePercentage": 0.53,
+          "value": "59/90 (66%)",
+          "valuePercentage": 0.56,
           "categoryOrder": 25,
           "order": 3,
           "markedTeam": 2
@@ -367,11 +367,11 @@
           "competitorId": 44664,
           "categoryId": 2,
           "categoryName": "Returns",
-          "value": "9/20 (45%)",
-          "valuePercentage": 0.54,
+          "value": "17/34 (50%)",
+          "valuePercentage": 0.49,
           "categoryOrder": 24,
           "order": 3,
-          "markedTeam": 2
+          "markedTeam": 1
         },
         {
           "id": 21,
@@ -379,10 +379,11 @@
           "competitorId": 44664,
           "categoryId": 4,
           "categoryName": "Games",
-          "value": "2",
-          "valuePercentage": 0.5,
+          "value": "6",
+          "valuePercentage": 0.75,
           "categoryOrder": 26,
-          "order": 3
+          "order": 3,
+          "markedTeam": 2
         },
         {
           "id": 12,
@@ -390,11 +391,11 @@
           "competitorId": 44664,
           "categoryId": 1,
           "categoryName": "Serves",
-          "value": "26",
-          "valuePercentage": 0.46,
+          "value": "47",
+          "valuePercentage": 0.51,
           "categoryOrder": 23,
           "order": 4,
-          "markedTeam": 1
+          "markedTeam": 2
         },
         {
           "id": 22,
@@ -402,10 +403,11 @@
           "competitorId": 44664,
           "categoryId": 4,
           "categoryName": "Games",
-          "value": "8/16 (50%)",
-          "valuePercentage": 0.5,
+          "value": "18/29 (62%)",
+          "valuePercentage": 0.62,
           "categoryOrder": 26,
-          "order": 4
+          "order": 4,
+          "markedTeam": 2
         },
         {
           "id": 13,
@@ -413,8 +415,8 @@
           "competitorId": 44664,
           "categoryId": 1,
           "categoryName": "Serves",
-          "value": "5",
-          "valuePercentage": 0.38,
+          "value": "7",
+          "valuePercentage": 0.29,
           "categoryOrder": 23,
           "order": 5,
           "markedTeam": 1
@@ -436,8 +438,8 @@
           "competitorId": 44664,
           "categoryId": 1,
           "categoryName": "Serves",
-          "value": "0",
-          "valuePercentage": 0.0,
+          "value": "3",
+          "valuePercentage": 0.16,
           "categoryOrder": 23,
           "order": 6,
           "markedTeam": 1

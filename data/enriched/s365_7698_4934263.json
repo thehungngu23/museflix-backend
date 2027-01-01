@@ -9,7 +9,7 @@
       "game_id": 4934263,
       "competition_id": 7698,
       "competition": "Israel, Division 4 - Regular Season",
-      "status": "2nd Half",
+      "status": "Ended",
       "scores": {
         "home": 0.0,
         "away": 0.0,
@@ -26,8 +26,9 @@
             "id": 9,
             "name": "End of 90 Minutes",
             "shortName": "90 Min.",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 0.0,
+            "awayCompetitorScore": 0.0,
+            "isEnded": true
           },
           {
             "id": 1,
@@ -36,7 +37,7 @@
             "homeCompetitorScore": 0.0,
             "awayCompetitorScore": 0.0,
             "isCurrent": true,
-            "isLive": true
+            "isEnded": true
           }
         ]
       },
@@ -812,6 +813,11 @@
       "form": {
         "home": [
           {
+            "result": "D",
+            "opponent": "Hapoel Bnei Ashdod",
+            "score": "0 - 0"
+          },
+          {
             "result": "W",
             "opponent": "M.S Ramla",
             "score": "2 - 0"
@@ -830,14 +836,14 @@
             "result": "W",
             "opponent": "Maccabi Ashkelon",
             "score": "3 - 1"
-          },
-          {
-            "result": "L",
-            "opponent": "Hapoel Bnei Kuseife",
-            "score": "3 - 1"
           }
         ],
         "away": [
+          {
+            "result": "D",
+            "opponent": "Hapoel Yeruham",
+            "score": "0 - 0"
+          },
           {
             "result": "D",
             "opponent": "Maccabi Ironi Netivot",
@@ -857,11 +863,6 @@
             "result": "L",
             "opponent": "SC Arad",
             "score": "6 - 1"
-          },
-          {
-            "result": "W",
-            "opponent": "MS Shikun HaMizrah",
-            "score": "1 - 2"
           }
         ]
       },
