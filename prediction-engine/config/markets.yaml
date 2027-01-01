@@ -1,0 +1,28 @@
+# Nhóm thị trường: 6 loại x H1/FT + H2 (lượt 3) + double-chance. id = id THẬT
+# trong odds.markets[] snapshot Museflix (verify 01/01/2027; H2 verify snapshot
+# Championship lượt 3). BTTS H1/DC: snapshot cũ không có, backend local đã
+# request/lấp -> map sẵn, payload vắng thì inventory missing, không bịa kèo.
+# Corner gồm total + spread (cả hai id thật). Alt-line ladder: mọi values[] cùng
+# market đều giữ trong OddsMarket.lines[] (không chỉ line chính).
+markets:
+  - {group: "1X2",    period: FT, ids: ["1x2"]}
+  - {group: "HDC",    period: FT, ids: ["asian-handicap"]}
+  - {group: "OU",     period: FT, ids: ["over-under"]}
+  - {group: "BTTS",   period: FT, ids: ["both-teams-to-score"]}
+  - {group: "Corner", period: FT, ids: ["total-corners", "corners-spread"]}
+  - {group: "Card",   period: FT, ids: ["total-cards"]}
+  - {group: "1X2",    period: H1, ids: ["1x2-first-half"]}
+  - {group: "HDC",    period: H1, ids: ["asian-handicap-first-half"]}
+  - {group: "OU",     period: H1, ids: ["over-under-first-half"]}
+  - {group: "BTTS",   period: H1, ids: ["both-teams-to-score-first-half"], missing_reason: "snapshot-cu-khong-co-backend-local-da-request-period-h1"}
+  - {group: "Corner", period: H1, ids: ["corners-first-half", "corners-spread-first-half"]}
+  - {group: "Card",   period: H1, ids: ["cards-first-half"]}
+  - {group: "1X2",    period: H2, ids: ["1x2-second-half"]}
+  - {group: "HDC",    period: H2, ids: ["asian-handicap-second-half"]}
+  - {group: "OU",     period: H2, ids: ["over-under-second-half"]}
+  - {group: "BTTS",   period: H2, ids: ["both-teams-to-score-second-half"]}
+  - {group: "Corner", period: H2, ids: ["corners-second-half", "corners-spread-second-half"]}
+  - {group: "Card",   period: H2, ids: ["cards-second-half"]}
+  - {group: "DC",     period: FT, ids: ["double-chance"]}
+  - {group: "DC",     period: H1, ids: ["double-chance-first-half"]}
+  - {group: "DC",     period: H2, ids: ["double-chance-second-half"]}

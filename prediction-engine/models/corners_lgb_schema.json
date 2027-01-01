@@ -1,0 +1,116 @@
+{
+  "engine": "corners",
+  "target": "corners_home_away_poisson_mu",
+  "features": [
+    "mu_h_stat",
+    "mu_a_stat",
+    "mu_h_base",
+    "mu_a_base",
+    "h_cf",
+    "h_ca",
+    "a_cf",
+    "a_ca",
+    "h_crosses",
+    "a_crosses",
+    "h_blocked",
+    "a_blocked",
+    "h_shots_for",
+    "a_shots_for",
+    "h_possession",
+    "a_possession",
+    "h_ppda",
+    "a_ppda",
+    "weather_mult",
+    "h2h_n",
+    "sample_n",
+    "season_n_min"
+  ],
+  "model_files": {
+    "home": "corners_lgb_home.txt",
+    "away": "corners_lgb_away.txt"
+  },
+  "blend_weight": 0.6,
+  "objective": "poisson",
+  "trained": true,
+  "data_file": "match_history.jsonl",
+  "data_source": "football-data.co.uk free CSVs, 6 leagues (E0,E1,D1,I1,SP1,F1) x 6 seasons 2020/21-2025/26; see data/manifest.json",
+  "licence_note": "Private non-commercial use only per football-data.co.uk fair data usage policy; not for commercial use without licensed source.",
+  "validation": {
+    "engine": "corners",
+    "rows_total": 12212,
+    "train_rows": 8206,
+    "valid_rows": 2003,
+    "test_rows": 2003,
+    "train_seasons": [
+      "2021",
+      "2122",
+      "2223",
+      "2324"
+    ],
+    "valid_season": "2425",
+    "test_season": "2526",
+    "best_iteration_home": 168,
+    "best_iteration_away": 179,
+    "blend_weight_chosen_on_valid": 0.6,
+    "valid_statistical": {
+      "n": 2003,
+      "poisson_deviance": 3.1112,
+      "mae_per_side": 2.1395,
+      "mae_total": 2.6851,
+      "rmse_total": 3.3694,
+      "mean_pred_total": 9.8863,
+      "mean_actual_total": 9.7244
+    },
+    "valid_hybrid": {
+      "n": 2003,
+      "poisson_deviance": 3.0308,
+      "mae_per_side": 2.1126,
+      "mae_total": 2.6685,
+      "rmse_total": 3.3512,
+      "mean_pred_total": 9.8218,
+      "mean_actual_total": 9.7244
+    },
+    "valid_pure_lgb": {
+      "n": 2003,
+      "poisson_deviance": 3.0191,
+      "mae_per_side": 2.1081,
+      "mae_total": 2.6681,
+      "rmse_total": 3.3529,
+      "mean_pred_total": 9.7788,
+      "mean_actual_total": 9.7244
+    },
+    "test_statistical": {
+      "n": 2003,
+      "poisson_deviance": 3.0469,
+      "mae_per_side": 2.1251,
+      "mae_total": 2.7163,
+      "rmse_total": 3.4014,
+      "mean_pred_total": 9.6993,
+      "mean_actual_total": 9.7479
+    },
+    "test_hybrid": {
+      "n": 2003,
+      "poisson_deviance": 2.9787,
+      "mae_per_side": 2.0985,
+      "mae_total": 2.7121,
+      "rmse_total": 3.3949,
+      "mean_pred_total": 9.6904,
+      "mean_actual_total": 9.7479
+    },
+    "test_pure_lgb": {
+      "n": 2003,
+      "poisson_deviance": 2.9734,
+      "mae_per_side": 2.0933,
+      "mae_total": 2.7186,
+      "rmse_total": 3.4017,
+      "mean_pred_total": 9.6844,
+      "mean_actual_total": 9.7479
+    },
+    "valid_wins": true,
+    "test_not_clearly_worse": true,
+    "saved": true
+  },
+  "trained_on_rows": 12212,
+  "trained_through_season": "2526",
+  "note": "Hybrid thang baseline tren valid 2024/25 va khong thua ro tren test holdout 2025/26 (model valid train <=2023/24); model luu da train lai tren toan bo du lieu <=2025/26 voi so vong = best_iteration. Chi dung khi season_n_min>=5."
+}

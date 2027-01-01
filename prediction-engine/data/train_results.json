@@ -1,0 +1,230 @@
+{
+  "goals": {
+    "engine": "goals",
+    "rows_total": 12212,
+    "train_rows": 8206,
+    "valid_rows": 2003,
+    "test_rows": 2003,
+    "train_seasons": [
+      "2021",
+      "2122",
+      "2223",
+      "2324"
+    ],
+    "valid_season": "2425",
+    "test_season": "2526",
+    "best_iteration_home": 201,
+    "best_iteration_away": 150,
+    "blend_weight_chosen_on_valid": 0.6,
+    "valid_statistical": {
+      "n": 2003,
+      "poisson_deviance": 2.2257,
+      "mae_per_side": 0.9037,
+      "mae_total": 1.2975,
+      "rmse_total": 1.6262,
+      "mean_pred_total": 2.7581,
+      "mean_actual_total": 2.7219
+    },
+    "valid_hybrid": {
+      "n": 2003,
+      "poisson_deviance": 2.1585,
+      "mae_per_side": 0.8835,
+      "mae_total": 1.2824,
+      "rmse_total": 1.6026,
+      "mean_pred_total": 2.7447,
+      "mean_actual_total": 2.7219
+    },
+    "valid_pure_lgb": {
+      "n": 2003,
+      "poisson_deviance": 2.1599,
+      "mae_per_side": 0.8817,
+      "mae_total": 1.2893,
+      "rmse_total": 1.6067,
+      "mean_pred_total": 2.7357,
+      "mean_actual_total": 2.7219
+    },
+    "test_statistical": {
+      "n": 2003,
+      "poisson_deviance": 2.2395,
+      "mae_per_side": 0.9101,
+      "mae_total": 1.2833,
+      "rmse_total": 1.6147,
+      "mean_pred_total": 2.7084,
+      "mean_actual_total": 2.7244
+    },
+    "test_hybrid": {
+      "n": 2003,
+      "poisson_deviance": 2.1542,
+      "mae_per_side": 0.8891,
+      "mae_total": 1.2637,
+      "rmse_total": 1.5843,
+      "mean_pred_total": 2.7206,
+      "mean_actual_total": 2.7244
+    },
+    "test_pure_lgb": {
+      "n": 2003,
+      "poisson_deviance": 2.1424,
+      "mae_per_side": 0.8861,
+      "mae_total": 1.2619,
+      "rmse_total": 1.5802,
+      "mean_pred_total": 2.7288,
+      "mean_actual_total": 2.7244
+    },
+    "valid_wins": true,
+    "test_not_clearly_worse": true,
+    "saved": true,
+    "schema_path": "/home/hatch/workspace/rapnha-tv/muse-prediction-engine/tools/../models/goals_lgb_schema.json"
+  },
+  "corners": {
+    "engine": "corners",
+    "rows_total": 12212,
+    "train_rows": 8206,
+    "valid_rows": 2003,
+    "test_rows": 2003,
+    "train_seasons": [
+      "2021",
+      "2122",
+      "2223",
+      "2324"
+    ],
+    "valid_season": "2425",
+    "test_season": "2526",
+    "best_iteration_home": 168,
+    "best_iteration_away": 179,
+    "blend_weight_chosen_on_valid": 0.6,
+    "valid_statistical": {
+      "n": 2003,
+      "poisson_deviance": 3.1112,
+      "mae_per_side": 2.1395,
+      "mae_total": 2.6851,
+      "rmse_total": 3.3694,
+      "mean_pred_total": 9.8863,
+      "mean_actual_total": 9.7244
+    },
+    "valid_hybrid": {
+      "n": 2003,
+      "poisson_deviance": 3.0308,
+      "mae_per_side": 2.1126,
+      "mae_total": 2.6685,
+      "rmse_total": 3.3512,
+      "mean_pred_total": 9.8218,
+      "mean_actual_total": 9.7244
+    },
+    "valid_pure_lgb": {
+      "n": 2003,
+      "poisson_deviance": 3.0191,
+      "mae_per_side": 2.1081,
+      "mae_total": 2.6681,
+      "rmse_total": 3.3529,
+      "mean_pred_total": 9.7788,
+      "mean_actual_total": 9.7244
+    },
+    "test_statistical": {
+      "n": 2003,
+      "poisson_deviance": 3.0469,
+      "mae_per_side": 2.1251,
+      "mae_total": 2.7163,
+      "rmse_total": 3.4014,
+      "mean_pred_total": 9.6993,
+      "mean_actual_total": 9.7479
+    },
+    "test_hybrid": {
+      "n": 2003,
+      "poisson_deviance": 2.9787,
+      "mae_per_side": 2.0985,
+      "mae_total": 2.7121,
+      "rmse_total": 3.3949,
+      "mean_pred_total": 9.6904,
+      "mean_actual_total": 9.7479
+    },
+    "test_pure_lgb": {
+      "n": 2003,
+      "poisson_deviance": 2.9734,
+      "mae_per_side": 2.0933,
+      "mae_total": 2.7186,
+      "rmse_total": 3.4017,
+      "mean_pred_total": 9.6844,
+      "mean_actual_total": 9.7479
+    },
+    "valid_wins": true,
+    "test_not_clearly_worse": true,
+    "saved": true,
+    "schema_path": "/home/hatch/workspace/rapnha-tv/muse-prediction-engine/tools/../models/corners_lgb_schema.json"
+  },
+  "cards": {
+    "engine": "cards",
+    "rows_total": 12212,
+    "train_rows": 8206,
+    "valid_rows": 2003,
+    "test_rows": 2003,
+    "train_seasons": [
+      "2021",
+      "2122",
+      "2223",
+      "2324"
+    ],
+    "valid_season": "2425",
+    "test_season": "2526",
+    "best_iteration_home": 131,
+    "best_iteration_away": 104,
+    "blend_weight_chosen_on_valid": 0.6,
+    "valid_statistical": {
+      "n": 2003,
+      "poisson_deviance": 2.4254,
+      "mae_per_side": 1.1934,
+      "mae_total": 1.8664,
+      "rmse_total": 2.3888,
+      "mean_pred_total": 4.4499,
+      "mean_actual_total": 4.2112
+    },
+    "valid_hybrid": {
+      "n": 2003,
+      "poisson_deviance": 2.41,
+      "mae_per_side": 1.1856,
+      "mae_total": 1.8507,
+      "rmse_total": 2.376,
+      "mean_pred_total": 4.403,
+      "mean_actual_total": 4.2112
+    },
+    "valid_pure_lgb": {
+      "n": 2003,
+      "poisson_deviance": 2.416,
+      "mae_per_side": 1.1859,
+      "mae_total": 1.8507,
+      "rmse_total": 2.379,
+      "mean_pred_total": 4.3717,
+      "mean_actual_total": 4.2112
+    },
+    "test_statistical": {
+      "n": 2003,
+      "poisson_deviance": 2.3549,
+      "mae_per_side": 1.1742,
+      "mae_total": 1.81,
+      "rmse_total": 2.2965,
+      "mean_pred_total": 4.3882,
+      "mean_actual_total": 4.1802
+    },
+    "test_hybrid": {
+      "n": 2003,
+      "poisson_deviance": 2.3456,
+      "mae_per_side": 1.1636,
+      "mae_total": 1.793,
+      "rmse_total": 2.2903,
+      "mean_pred_total": 4.2959,
+      "mean_actual_total": 4.1802
+    },
+    "test_pure_lgb": {
+      "n": 2003,
+      "poisson_deviance": 2.3533,
+      "mae_per_side": 1.1617,
+      "mae_total": 1.7878,
+      "rmse_total": 2.2948,
+      "mean_pred_total": 4.2343,
+      "mean_actual_total": 4.1802
+    },
+    "valid_wins": true,
+    "test_not_clearly_worse": true,
+    "saved": true,
+    "schema_path": "/home/hatch/workspace/rapnha-tv/muse-prediction-engine/tools/../models/cards_lgb_schema.json"
+  }
+}
