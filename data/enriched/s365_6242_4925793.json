@@ -9,17 +9,18 @@
       "game_id": 4925793,
       "competition_id": 6242,
       "competition": "Qatar, Amir Cup - Qualifications",
-      "status": "Scheduled",
+      "status": "2nd Half",
       "scores": {
-        "home": -1.0,
-        "away": -1.0,
+        "home": 2.0,
+        "away": 1.0,
         "stages": [
           {
             "id": 7,
             "name": "Halftime",
             "shortName": "HT",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 0.0,
+            "awayCompetitorScore": 1.0,
+            "isEnded": true
           },
           {
             "id": 9,
@@ -32,13 +33,287 @@
             "id": 1,
             "name": "Current",
             "shortName": "Current",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0,
-            "isCurrent": true
+            "homeCompetitorScore": 2.0,
+            "awayCompetitorScore": 1.0,
+            "isCurrent": true,
+            "isLive": true
           }
         ]
       },
-      "statistics": [],
+      "statistics": [
+        {
+          "id": 10,
+          "name": "Possession",
+          "competitorId": 7078,
+          "isMajor": true,
+          "value": "47%",
+          "valuePercentage": 0.47,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 3,
+          "name": "Total Shots",
+          "competitorId": 7078,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "isMajor": true,
+          "value": "4",
+          "valuePercentage": 0.67,
+          "categoryOrder": 1,
+          "order": 2,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 4,
+          "name": "Shots On Target",
+          "competitorId": 7078,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "isMajor": true,
+          "value": "1",
+          "valuePercentage": 0.33,
+          "categoryOrder": 1,
+          "order": 3,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Corners",
+          "competitorId": 7078,
+          "value": "1",
+          "valuePercentage": 0.5,
+          "order": 5,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Offsides",
+          "competitorId": 7078,
+          "value": "1",
+          "valuePercentage": 1.0,
+          "order": 7,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Red Cards",
+          "competitorId": 7078,
+          "categoryId": 50,
+          "categoryName": "Discipline",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 5,
+          "order": 9,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Attacks",
+          "competitorId": 7078,
+          "value": "63",
+          "valuePercentage": 0.48,
+          "order": 10,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 5,
+          "name": "Shots Off Target",
+          "competitorId": 7078,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "value": "3",
+          "valuePercentage": 1.0,
+          "categoryOrder": 1,
+          "order": 11,
+          "markedTeam": 1
+        },
+        {
+          "id": 13,
+          "name": "Free Kicks",
+          "competitorId": 7078,
+          "value": "7",
+          "valuePercentage": 0.64,
+          "order": 15
+        },
+        {
+          "id": 15,
+          "name": "Throw-Ins",
+          "competitorId": 7078,
+          "categoryId": 47,
+          "categoryName": "Passes",
+          "value": "16",
+          "valuePercentage": 0.43,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 2
+        },
+        {
+          "id": 14,
+          "name": "Goal Kicks",
+          "competitorId": 7078,
+          "categoryId": 47,
+          "categoryName": "Passes",
+          "value": "8",
+          "valuePercentage": 0.8,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 1
+        },
+        {
+          "id": 1,
+          "name": "Yellow Cards",
+          "competitorId": 7078,
+          "categoryId": 50,
+          "categoryName": "Discipline",
+          "value": "3",
+          "valuePercentage": 0.5,
+          "categoryOrder": 5,
+          "order": 92
+        },
+        {
+          "id": 10,
+          "name": "Possession",
+          "competitorId": 57283,
+          "isMajor": true,
+          "value": "53%",
+          "valuePercentage": 0.53,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 3,
+          "name": "Total Shots",
+          "competitorId": 57283,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "isMajor": true,
+          "value": "2",
+          "valuePercentage": 0.33,
+          "categoryOrder": 1,
+          "order": 2,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 4,
+          "name": "Shots On Target",
+          "competitorId": 57283,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "isMajor": true,
+          "value": "2",
+          "valuePercentage": 0.67,
+          "categoryOrder": 1,
+          "order": 3,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Corners",
+          "competitorId": 57283,
+          "value": "1",
+          "valuePercentage": 0.5,
+          "order": 5,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Offsides",
+          "competitorId": 57283,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "order": 7,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Red Cards",
+          "competitorId": 57283,
+          "categoryId": 50,
+          "categoryName": "Discipline",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 5,
+          "order": 9,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Attacks",
+          "competitorId": 57283,
+          "value": "68",
+          "valuePercentage": 0.52,
+          "order": 10,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 5,
+          "name": "Shots Off Target",
+          "competitorId": 57283,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 1,
+          "order": 11,
+          "markedTeam": 1
+        },
+        {
+          "id": 13,
+          "name": "Free Kicks",
+          "competitorId": 57283,
+          "value": "4",
+          "valuePercentage": 0.36,
+          "order": 15
+        },
+        {
+          "id": 15,
+          "name": "Throw-Ins",
+          "competitorId": 57283,
+          "categoryId": 47,
+          "categoryName": "Passes",
+          "value": "21",
+          "valuePercentage": 0.57,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 2
+        },
+        {
+          "id": 14,
+          "name": "Goal Kicks",
+          "competitorId": 57283,
+          "categoryId": 47,
+          "categoryName": "Passes",
+          "value": "2",
+          "valuePercentage": 0.2,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 1
+        },
+        {
+          "id": 1,
+          "name": "Yellow Cards",
+          "competitorId": 57283,
+          "categoryId": 50,
+          "categoryName": "Discipline",
+          "value": "3",
+          "valuePercentage": 0.5,
+          "categoryOrder": 5,
+          "order": 92
+        }
+      ],
       "lineups": {},
       "members": [],
       "home_competitor": {

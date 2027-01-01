@@ -9,10 +9,10 @@
       "game_id": 4796075,
       "competition_id": 8361,
       "competition": "Japan, B. League",
-      "status": "Halftime",
+      "status": "Final",
       "scores": {
-        "home": 38.0,
-        "away": 41.0,
+        "home": 80.0,
+        "away": 84.0,
         "stages": [
           {
             "id": 16,
@@ -34,24 +34,26 @@
             "id": 18,
             "name": "Q3",
             "shortName": "Q3",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 20.0,
+            "awayCompetitorScore": 20.0,
+            "isEnded": true
           },
           {
             "id": 19,
             "name": "Q4",
             "shortName": "Q4",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 22.0,
+            "awayCompetitorScore": 23.0,
+            "isEnded": true
           },
           {
             "id": 22,
             "name": "Current Score",
             "shortName": "Score",
-            "homeCompetitorScore": 38.0,
-            "awayCompetitorScore": 41.0,
+            "homeCompetitorScore": 80.0,
+            "awayCompetitorScore": 84.0,
             "isCurrent": true,
-            "isLive": true
+            "isEnded": true
           }
         ]
       },
@@ -62,7 +64,7 @@
         "id": 10676,
         "name": "Toyota Alvark",
         "record": {
-          "loses": 7,
+          "loses": 8,
           "wins": 22
         }
       },
@@ -71,7 +73,7 @@
         "name": "Gunma Crane Thunders",
         "record": {
           "loses": 6,
-          "wins": 20
+          "wins": 21
         }
       },
       "standings": {
@@ -116,17 +118,6 @@
         "rows": [
           {
             "pos": 1,
-            "team": "Shinshu Brave Warriors",
-            "teamId": 16016,
-            "played": 28,
-            "won": 8,
-            "drawn": 0,
-            "lost": 20,
-            "gd": -170.0,
-            "points": 2.0
-          },
-          {
-            "pos": 2,
             "team": "Diamond Dolphins",
             "teamId": 10665,
             "played": 25,
@@ -137,7 +128,7 @@
             "points": 0.0
           },
           {
-            "pos": 3,
+            "pos": 2,
             "team": "Hiroshima Dragonflies",
             "teamId": 20705,
             "played": 27,
@@ -148,7 +139,7 @@
             "points": 0.0
           },
           {
-            "pos": 4,
+            "pos": 3,
             "team": "Shibuya Sun Rockers",
             "teamId": 83597,
             "played": 27,
@@ -159,7 +150,7 @@
             "points": 0.0
           },
           {
-            "pos": 5,
+            "pos": 4,
             "team": "Kyoto Hannaryz",
             "teamId": 6953,
             "played": 27,
@@ -170,7 +161,7 @@
             "points": 0.0
           },
           {
-            "pos": 6,
+            "pos": 5,
             "team": "Seahorses Mikawa",
             "teamId": 83594,
             "played": 25,
@@ -181,7 +172,7 @@
             "points": 0.0
           },
           {
-            "pos": 7,
+            "pos": 6,
             "team": "Shimane Susanoo Magic",
             "teamId": 10812,
             "played": 27,
@@ -192,7 +183,7 @@
             "points": 0.0
           },
           {
-            "pos": 8,
+            "pos": 7,
             "team": "Phoenix",
             "teamId": 6960,
             "played": 24,
@@ -203,7 +194,7 @@
             "points": 0.0
           },
           {
-            "pos": 9,
+            "pos": 8,
             "team": "Ryukyu Golden Kings",
             "teamId": 6955,
             "played": 26,
@@ -214,7 +205,7 @@
             "points": 0.0
           },
           {
-            "pos": 10,
+            "pos": 9,
             "team": "Nagasaki",
             "teamId": 83593,
             "played": 29,
@@ -225,7 +216,7 @@
             "points": 0.0
           },
           {
-            "pos": 11,
+            "pos": 10,
             "team": "Shiga Lake Stars",
             "teamId": 7006,
             "played": 26,
@@ -233,6 +224,17 @@
             "drawn": 0,
             "lost": 15,
             "gd": -42.0,
+            "points": 0.0
+          },
+          {
+            "pos": 11,
+            "team": "Shinshu Brave Warriors",
+            "teamId": 16016,
+            "played": 28,
+            "won": 8,
+            "drawn": 0,
+            "lost": 20,
+            "gd": -170.0,
             "points": 0.0
           },
           {
@@ -259,61 +261,17 @@
           },
           {
             "pos": 1,
-            "team": "Gunma Crane Thunders",
-            "teamId": 16013,
-            "played": 27,
-            "won": 21,
-            "drawn": 0,
-            "lost": 6,
-            "gd": 246.0,
-            "points": 2.0
-          },
-          {
-            "pos": 2,
-            "team": "Brave Thunders",
-            "teamId": 10677,
-            "played": 28,
-            "won": 11,
-            "drawn": 0,
-            "lost": 17,
-            "gd": -41.0,
-            "points": 2.0
-          },
-          {
-            "pos": 3,
             "team": "Toyota Alvark",
             "teamId": 10676,
             "played": 30,
             "won": 22,
             "drawn": 0,
             "lost": 8,
-            "gd": 305.0,
-            "points": 1.0
+            "gd": 304.0,
+            "points": 0.0
           },
           {
-            "pos": 4,
-            "team": "Akita Happinets",
-            "teamId": 16015,
-            "played": 29,
-            "won": 7,
-            "drawn": 0,
-            "lost": 22,
-            "gd": -234.0,
-            "points": 1.0
-          },
-          {
-            "pos": 5,
-            "team": "Nishinomiya",
-            "teamId": 50721,
-            "played": 28,
-            "won": 5,
-            "drawn": 0,
-            "lost": 23,
-            "gd": -265.0,
-            "points": 1.0
-          },
-          {
-            "pos": 6,
+            "pos": 2,
             "team": "Sendai 89ers",
             "teamId": 6958,
             "played": 26,
@@ -324,7 +282,18 @@
             "points": 0.0
           },
           {
-            "pos": 7,
+            "pos": 3,
+            "team": "Gunma Crane Thunders",
+            "teamId": 16013,
+            "played": 27,
+            "won": 21,
+            "drawn": 0,
+            "lost": 6,
+            "gd": 247.0,
+            "points": 0.0
+          },
+          {
+            "pos": 4,
             "team": "Ibaraki Robots",
             "teamId": 83596,
             "played": 27,
@@ -335,7 +304,7 @@
             "points": 0.0
           },
           {
-            "pos": 8,
+            "pos": 5,
             "team": "Levanga Hokkaido",
             "teamId": 10678,
             "played": 28,
@@ -346,7 +315,7 @@
             "points": 0.0
           },
           {
-            "pos": 9,
+            "pos": 6,
             "team": "Tochigi Brex",
             "teamId": 10642,
             "played": 26,
@@ -357,7 +326,7 @@
             "points": 0.0
           },
           {
-            "pos": 10,
+            "pos": 7,
             "team": "Chiba Jets",
             "teamId": 14959,
             "played": 29,
@@ -368,7 +337,18 @@
             "points": 0.0
           },
           {
-            "pos": 11,
+            "pos": 8,
+            "team": "Brave Thunders",
+            "teamId": 10677,
+            "played": 28,
+            "won": 11,
+            "drawn": 0,
+            "lost": 17,
+            "gd": -41.0,
+            "points": 0.0
+          },
+          {
+            "pos": 9,
             "team": "Toyama Grouses",
             "teamId": 6959,
             "played": 28,
@@ -379,7 +359,18 @@
             "points": 0.0
           },
           {
-            "pos": 12,
+            "pos": 10,
+            "team": "Akita Happinets",
+            "teamId": 16015,
+            "played": 29,
+            "won": 7,
+            "drawn": 0,
+            "lost": 22,
+            "gd": -234.0,
+            "points": 0.0
+          },
+          {
+            "pos": 11,
             "team": "Altiri Chiba",
             "teamId": 90076,
             "played": 28,
@@ -387,6 +378,17 @@
             "drawn": 0,
             "lost": 21,
             "gd": -253.0,
+            "points": 0.0
+          },
+          {
+            "pos": 12,
+            "team": "Nishinomiya",
+            "teamId": 50721,
+            "played": 28,
+            "won": 5,
+            "drawn": 0,
+            "lost": 23,
+            "gd": -265.0,
             "points": 0.0
           },
           {
@@ -404,6 +406,11 @@
       },
       "form": {
         "home": [
+          {
+            "result": "L",
+            "opponent": "Gunma Crane Thunders",
+            "score": "80 - 84"
+          },
           {
             "result": "W",
             "opponent": "Altiri Chiba",
@@ -423,14 +430,14 @@
             "result": "L",
             "opponent": "Sendai 89ers",
             "score": "73 - 75"
-          },
-          {
-            "result": "W",
-            "opponent": "Seahorses Mikawa",
-            "score": "77 - 93"
           }
         ],
         "away": [
+          {
+            "result": "W",
+            "opponent": "Toyota Alvark",
+            "score": "80 - 84"
+          },
           {
             "result": "W",
             "opponent": "Levanga Hokkaido",
@@ -450,11 +457,6 @@
             "result": "W",
             "opponent": "Shibuya Sun Rockers",
             "score": "109 - 87"
-          },
-          {
-            "result": "W",
-            "opponent": "Kyoto Hannaryz",
-            "score": "58 - 76"
           }
         ]
       },
@@ -462,7 +464,8 @@
       "venue": {
         "id": 0,
         "name": "Yoyogi National Gymnasium",
-        "shortName": "yoyogi-national-gymnasium"
+        "shortName": "yoyogi-national-gymnasium",
+        "attendance": 9578
       },
       "has_stats": false,
       "has_lineups": false

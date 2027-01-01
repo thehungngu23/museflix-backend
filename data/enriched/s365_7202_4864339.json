@@ -9,46 +9,51 @@
       "game_id": 4864339,
       "competition_id": 7202,
       "competition": "Israel, National League",
-      "status": "Scheduled",
+      "status": "Final",
       "scores": {
-        "home": -1.0,
-        "away": -1.0,
+        "home": 87.0,
+        "away": 91.0,
         "stages": [
           {
             "id": 16,
             "name": "Q1",
             "shortName": "Q1",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 28.0,
+            "awayCompetitorScore": 19.0,
+            "isEnded": true
           },
           {
             "id": 17,
             "name": "Q2",
             "shortName": "Q2",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 18.0,
+            "awayCompetitorScore": 17.0,
+            "isEnded": true
           },
           {
             "id": 18,
             "name": "Q3",
             "shortName": "Q3",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 19.0,
+            "awayCompetitorScore": 26.0,
+            "isEnded": true
           },
           {
             "id": 19,
             "name": "Q4",
             "shortName": "Q4",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 22.0,
+            "awayCompetitorScore": 29.0,
+            "isEnded": true
           },
           {
             "id": 22,
             "name": "Current Score",
             "shortName": "Score",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0,
-            "isCurrent": true
+            "homeCompetitorScore": 87.0,
+            "awayCompetitorScore": 91.0,
+            "isCurrent": true,
+            "isEnded": true
           }
         ]
       },
@@ -59,7 +64,7 @@
         "id": 647,
         "name": "A.S Ramat Hasharon",
         "record": {
-          "loses": 8,
+          "loses": 9,
           "wins": 4
         }
       },
@@ -68,7 +73,7 @@
         "name": "Elizur Ironi Netanya‏",
         "record": {
           "loses": 2,
-          "wins": 10
+          "wins": 11
         }
       },
       "standings": {
@@ -119,6 +124,17 @@
           },
           {
             "pos": 2,
+            "team": "Elizur Ironi Netanya‏",
+            "teamId": 655,
+            "played": 13,
+            "won": 11,
+            "drawn": 0,
+            "lost": 2,
+            "gd": 183.0,
+            "points": 24.0
+          },
+          {
+            "pos": 3,
             "team": "Ironi Nahariya",
             "teamId": 636,
             "played": 13,
@@ -127,17 +143,6 @@
             "lost": 3,
             "gd": 125.0,
             "points": 23.0
-          },
-          {
-            "pos": 3,
-            "team": "Elizur Ironi Netanya‏",
-            "teamId": 655,
-            "played": 12,
-            "won": 10,
-            "drawn": 0,
-            "lost": 2,
-            "gd": 179.0,
-            "points": 22.0
           },
           {
             "pos": 4,
@@ -152,6 +157,17 @@
           },
           {
             "pos": 5,
+            "team": "Elitzur Shomron",
+            "teamId": 72174,
+            "played": 13,
+            "won": 8,
+            "drawn": 0,
+            "lost": 5,
+            "gd": 26.0,
+            "points": 21.0
+          },
+          {
+            "pos": 6,
             "team": "Otef South BC",
             "teamId": 84225,
             "played": 13,
@@ -162,7 +178,7 @@
             "points": 20.0
           },
           {
-            "pos": 6,
+            "pos": 7,
             "team": "Maccabi Kiryat Gat",
             "teamId": 11601,
             "played": 13,
@@ -173,26 +189,15 @@
             "points": 20.0
           },
           {
-            "pos": 7,
-            "team": "Elitzur Shomron",
-            "teamId": 72174,
-            "played": 12,
-            "won": 7,
-            "drawn": 0,
-            "lost": 5,
-            "gd": 19.0,
-            "points": 19.0
-          },
-          {
             "pos": 8,
             "team": "Hapoel Haifa",
             "teamId": 646,
-            "played": 12,
+            "played": 13,
             "won": 6,
             "drawn": 0,
-            "lost": 6,
-            "gd": 12.0,
-            "points": 18.0
+            "lost": 7,
+            "gd": 5.0,
+            "points": 19.0
           },
           {
             "pos": 9,
@@ -240,6 +245,17 @@
           },
           {
             "pos": 13,
+            "team": "A.S Ramat Hasharon",
+            "teamId": 647,
+            "played": 13,
+            "won": 4,
+            "drawn": 0,
+            "lost": 9,
+            "gd": -90.0,
+            "points": 17.0
+          },
+          {
+            "pos": 14,
             "team": "Maccabi Petah Tikva",
             "teamId": 91354,
             "played": 13,
@@ -248,17 +264,6 @@
             "lost": 9,
             "gd": -94.0,
             "points": 17.0
-          },
-          {
-            "pos": 14,
-            "team": "A.S Ramat Hasharon",
-            "teamId": 647,
-            "played": 12,
-            "won": 4,
-            "drawn": 0,
-            "lost": 8,
-            "gd": -86.0,
-            "points": 16.0
           },
           {
             "pos": 15,
@@ -275,6 +280,11 @@
       },
       "form": {
         "home": [
+          {
+            "result": "L",
+            "opponent": "Elizur Ironi Netanya‏",
+            "score": "87 - 91"
+          },
           {
             "result": "L",
             "opponent": "Ironi Nahariya",
@@ -294,14 +304,14 @@
             "result": "L",
             "opponent": "Hapoel Hevel Modiin",
             "score": "76 - 85"
-          },
-          {
-            "result": "L",
-            "opponent": "Maccabi Ironi Raanana",
-            "score": "74 - 66"
           }
         ],
         "away": [
+          {
+            "result": "W",
+            "opponent": "A.S Ramat Hasharon",
+            "score": "87 - 91"
+          },
           {
             "result": "W",
             "opponent": "Maccabi Petah Tikva",
@@ -321,16 +331,16 @@
             "result": "W",
             "opponent": "Ironi Nahariya",
             "score": "80 - 87"
-          },
-          {
-            "result": "W",
-            "opponent": "Hapoel Haifa",
-            "score": "97 - 63"
           }
         ]
       },
       "last_lineups": null,
-      "venue": null,
+      "venue": {
+        "id": 18438,
+        "name": "Sports Hall Mhorshi",
+        "shortName": "sports-hall-mhorshi",
+        "capacity": 1000
+      },
       "has_stats": false,
       "has_lineups": false
     }

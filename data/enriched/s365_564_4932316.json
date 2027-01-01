@@ -9,32 +9,35 @@
       "game_id": 4932316,
       "competition_id": 564,
       "competition": "Syria, Syrian Premier League",
-      "status": "Scheduled",
+      "status": "Ended",
       "scores": {
-        "home": -1.0,
-        "away": -1.0,
+        "home": 1.0,
+        "away": 1.0,
         "stages": [
           {
             "id": 7,
             "name": "Halftime",
             "shortName": "HT",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 0.0,
+            "awayCompetitorScore": 1.0,
+            "isEnded": true
           },
           {
             "id": 9,
             "name": "End of 90 Minutes",
             "shortName": "90 Min.",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 1.0,
+            "awayCompetitorScore": 1.0,
+            "isEnded": true
           },
           {
             "id": 1,
             "name": "Current",
             "shortName": "Current",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0,
-            "isCurrent": true
+            "homeCompetitorScore": 1.0,
+            "awayCompetitorScore": 1.0,
+            "isCurrent": true,
+            "isEnded": true
           }
         ]
       },
@@ -105,15 +108,26 @@
             "pos": 1,
             "team": "Al Karamah",
             "teamId": 8334,
-            "played": 11,
+            "played": 12,
             "won": 8,
-            "drawn": 3,
+            "drawn": 4,
             "lost": 0,
             "gd": 20.0,
-            "points": 27.0
+            "points": 28.0
           },
           {
             "pos": 2,
+            "team": "Horriya",
+            "teamId": 8771,
+            "played": 12,
+            "won": 8,
+            "drawn": 2,
+            "lost": 2,
+            "gd": 13.0,
+            "points": 26.0
+          },
+          {
+            "pos": 3,
             "team": "Al Ittihad Aleppo",
             "teamId": 6323,
             "played": 11,
@@ -124,26 +138,15 @@
             "points": 26.0
           },
           {
-            "pos": 3,
+            "pos": 4,
             "team": "Homs Al Fidaa SC",
             "teamId": 8331,
-            "played": 11,
+            "played": 12,
             "won": 7,
-            "drawn": 3,
+            "drawn": 4,
             "lost": 1,
             "gd": 10.0,
-            "points": 24.0
-          },
-          {
-            "pos": 4,
-            "team": "Horriya",
-            "teamId": 8771,
-            "played": 11,
-            "won": 7,
-            "drawn": 2,
-            "lost": 2,
-            "gd": 12.0,
-            "points": 23.0
+            "points": 25.0
           },
           {
             "pos": 5,
@@ -171,67 +174,67 @@
             "pos": 7,
             "team": "Al Taliya Hama",
             "teamId": 8343,
-            "played": 11,
+            "played": 12,
             "won": 3,
             "drawn": 5,
-            "lost": 3,
-            "gd": 1.0,
+            "lost": 4,
+            "gd": 0.0,
             "points": 14.0
           },
           {
             "pos": 8,
-            "team": "Jaish",
-            "teamId": 8332,
-            "played": 11,
-            "won": 3,
-            "drawn": 4,
-            "lost": 4,
-            "gd": -1.0,
-            "points": 13.0
+            "team": "Al Nawaeir",
+            "teamId": 8337,
+            "played": 12,
+            "won": 4,
+            "drawn": 2,
+            "lost": 6,
+            "gd": -7.0,
+            "points": 14.0
           },
           {
             "pos": 9,
-            "team": "Al Nawaeir",
-            "teamId": 8337,
-            "played": 11,
+            "team": "Jaish",
+            "teamId": 8332,
+            "played": 12,
             "won": 3,
-            "drawn": 2,
-            "lost": 6,
-            "gd": -8.0,
-            "points": 11.0
+            "drawn": 4,
+            "lost": 5,
+            "gd": -2.0,
+            "points": 13.0
           },
           {
             "pos": 10,
             "team": "Tishreen SC",
             "teamId": 8341,
-            "played": 11,
+            "played": 12,
             "won": 2,
-            "drawn": 4,
+            "drawn": 5,
             "lost": 5,
             "gd": -6.0,
-            "points": 10.0
+            "points": 11.0
           },
           {
             "pos": 11,
-            "team": "Qamislo Sport",
-            "teamId": 97428,
-            "played": 11,
-            "won": 3,
-            "drawn": 1,
-            "lost": 7,
+            "team": "Al Wahda Damascus",
+            "teamId": 8335,
+            "played": 12,
+            "won": 2,
+            "drawn": 4,
+            "lost": 6,
             "gd": -11.0,
             "points": 10.0
           },
           {
             "pos": 12,
-            "team": "Al Wahda Damascus",
-            "teamId": 8335,
-            "played": 11,
-            "won": 2,
-            "drawn": 3,
-            "lost": 6,
-            "gd": -11.0,
-            "points": 9.0
+            "team": "Qamislo Sport",
+            "teamId": 97428,
+            "played": 12,
+            "won": 3,
+            "drawn": 1,
+            "lost": 8,
+            "gd": -12.0,
+            "points": 10.0
           },
           {
             "pos": 13,
@@ -248,17 +251,22 @@
             "pos": 14,
             "team": "Foutoua",
             "teamId": 8336,
-            "played": 11,
-            "won": 0,
+            "played": 12,
+            "won": 1,
             "drawn": 4,
             "lost": 7,
-            "gd": -14.0,
-            "points": 4.0
+            "gd": -13.0,
+            "points": 7.0
           }
         ]
       },
       "form": {
         "home": [
+          {
+            "result": "D",
+            "opponent": "Al Wahda Damascus",
+            "score": "1 - 1"
+          },
           {
             "result": "W",
             "opponent": "Qamislo Sport",
@@ -278,14 +286,14 @@
             "result": "D",
             "opponent": "Foutoua",
             "score": "0 - 0"
-          },
-          {
-            "result": "L",
-            "opponent": "Horriya",
-            "score": "3 - 1"
           }
         ],
         "away": [
+          {
+            "result": "D",
+            "opponent": "Tishreen SC",
+            "score": "1 - 1"
+          },
           {
             "result": "L",
             "opponent": "Horriya",
@@ -305,11 +313,6 @@
             "result": "W",
             "opponent": "Damascus Al Ahli Club",
             "score": "0 - 1"
-          },
-          {
-            "result": "D",
-            "opponent": "Al Taliya Hama",
-            "score": "1 - 1"
           }
         ]
       },
@@ -320,7 +323,7 @@
         "shortName": "latakia-sports-city",
         "capacity": 45000
       },
-      "has_stats": true,
+      "has_stats": false,
       "has_lineups": false
     }
   }
