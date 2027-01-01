@@ -9,17 +9,18 @@
       "game_id": 4933433,
       "competition_id": 7187,
       "competition": "International, World Championship U20",
-      "status": "Scheduled",
+      "status": "1st Period",
       "scores": {
-        "home": -1.0,
-        "away": -1.0,
+        "home": 1.0,
+        "away": 1.0,
         "stages": [
           {
             "id": 40,
             "name": "1st Period",
             "shortName": "P1",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 1.0,
+            "awayCompetitorScore": 1.0,
+            "isLive": true
           },
           {
             "id": 42,
@@ -39,9 +40,10 @@
             "id": 48,
             "name": "Score",
             "shortName": "Score",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0,
-            "isCurrent": true
+            "homeCompetitorScore": 1.0,
+            "awayCompetitorScore": 1.0,
+            "isCurrent": true,
+            "isLive": true
           }
         ]
       },
@@ -126,7 +128,7 @@
             "pos": 2,
             "team": "USA U20",
             "teamId": 46529,
-            "played": 2,
+            "played": 3,
             "won": 2,
             "drawn": 0,
             "lost": 0,
@@ -137,7 +139,7 @@
             "pos": 3,
             "team": "Sweden U20",
             "teamId": 26455,
-            "played": 2,
+            "played": 3,
             "won": 1,
             "drawn": 0,
             "lost": 1,

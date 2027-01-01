@@ -9,10 +9,10 @@
       "game_id": 4819417,
       "competition_id": 7930,
       "competition": "USA, NCAA Basketball (W)",
-      "status": "Q4",
+      "status": "Final",
       "scores": {
-        "home": 45.0,
-        "away": 48.0,
+        "home": 63.0,
+        "away": 60.0,
         "stages": [
           {
             "id": 16,
@@ -42,40 +42,428 @@
             "id": 19,
             "name": "Q4",
             "shortName": "Q4",
-            "homeCompetitorScore": 0.0,
-            "awayCompetitorScore": 0.0,
-            "isLive": true
+            "homeCompetitorScore": 18.0,
+            "awayCompetitorScore": 12.0,
+            "isEnded": true
           },
           {
             "id": 22,
             "name": "Current Score",
             "shortName": "Score",
-            "homeCompetitorScore": 45.0,
-            "awayCompetitorScore": 48.0,
+            "homeCompetitorScore": 63.0,
+            "awayCompetitorScore": 60.0,
             "isCurrent": true,
-            "isLive": true
+            "isEnded": true
           }
         ]
       },
-      "statistics": [],
-      "lineups": {},
-      "members": [],
-      "home_competitor": {
-        "id": 79090,
-        "name": "UMass Lowell (W)",
-        "record": {
-          "loses": 7,
-          "wins": 7
+      "statistics": [
+        {
+          "id": 5,
+          "name": "Field Goals",
+          "competitorId": 79090,
+          "categoryId": 1,
+          "categoryName": "General",
+          "isMajor": true,
+          "value": "22/58 (37.9%)",
+          "valuePercentage": 0.56,
+          "categoryOrder": 33,
+          "order": 1,
+          "markedTeam": 1
+        },
+        {
+          "id": 9,
+          "name": "3 Pointers",
+          "competitorId": 79090,
+          "categoryId": 1,
+          "categoryName": "General",
+          "isMajor": true,
+          "value": "3/14 (21.4%)",
+          "valuePercentage": 0.5,
+          "categoryOrder": 33,
+          "order": 2
+        },
+        {
+          "id": 13,
+          "name": "Free Throws",
+          "competitorId": 79090,
+          "categoryId": 1,
+          "categoryName": "General",
+          "isMajor": true,
+          "value": "14/23 (60.9%)",
+          "valuePercentage": 0.43,
+          "categoryOrder": 33,
+          "order": 3,
+          "markedTeam": 2
+        },
+        {
+          "id": 18,
+          "name": "Assists",
+          "competitorId": 79090,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "8",
+          "valuePercentage": 0.4,
+          "categoryOrder": 33,
+          "order": 4,
+          "markedTeam": 2
+        },
+        {
+          "id": 17,
+          "name": "Rebounds",
+          "competitorId": 79090,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "36",
+          "valuePercentage": 0.5,
+          "categoryOrder": 33,
+          "order": 5
+        },
+        {
+          "id": 15,
+          "name": "Off. Rebounds",
+          "competitorId": 79090,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "12",
+          "valuePercentage": 0.44,
+          "categoryOrder": 33,
+          "order": 6,
+          "markedTeam": 2
+        },
+        {
+          "id": 16,
+          "name": "Def. Rebounds",
+          "competitorId": 79090,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "24",
+          "valuePercentage": 0.53,
+          "categoryOrder": 33,
+          "order": 7,
+          "markedTeam": 1
+        },
+        {
+          "id": 19,
+          "name": "Steals",
+          "competitorId": 79090,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "9",
+          "valuePercentage": 0.39,
+          "categoryOrder": 33,
+          "order": 8,
+          "markedTeam": 2
+        },
+        {
+          "id": 21,
+          "name": "Blocks",
+          "competitorId": 79090,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "3",
+          "valuePercentage": 0.75,
+          "categoryOrder": 33,
+          "order": 9,
+          "markedTeam": 1
+        },
+        {
+          "id": 20,
+          "name": "Turnovers",
+          "competitorId": 79090,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "26",
+          "valuePercentage": 0.57,
+          "categoryOrder": 33,
+          "order": 10,
+          "markedTeam": 2
+        },
+        {
+          "id": 24,
+          "name": "Fast Break Points",
+          "competitorId": 79090,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "8",
+          "valuePercentage": 0.36,
+          "categoryOrder": 33,
+          "order": 11,
+          "markedTeam": 2
+        },
+        {
+          "id": 26,
+          "name": "Points Off Turnovers",
+          "competitorId": 79090,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "17",
+          "valuePercentage": 0.39,
+          "categoryOrder": 33,
+          "order": 12,
+          "markedTeam": 2
+        },
+        {
+          "id": 31,
+          "name": "Points In The Paint",
+          "competitorId": 79090,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "34",
+          "valuePercentage": 0.57,
+          "categoryOrder": 33,
+          "order": 13,
+          "markedTeam": 1
+        },
+        {
+          "id": 22,
+          "name": "Personal Fouls",
+          "competitorId": 79090,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "21",
+          "valuePercentage": 0.5,
+          "categoryOrder": 33,
+          "order": 14
+        },
+        {
+          "id": 32,
+          "name": "Second Chance Points",
+          "competitorId": 79090,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "9",
+          "valuePercentage": 0.53,
+          "categoryOrder": 33,
+          "order": 14,
+          "markedTeam": 1
+        },
+        {
+          "id": 34,
+          "name": "Flagrant Fouls",
+          "competitorId": 79090,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 33,
+          "order": 16
+        },
+        {
+          "id": 30,
+          "name": "Technical Fouls",
+          "competitorId": 79090,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 33,
+          "order": 34
+        },
+        {
+          "id": 5,
+          "name": "Field Goals",
+          "competitorId": 97127,
+          "categoryId": 1,
+          "categoryName": "General",
+          "isMajor": true,
+          "value": "19/63 (30.2%)",
+          "valuePercentage": 0.44,
+          "categoryOrder": 33,
+          "order": 1,
+          "markedTeam": 1
+        },
+        {
+          "id": 9,
+          "name": "3 Pointers",
+          "competitorId": 97127,
+          "categoryId": 1,
+          "categoryName": "General",
+          "isMajor": true,
+          "value": "6/28 (21.4%)",
+          "valuePercentage": 0.5,
+          "categoryOrder": 33,
+          "order": 2
+        },
+        {
+          "id": 13,
+          "name": "Free Throws",
+          "competitorId": 97127,
+          "categoryId": 1,
+          "categoryName": "General",
+          "isMajor": true,
+          "value": "16/20 (80.0%)",
+          "valuePercentage": 0.57,
+          "categoryOrder": 33,
+          "order": 3,
+          "markedTeam": 2
+        },
+        {
+          "id": 18,
+          "name": "Assists",
+          "competitorId": 97127,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "12",
+          "valuePercentage": 0.6,
+          "categoryOrder": 33,
+          "order": 4,
+          "markedTeam": 2
+        },
+        {
+          "id": 17,
+          "name": "Rebounds",
+          "competitorId": 97127,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "36",
+          "valuePercentage": 0.5,
+          "categoryOrder": 33,
+          "order": 5
+        },
+        {
+          "id": 15,
+          "name": "Off. Rebounds",
+          "competitorId": 97127,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "15",
+          "valuePercentage": 0.56,
+          "categoryOrder": 33,
+          "order": 6,
+          "markedTeam": 2
+        },
+        {
+          "id": 16,
+          "name": "Def. Rebounds",
+          "competitorId": 97127,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "21",
+          "valuePercentage": 0.47,
+          "categoryOrder": 33,
+          "order": 7,
+          "markedTeam": 1
+        },
+        {
+          "id": 19,
+          "name": "Steals",
+          "competitorId": 97127,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "14",
+          "valuePercentage": 0.61,
+          "categoryOrder": 33,
+          "order": 8,
+          "markedTeam": 2
+        },
+        {
+          "id": 21,
+          "name": "Blocks",
+          "competitorId": 97127,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "1",
+          "valuePercentage": 0.25,
+          "categoryOrder": 33,
+          "order": 9,
+          "markedTeam": 1
+        },
+        {
+          "id": 20,
+          "name": "Turnovers",
+          "competitorId": 97127,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "20",
+          "valuePercentage": 0.43,
+          "categoryOrder": 33,
+          "order": 10,
+          "markedTeam": 2
+        },
+        {
+          "id": 24,
+          "name": "Fast Break Points",
+          "competitorId": 97127,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "14",
+          "valuePercentage": 0.64,
+          "categoryOrder": 33,
+          "order": 11,
+          "markedTeam": 2
+        },
+        {
+          "id": 26,
+          "name": "Points Off Turnovers",
+          "competitorId": 97127,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "27",
+          "valuePercentage": 0.61,
+          "categoryOrder": 33,
+          "order": 12,
+          "markedTeam": 2
+        },
+        {
+          "id": 31,
+          "name": "Points In The Paint",
+          "competitorId": 97127,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "26",
+          "valuePercentage": 0.43,
+          "categoryOrder": 33,
+          "order": 13,
+          "markedTeam": 1
+        },
+        {
+          "id": 22,
+          "name": "Personal Fouls",
+          "competitorId": 97127,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "21",
+          "valuePercentage": 0.5,
+          "categoryOrder": 33,
+          "order": 14
+        },
+        {
+          "id": 32,
+          "name": "Second Chance Points",
+          "competitorId": 97127,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "8",
+          "valuePercentage": 0.47,
+          "categoryOrder": 33,
+          "order": 14,
+          "markedTeam": 1
+        },
+        {
+          "id": 34,
+          "name": "Flagrant Fouls",
+          "competitorId": 97127,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 33,
+          "order": 16
+        },
+        {
+          "id": 30,
+          "name": "Technical Fouls",
+          "competitorId": 97127,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 33,
+          "order": 34
         }
-      },
-      "away_competitor": {
-        "id": 97127,
-        "name": "University at Albany (W)",
-        "record": null
-      },
-      "standings": null,
-      "form": null,
-      "last_lineups": {
+      ],
+      "lineups": {
         "home": [
           {
             "name": "Kylie Diaz",
@@ -255,13 +643,309 @@
           }
         ]
       },
+      "members": [
+        {
+          "competitorId": 79090,
+          "id": 80960393,
+          "name": "Kylie Diaz",
+          "shortName": "Diaz",
+          "jerseyNumber": 40,
+          "jerseyNumStr": "40",
+          "nameForURL": "kylie-diaz"
+        },
+        {
+          "competitorId": 79090,
+          "id": 80960402,
+          "name": "Kayla Solomon",
+          "shortName": "Solomon",
+          "jerseyNumber": 3,
+          "jerseyNumStr": "3",
+          "nameForURL": "kayla-solomon"
+        },
+        {
+          "competitorId": 79090,
+          "id": 80960406,
+          "name": "Nia Chima",
+          "shortName": "Chima",
+          "jerseyNumber": 21,
+          "jerseyNumStr": "21",
+          "nameForURL": "nia-chima"
+        },
+        {
+          "competitorId": 79090,
+          "id": 80960410,
+          "name": "Maddie Rice",
+          "shortName": "Rice",
+          "jerseyNumber": 12,
+          "jerseyNumStr": "12",
+          "nameForURL": "maddie-rice"
+        },
+        {
+          "competitorId": 79090,
+          "id": 80960425,
+          "name": "Milena Lund",
+          "shortName": "Lund",
+          "jerseyNumber": 2,
+          "jerseyNumStr": "2",
+          "nameForURL": "milena-lund"
+        },
+        {
+          "competitorId": 79090,
+          "id": 80960396,
+          "name": "Emina Kameric",
+          "shortName": "Kameric",
+          "jerseyNumber": 6,
+          "jerseyNumStr": "6",
+          "nameForURL": "emina-kameric"
+        },
+        {
+          "competitorId": 79090,
+          "id": 80960398,
+          "name": "Adna Halilbasic",
+          "shortName": "Halilbasic",
+          "jerseyNumber": 10,
+          "jerseyNumStr": "10",
+          "nameForURL": "adna-halilbasic"
+        },
+        {
+          "competitorId": 79090,
+          "id": 80960400,
+          "name": "Carla Subirats",
+          "shortName": "Subirats",
+          "jerseyNumber": 7,
+          "jerseyNumStr": "7",
+          "nameForURL": "carla-subirats"
+        },
+        {
+          "competitorId": 79090,
+          "id": 80960404,
+          "name": "Gwen Marcotte",
+          "shortName": "Marcotte",
+          "jerseyNumber": 23,
+          "jerseyNumStr": "23",
+          "nameForURL": "gwen-marcotte"
+        },
+        {
+          "competitorId": 79090,
+          "id": 80960408,
+          "name": "Hedda Hakanson",
+          "shortName": "Hakanson",
+          "jerseyNumber": 9,
+          "jerseyNumStr": "9",
+          "nameForURL": "hedda-hakanson"
+        },
+        {
+          "competitorId": 79090,
+          "id": 80960412,
+          "name": "Izabella Asp",
+          "shortName": "Asp",
+          "jerseyNumber": 19,
+          "jerseyNumStr": "19",
+          "nameForURL": "izabella-asp"
+        },
+        {
+          "competitorId": 79090,
+          "id": 80960414,
+          "name": "Klimentina Modeva",
+          "shortName": "Modeva",
+          "jerseyNumber": 13,
+          "jerseyNumStr": "13",
+          "nameForURL": "klimentina-modeva"
+        },
+        {
+          "competitorId": 79090,
+          "id": 80960416,
+          "name": "Yazmin Edwards",
+          "shortName": "Edwards",
+          "jerseyNumber": 5,
+          "jerseyNumStr": "5",
+          "nameForURL": "yazmin-edwards"
+        },
+        {
+          "competitorId": 79090,
+          "id": 80960420,
+          "name": "Achol Agok",
+          "shortName": "Agok",
+          "jerseyNumber": 22,
+          "jerseyNumStr": "22",
+          "nameForURL": "achol-agok"
+        },
+        {
+          "competitorId": 79090,
+          "id": 80960422,
+          "name": "Tyanna Medina",
+          "shortName": "Medina",
+          "jerseyNumber": 11,
+          "jerseyNumStr": "11",
+          "nameForURL": "tyanna-medina"
+        },
+        {
+          "competitorId": 97127,
+          "id": 80965364,
+          "name": "Madison Roman",
+          "shortName": "Roman",
+          "jerseyNumber": 0,
+          "jerseyNumStr": "0",
+          "nameForURL": "madison-roman"
+        },
+        {
+          "competitorId": 97127,
+          "id": 80965380,
+          "name": "Shyla Montgomery",
+          "shortName": "Montgomery",
+          "jerseyNumber": 3,
+          "jerseyNumStr": "3",
+          "nameForURL": "shyla-montgomery"
+        },
+        {
+          "competitorId": 97127,
+          "id": 80965388,
+          "name": "Lara Langermann",
+          "shortName": "Langermann",
+          "jerseyNumber": 55,
+          "jerseyNumStr": "55",
+          "nameForURL": "lara-langermann"
+        },
+        {
+          "competitorId": 97127,
+          "id": 80965406,
+          "name": "Alexia Bujold",
+          "shortName": "Bujold",
+          "jerseyNumber": 9,
+          "jerseyNumStr": "9",
+          "nameForURL": "alexia-bujold"
+        },
+        {
+          "competitorId": 97127,
+          "id": 80965410,
+          "name": "Daria Shishkina",
+          "shortName": "Shishkina",
+          "jerseyNumber": 2,
+          "jerseyNumStr": "2",
+          "nameForURL": "daria-shishkina"
+        },
+        {
+          "competitorId": 97127,
+          "id": 80965368,
+          "name": "Cadence Johnson",
+          "shortName": "Johnson",
+          "jerseyNumber": 21,
+          "jerseyNumStr": "21",
+          "nameForURL": "cadence-johnson"
+        },
+        {
+          "competitorId": 97127,
+          "id": 80965372,
+          "name": "Kohen Marshall",
+          "shortName": "Marshall",
+          "jerseyNumber": 10,
+          "jerseyNumStr": "10",
+          "nameForURL": "kohen-marshall"
+        },
+        {
+          "competitorId": 97127,
+          "id": 80965376,
+          "name": "Emma Zuccon",
+          "shortName": "Zuccon",
+          "jerseyNumber": 46,
+          "jerseyNumStr": "46",
+          "nameForURL": "emma-zuccon"
+        },
+        {
+          "competitorId": 97127,
+          "id": 80965384,
+          "name": "Noa López Tallón",
+          "shortName": "Tallón",
+          "jerseyNumber": 15,
+          "jerseyNumStr": "15",
+          "nameForURL": "noa-lopez-tallon"
+        },
+        {
+          "competitorId": 97127,
+          "id": 80965392,
+          "name": "Sabela Carro",
+          "shortName": "Carro",
+          "jerseyNumber": 14,
+          "jerseyNumStr": "14",
+          "nameForURL": "sabela-carro"
+        },
+        {
+          "competitorId": 97127,
+          "id": 80965396,
+          "name": "Sofia Caraus",
+          "shortName": "Caraus",
+          "jerseyNumber": 12,
+          "jerseyNumStr": "12",
+          "nameForURL": "sofia-caraus"
+        },
+        {
+          "competitorId": 97127,
+          "id": 80965400,
+          "name": "Francesca McLain",
+          "shortName": "McLain",
+          "jerseyNumber": 7,
+          "jerseyNumStr": "7",
+          "nameForURL": "francesca-mclain"
+        },
+        {
+          "competitorId": 97127,
+          "id": 80965404,
+          "name": "Abriyah Cunningham",
+          "shortName": "Cunningham",
+          "jerseyNumber": 24,
+          "jerseyNumStr": "24",
+          "nameForURL": "abriyah-cunningham"
+        },
+        {
+          "competitorId": 97127,
+          "id": 80965413,
+          "name": "Jenava Egan",
+          "shortName": "Egan",
+          "jerseyNumber": 23,
+          "jerseyNumStr": "23",
+          "nameForURL": "jenava-egan"
+        },
+        {
+          "competitorId": 79090,
+          "id": 80960331,
+          "name": "Brianna Finch",
+          "shortName": "Finch",
+          "jerseyNumber": -1,
+          "nameForURL": "brianna-finch"
+        },
+        {
+          "competitorId": 97127,
+          "id": 80963356,
+          "name": "Kelly Morrone",
+          "shortName": "Morrone",
+          "jerseyNumber": -1,
+          "nameForURL": "kelly-morrone"
+        }
+      ],
+      "home_competitor": {
+        "id": 79090,
+        "name": "UMass Lowell (W)",
+        "record": {
+          "loses": 7,
+          "wins": 8
+        }
+      },
+      "away_competitor": {
+        "id": 97127,
+        "name": "University at Albany (W)",
+        "record": null
+      },
+      "standings": null,
+      "form": null,
+      "last_lineups": null,
       "venue": {
         "id": 0,
         "name": "Kennedy Family Athletic Complex",
-        "shortName": "kennedy-family-athletic-complex"
+        "shortName": "kennedy-family-athletic-complex",
+        "attendance": 1104
       },
-      "has_stats": false,
-      "has_lineups": false
+      "has_stats": true,
+      "has_lineups": true
     }
   }
 }

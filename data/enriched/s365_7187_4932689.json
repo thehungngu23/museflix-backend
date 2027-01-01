@@ -9,39 +9,51 @@
       "game_id": 4932689,
       "competition_id": 7187,
       "competition": "International, World Championship U20",
-      "status": "Scheduled",
+      "status": "Just Ended",
       "scores": {
-        "home": -1.0,
-        "away": -1.0,
+        "home": 1.0,
+        "away": 5.0,
         "stages": [
           {
             "id": 40,
             "name": "1st Period",
             "shortName": "P1",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 1.0,
+            "awayCompetitorScore": 3.0,
+            "isEnded": true
           },
           {
             "id": 42,
             "name": "2nd Period",
             "shortName": "P2",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 0.0,
+            "awayCompetitorScore": 1.0,
+            "isEnded": true
           },
           {
             "id": 44,
             "name": "3rd Period",
             "shortName": "P3",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 0.0,
+            "awayCompetitorScore": 1.0,
+            "isEnded": true
+          },
+          {
+            "id": 47,
+            "name": "Shootout",
+            "shortName": "SO",
+            "homeCompetitorScore": 0.0,
+            "awayCompetitorScore": 0.0,
+            "isEnded": true
           },
           {
             "id": 48,
             "name": "Score",
             "shortName": "Score",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0,
-            "isCurrent": true
+            "homeCompetitorScore": 1.0,
+            "awayCompetitorScore": 5.0,
+            "isCurrent": true,
+            "isEnded": true
           }
         ]
       },
@@ -126,7 +138,7 @@
             "pos": 2,
             "team": "USA U20",
             "teamId": 46529,
-            "played": 2,
+            "played": 3,
             "won": 2,
             "drawn": 0,
             "lost": 0,
@@ -137,7 +149,7 @@
             "pos": 3,
             "team": "Sweden U20",
             "teamId": 26455,
-            "played": 2,
+            "played": 3,
             "won": 1,
             "drawn": 0,
             "lost": 1,
@@ -226,6 +238,11 @@
       "form": {
         "home": [
           {
+            "result": "L",
+            "opponent": "Canada U20",
+            "score": "1 - 5"
+          },
+          {
             "result": "W",
             "opponent": "Switzerland U20",
             "score": "1 - 4"
@@ -242,6 +259,11 @@
           }
         ],
         "away": [
+          {
+            "result": "W",
+            "opponent": "Czechia U20",
+            "score": "1 - 5"
+          },
           {
             "result": "W",
             "opponent": "Norway U20",

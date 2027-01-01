@@ -9,55 +9,482 @@
       "game_id": 4856002,
       "competition_id": 7630,
       "competition": "USA, NCAA Basketball",
-      "status": "Scheduled",
+      "status": "Final",
       "scores": {
-        "home": -1.0,
-        "away": -1.0,
+        "home": 99.0,
+        "away": 67.0,
         "stages": [
           {
             "id": 17,
             "name": "1st Half",
             "shortName": "1st",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 49.0,
+            "awayCompetitorScore": 38.0,
+            "isEnded": true
           },
           {
             "id": 19,
             "name": "2nd Half",
             "shortName": "2nd",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 50.0,
+            "awayCompetitorScore": 29.0,
+            "isEnded": true
           },
           {
             "id": 22,
             "name": "Current Score",
             "shortName": "Score",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0,
-            "isCurrent": true
+            "homeCompetitorScore": 99.0,
+            "awayCompetitorScore": 67.0,
+            "isCurrent": true,
+            "isEnded": true
           }
         ]
       },
-      "statistics": [],
-      "lineups": {},
-      "members": [],
-      "home_competitor": {
-        "id": 1653,
-        "name": "San Diego State",
-        "record": {
-          "loses": 3,
-          "wins": 10
+      "statistics": [
+        {
+          "id": 5,
+          "name": "Field Goals",
+          "competitorId": 1653,
+          "categoryId": 1,
+          "categoryName": "General",
+          "isMajor": true,
+          "value": "29/60 (48.3%)",
+          "valuePercentage": 0.56,
+          "categoryOrder": 33,
+          "order": 1,
+          "markedTeam": 1
+        },
+        {
+          "id": 9,
+          "name": "3 Pointers",
+          "competitorId": 1653,
+          "categoryId": 1,
+          "categoryName": "General",
+          "isMajor": true,
+          "value": "9/24 (37.5%)",
+          "valuePercentage": 0.65,
+          "categoryOrder": 33,
+          "order": 2,
+          "markedTeam": 1
+        },
+        {
+          "id": 13,
+          "name": "Free Throws",
+          "competitorId": 1653,
+          "categoryId": 1,
+          "categoryName": "General",
+          "isMajor": true,
+          "value": "32/36 (88.9%)",
+          "valuePercentage": 0.54,
+          "categoryOrder": 33,
+          "order": 3,
+          "markedTeam": 1
+        },
+        {
+          "id": 18,
+          "name": "Assists",
+          "competitorId": 1653,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "17",
+          "valuePercentage": 0.77,
+          "categoryOrder": 33,
+          "order": 4,
+          "markedTeam": 1
+        },
+        {
+          "id": 17,
+          "name": "Rebounds",
+          "competitorId": 1653,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "45",
+          "valuePercentage": 0.68,
+          "categoryOrder": 33,
+          "order": 5,
+          "markedTeam": 1
+        },
+        {
+          "id": 15,
+          "name": "Off. Rebounds",
+          "competitorId": 1653,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "13",
+          "valuePercentage": 0.81,
+          "categoryOrder": 33,
+          "order": 6,
+          "markedTeam": 1
+        },
+        {
+          "id": 16,
+          "name": "Def. Rebounds",
+          "competitorId": 1653,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "32",
+          "valuePercentage": 0.64,
+          "categoryOrder": 33,
+          "order": 7,
+          "markedTeam": 1
+        },
+        {
+          "id": 19,
+          "name": "Steals",
+          "competitorId": 1653,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "3",
+          "valuePercentage": 0.5,
+          "categoryOrder": 33,
+          "order": 8
+        },
+        {
+          "id": 21,
+          "name": "Blocks",
+          "competitorId": 1653,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "3",
+          "valuePercentage": 0.6,
+          "categoryOrder": 33,
+          "order": 9,
+          "markedTeam": 1
+        },
+        {
+          "id": 20,
+          "name": "Turnovers",
+          "competitorId": 1653,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "7",
+          "valuePercentage": 0.41,
+          "categoryOrder": 33,
+          "order": 10,
+          "markedTeam": 1
+        },
+        {
+          "id": 24,
+          "name": "Fast Break Points",
+          "competitorId": 1653,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "16",
+          "valuePercentage": 0.73,
+          "categoryOrder": 33,
+          "order": 11,
+          "markedTeam": 1
+        },
+        {
+          "id": 26,
+          "name": "Points Off Turnovers",
+          "competitorId": 1653,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "15",
+          "valuePercentage": 0.68,
+          "categoryOrder": 33,
+          "order": 12,
+          "markedTeam": 1
+        },
+        {
+          "id": 31,
+          "name": "Points In The Paint",
+          "competitorId": 1653,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "34",
+          "valuePercentage": 0.68,
+          "categoryOrder": 33,
+          "order": 13,
+          "markedTeam": 1
+        },
+        {
+          "id": 22,
+          "name": "Personal Fouls",
+          "competitorId": 1653,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "21",
+          "valuePercentage": 0.43,
+          "categoryOrder": 33,
+          "order": 14,
+          "markedTeam": 1
+        },
+        {
+          "id": 32,
+          "name": "Second Chance Points",
+          "competitorId": 1653,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "19",
+          "valuePercentage": 0.76,
+          "categoryOrder": 33,
+          "order": 14,
+          "markedTeam": 1
+        },
+        {
+          "id": 33,
+          "name": "Biggest Lead",
+          "competitorId": 1653,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "33",
+          "valuePercentage": 0.87,
+          "categoryOrder": 33,
+          "order": 15,
+          "markedTeam": 1
+        },
+        {
+          "id": 34,
+          "name": "Flagrant Fouls",
+          "competitorId": 1653,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 33,
+          "order": 16
+        },
+        {
+          "id": 30,
+          "name": "Technical Fouls",
+          "competitorId": 1653,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "1",
+          "valuePercentage": 1.0,
+          "categoryOrder": 33,
+          "order": 34,
+          "markedTeam": 2
+        },
+        {
+          "id": 5,
+          "name": "Field Goals",
+          "competitorId": 46165,
+          "categoryId": 1,
+          "categoryName": "General",
+          "isMajor": true,
+          "value": "20/53 (37.7%)",
+          "valuePercentage": 0.44,
+          "categoryOrder": 33,
+          "order": 1,
+          "markedTeam": 1
+        },
+        {
+          "id": 9,
+          "name": "3 Pointers",
+          "competitorId": 46165,
+          "categoryId": 1,
+          "categoryName": "General",
+          "isMajor": true,
+          "value": "4/20 (20.0%)",
+          "valuePercentage": 0.35,
+          "categoryOrder": 33,
+          "order": 2,
+          "markedTeam": 1
+        },
+        {
+          "id": 13,
+          "name": "Free Throws",
+          "competitorId": 46165,
+          "categoryId": 1,
+          "categoryName": "General",
+          "isMajor": true,
+          "value": "23/30 (76.7%)",
+          "valuePercentage": 0.46,
+          "categoryOrder": 33,
+          "order": 3,
+          "markedTeam": 1
+        },
+        {
+          "id": 18,
+          "name": "Assists",
+          "competitorId": 46165,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "5",
+          "valuePercentage": 0.23,
+          "categoryOrder": 33,
+          "order": 4,
+          "markedTeam": 1
+        },
+        {
+          "id": 17,
+          "name": "Rebounds",
+          "competitorId": 46165,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "21",
+          "valuePercentage": 0.32,
+          "categoryOrder": 33,
+          "order": 5,
+          "markedTeam": 1
+        },
+        {
+          "id": 15,
+          "name": "Off. Rebounds",
+          "competitorId": 46165,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "3",
+          "valuePercentage": 0.19,
+          "categoryOrder": 33,
+          "order": 6,
+          "markedTeam": 1
+        },
+        {
+          "id": 16,
+          "name": "Def. Rebounds",
+          "competitorId": 46165,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "18",
+          "valuePercentage": 0.36,
+          "categoryOrder": 33,
+          "order": 7,
+          "markedTeam": 1
+        },
+        {
+          "id": 19,
+          "name": "Steals",
+          "competitorId": 46165,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "3",
+          "valuePercentage": 0.5,
+          "categoryOrder": 33,
+          "order": 8
+        },
+        {
+          "id": 21,
+          "name": "Blocks",
+          "competitorId": 46165,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "2",
+          "valuePercentage": 0.4,
+          "categoryOrder": 33,
+          "order": 9,
+          "markedTeam": 1
+        },
+        {
+          "id": 20,
+          "name": "Turnovers",
+          "competitorId": 46165,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "10",
+          "valuePercentage": 0.59,
+          "categoryOrder": 33,
+          "order": 10,
+          "markedTeam": 1
+        },
+        {
+          "id": 24,
+          "name": "Fast Break Points",
+          "competitorId": 46165,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "6",
+          "valuePercentage": 0.27,
+          "categoryOrder": 33,
+          "order": 11,
+          "markedTeam": 1
+        },
+        {
+          "id": 26,
+          "name": "Points Off Turnovers",
+          "competitorId": 46165,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "7",
+          "valuePercentage": 0.32,
+          "categoryOrder": 33,
+          "order": 12,
+          "markedTeam": 1
+        },
+        {
+          "id": 31,
+          "name": "Points In The Paint",
+          "competitorId": 46165,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "16",
+          "valuePercentage": 0.32,
+          "categoryOrder": 33,
+          "order": 13,
+          "markedTeam": 1
+        },
+        {
+          "id": 22,
+          "name": "Personal Fouls",
+          "competitorId": 46165,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "28",
+          "valuePercentage": 0.57,
+          "categoryOrder": 33,
+          "order": 14,
+          "markedTeam": 1
+        },
+        {
+          "id": 32,
+          "name": "Second Chance Points",
+          "competitorId": 46165,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "6",
+          "valuePercentage": 0.24,
+          "categoryOrder": 33,
+          "order": 14,
+          "markedTeam": 1
+        },
+        {
+          "id": 33,
+          "name": "Biggest Lead",
+          "competitorId": 46165,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "5",
+          "valuePercentage": 0.13,
+          "categoryOrder": 33,
+          "order": 15,
+          "markedTeam": 1
+        },
+        {
+          "id": 34,
+          "name": "Flagrant Fouls",
+          "competitorId": 46165,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 33,
+          "order": 16
+        },
+        {
+          "id": 30,
+          "name": "Technical Fouls",
+          "competitorId": 46165,
+          "categoryId": 1,
+          "categoryName": "General",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 33,
+          "order": 34,
+          "markedTeam": 2
         }
-      },
-      "away_competitor": {
-        "id": 46165,
-        "name": "Life Pacific",
-        "record": null
-      },
-      "standings": null,
-      "form": null,
-      "last_lineups": {
+      ],
+      "lineups": {
         "home": [
+          {
+            "name": "Luka Skorić",
+            "jerseyNumber": 7,
+            "starter": true,
+            "competitorId": 1653
+          },
           {
             "name": "Latrell Davis",
             "jerseyNumber": 5,
@@ -67,12 +494,6 @@
           {
             "name": "Isaiah Sy",
             "jerseyNumber": 13,
-            "starter": true,
-            "competitorId": 1653
-          },
-          {
-            "name": "Tae Simmons",
-            "jerseyNumber": 8,
             "starter": true,
             "competitorId": 1653
           },
@@ -91,12 +512,6 @@
           {
             "name": "Cooper Cornelius",
             "jerseyNumber": 10,
-            "starter": false,
-            "competitorId": 1653
-          },
-          {
-            "name": "Luka Skorić",
-            "jerseyNumber": 7,
             "starter": false,
             "competitorId": 1653
           },
@@ -121,6 +536,12 @@
           {
             "name": "Nick Anderson",
             "jerseyNumber": 23,
+            "starter": false,
+            "competitorId": 1653
+          },
+          {
+            "name": "Tae Simmons",
+            "jerseyNumber": 8,
             "starter": false,
             "competitorId": 1653
           },
@@ -157,115 +578,67 @@
         ],
         "away": [
           {
-            "name": "Ayden Hamilton",
-            "jerseyNumber": 4,
-            "starter": true,
-            "competitorId": 46165
-          },
-          {
-            "name": "Josh Hardeman",
-            "jerseyNumber": 21,
-            "starter": true,
-            "competitorId": 46165
-          },
-          {
             "name": "Xerian Anderson",
             "jerseyNumber": 23,
             "starter": true,
             "competitorId": 46165
           },
           {
-            "name": "Joby Barnes",
+            "name": "Tylon Williams",
             "jerseyNumber": 3,
             "starter": true,
             "competitorId": 46165
           },
           {
-            "name": "Kyjuan Cannady",
-            "jerseyNumber": 0,
+            "name": "Ryan Wheeler",
+            "jerseyNumber": 25,
             "starter": true,
             "competitorId": 46165
           },
           {
-            "name": "Braxton Williams",
-            "jerseyNumber": 25,
-            "starter": false,
-            "competitorId": 46165
-          },
-          {
-            "name": "Jayceon Smith",
-            "jerseyNumber": 6,
-            "starter": false,
-            "competitorId": 46165
-          },
-          {
-            "name": "Lenox Lavallee",
-            "jerseyNumber": 8,
-            "starter": false,
-            "competitorId": 46165
-          },
-          {
-            "name": "Jordan Dollar",
-            "jerseyNumber": 10,
-            "starter": false,
-            "competitorId": 46165
-          },
-          {
-            "name": "Desmond Every",
-            "jerseyNumber": 1,
-            "starter": false,
-            "competitorId": 46165
-          },
-          {
-            "name": "Jacob McKinn",
-            "jerseyNumber": 13,
-            "starter": false,
-            "competitorId": 46165
-          },
-          {
             "name": "Zach Murphy",
-            "jerseyNumber": 0,
-            "starter": false,
+            "jerseyNumber": 8,
+            "starter": true,
             "competitorId": 46165
           },
           {
-            "name": "Jet Pokossy",
-            "jerseyNumber": 12,
-            "starter": false,
+            "name": "Joaquim ArauzMoore",
+            "jerseyNumber": 10,
+            "starter": true,
             "competitorId": 46165
           },
           {
-            "name": "Drew Brown",
-            "jerseyNumber": 11,
-            "starter": false,
-            "competitorId": 46165
-          },
-          {
-            "name": "Ja'Von Maxwell",
-            "jerseyNumber": 15,
-            "starter": false,
-            "competitorId": 46165
-          },
-          {
-            "name": "Joshua Brown",
-            "jerseyNumber": 0,
-            "starter": false,
-            "competitorId": 46165
-          },
-          {
-            "name": "Aaron Hernandez",
+            "name": "Brian Wallace",
             "jerseyNumber": 5,
             "starter": false,
             "competitorId": 46165
           },
           {
-            "name": "Albert Matute",
+            "name": "Kesean Bazile",
             "jerseyNumber": 22,
             "starter": false,
             "competitorId": 46165
           },
           {
-            "name": "Mac West",
+            "name": "Austin Johnson",
+            "jerseyNumber": 11,
+            "starter": false,
+            "competitorId": 46165
+          },
+          {
+            "name": "Devonaire Curtis",
+            "jerseyNumber": 15,
+            "starter": false,
+            "competitorId": 46165
+          },
+          {
+            "name": "Jamyl Hariri",
+            "jerseyNumber": 6,
+            "starter": false,
+            "competitorId": 46165
+          },
+          {
+            "name": "Junior Kouakou",
             "jerseyNumber": 20,
             "starter": false,
             "competitorId": 46165
@@ -275,18 +648,365 @@
             "jerseyNumber": 0,
             "starter": false,
             "competitorId": 46165
+          },
+          {
+            "name": "Noah Layne",
+            "jerseyNumber": 1,
+            "starter": false,
+            "competitorId": 46165
+          },
+          {
+            "name": "Mikah Gardner",
+            "jerseyNumber": 13,
+            "starter": false,
+            "competitorId": 46165
+          },
+          {
+            "name": "Hayato Hasegawa",
+            "jerseyNumber": 4,
+            "starter": false,
+            "competitorId": 46165
           }
         ]
       },
+      "members": [
+        {
+          "competitorId": 1653,
+          "id": 81221470,
+          "name": "Luka Skorić",
+          "shortName": "Skorić",
+          "jerseyNumber": 7,
+          "jerseyNumStr": "7",
+          "nameForURL": "luka-skoric"
+        },
+        {
+          "competitorId": 1653,
+          "id": 77013842,
+          "athleteId": 226676,
+          "name": "Latrell Davis",
+          "shortName": "L. Davis",
+          "jerseyNumber": 5,
+          "jerseyNumStr": "5",
+          "nameForURL": "latrell-davis",
+          "imageVersion": 3,
+          "createdAt": "2025-02-15T03:03:37.827Z"
+        },
+        {
+          "competitorId": 1653,
+          "id": 77500940,
+          "name": "Isaiah Sy",
+          "shortName": "Sy",
+          "jerseyNumber": 13,
+          "jerseyNumStr": "13",
+          "nameForURL": "isaiah-sy"
+        },
+        {
+          "competitorId": 1653,
+          "id": 81221499,
+          "name": "Bear Cherry",
+          "shortName": "Cherry",
+          "jerseyNumber": 45,
+          "jerseyNumStr": "45",
+          "nameForURL": "bear-cherry"
+        },
+        {
+          "competitorId": 1653,
+          "id": 78108910,
+          "name": "Chance Gladden",
+          "shortName": "Gladden",
+          "jerseyNumber": 2,
+          "jerseyNumStr": "2",
+          "nameForURL": "chance-gladden"
+        },
+        {
+          "competitorId": 1653,
+          "id": 81221464,
+          "name": "Cooper Cornelius",
+          "shortName": "Cornelius",
+          "jerseyNumber": 10,
+          "jerseyNumStr": "10",
+          "nameForURL": "cooper-cornelius"
+        },
+        {
+          "competitorId": 1653,
+          "id": 76769376,
+          "athleteId": 193266,
+          "name": "Thokbor Majak",
+          "shortName": "T. Majak",
+          "jerseyNumber": 33,
+          "jerseyNumStr": "33",
+          "nameForURL": "thokbor-majak",
+          "imageVersion": 7,
+          "createdAt": "2024-11-07T03:06:58.377Z"
+        },
+        {
+          "competitorId": 1653,
+          "id": 81221476,
+          "name": "Luca Vincini",
+          "shortName": "Vincini",
+          "jerseyNumber": 18,
+          "jerseyNumStr": "18",
+          "nameForURL": "luca-vincini"
+        },
+        {
+          "competitorId": 1653,
+          "id": 81221481,
+          "name": "Jel Malek",
+          "shortName": "Malek",
+          "jerseyNumber": 24,
+          "jerseyNumStr": "24",
+          "nameForURL": "jel-malek"
+        },
+        {
+          "competitorId": 1653,
+          "id": 81221488,
+          "name": "Nick Anderson",
+          "shortName": "Anderson",
+          "jerseyNumber": 23,
+          "jerseyNumStr": "23",
+          "nameForURL": "nick-anderson"
+        },
+        {
+          "competitorId": 1653,
+          "id": 77564831,
+          "athleteId": 226675,
+          "name": "Tae Simmons",
+          "shortName": "T. Simmons",
+          "jerseyNumber": 8,
+          "jerseyNumStr": "8",
+          "nameForURL": "tae-simmons",
+          "imageVersion": 3,
+          "createdAt": "2025-11-05T03:06:12.46Z"
+        },
+        {
+          "competitorId": 1653,
+          "id": 81221494,
+          "name": "Zach White",
+          "shortName": "White",
+          "jerseyNumber": 4,
+          "jerseyNumStr": "4",
+          "nameForURL": "zach-white"
+        },
+        {
+          "competitorId": 1653,
+          "id": 76943741,
+          "athleteId": 196056,
+          "name": "Ray Gonzales",
+          "shortName": "R. Gonzales",
+          "jerseyNumber": 9,
+          "jerseyNumStr": "9",
+          "nameForURL": "ray-gonzales",
+          "imageVersion": 3,
+          "createdAt": "2025-01-15T04:12:25.343Z"
+        },
+        {
+          "competitorId": 1653,
+          "id": 77564832,
+          "athleteId": 226674,
+          "name": "Elzie Harrington",
+          "shortName": "E. Harrington",
+          "jerseyNumber": 3,
+          "jerseyNumStr": "3",
+          "nameForURL": "elzie-harrington",
+          "imageVersion": 3,
+          "createdAt": "2025-11-05T03:06:12.537Z"
+        },
+        {
+          "competitorId": 1653,
+          "id": 81221506,
+          "name": "Samson Mashebinu",
+          "shortName": "Mashebinu",
+          "jerseyNumber": 6,
+          "jerseyNumStr": "6",
+          "nameForURL": "samson-mashebinu"
+        },
+        {
+          "competitorId": 1653,
+          "id": 81221508,
+          "name": "David Torresani",
+          "shortName": "Torresani",
+          "jerseyNumber": 0,
+          "jerseyNumStr": "0",
+          "nameForURL": "david-torresani"
+        },
+        {
+          "competitorId": 46165,
+          "id": 85860625,
+          "name": "Xerian Anderson",
+          "shortName": "Anderson",
+          "jerseyNumber": 23,
+          "jerseyNumStr": "23",
+          "nameForURL": "xerian-anderson"
+        },
+        {
+          "competitorId": 46165,
+          "id": 85860710,
+          "name": "Tylon Williams",
+          "shortName": "Williams",
+          "jerseyNumber": 3,
+          "jerseyNumStr": "3",
+          "nameForURL": "tylon-williams"
+        },
+        {
+          "competitorId": 46165,
+          "id": 85868360,
+          "name": "Ryan Wheeler",
+          "shortName": "Wheeler",
+          "jerseyNumber": 25,
+          "jerseyNumStr": "25",
+          "nameForURL": "ryan-wheeler"
+        },
+        {
+          "competitorId": 46165,
+          "id": 85860740,
+          "name": "Zach Murphy",
+          "shortName": "Murphy",
+          "jerseyNumber": 8,
+          "jerseyNumStr": "8",
+          "nameForURL": "zach-murphy"
+        },
+        {
+          "competitorId": 46165,
+          "id": 85860761,
+          "name": "Joaquim ArauzMoore",
+          "shortName": "ArauzMoore",
+          "jerseyNumber": 10,
+          "jerseyNumStr": "10",
+          "nameForURL": "joaquim-arauzmoore"
+        },
+        {
+          "competitorId": 46165,
+          "id": 85860617,
+          "name": "Brian Wallace",
+          "shortName": "Wallace",
+          "jerseyNumber": 5,
+          "jerseyNumStr": "5",
+          "nameForURL": "brian-wallace"
+        },
+        {
+          "competitorId": 46165,
+          "id": 85860631,
+          "name": "Kesean Bazile",
+          "shortName": "Bazile",
+          "jerseyNumber": 22,
+          "jerseyNumStr": "22",
+          "nameForURL": "kesean-bazile"
+        },
+        {
+          "competitorId": 46165,
+          "id": 85860657,
+          "name": "Austin Johnson",
+          "shortName": "Johnson",
+          "jerseyNumber": 11,
+          "jerseyNumStr": "11",
+          "nameForURL": "austin-johnson"
+        },
+        {
+          "competitorId": 46165,
+          "id": 85860669,
+          "name": "Devonaire Curtis",
+          "shortName": "Curtis",
+          "jerseyNumber": 15,
+          "jerseyNumStr": "15",
+          "nameForURL": "devonaire-curtis"
+        },
+        {
+          "competitorId": 46165,
+          "id": 85860678,
+          "name": "Jamyl Hariri",
+          "shortName": "Hariri",
+          "jerseyNumber": 6,
+          "jerseyNumStr": "6",
+          "nameForURL": "jamyl-hariri"
+        },
+        {
+          "competitorId": 46165,
+          "id": 85860694,
+          "name": "Junior Kouakou",
+          "shortName": "Kouakou",
+          "jerseyNumber": 20,
+          "jerseyNumStr": "20",
+          "nameForURL": "junior-kouakou"
+        },
+        {
+          "competitorId": 46165,
+          "id": 85860702,
+          "name": "Dylan Cabs",
+          "shortName": "Cabs",
+          "jerseyNumber": 0,
+          "jerseyNumStr": "0",
+          "nameForURL": "dylan-cabs"
+        },
+        {
+          "competitorId": 46165,
+          "id": 85860722,
+          "name": "Noah Layne",
+          "shortName": "Layne",
+          "jerseyNumber": 1,
+          "jerseyNumStr": "1",
+          "nameForURL": "noah-layne"
+        },
+        {
+          "competitorId": 46165,
+          "id": 85860768,
+          "name": "Mikah Gardner",
+          "shortName": "Gardner",
+          "jerseyNumber": 13,
+          "jerseyNumStr": "13",
+          "nameForURL": "mikah-gardner"
+        },
+        {
+          "competitorId": 46165,
+          "id": 85860774,
+          "name": "Hayato Hasegawa",
+          "shortName": "Hasegawa",
+          "jerseyNumber": 4,
+          "jerseyNumStr": "4",
+          "nameForURL": "hayato-hasegawa"
+        },
+        {
+          "competitorId": 1653,
+          "id": 81190881,
+          "name": "Brian Dutcher",
+          "shortName": "Dutcher",
+          "jerseyNumber": -1,
+          "nameForURL": "brian-dutcher"
+        },
+        {
+          "competitorId": 46165,
+          "id": 85860786,
+          "name": "Evan Jenkins",
+          "shortName": "Jenkins",
+          "jerseyNumber": -1,
+          "nameForURL": "evan-jenkins"
+        }
+      ],
+      "home_competitor": {
+        "id": 1653,
+        "name": "San Diego State",
+        "record": {
+          "loses": 3,
+          "wins": 11
+        }
+      },
+      "away_competitor": {
+        "id": 46165,
+        "name": "Life Pacific",
+        "record": null
+      },
+      "standings": null,
+      "form": null,
+      "last_lineups": null,
       "venue": {
         "id": 3769,
         "name": "Viejas Arena",
         "shortName": "viejas-arena",
         "capacity": 12414,
+        "attendance": 9236,
         "googlePlaceId": "ChIJASLBHoFW2YAR0YRjYwGJi04"
       },
-      "has_stats": false,
-      "has_lineups": false
+      "has_stats": true,
+      "has_lineups": true
     }
   }
 }

@@ -9,10 +9,10 @@
       "game_id": 4851800,
       "competition_id": 5623,
       "competition": "USA, NBA G League - Regular Season",
-      "status": "Q2",
+      "status": "Final",
       "scores": {
-        "home": 58.0,
-        "away": 51.0,
+        "home": 133.0,
+        "away": 127.0,
         "stages": [
           {
             "id": 16,
@@ -26,32 +26,34 @@
             "id": 17,
             "name": "Q2",
             "shortName": "Q2",
-            "homeCompetitorScore": 26.0,
-            "awayCompetitorScore": 20.0,
-            "isLive": true
+            "homeCompetitorScore": 34.0,
+            "awayCompetitorScore": 36.0,
+            "isEnded": true
           },
           {
             "id": 18,
             "name": "Q3",
             "shortName": "Q3",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 25.0,
+            "awayCompetitorScore": 35.0,
+            "isEnded": true
           },
           {
             "id": 19,
             "name": "Q4",
             "shortName": "Q4",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 42.0,
+            "awayCompetitorScore": 25.0,
+            "isEnded": true
           },
           {
             "id": 22,
             "name": "Current Score",
             "shortName": "Score",
-            "homeCompetitorScore": 58.0,
-            "awayCompetitorScore": 51.0,
+            "homeCompetitorScore": 133.0,
+            "awayCompetitorScore": 127.0,
             "isCurrent": true,
-            "isLive": true
+            "isEnded": true
           }
         ]
       },
@@ -63,14 +65,14 @@
         "name": "Rip City Remix",
         "record": {
           "loses": 2,
-          "wins": 1
+          "wins": 2
         }
       },
       "away_competitor": {
         "id": 17523,
         "name": "Sioux Falls Skyforce",
         "record": {
-          "loses": 1,
+          "loses": 2,
           "wins": 2
         }
       },
@@ -118,7 +120,7 @@
             "drawn": 0,
             "lost": 0,
             "gd": 76.0,
-            "points": 2.0
+            "points": 0.0
           },
           {
             "pos": 2,
@@ -139,8 +141,8 @@
             "won": 4,
             "drawn": 0,
             "lost": 1,
-            "gd": 123.0,
-            "points": 2.0
+            "gd": 129.0,
+            "points": 0.0
           },
           {
             "pos": 4,
@@ -151,7 +153,7 @@
             "drawn": 0,
             "lost": 1,
             "gd": 60.0,
-            "points": 1.0
+            "points": 0.0
           },
           {
             "pos": 5,
@@ -162,7 +164,7 @@
             "drawn": 0,
             "lost": 2,
             "gd": 5.0,
-            "points": 2.0
+            "points": 0.0
           },
           {
             "pos": 6,
@@ -195,7 +197,7 @@
             "drawn": 0,
             "lost": 3,
             "gd": -83.0,
-            "points": 1.0
+            "points": 0.0
           },
           {
             "pos": 9,
@@ -249,8 +251,8 @@
             "won": 1,
             "drawn": 0,
             "lost": 3,
-            "gd": -29.0,
-            "points": 1.0
+            "gd": -35.0,
+            "points": 0.0
           },
           {
             "pos": 14,
@@ -348,8 +350,8 @@
             "won": 2,
             "drawn": 0,
             "lost": 2,
-            "gd": 6.0,
-            "points": 2.0
+            "gd": 5.0,
+            "points": 0.0
           },
           {
             "pos": 7,
@@ -359,8 +361,8 @@
             "won": 2,
             "drawn": 0,
             "lost": 2,
-            "gd": -26.0,
-            "points": 1.0
+            "gd": -25.0,
+            "points": 0.0
           },
           {
             "pos": 8,
@@ -457,7 +459,7 @@
           {
             "result": "W",
             "opponent": "Sioux Falls Skyforce",
-            "score": "150 - 117"
+            "score": "133 - 127"
           },
           {
             "result": "L",
@@ -484,7 +486,7 @@
           {
             "result": "L",
             "opponent": "Rip City Remix",
-            "score": "150 - 117"
+            "score": "133 - 127"
           },
           {
             "result": "L",
@@ -512,7 +514,8 @@
       "venue": {
         "id": 0,
         "name": "Chiles Center",
-        "shortName": "chiles-center"
+        "shortName": "chiles-center",
+        "attendance": 860
       },
       "has_stats": false,
       "has_lineups": false

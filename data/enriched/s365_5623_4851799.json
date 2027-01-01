@@ -9,10 +9,10 @@
       "game_id": 4851799,
       "competition_id": 5623,
       "competition": "USA, NBA G League - Regular Season",
-      "status": "Q4",
+      "status": "Final",
       "scores": {
-        "home": 86.0,
-        "away": 109.0,
+        "home": 106.0,
+        "away": 135.0,
         "stages": [
           {
             "id": 16,
@@ -42,18 +42,18 @@
             "id": 19,
             "name": "Q4",
             "shortName": "Q4",
-            "homeCompetitorScore": 5.0,
-            "awayCompetitorScore": 8.0,
-            "isLive": true
+            "homeCompetitorScore": 25.0,
+            "awayCompetitorScore": 34.0,
+            "isEnded": true
           },
           {
             "id": 22,
             "name": "Current Score",
             "shortName": "Score",
-            "homeCompetitorScore": 86.0,
-            "awayCompetitorScore": 109.0,
+            "homeCompetitorScore": 106.0,
+            "awayCompetitorScore": 135.0,
             "isCurrent": true,
-            "isLive": true
+            "isEnded": true
           }
         ]
       },
@@ -64,7 +64,7 @@
         "id": 28175,
         "name": "Raptors 905",
         "record": {
-          "loses": 2,
+          "loses": 3,
           "wins": 1
         }
       },
@@ -73,7 +73,7 @@
         "name": "Noblesville Boom",
         "record": {
           "loses": 1,
-          "wins": 3
+          "wins": 4
         }
       },
       "standings": {
@@ -120,7 +120,7 @@
             "drawn": 0,
             "lost": 0,
             "gd": 76.0,
-            "points": 2.0
+            "points": 0.0
           },
           {
             "pos": 2,
@@ -141,8 +141,8 @@
             "won": 4,
             "drawn": 0,
             "lost": 1,
-            "gd": 123.0,
-            "points": 2.0
+            "gd": 129.0,
+            "points": 0.0
           },
           {
             "pos": 4,
@@ -153,7 +153,7 @@
             "drawn": 0,
             "lost": 1,
             "gd": 60.0,
-            "points": 1.0
+            "points": 0.0
           },
           {
             "pos": 5,
@@ -164,7 +164,7 @@
             "drawn": 0,
             "lost": 2,
             "gd": 5.0,
-            "points": 2.0
+            "points": 0.0
           },
           {
             "pos": 6,
@@ -197,7 +197,7 @@
             "drawn": 0,
             "lost": 3,
             "gd": -83.0,
-            "points": 1.0
+            "points": 0.0
           },
           {
             "pos": 9,
@@ -251,8 +251,8 @@
             "won": 1,
             "drawn": 0,
             "lost": 3,
-            "gd": -29.0,
-            "points": 1.0
+            "gd": -35.0,
+            "points": 0.0
           },
           {
             "pos": 14,
@@ -350,8 +350,8 @@
             "won": 2,
             "drawn": 0,
             "lost": 2,
-            "gd": 6.0,
-            "points": 2.0
+            "gd": 5.0,
+            "points": 0.0
           },
           {
             "pos": 7,
@@ -361,8 +361,8 @@
             "won": 2,
             "drawn": 0,
             "lost": 2,
-            "gd": -26.0,
-            "points": 1.0
+            "gd": -25.0,
+            "points": 0.0
           },
           {
             "pos": 8,
@@ -457,6 +457,11 @@
       "form": {
         "home": [
           {
+            "result": "L",
+            "opponent": "Noblesville Boom",
+            "score": "106 - 135"
+          },
+          {
             "result": "W",
             "opponent": "Cleveland Charge",
             "score": "129 - 105"
@@ -475,18 +480,13 @@
             "result": "L",
             "opponent": "Maine Celtics",
             "score": "103 - 81"
-          },
-          {
-            "result": "L",
-            "opponent": "Long Island Nets",
-            "score": "103 - 107"
           }
         ],
         "away": [
           {
             "result": "W",
-            "opponent": "Motor City Cruise",
-            "score": "169 - 116"
+            "opponent": "Raptors 905",
+            "score": "106 - 135"
           },
           {
             "result": "W",
@@ -514,7 +514,8 @@
       "venue": {
         "id": 0,
         "name": "Paramount Fine Foods Centre",
-        "shortName": "paramount-fine-foods-centre"
+        "shortName": "paramount-fine-foods-centre",
+        "attendance": 2745
       },
       "has_stats": false,
       "has_lineups": false
