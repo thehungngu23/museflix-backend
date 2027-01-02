@@ -74,6 +74,7 @@ LINEUP_LEAD_SEC = 40 * 60
 LINEUP_WAIT_UNTIL_LEAD_SEC = 10 * 60   # chờ XI tới T-10m rồi bắn nguyên trạng
 HT_ESTIMATE_AFTER_SEC = 50 * 60        # không có status: ước lượng HT
 HT_DEADLINE_AFTER_SEC = 80 * 60        # quá mốc này bỏ HT
+HT_CATCHUP_MAX_MINUTE = 65             # lỡ HT, đầu H2 vẫn bắn bù Lượt 3
 FINISHED_STATUSES = ("FT", "AET", "PEN", "FINISHED")
 TRIGGERS = ("EARLY", "LINEUP_CONFIRMED", "HALF_TIME", "FINISHED")
 EVALUATE_PATH = "/api/predictions/evaluate"
@@ -137,10 +138,41 @@ _STATUS_MAP = {
 
 
 def _status(match: Dict[str, Any]) -> str:
+    """Chuẩn hóa status, phase/statusDetail thắng status chung.
+
+    Fixtures ESPN thật 02/01/2027 Brighton-Man Utd lúc HT:
+    status="in", phase="halftime", statusDetail="HT". Bản cũ đọc
+    status trước nên ra LIVE, is_ht=False, Lượt 3 không bao giờ bắn
+    (estimated chỉ khi NS). FT vẫn thắng HT cũ/stale.
+    """
     md = match.get("match_data") or {}
-    raw = str(match.get("status") or match.get("phase")
-              or md.get("status") or md.get("phase") or "NS").upper()
-    return _STATUS_MAP.get(raw, raw)
+    if not isinstance(md, dict):
+        md = {}
+    values = []
+    for src in (match, md):
+        for key in ("phase", "statusDetail", "status_detail", "status"):
+            raw = str(src.get(key) or "").strip().upper()
+            if raw:
+                values.append(_STATUS_MAP.get(raw, raw))
+    for wanted in (FINISHED_STATUSES, ("HT",)):
+        for value in values:
+            if value in wanted:
+                return value
+    return values[-1] if values else "NS"
+
+
+def _minute(match: Dict[str, Any]) -> int:
+    md = match.get("match_data") or {}
+    if not isinstance(md, dict):
+        md = {}
+    for src in (match, md):
+        try:
+            minute = int(float(src.get("minute")))
+        except (TypeError, ValueError):
+            continue
+        if minute > 0:
+            return minute
+    return 0
 
 
 def _has_lineup(match: Dict[str, Any]) -> Optional[bool]:
@@ -299,7 +331,16 @@ def due_triggers(match: Dict[str, Any], now_ts: float,
             match.get("half_time") or md.get("half_time") or md.get("is_halftime"))
         if is_ht and now_ts <= kickoff_ts + HT_DEADLINE_AFTER_SEC:
             out.append({"trigger": "HALF_TIME", "due": True,
-                        "reason": "status HT từ nguồn"})
+                        "reason": "status/phase HT từ nguồn"})
+        elif (status == "LIVE" and 46 <= _minute(match) <= HT_CATCHUP_MAX_MINUTE
+              and now_ts <= kickoff_ts + HT_DEADLINE_AFTER_SEC):
+            # Cron */30 (hoặc Actions trễ) có thể nhảy qua trọn HT
+            # ~15m: đầu H2 chưa từng bắn Lượt 3 thì bắn bù theo tỉ số/
+            # phút thật, quá phút 65/+80m mới bỏ.
+            out.append({"trigger": "HALF_TIME", "due": True,
+                        "estimated": True,
+                        "reason": "bắn bù Lượt 3 đầu H2 (lỡ cửa HT, "
+                                  f"phút {_minute(match)} từ nguồn)"})
         elif (status in ("NS", "") and now_ts >= kickoff_ts + HT_ESTIMATE_AFTER_SEC
               and now_ts <= kickoff_ts + HT_DEADLINE_AFTER_SEC):
             out.append({"trigger": "HALF_TIME", "due": True, "estimated": True,
@@ -366,7 +407,8 @@ def build_payload(match: Dict[str, Any], trigger: str) -> Dict[str, Any]:
             match_data["has_lineup"] = True
     elif trigger == "HALF_TIME":
         match_data["status"] = "HT"
-        match_data.setdefault("minute", 45)
+        if not match_data.get("minute"):
+            match_data["minute"] = _minute(match) or 45
         match_data["is_halftime"] = True
     elif trigger == "FINISHED":
         status = _status(match)

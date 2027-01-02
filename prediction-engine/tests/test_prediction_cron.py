@@ -202,6 +202,42 @@ class TestPredictionCron(unittest.TestCase):
         self.assertEqual(calls[0]["match_data"]["away_score"], 1)
         self.assertEqual(calls[0]["match_data"]["status"], "FT")
 
+    def test_ht_brighton_status_in_phase_halftime_fires_luot3(self):
+        # Fixtures that 20:33 VN 02/01/2027: status=in phase=halftime
+        # statusDetail=HT clock tieng Viet, ti so 1-0, Brighton -1.5.
+        events = [dict(EVENTS[0], status="in", phase="halftime",
+                       statusDetail="HT", period=1,
+                       clock="Nghỉ giữa hiệp",
+                       homeScore="1", awayScore="0")]
+        odds = {"available": True, "markets": [
+            {"id": "asian-handicap", "bookmaker": "Unibet", "values": [
+                {"value": "Brighton -1.5", "odd": "1.94"},
+                {"value": "Manchester United +1.5", "odd": "1.78"}]}]}
+        calls = []
+        summary = pc.run_prediction_cycle(
+            ACTIVE, KICK + 63 * 60,
+            lambda p: calls.append(p) or (200, {"top_picks": [{}]}),
+            fetcher=fetcher_factory(odds=odds, events=events),
+            fired={}, triggers_only={"HALF_TIME", "FINISHED"})
+        self.assertEqual(summary["fired"], 1)
+        self.assertEqual(calls[0]["trigger"], "HALF_TIME")
+        self.assertEqual(calls[0]["endpoint"], "/api/predictions/evaluate")
+        md = calls[0]["match_data"]
+        self.assertEqual(md["status"], "HT")
+        self.assertEqual(md["minute"], 45)
+        self.assertEqual(md["home_score"], 1)
+        self.assertEqual(md["away_score"], 0)
+        self.assertEqual(calls[0]["odds_data"][0]["line"], -1.5)
+
+    def test_triggers_only_ht_skips_early_refresh(self):
+        calls = []
+        summary = pc.run_prediction_cycle(
+            ACTIVE, NOW, lambda p: calls.append(p) or (200, {}),
+            fetcher=fetcher_factory(), fired={},
+            triggers_only={"HALF_TIME", "FINISHED"})
+        self.assertEqual(summary["due"], 0)
+        self.assertEqual(calls, [])
+
     def test_lineup_supersedes_early_same_cycle(self):
         calls = []
         summary = pc.run_prediction_cycle(

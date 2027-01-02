@@ -97,6 +97,38 @@ class TestWorker(unittest.TestCase):
                              {"m1:EARLY": {}, "m1:LINEUP_CONFIRMED": {}})
         self.assertEqual(items, [])
 
+    def test_half_time_espn_status_in_phase_halftime(self):
+        # Shape that Brighton-Man Utd 02/01/2027: status=in,
+        # phase=halftime, statusDetail=HT, HT 1-0. Ban cu doc status
+        # truoc -> LIVE -> Luot 3 khong bao gio ban.
+        fired = {"m1:EARLY": {}, "m1:LINEUP_CONFIRMED": {}}
+        poster = FakePoster()
+        m = match(status="in", phase="halftime", statusDetail="HT",
+                  period=1, minute=45, home_score=1, away_score=0)
+        log = run_once([m], KICKOFF + 63 * 60, fired, poster)
+        self.assertEqual([e["trigger"] for e in log], ["HALF_TIME"])
+        self.assertEqual(log[0]["action"], "fired")
+        md = poster.calls[0]["match_data"]
+        self.assertEqual(md["status"], "HT")
+        self.assertEqual(md["minute"], 45)
+        self.assertEqual(md["home_score"], 1)
+        self.assertTrue(md["is_halftime"])
+
+    def test_half_time_catchup_early_second_half(self):
+        # Cron */30 nhay qua HT: phut 52 chua ban Luot 3 thi ban bu,
+        # phut 30 (H1) va phut 70 (qua sau) thi khong.
+        fired = {"m1:EARLY": {}, "m1:LINEUP_CONFIRMED": {}}
+        items = due_triggers(match(status="in", phase="2h", minute=52),
+                             KICKOFF + 70 * 60, fired)
+        self.assertEqual([i["trigger"] for i in items], ["HALF_TIME"])
+        self.assertIn("bắn bù", items[0]["reason"])
+        self.assertEqual(due_triggers(
+            match(status="in", phase="1h", minute=30),
+            KICKOFF + 32 * 60, fired), [])
+        self.assertEqual(due_triggers(
+            match(status="in", phase="2h", minute=70),
+            KICKOFF + 85 * 60, fired), [])
+
     def test_failed_post_not_marked_retries(self):
         fired, poster = {}, FakePoster(statuses=(500, 500, 500))
         log = run_once([match()], KICKOFF - 6 * 3600, fired, poster,

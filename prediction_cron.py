@@ -149,6 +149,8 @@ def merge_fixtures(active, events):
             "kickoff_ts": kick_ts, "date": day,
             "league": ev.get("league") or "",
             "status": ev.get("status") or "", "phase": ev.get("phase") or "",
+            "statusDetail": ev.get("statusDetail") or "",
+            "period": ev.get("period"),
             "clock": ev.get("clock") or "",
             "minute": _minute_of(ev.get("clock"), ev.get("phase")),
             "home_score": ev.get("homeScore"), "away_score": ev.get("awayScore"),
@@ -184,7 +186,8 @@ def merge_fixtures(active, events):
             if info["web_match_id"] and info["web_match_id"] != old_id:
                 m["alias_ids"] = [old_id] if old_id else []
                 m["web_match_id"] = info["web_match_id"]
-            for key in ("kickoff", "league", "status", "phase", "clock",
+            for key in ("kickoff", "league", "status", "phase",
+                        "statusDetail", "period", "clock",
                         "minute", "home_score", "away_score"):
                 if info.get(key) not in (None, ""):
                     m[key] = info[key]
@@ -364,6 +367,8 @@ def match_data_from_info(info, match):
         "kickoff": match.get("kickoff"),
         "status": match.get("status") or info.get("status") or "NS",
         "phase": match.get("phase") or info.get("phase") or "",
+        "statusDetail": match.get("statusDetail") or "",
+        "period": match.get("period"),
         "minute": match.get("minute") or 0,
         "weather": info.get("weather") or {},
     }
@@ -453,7 +458,8 @@ def _get(base, path, params, fetcher):
 
 def run_prediction_cycle(active, now_ts, poster, fetcher=fetch_json,
                          node_base=NODE_BASE, fired=None,
-                         eval_cap=EVAL_CAP, finished_cap=FINISHED_CAP):
+                         eval_cap=EVAL_CAP, finished_cap=FINISHED_CAP,
+                         triggers_only=None):
     """Một vòng cron thật. Trả summary dict (log fired/failed + đếm skip)."""
     fired = fired if fired is not None else {}
     summary = {"active": len(active or []), "fixtures_matched": 0,
@@ -482,7 +488,8 @@ def run_prediction_cycle(active, now_ts, poster, fetcher=fetch_json,
     for m in matches:
         if str(m.get("sport", "")).lower() not in ("football", "soccer"):
             continue
-        items = [i for i in due_triggers(m, now_ts, {}) if i.get("due")]
+        items = [i for i in due_triggers(m, now_ts, {}) if i.get("due")
+                 and (not triggers_only or i["trigger"] in triggers_only)]
         if not items:
             continue
         # Chỉ mốc cao nhất mỗi trận/vòng.
@@ -576,3 +583,39 @@ def run_prediction_cycle(active, now_ts, poster, fetcher=fetch_json,
             skip("waiting_lineup")
     summary["fired_state"] = fired
     return summary
+
+
+def _main(argv=None):
+    """Chạy độc lập cho workflow nhẹ */5 (chỉ HT/FINISHED mặc định).
+
+    Vòng enricher */30 quá thưa cho cửa HT ~15 phút và còn phải chạy
+    fetch/enrich trước khi tới prediction; workflow riêng này chỉ đọc
+    active_matches.json sẵn trong repo, hút fixtures/odds/match-info
+    cho trận tới mốc HT/FINISHED. EARLY/LINEUP vẫn vòng */30 để không
+    đốt quota odds refresh mỗi 5 phút.
+    """
+    import time as _time
+    root = os.path.dirname(os.path.abspath(__file__))
+    active_path = os.path.join(root, "active_matches.json")
+    state_path = os.path.join(root, "data", "prediction_worker_state.json")
+    with open(active_path, encoding="utf-8") as fh:
+        active = json.load(fh)
+    if isinstance(active, dict):
+        active = active.get("matches") or active.get("fixtures") or []
+    from src.worker import load_state, post_payload, save_state
+    api = os.environ.get(
+        "MUSE_PREDICTION_API",
+        "https://museflix-backend-production.up.railway.app")
+    triggers = {x.strip() for x in os.environ.get(
+        "PREDICTION_TRIGGERS", "HALF_TIME,FINISHED").split(",") if x.strip()}
+    fired = load_state(state_path)
+    summary = run_prediction_cycle(
+        active, _time.time(), lambda p: post_payload(api, p),
+        fired=fired, triggers_only=triggers)
+    save_state(state_path, summary.pop("fired_state", fired))
+    print("PREDICTION_WORKER " + json.dumps(summary, ensure_ascii=False)[:6000])
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(_main())
