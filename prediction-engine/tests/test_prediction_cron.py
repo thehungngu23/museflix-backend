@@ -174,6 +174,50 @@ class TestPredictionCron(unittest.TestCase):
         self.assertIn("ước tính", result["ui_status"]["note"])
         self.assertTrue(result["top_picks"])
 
+    def test_odds_to_feed_dc_cards_spread_all_books_ladder(self):
+        """odds-lane: DC + chap the + ladder moi nha khong roi o cron."""
+        markets = [
+            {"id": "double-chance-first-half", "bookmaker": "SBOBET",
+             "provider": "PropLine", "source": "propline",
+             "values": [
+                 {"value": "Brighton & Hove Albion hoặc Hòa", "odd": 1.4},
+                 {"value": "Manchester United hoặc Hòa", "odd": 1.55},
+                 {"value": "Brighton & Hove Albion hoặc "
+                           "Manchester United", "odd": 1.3}]},
+            {"id": "cards-spread-second-half", "bookmaker": "Pinnacle",
+             "values": [
+                 {"value": "Brighton & Hove Albion -0.5", "odd": 2.1},
+                 {"value": "Manchester United +0.5", "odd": 1.75}],
+             "lines": [
+                 {"line": -0.5, "bookmaker": "Pinnacle", "isMain": True,
+                  "distFromMain": 0, "overround": 1.048,
+                  "values": [
+                      {"value": "Brighton & Hove Albion -0.5",
+                       "odd": 2.1, "openingOdd": 2.2},
+                      {"value": "Manchester United +0.5", "odd": 1.75}]},
+                 {"line": -0.5, "bookmaker": "SBOBET", "isMain": True,
+                  "distFromMain": 0,
+                  "values": [
+                      {"value": "Brighton & Hove Albion -0.5",
+                       "odd": 2.05},
+                      {"value": "Manchester United +0.5", "odd": 1.8}]}]},
+        ]
+        feed = pc.odds_to_feed(markets, "Brighton & Hove Albion",
+                               "Manchester United")
+        self.assertEqual(len(feed), 3 + 4)
+        dc = [f for f in feed if f["sub_type"] == "DC"]
+        self.assertEqual({f["side"] for f in dc},
+                         {"HOME_DRAW", "DRAW_AWAY", "HOME_AWAY"})
+        self.assertTrue(all(f["period"] == "H1" for f in dc))
+        cards = [f for f in feed if f["sub_type"] == "CARDS_HDC"]
+        self.assertEqual({f["bookmaker"] for f in cards},
+                         {"Pinnacle", "SBOBET"})
+        self.assertTrue(all(f["period"] == "H2" for f in cards))
+        pin_home = [f for f in cards if f["bookmaker"] == "Pinnacle"
+                    and f["side"] == "HOME"][0]
+        self.assertEqual(pin_home["opening_odds"], 2.2)
+        self.assertEqual(pin_home["opposite_odds"], [1.75])
+
     def test_no_odds_fail_closed_no_evaluate(self):
         calls = []
         summary = pc.run_prediction_cycle(

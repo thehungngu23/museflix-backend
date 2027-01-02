@@ -651,6 +651,42 @@ def _run_cards_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
     else:
         raise ValueError(f"phase khong ho tro: {phase!r}")
 
+    # odds-lane: grid the H2 rieng (base 0 truoc tran/HT; dang da H2
+    # base = diem the tu sau HT, can the HT that).
+    if "FT" in grids and "H2" not in grids:
+        if phase in ("EARLY", "LINEUP_CONFIRMED") or (
+                phase == "IN_PLAY" and minute < 45):
+            _h2_h, _h2_a = mu_h_ft * h2_share, mu_a_ft * h2_share
+            grids["H2"] = (
+                _build_bivariate_card_grid(_h2_h, _h2_a, max_cards=8),
+                _build_bivariate_card_grid(mu_h_sec * h2_share,
+                                           mu_a_sec * h2_share,
+                                           max_cards=8),
+                0, 0, _h2_h, _h2_a)
+        elif phase == "HALF_TIME" and ht_h_cards is not None and ht_a_cards is not None:
+            _h2_h = max(0.02, grids["FT"][4] - ht_h_cards)
+            _h2_a = max(0.02, grids["FT"][5] - ht_a_cards)
+            grids["H2"] = (
+                _build_bivariate_card_grid(_h2_h, _h2_a, max_cards=8),
+                _build_bivariate_card_grid(mu_h_sec * h2_share,
+                                           mu_a_sec * h2_share,
+                                           max_cards=8),
+                0, 0, _h2_h, _h2_a)
+        elif phase == "IN_PLAY" and minute >= 45 and \
+                ht_h_cards is not None and ht_a_cards is not None:
+            _frac = max(0.04, (90.0 - min(89.0, float(minute))) / 45.0)
+            _h2_h = mu_h_ft * h2_share * _frac
+            _h2_a = mu_a_ft * h2_share * _frac
+            grids["H2"] = (
+                _build_bivariate_card_grid(_h2_h, _h2_a, max_cards=8),
+                _build_bivariate_card_grid(mu_h_sec * h2_share * _frac,
+                                           mu_a_sec * h2_share * _frac,
+                                           max_cards=8),
+                max(0, cur_h_cards - ht_h_cards),
+                max(0, cur_a_cards - ht_a_cards),
+                max(0, cur_h_cards - ht_h_cards) + _h2_h,
+                max(0, cur_a_cards - ht_a_cards) + _h2_a)
+
     market = _to_dict(c.get("market"))
     ft_ou_line = _num(market, "total_cards_line") or 4.5
     ft_hdc_line = _num(market, "card_hdc_line") or 0.0
@@ -685,7 +721,8 @@ def _run_cards_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
     for m in (odds_feed or []):
         m = _to_dict(m)
         m_group = str(m.get("market_group", "")).upper()
-        if m_group not in ("CARDS", "CARDS_OU", "CARDS_HDC", "CARDS_1X2"):
+        if m_group not in ("CARDS", "CARDS_OU", "CARDS_HDC", "CARDS_1X2",
+                           "CARD", "CARD_OU", "CARD_HDC", "CARD_1X2"):
             continue
         period = str(m.get("period", "FT")).upper()
         if period not in grids:
@@ -695,7 +732,9 @@ def _run_cards_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
         line = _num(m, "line") or 0.0
         side = str(m.get("side", "")).upper()
         is_quarter = False
-        if sub_type in ("CARDS_OU", "OU"):
+        if sub_type in ("CARDS_OU", "CARD_OU", "OU"):
+            if side not in ("OVER", "UNDER"):
+                continue
             is_over = (side == "OVER")
             _over = _settle_dist(_total_dist(g_main, bh + ba), -line)
             triple = _over if is_over else (_over[2], _over[1], _over[0])
@@ -705,7 +744,9 @@ def _run_cards_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
             is_quarter = (abs(line * 4.0) % 2 == 1)
             tags = ["OVER_CARDS"] if is_over else ["UNDER_CARDS"]
             market_group = "CARDS_OU"
-        elif sub_type in ("CARDS_HDC", "HDC"):
+        elif sub_type in ("CARDS_HDC", "CARD_HDC", "HDC"):
+            if side not in ("HOME", "AWAY"):
+                continue
             is_home = (side == "HOME")
             _dist = _diff_dist(g_main, bh, ba)
             if not is_home:
@@ -720,7 +761,7 @@ def _run_cards_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
             tags = ["HOME_MORE_CARDS"] if (is_home and line <= 0) else (
                 ["AWAY_MORE_CARDS"] if (not is_home and line <= 0) else [])
             market_group = "CARDS_HDC"
-        elif sub_type in ("CARDS_1X2", "1X2", "MOST_CARDS"):
+        elif sub_type in ("CARDS_1X2", "CARD_1X2", "1X2", "MOST_CARDS"):
             p_main = _eval_most_cards_1x2(g_main, side, bh, ba)
             p_sec = _eval_most_cards_1x2(g_sec, side, bh, ba)
             triple = (p_main, 0.0, 1.0 - p_main)
@@ -742,6 +783,13 @@ def _run_cards_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
             "opposite_odds": [float(x) for x in m.get("opposite_odds", [])],
             # Thiếu opening odds thật thì None, không bịa odds ổn định.
             "opening_odds": opening,
+            "bookmaker": m.get("bookmaker"), "provider": m.get("provider"),
+            "source": m.get("source"),
+            "previous_odd": _num(m, "previous_odd"),
+            "is_main_line": m.get("is_main_line"),
+            "dist_from_main": _num(m, "dist_from_main"),
+            "overround": _num(m, "overround"),
+            "consensus_books": m.get("consensus_books"),
             # p_calibrated giữ tên contract BetCandidate; giá trị là xác
             # suất model thô, calibration alpha nằm ở ranker/devig.
             "p_calibrated": round(_clamp(p_main, 0.001, 0.999), 4),
@@ -780,6 +828,9 @@ def _run_cards_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
             "home_h1": round(mu_h_ft * h1_share, 3),
             "away_h1": round(mu_a_ft * h1_share, 3),
             "total_h1": round((mu_h_ft + mu_a_ft) * h1_share, 3),
+            "home_h2": round(mu_h_ft * h2_share, 3),
+            "away_h2": round(mu_a_ft * h2_share, 3),
+            "total_h2": round((mu_h_ft + mu_a_ft) * h2_share, 3),
         },
         "probabilities": summary_probs,
         "candidates": candidates,

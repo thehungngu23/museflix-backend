@@ -88,6 +88,9 @@ MARKET_MAP = {
     "corners-second-half": ("Corner", "H2"),
     "corners-spread-second-half": ("Corner", "H2"),
     "cards-second-half": ("Card", "H2"),
+    "cards-spread": ("Card", "FT"),
+    "cards-spread-first-half": ("Card", "H1"),
+    "cards-spread-second-half": ("Card", "H2"),
     # Double-chance: SharpAPI supplement backend local; snapshot cũ 0.
     "double-chance": ("DC", "FT"),
     "double-chance-first-half": ("DC", "H1"),
@@ -110,6 +113,8 @@ class OddsLine:
     overround: Optional[float] = None
     opening_line: Optional[float] = None
     previous_line: Optional[float] = None
+    price_changed_at: Optional[str] = None
+    price_seen_at: Optional[str] = None
 
 
 @dataclass

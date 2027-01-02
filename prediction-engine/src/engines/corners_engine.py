@@ -689,6 +689,41 @@ def _run_corners_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
     else:
         raise ValueError(f"phase khong ho tro: {phase!r}")
 
+    # odds-lane: grid goc H2 rieng (base 0 truoc tran/HT; dang da H2
+    # base = goc tu sau HT, can goc HT that).
+    if "FT" in grids and "H2" not in grids:
+        if phase in ("EARLY", "LINEUP_CONFIRMED") or (
+                phase == "IN_PLAY" and minute < 45):
+            _h2_h, _h2_a = mu_h_ft * h2_share, mu_a_ft * h2_share
+            grids["H2"] = (
+                _build_bivariate_corner_grid(_h2_h, _h2_a, max_corners=14),
+                _build_bivariate_corner_grid(mu_h_sec * h2_share,
+                                             mu_a_sec * h2_share,
+                                             max_corners=14),
+                0, 0, _h2_h, _h2_a)
+        elif phase == "HALF_TIME" and ht_h_c is not None and ht_a_c is not None:
+            _h2_h = max(0.02, grids["FT"][4] - ht_h_c)
+            _h2_a = max(0.02, grids["FT"][5] - ht_a_c)
+            grids["H2"] = (
+                _build_bivariate_corner_grid(_h2_h, _h2_a, max_corners=14),
+                _build_bivariate_corner_grid(mu_h_sec * h2_share,
+                                             mu_a_sec * h2_share,
+                                             max_corners=14),
+                0, 0, _h2_h, _h2_a)
+        elif phase == "IN_PLAY" and minute >= 45 and \
+                ht_h_c is not None and ht_a_c is not None:
+            _frac = max(0.04, (90.0 - min(89.0, float(minute))) / 45.0)
+            _h2_h = mu_h_ft * h2_share * _frac
+            _h2_a = mu_a_ft * h2_share * _frac
+            grids["H2"] = (
+                _build_bivariate_corner_grid(_h2_h, _h2_a, max_corners=12),
+                _build_bivariate_corner_grid(mu_h_sec * h2_share * _frac,
+                                             mu_a_sec * h2_share * _frac,
+                                             max_corners=12),
+                max(0, cur_h_c - ht_h_c), max(0, cur_a_c - ht_a_c),
+                max(0, cur_h_c - ht_h_c) + _h2_h,
+                max(0, cur_a_c - ht_a_c) + _h2_a)
+
     # Bảng xác suất tham chiếu nhanh theo ctx["market"]
     market = _to_dict(c.get("market"))
     ft_ou_line = _num(market, "total_corners_line") or 9.5
@@ -726,7 +761,8 @@ def _run_corners_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
         m = _to_dict(m)
         m_group = str(m.get("market_group", "")).upper()
         if m_group not in ("CORNERS", "CORNERS_OU", "CORNERS_HDC",
-                           "CORNERS_1X2"):
+                           "CORNERS_1X2", "CORNER", "CORNER_OU",
+                           "CORNER_HDC", "CORNER_1X2"):
             continue
         period = str(m.get("period", "FT")).upper()
         if period not in grids:
@@ -736,7 +772,7 @@ def _run_corners_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
         line = _num(m, "line") or 0.0
         side = str(m.get("side", "")).upper()
         is_quarter = False
-        if sub_type in ("CORNERS_OU", "OU"):
+        if sub_type in ("CORNERS_OU", "CORNER_OU", "OU"):
             if side not in ("OVER", "UNDER"):
                 continue
             is_over = (side == "OVER")
@@ -748,7 +784,7 @@ def _run_corners_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
             is_quarter = (abs(line * 4.0) % 2 == 1)
             tags = ["OVER_CORNERS"] if is_over else ["UNDER_CORNERS"]
             market_group = "CORNERS_OU"
-        elif sub_type in ("CORNERS_HDC", "HDC"):
+        elif sub_type in ("CORNERS_HDC", "CORNER_HDC", "HDC"):
             if side not in ("HOME", "AWAY"):
                 continue
             is_home = (side == "HOME")
@@ -765,7 +801,7 @@ def _run_corners_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
             tags = ["HOME_MORE_CORNERS"] if (is_home and line <= 0) else (
                 ["AWAY_MORE_CORNERS"] if (not is_home and line <= 0) else [])
             market_group = "CORNERS_HDC"
-        elif sub_type in ("CORNERS_1X2", "1X2", "MOST_CORNERS"):
+        elif sub_type in ("CORNERS_1X2", "CORNER_1X2", "1X2", "MOST_CORNERS"):
             if side not in ("HOME", "DRAW", "AWAY"):
                 continue
             p_main = _eval_most_corners_1x2(g_main, side, bh, ba)
@@ -788,6 +824,13 @@ def _run_corners_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
             "opposite_odds": [float(x) for x in m.get("opposite_odds", [])],
             # Thiếu opening odds thật thì None, không bịa odds ổn định.
             "opening_odds": _num(m, "opening_odds"),
+            "bookmaker": m.get("bookmaker"), "provider": m.get("provider"),
+            "source": m.get("source"),
+            "previous_odd": _num(m, "previous_odd"),
+            "is_main_line": m.get("is_main_line"),
+            "dist_from_main": _num(m, "dist_from_main"),
+            "overround": _num(m, "overround"),
+            "consensus_books": m.get("consensus_books"),
             # p_calibrated giữ tên contract BetCandidate; giá trị là xác
             # suất model thô, calibration alpha nằm ở ranker/devig.
             "p_calibrated": round(_clamp(p_main, 0.001, 0.999), 4),
@@ -823,6 +866,9 @@ def _run_corners_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
             "home_h1": round(mu_h_ft * h1_share, 3),
             "away_h1": round(mu_a_ft * h1_share, 3),
             "total_h1": round((mu_h_ft + mu_a_ft) * h1_share, 3),
+            "home_h2": round(mu_h_ft * h2_share, 3),
+            "away_h2": round(mu_a_ft * h2_share, 3),
+            "total_h2": round((mu_h_ft + mu_a_ft) * h2_share, 3),
         },
         "probabilities": summary_probs,
         "candidates": candidates,

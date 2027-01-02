@@ -12,6 +12,10 @@ SUPABASE_SERVICE_ROLE_KEY đã có ở root museflix-backend) làm lớp bền:
 - ``muse_team_ratings`` + ``muse_team_rating_applied`` (migration
   018): Elo động theo (giải, đội) + sổ trận đã áp delta (idempotent,
   giữ elo_after để khôi phục khi mirror hụt).
+- ``muse_team_corner_stats`` (migration 020): layers góc cf/ca
+  season/home/away/recent10/recent5 theo (giải, đội), persist mỗi lần
+  evaluate thấy teamStats.layers enriched/FotMob/365 để live
+  teamStats=null vẫn tra được lịch sử góc.
 
 SQLite vẫn là store làm việc (nhanh, test cũ nguyên vẹn): khởi động
 hydrate từ Supabase xuống SQLite, ghi SQLite xong mirror lên Supabase.
@@ -38,6 +42,7 @@ FINISHED_TABLE = "muse_finished_ledger"
 TEAM_RATINGS_TABLE = "muse_team_ratings"
 TEAM_RATING_APPLIED_TABLE = "muse_team_rating_applied"
 REFEREE_STATS_TABLE = "referee_stats"
+TEAM_CORNERS_TABLE = "muse_team_corner_stats"
 
 # (method, url, headers, body_bytes|None) -> (status, body_bytes)
 Transport = Callable[[str, str, Dict[str, str], Optional[bytes]],
@@ -219,3 +224,29 @@ class SupabaseStore:
 
     def upsert_referee_stats(self, row: Dict[str, Any]) -> None:
         self.upsert(REFEREE_STATS_TABLE, row, "league_key,referee_key")
+
+
+    # ---------------------------------------------------- team corners
+    def get_team_corners(self, team_key: str,
+                         league_key: Optional[str] = None
+                         ) -> Optional[Dict[str, Any]]:
+        """1 dòng muse_team_corner_stats (migration 020) theo khóa đội
+        đã chuẩn hóa; bảng chưa chạy migration -> caller bắt lỗi và
+        rơi về seed team_corners.json/SQLite/ledger, không crash."""
+        params = {"select": "*", "team_key": "eq." + str(team_key),
+                  "limit": "1"}
+        if league_key:
+            params["league_key"] = "eq." + str(league_key)
+        rows = self.select(TEAM_CORNERS_TABLE, params)
+        return rows[0] if rows else None
+
+    def upsert_team_corners(self, row: Dict[str, Any]) -> None:
+        self.upsert(TEAM_CORNERS_TABLE, row, "league_key,team_key")
+
+    def list_team_corners(self, limit: int = 5000
+                          ) -> List[Dict[str, Any]]:
+        return self.select(TEAM_CORNERS_TABLE, {
+            "select": "*",
+            "order": "updated_at.desc",
+            "limit": str(int(limit)),
+        })

@@ -1,0 +1,484 @@
+{
+  "version": 1,
+  "updated_at": "2027-01-02",
+  "league": "eng.1",
+  "notes": "cf/ca = corners for/against per match. Seed from real enriched match-info teamStats.layers snapshot-t15 (2027-01-01/02); DataBooster persists fresher layers to SQLite/Supabase muse_team_corner_stats whenever evaluate sees them, and fills from seed/persisted when live match-info returns teamStats=null/flat-only.",
+  "teams": [
+    {
+      "name": "Arsenal",
+      "league": "eng.1",
+      "season": "2026/27",
+      "layers": {
+        "season": {
+          "n": 18,
+          "cf": 5.33,
+          "ca": 3.94
+        },
+        "home": {
+          "n": 8,
+          "cf": 6.25,
+          "ca": 3.88
+        },
+        "away": {
+          "n": 10,
+          "cf": 4.6,
+          "ca": 4.0
+        },
+        "recent10": {
+          "n": 10,
+          "cf": 4.9,
+          "ca": 4.0
+        },
+        "recent5": {
+          "n": 5,
+          "cf": 5.2,
+          "ca": 3.4
+        }
+      },
+      "source": "espn-summary-last10-local snapshot-t15",
+      "updated_at": "2027-01-02T14:49:05+0000"
+    },
+    {
+      "name": "Brentford",
+      "league": "eng.1",
+      "season": "2026/27",
+      "layers": {
+        "season": {
+          "n": 18,
+          "cf": 4.28,
+          "ca": 4.83
+        },
+        "home": {
+          "n": 9,
+          "cf": 4.44,
+          "ca": 5.44
+        },
+        "away": {
+          "n": 9,
+          "cf": 4.11,
+          "ca": 4.22
+        },
+        "recent10": {
+          "n": 10,
+          "cf": 4.4,
+          "ca": 4.6
+        },
+        "recent5": {
+          "n": 5,
+          "cf": 4.8,
+          "ca": 4.8
+        }
+      },
+      "source": "espn-summary-last10-local snapshot-t15",
+      "updated_at": "2027-01-02T14:49:11+0000"
+    },
+    {
+      "name": "Brighton & Hove Albion",
+      "league": "eng.1",
+      "season": "2026/27",
+      "layers": {
+        "season": {
+          "n": 18,
+          "cf": 5.44,
+          "ca": 4.33
+        },
+        "home": {
+          "n": 8,
+          "cf": 6.0,
+          "ca": 4.25
+        },
+        "away": {
+          "n": 10,
+          "cf": 5.0,
+          "ca": 4.4
+        },
+        "recent10": {
+          "n": 10,
+          "cf": 5.6,
+          "ca": 3.9
+        },
+        "recent5": {
+          "n": 5,
+          "cf": 6.4,
+          "ca": 3.8
+        }
+      },
+      "source": "espn-summary-last10-local snapshot-t15",
+      "updated_at": "2027-01-02T12:18:36+0000"
+    },
+    {
+      "name": "Coventry City",
+      "league": "eng.1",
+      "season": "2026/27",
+      "layers": {
+        "season": {
+          "n": 18,
+          "cf": 3.67,
+          "ca": 5.61
+        },
+        "home": {
+          "n": 10,
+          "cf": 4.0,
+          "ca": 5.0
+        },
+        "away": {
+          "n": 8,
+          "cf": 3.25,
+          "ca": 6.38
+        },
+        "recent10": {
+          "n": 10,
+          "cf": 3.6,
+          "ca": 6.2
+        },
+        "recent5": {
+          "n": 5,
+          "cf": 3.8,
+          "ca": 6.8
+        }
+      },
+      "source": "espn-summary-last10-local snapshot-t15",
+      "updated_at": "2027-01-02T14:49:14+0000"
+    },
+    {
+      "name": "Crystal Palace",
+      "league": "eng.1",
+      "season": "2026/27",
+      "layers": {
+        "season": {
+          "n": 18,
+          "cf": 2.83,
+          "ca": 7.56
+        },
+        "home": {
+          "n": 9,
+          "cf": 3.67,
+          "ca": 6.56
+        },
+        "away": {
+          "n": 9,
+          "cf": 2.0,
+          "ca": 8.56
+        },
+        "recent10": {
+          "n": 10,
+          "cf": 2.2,
+          "ca": 9.2
+        },
+        "recent5": {
+          "n": 5,
+          "cf": 1.2,
+          "ca": 9.0
+        }
+      },
+      "source": "espn-summary-last10-local snapshot-t15",
+      "updated_at": "2027-01-02T14:49:11+0000"
+    },
+    {
+      "name": "Everton",
+      "league": "eng.1",
+      "season": "2026/27",
+      "layers": {
+        "season": {
+          "n": 18,
+          "cf": 5.28,
+          "ca": 5.33
+        },
+        "home": {
+          "n": 9,
+          "cf": 5.56,
+          "ca": 4.22
+        },
+        "away": {
+          "n": 9,
+          "cf": 5.0,
+          "ca": 6.44
+        },
+        "recent10": {
+          "n": 10,
+          "cf": 5.6,
+          "ca": 4.8
+        },
+        "recent5": {
+          "n": 5,
+          "cf": 7.0,
+          "ca": 3.6
+        }
+      },
+      "source": "espn-summary-last10-local snapshot-t15",
+      "updated_at": "2027-01-01T19:49:00+0000"
+    },
+    {
+      "name": "Fulham",
+      "league": "eng.1",
+      "season": "2026/27",
+      "layers": {
+        "season": {
+          "n": 18,
+          "cf": 4.89,
+          "ca": 5.17
+        },
+        "home": {
+          "n": 9,
+          "cf": 5.0,
+          "ca": 4.78
+        },
+        "away": {
+          "n": 9,
+          "cf": 4.78,
+          "ca": 5.56
+        },
+        "recent10": {
+          "n": 10,
+          "cf": 3.9,
+          "ca": 5.9
+        },
+        "recent5": {
+          "n": 5,
+          "cf": 3.8,
+          "ca": 6.8
+        }
+      },
+      "source": "espn-summary-last10-local snapshot-t15",
+      "updated_at": "2027-01-02T14:49:17+0000"
+    },
+    {
+      "name": "Hull City",
+      "league": "eng.1",
+      "season": "2026/27",
+      "layers": {
+        "season": {
+          "n": 18,
+          "cf": 4.0,
+          "ca": 6.67
+        },
+        "home": {
+          "n": 10,
+          "cf": 4.2,
+          "ca": 5.9
+        },
+        "away": {
+          "n": 8,
+          "cf": 3.75,
+          "ca": 7.62
+        },
+        "recent10": {
+          "n": 10,
+          "cf": 4.1,
+          "ca": 6.7
+        },
+        "recent5": {
+          "n": 5,
+          "cf": 3.0,
+          "ca": 9.0
+        }
+      },
+      "source": "espn-summary-last10-local snapshot-t15",
+      "updated_at": "2027-01-02T14:49:20+0000"
+    },
+    {
+      "name": "Ipswich Town",
+      "league": "eng.1",
+      "season": "2026/27",
+      "layers": {
+        "season": {
+          "n": 18,
+          "cf": 3.11,
+          "ca": 5.56
+        },
+        "home": {
+          "n": 9,
+          "cf": 2.56,
+          "ca": 5.22
+        },
+        "away": {
+          "n": 9,
+          "cf": 3.67,
+          "ca": 5.89
+        },
+        "recent10": {
+          "n": 10,
+          "cf": 3.3,
+          "ca": 6.2
+        },
+        "recent5": {
+          "n": 5,
+          "cf": 2.2,
+          "ca": 6.0
+        }
+      },
+      "source": "espn-summary-last10-local snapshot-t15",
+      "updated_at": "2027-01-02T14:49:05+0000"
+    },
+    {
+      "name": "Leeds United",
+      "league": "eng.1",
+      "season": "2026/27",
+      "layers": {
+        "season": {
+          "n": 18,
+          "cf": 4.56,
+          "ca": 4.0
+        },
+        "home": {
+          "n": 8,
+          "cf": 4.88,
+          "ca": 3.38
+        },
+        "away": {
+          "n": 10,
+          "cf": 4.3,
+          "ca": 4.5
+        },
+        "recent10": {
+          "n": 10,
+          "cf": 4.9,
+          "ca": 3.8
+        },
+        "recent5": {
+          "n": 5,
+          "cf": 4.6,
+          "ca": 3.8
+        }
+      },
+      "source": "enriched match-info snapshot-t15",
+      "updated_at": "2027-01-01T19:49:00+0000"
+    },
+    {
+      "name": "Liverpool",
+      "league": "eng.1",
+      "season": "2026/27",
+      "layers": {
+        "season": {
+          "n": 18,
+          "cf": 6.56,
+          "ca": 4.39
+        },
+        "home": {
+          "n": 9,
+          "cf": 7.22,
+          "ca": 4.44
+        },
+        "away": {
+          "n": 9,
+          "cf": 5.89,
+          "ca": 4.33
+        },
+        "recent10": {
+          "n": 10,
+          "cf": 8.0,
+          "ca": 4.6
+        },
+        "recent5": {
+          "n": 5,
+          "cf": 6.4,
+          "ca": 5.2
+        }
+      },
+      "source": "espn-summary-last10-local snapshot-t15",
+      "updated_at": "2027-01-02T14:49:14+0000"
+    },
+    {
+      "name": "Manchester United",
+      "league": "eng.1",
+      "season": "2026/27",
+      "layers": {
+        "season": {
+          "n": 18,
+          "cf": 5.78,
+          "ca": 4.33
+        },
+        "home": {
+          "n": 9,
+          "cf": 5.33,
+          "ca": 4.11
+        },
+        "away": {
+          "n": 9,
+          "cf": 6.22,
+          "ca": 4.56
+        },
+        "recent10": {
+          "n": 10,
+          "cf": 5.6,
+          "ca": 4.9
+        },
+        "recent5": {
+          "n": 5,
+          "cf": 5.6,
+          "ca": 3.2
+        }
+      },
+      "source": "espn-summary-last10-local snapshot-t15",
+      "updated_at": "2027-01-02T12:18:36+0000"
+    },
+    {
+      "name": "Nottingham Forest",
+      "league": "eng.1",
+      "season": "2026/27",
+      "layers": {
+        "season": {
+          "n": 18,
+          "cf": 4.11,
+          "ca": 4.83
+        },
+        "home": {
+          "n": 8,
+          "cf": 4.0,
+          "ca": 4.5
+        },
+        "away": {
+          "n": 10,
+          "cf": 4.2,
+          "ca": 5.1
+        },
+        "recent10": {
+          "n": 10,
+          "cf": 3.6,
+          "ca": 5.3
+        },
+        "recent5": {
+          "n": 5,
+          "cf": 4.4,
+          "ca": 5.4
+        }
+      },
+      "source": "espn-summary-last10-local snapshot-t15",
+      "updated_at": "2027-01-02T14:49:17+0000"
+    },
+    {
+      "name": "Sunderland",
+      "league": "eng.1",
+      "season": "2026/27",
+      "layers": {
+        "season": {
+          "n": 18,
+          "cf": 3.56,
+          "ca": 5.33
+        },
+        "home": {
+          "n": 8,
+          "cf": 3.88,
+          "ca": 3.62
+        },
+        "away": {
+          "n": 10,
+          "cf": 3.3,
+          "ca": 6.7
+        },
+        "recent10": {
+          "n": 10,
+          "cf": 3.0,
+          "ca": 6.1
+        },
+        "recent5": {
+          "n": 5,
+          "cf": 3.8,
+          "ca": 6.4
+        }
+      },
+      "source": "espn-summary-last10-local snapshot-t15",
+      "updated_at": "2027-01-02T14:49:20+0000"
+    }
+  ]
+}

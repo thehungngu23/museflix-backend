@@ -26,6 +26,13 @@ Lượt 1 (EARLY, chưa XI chính thức) luôn THAM KHẢO — score cap 59,
 tier LOW bất kể p/edge, vì đội hình xoay tua chưa biết. Chỉ Lượt 2
 (pha LINEUP/HT + has_lineup chính thức) mới nâng tin cậy bình
 thường. Cap chỉ nhãn/score, không loại kèo khỏi rank.
+Lane nhãn L1/L2 (02/01/2027): EARLY/LINEUP chỉ được TÍN CAO
+("Kèo nên vào")/CÂN NHẮC khi đủ XI chính thức + xG thật hai đội +
+dữ kiện góc hai đội + không phải kèo fallback; thiếu một trong các
+điều kiện đó (kể cả caller không khai báo = chưa chứng minh đủ)
+thì luôn THAM KHẢO ("Tham khảo nhẹ"), score cap 59. Cổng ranker
+(bất định/stale/consensus) áp thêm ở ranker. HT giữ chuẩn cũ,
+không áp cap L1/L2 này.
 Phân vai duy nhất (gộp bản thừa 23:12 01/01/2027): file này CHỈ chấm
 điểm (BetCandidate + calculate_confidence_score). Chọn kèo Top 1-2 là
 của src/core/ranker.py select_top_picks (utility duy nhất, shrinkage,
@@ -68,6 +75,12 @@ class BetCandidate:
     # Lọc đa giải: cúp quốc nội + XI chính thức hay chưa (Lượt 2).
     competition_kind: Optional[str] = None
     official_lineup: bool = False
+    # Lane nhãn L1/L2: đủ dữ kiện để được nhãn mạnh ở EARLY/LINEUP.
+    # Mặc định False = chưa chứng minh đủ (fail-closed), pipeline/
+    # ranker phải khai báo True từ dữ kiện thật hai đội.
+    has_xg: bool = False       # xG thật (không estimated) cả hai đội
+    has_corners: bool = False  # cf/ca góc thật cả hai đội
+    is_fallback: bool = False  # kèo dự phòng (gate/conflict/SWR)
     engine: Optional[str] = None
     side: Optional[str] = None
     line: Optional[float] = None
@@ -187,8 +200,32 @@ def calculate_confidence_score(
             max(0.0, final_score - 59.0), 1)
         final_score = min(final_score, 59.0)
 
+    # 7c. Lane nhãn L1/L2: EARLY/LINEUP chỉ TÍN CAO/CÂN NHẮC khi
+    # đủ XI + xG + góc + non-fallback. Thiếu/không khai báo đủ thì
+    # Tham khảo nhẹ (THAM KHẢO, score <=59). HT giữ chuẩn cũ.
+    label_gate_fails: List[str] = []
+    # IN_PLAY map nội bộ thành LINEUP cho S_context, nhưng lane
+    # nhãn chỉ áp EARLY/LINEUP_CONFIRMED thật, không áp live/HT.
+    raw_phase = str(bet.phase or "EARLY").upper()
+    pre_label_phase = raw_phase in ("EARLY", "LINEUP",
+                                    "LINEUP_CONFIRMED")
+    if pre_label_phase:
+        if not (bet.official_lineup or bet.has_lineup):
+            label_gate_fails.append("chưa đủ XI chính thức")
+        if not bet.has_xg:
+            label_gate_fails.append("chưa đủ xG thật hai đội")
+        if not bet.has_corners:
+            label_gate_fails.append("chưa đủ dữ kiện góc hai đội")
+        if bet.is_fallback:
+            label_gate_fails.append("kèo fallback/dự phòng")
+    label_cap = bool(label_gate_fails)
+    if label_cap and not cup_cap:
+        if final_score > 59.0:
+            risk_parts["label_gate_cap"] = round(final_score - 59.0, 1)
+        final_score = min(final_score, 59.0)
+
     # 8. Phân tầng nhãn hiển thị
-    if cup_cap:
+    if cup_cap or label_cap:
         tier = "LOW"
         badge = "⚪ THAM KHẢO"
     elif (
@@ -206,6 +243,13 @@ def calculate_confidence_score(
         tier = "LOW"
         badge = "⚪ THAM KHẢO"
 
+    # Nhãn hiển thị cho web: TÍN CAO = Kèo nên vào, THAM KHẢO ở
+    # EARLY/LINEUP = Tham khảo nhẹ (HT giữ "Tham khảo" chuẩn cũ).
+    display_label = {
+        "HIGH": "Kèo nên vào",
+        "MEDIUM": "Cân nhắc",
+    }.get(tier, "Tham khảo nhẹ" if pre_label_phase else "Tham khảo")
+
     return {
         "market_group": bet.market_group,
         "period": bet.period,
@@ -217,6 +261,14 @@ def calculate_confidence_score(
         "confidence_score": final_score,
         "tier": tier,
         "badge": badge,
+        "display_label": display_label,
+        "label_gate_ok": not label_gate_fails,
+        "label_gate_fails": label_gate_fails,
+        "label_capped": label_cap,
+        "is_fallback": bool(bet.is_fallback),
+        "has_xg": bool(bet.has_xg),
+        "has_corners": bool(bet.has_corners),
+        "official_lineup": bool(bet.official_lineup or bet.has_lineup),
         "breakdown": {
             "s_prob": round(s_prob, 1),
             "s_edge": round(s_edge, 1),
@@ -250,7 +302,8 @@ def norwich_sample_candidates() -> List[BetCandidate]:
             p_calibrated=0.71,
             p_secondary_model=0.69,
             phase="LINEUP",
-            has_lineup=True,
+            has_lineup=True, official_lineup=True,
+            has_xg=True, has_corners=True,
             lineup_shock=0.01,
             context_matched=True,
             is_quarter_line=False,
@@ -266,7 +319,8 @@ def norwich_sample_candidates() -> List[BetCandidate]:
             p_calibrated=0.64,
             p_secondary_model=0.61,
             phase="LINEUP",
-            has_lineup=True,
+            has_lineup=True, official_lineup=True,
+            has_xg=True, has_corners=True,
             lineup_shock=0.01,
             context_matched=True,
             is_quarter_line=True,
@@ -282,7 +336,8 @@ def norwich_sample_candidates() -> List[BetCandidate]:
             p_calibrated=0.56,
             p_secondary_model=0.53,
             phase="LINEUP",
-            has_lineup=True,
+            has_lineup=True, official_lineup=True,
+            has_xg=True, has_corners=True,
             lineup_shock=0.01,
             context_matched=False,
             conflict_tags=["HOME_WIN"],

@@ -11,6 +11,8 @@ stdlib thứ hai) đã xóa.
 """
 from __future__ import annotations
 
+from copy import deepcopy
+
 from .core.ranker import rank_candidates, rank_slate
 from .core.state_manager import StateManager, PHASES
 
@@ -115,6 +117,25 @@ class PredictionService:
                 pick = kept
                 kept_stale = True
                 revalidate = True
+        # Lane nhãn L1/L2: kèo giữ stale/fallback ở EARLY/LINEUP
+        # luôn Tham khảo nhẹ; HT giữ chuẩn cũ.
+        label = result.get("confidence_label")
+        display_label = result.get("display_label")
+        score = result.get("score")
+        is_fallback = result.get("is_fallback")
+        if kept_stale and phase in ("EARLY", "LINEUP_CONFIRMED") \
+                and isinstance(pick, dict):
+            pick = deepcopy(pick)
+            pick["confidence_label"] = "THAM KHẢO"
+            pick["label"] = "THAM KHẢO"
+            pick["display_label"] = "Tham khảo nhẹ"
+            pick["is_fallback"] = True
+            pick["label_gate_ok"] = False
+            if isinstance(pick.get("score"), (int, float)):
+                pick["score"] = min(float(pick["score"]), 59.0)
+                score = pick["score"]
+            label, display_label, is_fallback = (
+                "THAM KHẢO", "Tham khảo nhẹ", True)
         return 200, {
             "title": TITLE, "score_note": SCORE_NOTE,
             "match_id": match_id, "phase": phase,
@@ -126,9 +147,14 @@ class PredictionService:
             "runner_up": result.get("runner_up"),
             "ranking": result.get("ranking"),
             "filtered": result.get("filtered"),
-            "confidence_label": result.get("confidence_label"),
-            "score": result.get("score"),
-            "is_fallback": result.get("is_fallback"),
+            "confidence_label": label,
+            "display_label": display_label,
+            "label_gate_ok": result.get("label_gate_ok", True)
+            and not (kept_stale
+                     and phase in ("EARLY", "LINEUP_CONFIRMED")),
+            "label_gate_fails": result.get("label_gate_fails", []),
+            "score": score,
+            "is_fallback": is_fallback,
             "gate_fails": result.get("gate_fails"),
             "trace": result.get("trace"),
             "shadow_log": result.get("shadow_log"),

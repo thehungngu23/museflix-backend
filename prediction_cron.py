@@ -78,6 +78,10 @@ MARKET_MAP = {
     "total-cards-second-half": ("CARDS", "CARDS_OU", "H2"),
     "corners-total": ("CORNERS", "CORNERS_OU", "FT"),
     "cards-total": ("CARDS", "CARDS_OU", "FT"),
+    # odds-lane 02/01: chap the tung bi roi o cron du backend co
+    "cards-spread": ("CARDS", "CARDS_HDC", "FT"),
+    "cards-spread-first-half": ("CARDS", "CARDS_HDC", "H1"),
+    "cards-spread-second-half": ("CARDS", "CARDS_HDC", "H2"),
 }
 
 _ALIASES = {
@@ -233,9 +237,19 @@ def _side_of(value, home, away, group=None):
             return "DRAW_AWAY"
         if compact == "12":
             return "HOME_AWAY"
-        has_draw = bool(re.search(r"\b(hoa|draw)\b", low))
-        has_home = norm_name(home) in low
-        has_away = norm_name(away) in low
+        # "Arsenal hoặc Hòa" / "Arsenal/Hòa" / "Draw/Everton"
+        parts = [norm_name(x) for x in re.split(
+            r"\s*(?:/|\bor\b|\bhoặc\b|\bhoac\b|\band\b)\s*", text, flags=re.I)
+            if x.strip()]
+        has_home = any(pp == norm_name(home) or
+                       norm_name(home).startswith(pp + " ") or
+                       pp.startswith(norm_name(home) + " ")
+                       for pp in parts if pp)
+        has_away = any(pp == norm_name(away) or
+                       norm_name(away).startswith(pp + " ") or
+                       pp.startswith(norm_name(away) + " ")
+                       for pp in parts if pp)
+        has_draw = any(pp in ("hoa", "draw", "x") for pp in parts)
         if has_home and has_draw and not has_away:
             return "HOME_DRAW"
         if has_away and has_draw and not has_home:
@@ -277,13 +291,14 @@ def odds_to_feed(markets, home, away):
     tuyệt đối cùng group/subtype/period/side/line/bookmaker/odd.
     Alias field value/selection/name và odd/odds/price đều nhận.
     """
-    feed, seen = [], set()
+    feed, seen = [], {}
 
     def groups_of(market):
+        # (bookmaker, values, main_line, is_main, dist, overround)
         groups = [(market.get("bookmaker") or market.get("book") or "",
                    market.get("values") or market.get("selections") or [],
                    market.get("mainLine") if market.get("mainLine") is not None
-                   else market.get("line"))]
+                   else market.get("line"), True, 0.0, market.get("overround"))]
         for line in market.get("lines") or []:
             if isinstance(line, dict):
                 groups.append((
@@ -291,7 +306,9 @@ def odds_to_feed(markets, home, away):
                     or market.get("bookmaker") or "",
                     line.get("values") or line.get("selections") or [],
                     line.get("line") if line.get("line") is not None
-                    else line.get("mainLine")))
+                    else line.get("mainLine"),
+                    line.get("isMain"), line.get("distFromMain"),
+                    line.get("overround")))
         for book in market.get("bookmakers") or []:
             if not isinstance(book, dict):
                 continue
@@ -299,13 +316,16 @@ def odds_to_feed(markets, home, away):
             groups.append((bname, book.get("values")
                            or book.get("selections") or [],
                            book.get("mainLine") if book.get("mainLine")
-                           is not None else book.get("line")))
+                           is not None else book.get("line"),
+                           True, 0.0, book.get("overround")))
             for line in book.get("lines") or []:
                 if isinstance(line, dict):
                     groups.append((line.get("bookmaker") or bname,
                                    line.get("values")
                                    or line.get("selections") or [],
-                                   line.get("line")))
+                                   line.get("line"), line.get("isMain"),
+                                   line.get("distFromMain"),
+                                   line.get("overround")))
         return groups
 
     for market in markets or []:
@@ -318,7 +338,8 @@ def odds_to_feed(markets, home, away):
         if not mapped:
             continue
         group, sub_type, period = mapped
-        for bookmaker, values, main_line in groups_of(market):
+        consensus = market.get("consensus") or {}
+        for bookmaker, values, main_line, is_main, dist, overround in groups_of(market):
             parsed = []
             for v in values or []:
                 if not isinstance(v, dict):
@@ -338,25 +359,61 @@ def odds_to_feed(markets, home, away):
                 line = v.get("line") if isinstance(
                     v.get("line"), (int, float)) else _line_of(
                         label, main_line)
-                parsed.append((str(label), side, float(line), odd,
-                               v.get("opening_odd") or v.get("openingOdd")))
-            for value, side, line, odd, opening in parsed:
-                key = (group, sub_type, period, side, line,
-                        str(bookmaker), odd)
+                def _f(*keys):
+                    for k in keys:
+                        try:
+                            x = float(v.get(k))
+                        except (TypeError, ValueError):
+                            continue
+                        return x if x > 1.01 else None
+                    return None
+                parsed.append({
+                    "value": str(label), "side": side, "line": float(line),
+                    "odd": odd,
+                    "opening_odds": _f("openingOdd", "opening_odd"),
+                    "previous_odd": _f("previousOdd", "previous_odd"),
+                    "price_changed_at": v.get("priceChangedAt"),
+                    "price_seen_at": v.get("priceSeenAt")})
+            for it in parsed:
+                key = (group, sub_type, period, it["side"], it["line"],
+                       str(bookmaker))
                 if key in seen:
+                    # Moc chinh o ca values lan lines[isMain]: merge field
+                    # giau hon vao ban da giu thay vi vut (odds-lane).
+                    prev = seen[key]
+                    for field, val in (
+                            ("opening_odds", it["opening_odds"]),
+                            ("previous_odd", it["previous_odd"]),
+                            ("dist_from_main", dist),
+                            ("overround", overround),
+                            ("price_changed_at", it["price_changed_at"])):
+                        if prev.get(field) is None and val is not None:
+                            prev[field] = val
                     continue
-                seen.add(key)
+                value = it["value"]
                 selection = value if not bookmaker or str(bookmaker) in value \
                     else f"{value} ({bookmaker})"
                 item = {
                     "market_group": group, "sub_type": sub_type,
-                    "period": period, "side": side, "line": line,
-                    "selection_name": selection, "odds": odd,
-                    "opposite_odds": [o for (_v, s2, ln, o, _op) in parsed
-                                      if s2 != side and abs(abs(ln) - abs(line)) < 1e-9],
+                    "period": period, "side": it["side"], "line": it["line"],
+                    "selection_name": selection, "odds": it["odd"],
+                    "bookmaker": bookmaker or None,
+                    "provider": market.get("provider"),
+                    "source": market.get("source"),
+                    "opening_odds": it["opening_odds"],
+                    "previous_odd": it["previous_odd"],
+                    "is_main_line": is_main,
+                    "dist_from_main": dist,
+                    "overround": overround,
+                    "consensus_books": consensus.get("booksAvailable"),
+                    "price_changed_at": it["price_changed_at"],
+                    "price_seen_at": it["price_seen_at"],
+                    "fetched_at": market.get("fetchedAt"),
+                    "opposite_odds": [o["odd"] for o in parsed
+                                      if o["side"] != it["side"] and abs(
+                                          abs(o["line"]) - abs(it["line"])) < 1e-9],
                 }
-                if isinstance(opening, (int, float)) and opening > 1.01:
-                    item["opening_odds"] = float(opening)
+                seen[key] = item
                 feed.append(item)
     return feed
 
@@ -404,12 +461,29 @@ def _team_data(info, side, name):
     ga, _ = _avg(venue_rows, "ga")
     if n:
         team["venue"] = {"gf": gf, "ga": ga, "n": n}
+    # match-info live hay trả teamStats={home:null,away:null} (mất
+    # supplement T-15): stats rỗng ở đây là bình thường, DataBooster
+    # trong worker/pipeline lấp layers góc từ persisted/Supabase/
+    # seed team_corners.json, không để missing home/away.corners.
     stats = (info.get("teamStats") or {}).get(side) or {}
     if stats:
         recent = team.setdefault("recent", {})
         if isinstance(stats.get("avgCorners"), (int, float)) and stats["avgCorners"] > 0:
             recent["cf"] = stats["avgCorners"]
-            recent.setdefault("n", stats.get("cornerMatches") or stats.get("matches") or 5)
+            # n của góc là cornerMatches, không mượn n lastFive (5)
+            # làm payload phơi recent={n:5,cf} sai cửa sổ.
+            if isinstance(stats.get("cornerMatches"), (int, float)):
+                recent["corner_n"] = int(stats["cornerMatches"])
+        # Flat avgCornersAgainst đi kèm avgCorners: trước đây chỉ lấy
+        # cf nên layer dở và bị báo missing corners dù nguồn có ca.
+        if isinstance(stats.get("avgCornersAgainst"), (int, float)) \
+                and stats["avgCornersAgainst"] >= 0:
+            recent["ca"] = stats["avgCornersAgainst"]
+            if isinstance(stats.get("cornerAgainstMatches"),
+                          (int, float)):
+                recent.setdefault(
+                    "corner_n",
+                    int(stats["cornerAgainstMatches"]))
         if isinstance(stats.get("avgFouls"), (int, float)) and stats["avgFouls"] > 0:
             recent["ff"] = stats["avgFouls"]
         if isinstance(stats.get("avgXg"), (int, float)) and stats["avgXg"] > 0:

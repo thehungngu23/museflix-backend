@@ -24,6 +24,12 @@ Luật Sếp chốt (01/01/2027), áp đầy đủ trong file này:
    Nhãn TÍN CAO 75-100 (kèm P_cal>=65%, Edge>=4%, đã có XI/HT rõ nét),
    CÂN NHẮC 60-74 (P_cal>=58%, không phạt rủi ro nặng), THAM KHẢO <60.
    Score != xác suất thắng; tỷ lệ ăn thắng/hòa/thua luôn đi kèm riêng.
+   Lane nhãn L1/L2: EARLY/LINEUP_CONFIRMED chỉ TÍN CAO ("Kèo nên
+   vào")/CÂN NHẮC khi đủ XI chính thức + xG thật + góc thật hai đội
+   + non-fallback + qua cổng dữ kiện (bất định/stale/consensus);
+   thiếu/trượt/fallback luôn THAM KHẢO ("Tham khảo nhẹ"), score
+   cap 59. Pha LINEUP một mình không tính là đã có XI. HT giữ
+   chuẩn cũ (chỉ hạ trần TÍN CAO -> CÂN NHẮC khi trượt cổng).
 4. ~50 kèo xếp hạng: không cùng thị trường (diversity penalty + soft cap
    theo họ thị trường trong top-N), không mâu thuẫn logic (Conflict Filter
    theo kịch bản trận), đa dạng Engine (goals/corners/cards — phạt khi một
@@ -498,7 +504,33 @@ def score_candidate(candidate, context=None, config=None) -> dict:
     lineup_confirmed = _flag("lineup_confirmed", "official_lineup",
                              "has_starting_xi", "has_lineup")
     if lineup_confirmed is None:
-        lineup_confirmed = phase in ("LINEUP_CONFIRMED", "IN_PLAY", "HALF_TIME")
+        # Lane nhãn L1/L2: pha LINEUP_CONFIRMED một mình KHÔNG phải
+        # XI chính thức (worker bắn T-10m khi XI chưa về). Chỉ
+        # IN_PLAY/HT mới suy XI đã có trên sân như chuẩn cũ.
+        lineup_confirmed = phase in ("IN_PLAY", "HALF_TIME")
+    # Đủ xG/góc hai đội: chỉ True khi pipeline/context khai báo từ
+    # dữ kiện thật; thiếu khai báo hoặc missing ghi rõ = chưa đủ
+    # (fail-closed cho nhãn mạnh EARLY/LINEUP ở scorer).
+    _missing_all = [str(x) for x in
+                    (ctx.get("missing_fields") or ctx.get("missing")
+                     or [])] + [str(x) for x in
+                                (c.get("missing_fields")
+                                 or c.get("missing") or [])]
+    has_xg = _flag("has_xg_10", "xg_10_complete", "has_xg",
+                   "xg_complete")
+    _xg_missing = any("xg_layers" in m or m.endswith(".xg")
+                      or m == "xg" for m in _missing_all)
+    if has_xg is None or _xg_missing:
+        # missing xG thắng cờ True mâu thuẫn (estimated không tính).
+        has_xg = bool(has_xg) and not _xg_missing
+    has_corners = _flag("has_corners", "corners_complete",
+                        "has_corner_data", "corner_data_complete")
+    _corner_missing = any(m.endswith(".corners")
+                          or "corner_layers" in m
+                          for m in _missing_all)
+    if has_corners is None or _corner_missing:
+        has_corners = bool(has_corners) and not _corner_missing
+    cand_fallback = bool(_flag("is_fallback", "fallback"))
     lineup_shock = _num("lineup_shock", "lineup_shock_pct")
     if lineup_shock is not None and lineup_shock > 1.0:
         lineup_shock /= 100.0
@@ -547,6 +579,9 @@ def score_candidate(candidate, context=None, config=None) -> dict:
     comp_in = c.get("competition") or ctx.get("competition")
     if isinstance(comp_in, dict) and comp_in.get("kind"):
         competition = comp_in
+    elif c.get("competition_kind") or ctx.get("competition_kind"):
+        competition = {"kind": c.get("competition_kind")
+                       or ctx.get("competition_kind")}
     else:
         competition = classify_competition(
             c.get("league") or ctx.get("league")
@@ -572,6 +607,9 @@ def score_candidate(candidate, context=None, config=None) -> dict:
         context_matched=bool(context_matched),
         competition_kind=competition.get("kind"),
         official_lineup=official_lineup,
+        has_xg=bool(has_xg),
+        has_corners=bool(has_corners),
+        is_fallback=cand_fallback,
         is_quarter_line=quarter_line,
         conflict_tags=list(c.get("conflict_tags") or []),
     )
@@ -588,6 +626,42 @@ def score_candidate(candidate, context=None, config=None) -> dict:
     edge_prob = confidence["edge"]
     odds_move = confidence["odds_change_ratio"]
     risk_parts = confidence["risk_parts"]
+    # Lane nhãn L1/L2 (cổng ranker): EARLY/LINEUP trượt cổng dữ
+    # kiện (bất định/stale/consensus/filter) thì fallback Tham khảo
+    # nhẹ luôn, không dừng ở CÂN NHẮC như chuẩn HT cũ. Áp ngay ở
+    # score_candidate để ranking/top2/shadow cùng một nhãn.
+    label_gate_fails = list(confidence.get("label_gate_fails") or [])
+    if phase in ("EARLY", "LINEUP_CONFIRMED") and label_gate_fails:
+        # Thiếu XI/xG/góc hoặc candidate fallback: pick này là
+        # fallback nhãn, payload/web không được nâng nhãn mạnh.
+        cand_fallback = True
+    gate_ok, gate_fails = _gate(
+        {"odd": odd, "uncertainty": uncertainty,
+         "stale_known": stale_known, "stale_sec": stale_sec,
+         "consensus_known": consensus_known, "consensus": consensus,
+         "candidate": c}, ctx, cfg)
+    is_fallback = cand_fallback
+    if phase in ("EARLY", "LINEUP_CONFIRMED") and not gate_ok:
+        is_fallback = True
+        for fail in gate_fails:
+            if fail not in label_gate_fails:
+                label_gate_fails.append("trượt cổng: " + fail)
+        if label != "THAM KHẢO" or score > 59.0:
+            risk_parts = dict(risk_parts)
+            risk_parts.setdefault(
+                "label_gate_cap", round(max(0.0, score - 59.0), 1))
+            score = min(score, 59.0)
+            label = "THAM KHẢO"
+            confidence = dict(confidence)
+            confidence.update({
+                "confidence_score": score, "tier": "LOW",
+                "badge": "⚪ THAM KHẢO",
+                "display_label": "Tham khảo nhẹ",
+                "label_gate_ok": False,
+                "label_gate_fails": label_gate_fails,
+                "label_capped": True, "is_fallback": True,
+                "risk_parts": risk_parts})
+    display_label = confidence.get("display_label") or label
 
     return {
         "candidate": deepcopy(c),
@@ -632,6 +706,17 @@ def score_candidate(candidate, context=None, config=None) -> dict:
         "score_breakdown": score_parts,
         "score_formula": "Score=clamp(S_prob+S_edge+S_market+S_context-P_risk,0,100)",
         "confidence_label": label,
+        "label": label,
+        "display_label": display_label,
+        "label_gate_ok": not label_gate_fails,
+        "label_gate_fails": label_gate_fails,
+        "label_capped": bool(confidence.get("label_capped")),
+        "is_fallback": bool(is_fallback),
+        "gate_ok": bool(gate_ok),
+        "gate_fails": gate_fails,
+        "has_xg": bool(has_xg),
+        "has_corners": bool(has_corners),
+        "official_lineup": bool(official_lineup),
         "p_implied": round(p_implied, 4),
         "edge_prob": round(edge_prob, 4),
         "score_detail": {
@@ -902,11 +987,15 @@ def slate_report(picks, config=None) -> dict:
 
 # ------------------------------------------------------- cổng nhãn Mạnh
 def _gate(scored, context, cfg):
-    """Kiểm cổng dữ kiện cho trần nhãn TÍN CAO. Trả (qua_cổng, [lý do]).
+    """Kiểm cổng dữ kiện cho trần nhãn. Trả (qua_cổng, [lý do]).
 
-    Score tự quyết nhãn phân tầng; cổng này chỉ hạ trần TÍN CAO xuống
-    CÂN NHẮC khi dữ kiện không đáng tin (stale, thiếu dữ kiện). Odd thấp
-    không phải lỗi cổng trừ khi người dùng bật filter min_odd riêng.
+    HT/IN_PLAY: cổng chỉ hạ trần TÍN CAO xuống CÂN NHẮC (chuẩn cũ).
+    EARLY/LINEUP: trượt cổng là fallback Tham khảo nhẹ (áp ở
+    score_candidate/rank_*). Odd thấp không phải lỗi cổng trừ khi
+    người dùng bật filter min_odd riêng. Missing chỉ tính trường
+    liên quan nhãn (XI/xG/góc/live): thiếu thời tiết/trọng tài/elo/
+    market phụ đã vào uncertainty/context, không chặn nhãn mạnh
+    khi XI/xG/góc đã đủ (trace vẫn ghi đủ missing).
     """
     ctx = context or {}
     fails = []
@@ -920,10 +1009,68 @@ def _gate(scored, context, cfg):
         fails.append("odds cũ %.0fs > %.0fs" % (scored["stale_sec"], cfg["max_stale_sec"]))
     if scored.get("consensus_known") and scored["consensus"] < cfg["min_consensus"]:
         fails.append("consensus %.2f < %.2f" % (scored["consensus"], cfg["min_consensus"]))
-    missing = ctx.get("missing_fields") or ctx.get("missing") or []
-    if missing and not ctx.get("data_complete"):
-        fails.append("thiếu dữ kiện: %s" % ", ".join(map(str, missing)))
+    cand = scored.get("candidate") or {}
+    missing = list(ctx.get("missing_fields") or ctx.get("missing")
+                   or []) + list(cand.get("missing_fields")
+                                 or cand.get("missing") or [])
+    relevant = []
+    for item in missing:
+        name = str(item)
+        low = name.lower()
+        if ("xg_layers" in low or low.endswith(".xg") or low == "xg"
+                or low.endswith(".corners") or "corner_layers" in low
+                or "start_xi" in low or "lineup" in low
+                or low.startswith("live.")):
+            if name not in relevant:
+                relevant.append(name)
+    if relevant and not ctx.get("data_complete"):
+        fails.append("thiếu dữ kiện: %s" % ", ".join(relevant))
     return (not fails), fails
+
+
+_BADGE_BY_LABEL = {"TÍN CAO": "🟢 TÍN CAO", "CÂN NHẮC": "🟡 CÂN NHẮC",
+                   "THAM KHẢO": "⚪ THAM KHẢO"}
+_TIER_BY_LABEL = {"TÍN CAO": "HIGH", "CÂN NHẮC": "MEDIUM",
+                  "THAM KHẢO": "LOW"}
+
+
+def _display_label(label, phase):
+    if label == "TÍN CAO":
+        return "Kèo nên vào"
+    if label == "CÂN NHẮC":
+        return "Cân nhắc"
+    return ("Tham khảo nhẹ"
+            if str(phase or "").upper()
+            in ("EARLY", "LINEUP_CONFIRMED", "LINEUP")
+            else "Tham khảo")
+
+
+def _cap_pick_label(pick, phase, reasons):
+    """Cap pick EARLY/LINEUP xuống THAM KHẢO/Tham khảo nhẹ, score
+    <=59, đồng bộ badge/tier/confidence lồng nhau. Trả label."""
+    pick["score"] = min(_f(pick.get("score")), 59.0)
+    pick["confidence_label"] = "THAM KHẢO"
+    pick["label"] = "THAM KHẢO"
+    pick["display_label"] = "Tham khảo nhẹ"
+    pick["label_capped"] = True
+    pick["is_strong"] = False
+    pick["is_fallback"] = True
+    fails = list(pick.get("label_gate_fails") or [])
+    for reason in reasons or []:
+        if reason not in fails:
+            fails.append(reason)
+    pick["label_gate_fails"] = fails
+    pick["label_gate_ok"] = False
+    conf = ((pick.get("score_detail") or {}).get("confidence")
+            if isinstance(pick.get("score_detail"), dict) else None)
+    if isinstance(conf, dict):
+        conf.update({"confidence_score": pick["score"], "tier": "LOW",
+                     "badge": "⚪ THAM KHẢO",
+                     "display_label": "Tham khảo nhẹ",
+                     "label_gate_ok": False,
+                     "label_gate_fails": fails,
+                     "label_capped": True, "is_fallback": True})
+    return "THAM KHẢO"
 
 
 def _describe(scored):
@@ -1057,6 +1204,9 @@ def shadow_log_entries(scored_list, context=None, pick=None):
             "p_win": s["p_win"], "p_push": s["p_push"], "p_lose": s["p_lose"],
             "W": s["W"], "score": s["score"],
             "confidence_label": s["confidence_label"],
+            "display_label": s.get("display_label"),
+            "is_fallback": bool(s.get("is_fallback")),
+            "label_gate_fails": s.get("label_gate_fails", []),
             "is_pick": bool(pick is not None and s is pick),
             "outcome": None,  # win/push/lose điền khi có kết quả thật
         })
@@ -1136,6 +1286,9 @@ def _fail_result(ctx, cfg, candidates, filtered, reason, shadow=None):
             "pick": None, "top_picks": [], "runner_up": None,
             "ranking": [], "filtered": filtered,
             "label": "THAM KHẢO", "confidence_label": "THAM KHẢO",
+            "display_label": _display_label("THAM KHẢO",
+                                            ctx.get("phase")),
+            "label_gate_ok": False, "label_gate_fails": [reason],
             "score": None, "is_strong": False, "is_fallback": True,
             "fail_closed": True, "gate_fails": [reason],
             "trace": None, "error": reason,
@@ -1245,16 +1398,38 @@ def rank_candidates(candidates, context=None, config=None, top_n=None) -> dict:
     pick = ranking[0]
     runner_up = ranking[1] if len(ranking) > 1 else None
     gate_ok, gate_fails = _gate(pick, ctx, cfg)
-    is_fallback = bool(conflict_fallback or not gate_ok)
+    phase = str(ctx.get("phase")
+                or (pick.get("candidate") or {}).get("phase")
+                or "").upper()
+    pre_label = phase in ("EARLY", "LINEUP_CONFIRMED", "LINEUP")
+    is_fallback = bool(conflict_fallback or not gate_ok
+                       or (pre_label and pick.get("is_fallback")))
     label = pick.get("confidence_label") or confidence_label(pick["score"])
-    label_capped = False
-    if label == "TÍN CAO" and (not gate_ok or conflict_fallback):
+    label_capped = bool(pick.get("label_capped"))
+    if pre_label and (conflict_fallback or not gate_ok
+                      or pick.get("is_fallback")
+                      or not pick.get("label_gate_ok", True)):
+        # Fallback/trượt cổng/thiếu XI-xG-góc ở L1/L2: Tham khảo
+        # nhẹ luôn, kể cả khi score gốc đủ CÂN NHẮC/TÍN CAO.
+        reasons = (["kèo fallback xung đột kịch bản"]
+                   if conflict_fallback else []) + [
+                       "trượt cổng: " + f for f in gate_fails]
+        label = _cap_pick_label(pick, phase, reasons)
+        label_capped = True
+        is_fallback = True
+    elif label == "TÍN CAO" and (not gate_ok or conflict_fallback):
+        # HT/IN_PLAY giữ chuẩn cũ: chỉ hạ trần xuống CÂN NHẮC.
         label = "CÂN NHẮC"
         label_capped = True
+        pick["confidence_label"] = label
+        pick["label"] = label
+        pick["display_label"] = _display_label(label, phase)
     is_strong = label == "TÍN CAO"
     pick["confidence_label"] = label
     pick["label_capped"] = label_capped
     pick["label"] = label
+    pick["display_label"] = pick.get("display_label") \
+        or _display_label(label, phase)
     pick["is_strong"] = is_strong
     pick["is_fallback"] = is_fallback
     pick["description"] = _describe(pick)
@@ -1262,6 +1437,10 @@ def rank_candidates(candidates, context=None, config=None, top_n=None) -> dict:
     top_picks = _top_picks_from_ranking(ranking, ctx, max_picks=2)
     if top_picks:
         top_picks[0] = pick
+    if pre_label and conflict_fallback:
+        for extra in top_picks[1:]:
+            _cap_pick_label(extra, phase,
+                            ["kèo fallback xung đột kịch bản"])
     shadow = shadow_log_entries(scored_all, ctx)
     for entry in shadow:
         if (entry["family"], entry["period"], str(entry["side"]), entry["line"],
@@ -1282,6 +1461,9 @@ def rank_candidates(candidates, context=None, config=None, top_n=None) -> dict:
         "filtered": filtered,
         "label": label,
         "confidence_label": label,
+        "display_label": pick.get("display_label"),
+        "label_gate_ok": pick.get("label_gate_ok", True),
+        "label_gate_fails": pick.get("label_gate_fails", []),
         "score": pick["score"],
         "is_strong": is_strong,
         "is_fallback": is_fallback,
@@ -1338,6 +1520,12 @@ def select_top_picks(candidates, max_picks=2, min_odd=None, phase=None,
             "opening_odd": c.opening_odds,
             "p_secondary_model": c.p_secondary_model,
             "phase": c.phase, "lineup_confirmed": c.has_lineup,
+            "official_lineup": bool(
+                getattr(c, "official_lineup", False) or c.has_lineup),
+            "has_xg": bool(getattr(c, "has_xg", False)),
+            "has_corners": bool(getattr(c, "has_corners", False)),
+            "is_fallback": bool(getattr(c, "is_fallback", False)),
+            "competition_kind": getattr(c, "competition_kind", None),
             "lineup_shock": c.lineup_shock,
             "context_matched": c.context_matched,
             "conflict_tags": list(c.conflict_tags or []),
@@ -1370,8 +1558,15 @@ def select_top_picks(candidates, max_picks=2, min_odd=None, phase=None,
             "W_definition": pick["W_definition"],
             "p_cal": pick["p_cal"], "utility": pick["utility"],
             "confidence_label": pick["confidence_label"],
-            "badge": conf["badge"] if pick["confidence_label"]
-                     in conf["badge"] else pick["confidence_label"],
+            "confidence_score": pick["score"],
+            "display_label": pick.get("display_label"),
+            "label_gate_ok": pick.get("label_gate_ok", True),
+            "label_gate_fails": pick.get("label_gate_fails", []),
+            "is_fallback": bool(pick.get("is_fallback")),
+            "tier": _TIER_BY_LABEL.get(pick["confidence_label"],
+                                       conf.get("tier")),
+            "badge": _BADGE_BY_LABEL.get(pick["confidence_label"],
+                                         conf.get("badge")),
             "conflict_tags": list(
                 pick["candidate"].get("conflict_tags") or []),
         })
@@ -1405,13 +1600,16 @@ def rank_slate(matches, config=None) -> dict:
         kept = [s for s in scored
                 if not _period_closed_reason(s, ctx)
                 and not script_conflict(s["candidate"], ctx)]
+        conflict_fallback = False
         if not kept:
             kept = [s for s in scored if not _period_closed_reason(s, ctx)]
+            conflict_fallback = bool(kept)
         eligible = ([s for s in kept if s["odd"] >= cfg["min_odd"]]
                     if cfg["min_odd_filter_enabled"] else list(kept))
         best_util = max((s["utility"] for s in eligible), default=-9)
         prepared.append({"context": ctx, "candidates": cands,
-                         "eligible": eligible, "best_util": best_util})
+                         "eligible": eligible, "best_util": best_util,
+                         "conflict_fallback": conflict_fallback})
     prepared.sort(key=lambda x: x["best_util"], reverse=True)
 
     results, chosen = [], []
@@ -1441,14 +1639,31 @@ def rank_slate(matches, config=None) -> dict:
         pick["diversity_reasons"] = best_reasons
         pick["adjusted_utility"] = round(best_adj, 4)
         gate_ok, gate_fails = _gate(pick, ctx, cfg)
+        phase = str(ctx.get("phase")
+                    or (pick.get("candidate") or {}).get("phase")
+                    or "").upper()
+        pre_label = phase in ("EARLY", "LINEUP_CONFIRMED", "LINEUP")
+        conflict_fallback = bool(item.get("conflict_fallback"))
         label = pick.get("confidence_label") or confidence_label(pick["score"])
-        pick["label_capped"] = bool(label == "TÍN CAO" and not gate_ok)
-        if pick["label_capped"]:
+        if pre_label and (conflict_fallback or not gate_ok
+                          or pick.get("is_fallback")
+                          or not pick.get("label_gate_ok", True)):
+            reasons = (["kèo fallback xung đột kịch bản"]
+                       if conflict_fallback else []) + [
+                           "trượt cổng: " + f for f in gate_fails]
+            label = _cap_pick_label(pick, phase, reasons)
+        elif label == "TÍN CAO" and (not gate_ok or conflict_fallback):
             label = "CÂN NHẮC"
+            pick["label_capped"] = True
+            pick["display_label"] = _display_label(label, phase)
         pick["confidence_label"] = label
         pick["label"] = label
+        pick["display_label"] = pick.get("display_label") \
+            or _display_label(label, phase)
         pick["is_strong"] = label == "TÍN CAO"
-        pick["is_fallback"] = bool(not gate_ok)
+        pick["is_fallback"] = bool(
+            conflict_fallback or not gate_ok
+            or (pre_label and pick.get("is_fallback")))
         pick["description"] = _describe(pick)
         chosen.append(pick)
         others = [s for s in item["eligible"] if s is not best]
@@ -1466,6 +1681,9 @@ def rank_slate(matches, config=None) -> dict:
                 continue
             second = deepcopy(entry)
             second["rank"] = 2
+            if pre_label and conflict_fallback:
+                _cap_pick_label(second, phase,
+                                ["kèo fallback xung đột kịch bản"])
             top_picks.append(second)
         pick["rank"] = 1
         # Shadow is_pick phải là pick slate cuối, không phải pick lẻ.
@@ -1485,6 +1703,9 @@ def rank_slate(matches, config=None) -> dict:
             "runner_up": runner,
             "label": pick["label"],
             "confidence_label": pick["confidence_label"],
+            "display_label": pick.get("display_label"),
+            "label_gate_ok": pick.get("label_gate_ok", True),
+            "label_gate_fails": pick.get("label_gate_fails", []),
             "score": pick["score"],
             "is_strong": pick["is_strong"],
             "is_fallback": pick["is_fallback"],

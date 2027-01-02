@@ -73,6 +73,16 @@ _DEFAULT_DB = Path(__file__).resolve().parents[2] / "data" / \
 _TABLE = "data_booster_finished_matches"
 _REFEREES_JSON = Path(__file__).resolve().parents[2] / "data" / "referees.json"
 _referee_seed_cache = None
+_TEAM_CORNERS_JSON = Path(__file__).resolve().parents[2] / "data" / \
+    "team_corners.json"
+_team_corner_seed_cache = None
+_CORNER_TABLE = "team_corner_stats"
+# Khóa giải chuẩn cho corners: cron gửi slug eng.1, seed/migration ghi
+# league_key "eng 1"; tên giải đầy đủ cũng phải tra trúng cùng một dòng.
+_LEAGUE_KEY_ALIASES = {
+    "epl": "eng 1", "premier league": "eng 1",
+    "english premier league": "eng 1", "england premier league": "eng 1",
+}
 
 # Trạng thái rõ ràng CHƯA kết thúc: process_finished_match từ chối để
 # tỉ số live/dở dang không lọt vào thống kê trọng tài/H2H.
@@ -272,6 +282,16 @@ class DataBooster:
                 conn.execute(
                     "CREATE INDEX IF NOT EXISTS idx_booster_pair "
                     "ON %s (pair_key, played_at)" % _TABLE)
+                # Layers góc cf/ca persist (migration 020 phía
+                # Supabase): evaluate thấy teamStats.layers thì ghi,
+                # live teamStats=null thì tra lại ở đây/seed/Supabase.
+                conn.execute(
+                    "CREATE TABLE IF NOT EXISTS %s ("
+                    "league_key TEXT NOT NULL, team_key TEXT NOT NULL, "
+                    "team TEXT, league TEXT, season TEXT, "
+                    "layers TEXT NOT NULL, source TEXT, "
+                    "updated_at TEXT, "
+                    "PRIMARY KEY (league_key, team_key))" % _CORNER_TABLE)
                 conn.commit()
             finally:
                 if conn is not self._mem_conn:
@@ -888,18 +908,232 @@ class DataBooster:
         return ctx
 
 
-    def get_team_corner_stats(self, team: Any,
-                              league: Optional[str] = None,
-                              venue: Optional[str] = None
-                              ) -> Dict[str, Any]:
-        """Góc for/against 5/10/mùa/sân từ finished ledger.
+    # ------------------------------------------------- team corners
+    @staticmethod
+    def _league_key(league: Any) -> str:
+        key = _norm_key(league)
+        return _LEAGUE_KEY_ALIASES.get(key, key)
 
-        Ledger SQLite được hydrate từ Supabase muse_finished_ledger
-        nên đây là đường Supabase khi match-info FotMob/365 thiếu
-        layers. Chỉ trận FINISHED thật có cả hai số góc; lọc đúng
-        league khi có đủ mẫu, không mượn cúp/giao hữu đè giải chính
-        nếu league được cấp mà không có trận nào thì trả rỗng.
-        """
+    @staticmethod
+    def _corner_entry(layer: Any) -> Dict[str, Any]:
+        """{n,cf,ca} từ layer cf/ca hoặc cornersFor/Against {avg}."""
+        if not isinstance(layer, dict):
+            return {}
+        out: Dict[str, Any] = {}
+        for dst, keys in (("n", ("n", "matches", "corner_n")),
+                          ("cf", ("cf", "cornersFor", "corners_for",
+                                  "avgCorners", "avg_corners")),
+                          ("ca", ("ca", "cornersAgainst",
+                                  "corners_against",
+                                  "avgCornersAgainst",
+                                  "avg_corners_against"))):
+            for key in keys:
+                val = layer.get(key)
+                if isinstance(val, dict):
+                    val = val.get("avg")
+                if isinstance(val, bool) or val is None:
+                    continue
+                try:
+                    num = float(val)
+                except (TypeError, ValueError):
+                    continue
+                out[dst] = int(num) if dst == "n" else num
+                break
+        return out
+
+    @classmethod
+    def _normalize_corner_layers(cls, raw: Any,
+                                 side: Optional[str] = None
+                                 ) -> Dict[str, Dict[str, Any]]:
+        """Chuẩn hóa mọi shape layers về {season,home,away,recent10,
+        recent5} chỉ giữ layer có đủ cf+ca thật (thiếu ca là lớp dở,
+        không persist/trả như dữ kiện đầy đủ). Nhận teamStats.layers
+        (season/seasonHome/seasonAway/recent10/recent5), corner_layers
+        cron/adapter (season/venue/recent/recent10/recent5, venue theo
+        ``side``) và shape seed/Supabase (season/home/away/...)."""
+        if not isinstance(raw, dict):
+            return {}
+        venue_key = "home" if side == "home" else "away"
+        mapping = (("season", ("season",)),
+                   ("home", ("home", "seasonHome", "season_home")),
+                   ("away", ("away", "seasonAway", "season_away")),
+                   (venue_key, ("venue",)),
+                   ("recent10", ("recent10", "recent_10", "recent")),
+                   ("recent5", ("recent5", "recent_5")))
+        out: Dict[str, Dict[str, Any]] = {}
+        for dst, keys in mapping:
+            if dst in out:
+                continue
+            for key in keys:
+                entry = cls._corner_entry(raw.get(key))
+                if entry.get("cf") is not None \
+                        and entry.get("ca") is not None:
+                    out[dst] = entry
+                    break
+        return out
+
+    @staticmethod
+    def _merge_corner_layers(old: Dict[str, Any], new: Dict[str, Any]
+                             ) -> Dict[str, Dict[str, Any]]:
+        """Gộp layers: lớp mới thắng khi n >= lớp cũ (số mới cùng mẫu
+        hoặc mẫu lớn hơn), lớp cũ còn lại giữ nguyên (vd persist từ
+        trận sân nhà không xóa layer sân khách đã có)."""
+        merged = {k: dict(v) for k, v in (old or {}).items()
+                  if isinstance(v, dict)}
+        for key, entry in (new or {}).items():
+            cur = merged.get(key) or {}
+            if (entry.get("n") or 0) >= (cur.get("n") or 0):
+                merged[key] = dict(entry)
+        return merged
+
+    def persist_team_corners(self, team: Any, league: Any,
+                             layers: Any, source: Any = None,
+                             side: Optional[str] = None,
+                             season: Any = None) -> bool:
+        """Persist layers góc thật của 1 đội vào SQLite + mirror
+        Supabase muse_team_corner_stats (migration 020). Gọi mỗi lần
+        evaluate thấy teamStats.layers enriched/FotMob/365 để lượt
+        live sau (teamStats=null) tra lại được. Không layer cf+ca
+        nào -> False, không ghi dòng rỗng."""
+        name = _as_name(team)
+        normalized = self._normalize_corner_layers(layers, side)
+        if not name or not normalized:
+            return False
+        league_key = self._league_key(league)
+        team_key = _norm_key(name)
+        existing = self._persisted_team_corners(name, league) or {}
+        merged = self._merge_corner_layers(
+            existing.get("layers") or {}, normalized)
+        now = datetime.now(timezone.utc).isoformat()
+        row = {"league_key": league_key, "team_key": team_key,
+               "team": name, "league": _as_name(league),
+               "season": season or existing.get("season"),
+               "layers": merged,
+               "source": source or existing.get("source")
+               or "teamStats.layers",
+               "updated_at": now}
+        with self._lock:
+            conn = self._connect()
+            try:
+                conn.execute(
+                    "INSERT INTO %s (league_key, team_key, team, league,"
+                    " season, layers, source, updated_at) VALUES"
+                    " (?,?,?,?,?,?,?,?) ON CONFLICT(league_key, team_key)"
+                    " DO UPDATE SET team=excluded.team,"
+                    " league=excluded.league, season=excluded.season,"
+                    " layers=excluded.layers, source=excluded.source,"
+                    " updated_at=excluded.updated_at" % _CORNER_TABLE,
+                    (league_key, team_key, name, row["league"],
+                     row["season"], json.dumps(merged),
+                     row["source"], now))
+                conn.commit()
+            finally:
+                if conn is not self._mem_conn:
+                    conn.close()
+        if self.supabase and hasattr(self.supabase,
+                                     "upsert_team_corners"):
+            try:
+                self.supabase.upsert_team_corners(row)
+            except Exception:
+                pass  # migration 020 chưa chạy: SQLite/seed vẫn gánh
+        return True
+
+    def _persisted_team_corners(self, team: Any, league: Any
+                                ) -> Optional[Dict[str, Any]]:
+        name = _as_name(team)
+        if not name:
+            return None
+        rows = []
+        with self._lock:
+            conn = self._connect()
+            try:
+                rows = conn.execute(
+                    "SELECT * FROM %s WHERE team_key = ? AND"
+                    " league_key = ?" % _CORNER_TABLE,
+                    (_norm_key(name), self._league_key(league))
+                ).fetchall()
+            except Exception:
+                rows = []
+            finally:
+                if conn is not self._mem_conn:
+                    conn.close()
+        if not rows:
+            return None
+        row = dict(rows[0])
+        try:
+            row["layers"] = self._normalize_corner_layers(
+                json.loads(row.get("layers") or "{}"))
+        except Exception:
+            return None
+        row["source"] = row.get("source") or "persisted team corners"
+        return row if row["layers"] else None
+
+    @staticmethod
+    def _seed_team_corners() -> List[Dict[str, Any]]:
+        global _team_corner_seed_cache
+        if _team_corner_seed_cache is not None:
+            return _team_corner_seed_cache
+        path = Path(os.environ.get("MUSE_TEAM_CORNERS_JSON")
+                    or _TEAM_CORNERS_JSON)
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+            rows = data.get("teams") if isinstance(data, dict) else data
+            _team_corner_seed_cache = [r for r in rows or []
+                                       if isinstance(r, dict)]
+        except Exception:
+            _team_corner_seed_cache = []
+        return _team_corner_seed_cache
+
+    def _seed_team_corner_row(self, team: Any, league: Any
+                              ) -> Optional[Dict[str, Any]]:
+        name = _as_name(team)
+        if not name:
+            return None
+        league_key = self._league_key(league)
+        for row in self._seed_team_corners():
+            if _norm_key(row.get("name")) != _norm_key(name):
+                continue
+            # Seed hiện là EPL: giải khác không mượn số EPL làm thật.
+            if league_key and self._league_key(
+                    row.get("league")) != league_key:
+                return None
+            layers = self._normalize_corner_layers(row.get("layers"))
+            if not layers:
+                return None
+            return {"team": row.get("name"), "league": row.get("league"),
+                    "season": row.get("season"), "layers": layers,
+                    "source": row.get("source")
+                    or "seed data/team_corners.json",
+                    "updated_at": row.get("updated_at")}
+        return None
+
+    def _supabase_team_corners(self, team: Any, league: Any
+                               ) -> Optional[Dict[str, Any]]:
+        name = _as_name(team)
+        if not name or not self.supabase or not hasattr(
+                self.supabase, "get_team_corners"):
+            return None
+        try:
+            row = self.supabase.get_team_corners(
+                _norm_key(name), self._league_key(league) or None)
+        except Exception:
+            return None  # migration 020 chưa chạy: seed/SQLite gánh
+        if not row:
+            return None
+        layers = self._normalize_corner_layers(row.get("layers"))
+        if not layers:
+            return None
+        out = dict(row)
+        out["layers"] = layers
+        out["source"] = out.get("source") \
+            or "supabase muse_team_corner_stats"
+        return out
+
+    def _ledger_team_corner_layers(self, team: Any, league: Any
+                                   ) -> Dict[str, Dict[str, Any]]:
+        """Layers từ finished ledger (hydrate Supabase
+        muse_finished_ledger): chỉ trận FINISHED thật có cả hai số
+        góc, lọc đúng league khi league được cấp."""
         name = _as_name(team)
         if not name:
             return {}
@@ -926,22 +1160,138 @@ class DataBooster:
             return {"n": len(subset), "cf": round(sum(cf) / len(cf), 3),
                     "ca": round(sum(ca) / len(ca), 3)}
 
-        venue_rows = [r for r in rows if (
-            r["home_key"] == key if venue == "home"
-            else r["away_key"] == key)] if venue in ("home", "away") else []
-        return {
-            "season": entry(rows), "recent10": entry(rows[:10]),
-            "recent5": entry(rows[:5]), "venue": entry(venue_rows),
-            "source": "finished-ledger/supabase muse_finished_ledger",
-        }
+        layers = {"season": entry(rows), "recent10": entry(rows[:10]),
+                  "recent5": entry(rows[:5]),
+                  "home": entry([r for r in rows
+                                 if r["home_key"] == key]),
+                  "away": entry([r for r in rows
+                                 if r["away_key"] == key])}
+        return {k: v for k, v in layers.items() if v}
+
+    def get_team_corner_stats(self, team: Any,
+                              league: Optional[str] = None,
+                              venue: Optional[str] = None
+                              ) -> Dict[str, Any]:
+        """Góc for/against season/venue/recent10/recent5 cf+ca.
+
+        Nguồn theo từng layer, chọn mẫu n lớn nhất (hòa thì ưu tiên
+        persisted > Supabase > seed > finished ledger): layers đã
+        persist từ enriched/FotMob/365 (SQLite + Supabase
+        muse_team_corner_stats migration 020), seed
+        data/team_corners.json, rồi finished ledger. Đây là đường
+        cứu production khi match-info live trả teamStats=null/flat
+        chỉ cf: lịch sử đã seed/persist vẫn lấp đủ cf+ca. Không
+        nguồn nào có -> {} (fail-closed, không bịa trung bình giải
+        thành dữ kiện đội)."""
+        candidates = []
+        for getter, source in (
+                (lambda: self._persisted_team_corners(team, league),
+                 None),
+                (lambda: self._supabase_team_corners(team, league),
+                 None),
+                (lambda: self._seed_team_corner_row(team, league),
+                 None)):
+            try:
+                row = getter()
+            except Exception:
+                row = None
+            if row and row.get("layers"):
+                candidates.append((row["layers"],
+                                   row.get("source") or source))
+        ledger = self._ledger_team_corner_layers(team, league)
+        if ledger:
+            candidates.append(
+                (ledger, "finished-ledger/supabase "
+                         "muse_finished_ledger"))
+        if not candidates:
+            return {}
+        venue_key = venue if venue in ("home", "away") else None
+        out: Dict[str, Any] = {}
+        sources = []
+        for dst, src in (("season", "season"), ("venue", venue_key),
+                         ("recent10", "recent10"),
+                         ("recent5", "recent5")):
+            if src is None:
+                out[dst] = {}
+                continue
+            best, best_source = {}, None
+            for layers, source in candidates:
+                entry = layers.get(src) or {}
+                if entry.get("cf") is None or entry.get("ca") is None:
+                    continue
+                if (entry.get("n") or 0) > (best.get("n") or 0):
+                    best, best_source = dict(entry), source
+            out[dst] = best
+            if best and best_source and best_source not in sources:
+                sources.append(best_source)
+        if not any(out[k] for k in ("season", "venue", "recent10",
+                                     "recent5")):
+            return {}
+        out["source"] = "; ".join(sources)
+        return out
+
+    def _persist_ctx_corners(self, ctx: Any, league: Any) -> None:
+        """Persist layers góc đang có trong ctx (dict production hoặc
+        MatchContext) trước khi lấp thiếu: T-15 enriched có layers
+        thì ghi xuống, HT live teamStats=null tra lại chính số đó."""
+        try:
+            if isinstance(ctx, dict):
+                team_stats = ctx.get("teamStats") \
+                    if isinstance(ctx.get("teamStats"), dict) else {}
+                for side in ("home", "away"):
+                    team = ctx.get(side) if isinstance(
+                        ctx.get(side), dict) else {}
+                    name = team.get("name") or ctx.get(side + "_name")
+                    raw_layers = {}
+                    stats = team_stats.get(side) if isinstance(
+                        team_stats.get(side), dict) else {}
+                    if isinstance(stats.get("layers"), dict):
+                        raw_layers.update(stats["layers"])
+                    if isinstance(team.get("corner_layers"), dict):
+                        raw_layers.update(team["corner_layers"])
+                    for key in ("season", "venue", "recent", "recent5"):
+                        layer = team.get(key)
+                        if isinstance(layer, dict) and (
+                                layer.get("cf") is not None
+                                and layer.get("ca") is not None):
+                            raw_layers.setdefault(key, layer)
+                    source = (team.get("corner_source")
+                              or stats.get("source")
+                              or "teamStats.layers enriched/FotMob/365")
+                    self.persist_team_corners(
+                        name, league, raw_layers, source=source,
+                        side=side)
+                return
+            teams = getattr(ctx, "teams", None) or {}
+            for side in ("home", "away"):
+                team = teams.get(side) if isinstance(
+                    teams, dict) else None
+                if team is None:
+                    continue
+                stats = _get(team, "stats")
+                layers = _get(stats, "layers") if stats is not None \
+                    else None
+                if isinstance(layers, dict) and layers:
+                    self.persist_team_corners(
+                        _get(team, "name") or getattr(ctx, side, None),
+                        league, layers,
+                        source=_get(stats, "source")
+                        or "teamStats.layers enriched/FotMob/365",
+                        side=side)
+        except Exception:
+            pass  # persist lỗi không chặn evaluate
 
     def _boost_corners(self, ctx: Any, league: Any) -> None:
-        """Lấp cf/ca còn thiếu từ finished ledger/Supabase.
+        """Persist layers đang có rồi lấp cf/ca còn thiếu từ
+        persisted/Supabase/seed/finished ledger.
 
-        Số FotMob/365/teamStats đã có thì giữ nguyên, chỉ lấp ô trống
-        season/venue/recent(=recent10) + gắn recent5/corner_layers để
-        data_quality chứng minh nguồn và mẫu n.
-        """
+        Số FotMob/365/teamStats đã có giữ nguyên; layer dở (chỉ cf
+        như payload production recent={n:5,cf:5.4}) giữ cf tươi và
+        lấp ca/season/venue/recent5 từ lịch sử đã persist/seed.
+        Gắn corner_layers season/venue/recent/recent10/recent5 để
+        data_quality chứng minh nguồn và mẫu n, missing
+        home/away.corners chỉ còn khi thật không nguồn nào có."""
+        self._persist_ctx_corners(ctx, league)
         if isinstance(ctx, dict):
             for side in ("home", "away"):
                 team = ctx.get(side)
@@ -952,26 +1302,63 @@ class DataBooster:
                 if not stats:
                     continue
                 layers = dict(team.get("corner_layers") or {})
-                for dst, src in (("season", "season"), ("venue", "venue"),
+                filled = False
+                for dst, src in (("season", "season"),
+                                 ("venue", "venue"),
                                  ("recent", "recent10")):
                     entry = stats.get(src) or {}
                     if not entry:
                         continue
                     target = team.setdefault(dst, {})
+                    # Layer dở cf-only (flat avgCorners production):
+                    # giữ cf tươi của nguồn, chỉ lấp ca còn thiếu từ
+                    # lịch sử persist/seed cùng cửa sổ.
                     for k in ("cf", "ca"):
-                        if target.get(k) is None and entry.get(k) is not None:
+                        if target.get(k) is None and \
+                                entry.get(k) is not None:
                             target[k] = entry[k]
+                            filled = True
                     if entry.get("n"):
-                        target.setdefault("corner_n", entry["n"])
-                    layers.setdefault(dst, entry)
-                if stats.get("recent5"):
-                    team.setdefault("recent5", stats["recent5"])
-                    layers.setdefault("recent5", stats["recent5"])
-                if stats.get("recent10"):
-                    layers.setdefault("recent10", stats["recent10"])
+                        target["corner_n"] = entry["n"]
+                        if dst == "recent":
+                            target["n"] = entry["n"]
+                    layer_entry = dict(layers.get(dst) or {})
+                    for k in ("n", "cf", "ca"):
+                        if layer_entry.get(k) is None and \
+                                entry.get(k) is not None:
+                            layer_entry[k] = entry[k]
+                    # corner_layers khớp số engine thật dùng ở target.
+                    for k in ("cf", "ca"):
+                        if target.get(k) is not None:
+                            layer_entry[k] = target[k]
+                    layers[dst] = layer_entry
+                for dst in ("recent10", "recent5"):
+                    entry = stats.get(dst) or {}
+                    if not entry:
+                        continue
+                    if dst == "recent5" and not (
+                            isinstance(team.get("recent5"), dict)
+                            and team["recent5"].get("cf") is not None
+                            and team["recent5"].get("ca") is not None):
+                        team["recent5"] = dict(entry)
+                        filled = True
+                    layer_entry = dict(layers.get(dst) or {})
+                    for k in ("n", "cf", "ca"):
+                        if layer_entry.get(k) is None and \
+                                entry.get(k) is not None:
+                            layer_entry[k] = entry[k]
+                    if dst == "recent10":
+                        # Khớp recent target engine thật dùng (cf tươi
+                        # flat + ca lấp lịch sử), không phơi hai số.
+                        recent = team.get("recent") or {}
+                        for k in ("cf", "ca"):
+                            if recent.get(k) is not None:
+                                layer_entry[k] = recent[k]
+                    layers[dst] = layer_entry
                 if layers:
                     team["corner_layers"] = layers
-                    team.setdefault("corner_source", stats.get("source"))
+                    if filled or not team.get("corner_source"):
+                        team["corner_source"] = stats.get("source")
             return
         # MatchContext: teams[side].stats.flat/layers (dict hoặc dataclass)
         teams = getattr(ctx, "teams", None) or {}

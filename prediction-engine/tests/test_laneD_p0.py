@@ -210,7 +210,8 @@ class TestCalibrationAndLabels(unittest.TestCase):
                  p_lose=0.18, odd=1.88, opening_odd=1.95,
                  lineup_confirmed=True, lineup_shock=0.01,
                  context_matched=True),
-            {"phase": "LINEUP_CONFIRMED"})
+            {"phase": "LINEUP_CONFIRMED", "official_lineup": True,
+             "has_xg_10": True, "has_corners": True})
         self.assertGreaterEqual(s["p_cal"], 0.65)
         self.assertEqual(s["confidence_label"], "TÍN CAO")
 

@@ -81,7 +81,7 @@ class EvaluateMatchRequest(BaseModel):
     match_data: Dict[str, Any] = Field(
         ..., description="Dữ liệu trận đấu, thống kê, thời tiết, live")
     odds_data: Optional[List[Dict[str, Any]]] = Field(
-        default=None, max_length=1000,
+        default=None, max_length=5000,  # odds-lane: ladder moi nha cai/moi moc, tran an toan 48 entry/market o backend
         description="Danh sách kèo hiện tại")
 
 

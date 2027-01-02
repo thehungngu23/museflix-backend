@@ -790,6 +790,43 @@ def _run_goals_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
         notes.append(f"In-Play ({minute}'): score={cur_h}-{cur_a}, "
                      f"reds={h_reds}-{a_reds}, rem_weight={rem_w:.2f}.")
 
+    # odds-lane 02/01: grid H2 that (truoc day period H2 bi continue
+    # o candidate loop du backend/cron co gia H2 that). H2 tinh rieng
+    # hiep 2: base 0-0 truoc tran/HT; dang da H2 thi base = ban tu
+    # sau HT (can ty so HT that, thieu thi khong dinh gia H2).
+    if "FT" in grids and "H2" not in grids:
+        if phase in ("EARLY", "LINEUP_CONFIRMED") or (
+                phase == "IN_PLAY" and minute < 45):
+            _h2_h, _h2_a = mu_h_ft * h2_share, mu_a_ft * h2_share
+            _h2_hs, _h2_as = mu_h_sec * h2_share, mu_a_sec * h2_share
+            grids["H2"] = (
+                _build_dixon_coles_grid(_h2_h, _h2_a, max_goals=6, rho=rho),
+                _build_dixon_coles_grid(_h2_hs, _h2_as, max_goals=6, rho=rho),
+                0, 0, _h2_h, _h2_a)
+        elif phase == "HALF_TIME" and ht_h is not None and ht_a is not None:
+            _exp_h, _exp_a = grids["FT"][4], grids["FT"][5]
+            _h2_h = max(0.02, _exp_h - ht_h)
+            _h2_a = max(0.02, _exp_a - ht_a)
+            grids["H2"] = (
+                _build_dixon_coles_grid(_h2_h, _h2_a, max_goals=6, rho=rho),
+                _build_dixon_coles_grid(mu_h_sec * h2_share,
+                                        mu_a_sec * h2_share,
+                                        max_goals=6, rho=rho),
+                0, 0, _h2_h, _h2_a)
+        elif phase == "IN_PLAY" and minute >= 45 and \
+                ht_h is not None and ht_a is not None:
+            _frac = max(0.04, (90.0 - min(89.0, float(minute))) / 45.0)
+            _h2_h = mu_h_ft * h2_share * _frac * red_h_att
+            _h2_a = mu_a_ft * h2_share * _frac * red_a_att
+            grids["H2"] = (
+                _build_dixon_coles_grid(_h2_h, _h2_a, max_goals=6, rho=rho),
+                _build_dixon_coles_grid(mu_h_sec * h2_share * _frac,
+                                        mu_a_sec * h2_share * _frac,
+                                        max_goals=6, rho=rho),
+                max(0, cur_h - ht_h), max(0, cur_a - ht_a),
+                max(0, cur_h - ht_h) + _h2_h,
+                max(0, cur_a - ht_a) + _h2_a)
+
     # Bảng xác suất tham chiếu theo ctx["market"]
     market = _to_dict(c.get("market"))
     ft_ou_line = _num(market, "total_goals_line", "ou_line")
@@ -919,6 +956,13 @@ def _run_goals_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
                               if isinstance(x, (int, float))
                               and not isinstance(x, bool)],
             "opening_odds": _num(m, "opening_odds"),
+            "bookmaker": m.get("bookmaker"), "provider": m.get("provider"),
+            "source": m.get("source"),
+            "previous_odd": _num(m, "previous_odd"),
+            "is_main_line": m.get("is_main_line"),
+            "dist_from_main": _num(m, "dist_from_main"),
+            "overround": _num(m, "overround"),
+            "consensus_books": m.get("consensus_books"),
             # p_calibrated/p_raw_model = p_win THÔ (chưa calibration);
             # W tách riêng, không gán W vào p (lane D P1-1).
             "p_calibrated": round(_clamp(p_main, 0.001, 0.999), 4),
@@ -954,6 +998,9 @@ def _run_goals_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
             "home_h1": round(mu_h_ft * h1_share, 3),
             "away_h1": round(mu_a_ft * h1_share, 3),
             "total_h1": round((mu_h_ft + mu_a_ft) * h1_share, 3),
+            "home_h2": round(mu_h_ft * h2_share, 3),
+            "away_h2": round(mu_a_ft * h2_share, 3),
+            "total_h2": round((mu_h_ft + mu_a_ft) * h2_share, 3),
         },
         "probabilities": summary_probs,
         "candidates": candidates,

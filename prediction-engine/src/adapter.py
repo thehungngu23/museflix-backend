@@ -113,7 +113,20 @@ def _team_ctx(raw: Dict[str, Any], side: str = "home") -> Dict[str, Any]:
             entry = _corner_layer_entry(corner_layers.get(dst))
         if not entry:
             continue
-        corner_layers.setdefault(dst, entry)
+        # Layer dở (cf-only từ flat avgCorners production) không được
+        # chặn cf+ca đầy đủ từ teamStats.layers/corner_layers persist:
+        # gộp từng khóa, số đầy đủ lấp ô trống, cf tươi giữ nguyên.
+        existing = corner_layers.get(dst)
+        if isinstance(existing, dict) and existing:
+            merged = dict(existing)
+            for key in ("n", "cf", "ca"):
+                if merged.get(key) is None and \
+                        entry.get(key) is not None:
+                    merged[key] = entry[key]
+            corner_layers[dst] = merged
+            entry = merged
+        else:
+            corner_layers[dst] = entry
         if dst in ("season", "venue", "recent"):
             target = team[dst]
             for key in ("cf", "ca"):
@@ -558,6 +571,23 @@ def build_engine_inputs(
             # Thiếu opening thật thì None, không lấy odds hiện tại thay.
             "opening_odds": opening if opening is not None
             and opening > 1.01 else None,
+            # odds-lane 02/01: giu nha cai/nguon/ladder meta that tu
+            # cron/backend, truoc day adapter vut het chi con gia.
+            "bookmaker": item.get("bookmaker"),
+            "provider": item.get("provider"),
+            "source": item.get("source"),
+            "previous_odd": (_num(item.get("previous_odd"))
+                             if _num(item.get("previous_odd")) is not None
+                             and _num(item.get("previous_odd")) > 1.01
+                             else None),
+            "opening_line": _num(item.get("opening_line")),
+            "previous_line": _num(item.get("previous_line")),
+            "is_main_line": item.get("is_main_line"),
+            "dist_from_main": _num(item.get("dist_from_main")),
+            "overround": _num(item.get("overround")),
+            "consensus_books": item.get("consensus_books"),
+            "price_changed_at": item.get("price_changed_at"),
+            "fetched_at": item.get("fetched_at"),
         })
 
     is_odds_suspended = (len(raw_list) == 0) or (
@@ -600,6 +630,9 @@ MARKET_MAP = {
     "total-cards": ("cards", "CARD_OU", "FT"),
     "cards-first-half": ("cards", "CARD_OU", "H1"),
     "cards-second-half": ("cards", "CARD_OU", "H2"),
+    "cards-spread": ("cards", "CARD_HDC", "FT"),
+    "cards-spread-first-half": ("cards", "CARD_HDC", "H1"),
+    "cards-spread-second-half": ("cards", "CARD_HDC", "H2"),
 }
 
 # Alias nhà cái -> tên canonical đã chuẩn hóa token. Chỉ alias không mơ hồ;

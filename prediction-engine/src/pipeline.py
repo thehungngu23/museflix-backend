@@ -463,6 +463,11 @@ def _candidate_universe(ctx, candidates, forecasts, state):
                 if unmapped else "", target))
     return {"candidate_count": len(candidates),
             "eligible_count": len(candidates),
+            "bookmakers": sorted({c.get("bookmaker") for c in candidates
+                                   if c.get("bookmaker")}),
+            "bookmaker_count": len({c.get("bookmaker")
+                                     for c in candidates
+                                     if c.get("bookmaker")}),
             "preferred_odd": 1.8,
             "preferred_odd_count": preferred_odd_count,
             "min_odd_filter_enabled": False,
@@ -514,6 +519,7 @@ def build_candidates(ctx, state="EARLY"):
         # cái khác nhau, tách ra làm overround=1/odd -> p_market=1.
         # Overround tính từ giá tốt nhất mỗi cửa trong cặp.
         groups = {}
+        groups_book = {}
         for m, ln in entries:
             if kind.endswith(("OU", "HDC")) and ln.line is not None:
                 key = round(abs(ln.line), 2)
@@ -523,6 +529,12 @@ def build_candidates(ctx, state="EARLY"):
             slot = groups.setdefault(key, {})
             if sel0 and (sel0 not in slot or ln.odd > slot[sel0]):
                 slot[sel0] = ln.odd
+            # odds-lane: devig theo cap CUNG nha cai khi co du cua;
+            # thieu moi fallback gia tot nhat thi truong.
+            bkey = (key, (ln.bookmaker or m.bookmaker or "").lower())
+            bslot = groups_book.setdefault(bkey, {})
+            if sel0 and (sel0 not in bslot or ln.odd > bslot[sel0]):
+                bslot[sel0] = ln.odd
         main_abs = None
         for m, ln in entries:
             if ln.is_main and ln.line is not None:
@@ -532,7 +544,10 @@ def build_candidates(ctx, state="EARLY"):
             sel = _selection(ctx, market_id, ln.selection)
             if sel is None:
                 continue
-            dedupe = (market_id, sel, ln.line)
+            # odds-lane: moi nha cai 1 candidate, khong dedupe mat
+            # gia nha khac cung line (truoc day chi giu nha dau tien).
+            dedupe = (market_id, sel, ln.line,
+                      (ln.bookmaker or m.bookmaker or "").lower())
             if dedupe in seen:
                 continue
             seen.add(dedupe)
@@ -543,7 +558,14 @@ def build_candidates(ctx, state="EARLY"):
                 key = round(abs(ln.line), 2)
             else:
                 key = None
-            best_pair = groups.get(key) or {sel: ln.odd}
+            book_pair = groups_book.get(
+                (key, (ln.bookmaker or m.bookmaker or "").lower())) or {}
+            # Cap cung nha chi dung khi du cua (1X2/DC 3, con lai 2);
+            # thieu cua thi devig bang gia tot nhat thi truong nhu cu,
+            # tranh overround hut (snapshot H2 moi market 1 value).
+            _need = 3 if kind in ("1X2", "DC") else 2
+            best_pair = book_pair if len(book_pair) >= _need else (
+                groups.get(key) or {sel: ln.odd})
             overround = ln.overround if ln.overround and \
                 len(best_pair) >= 2 else \
                 sum(1.0 / o for o in best_pair.values()) or 1.0
@@ -619,6 +641,30 @@ def build_candidates(ctx, state="EARLY"):
     return out, forecasts
 
 
+def _has_corners_matchcontext(ctx):
+    """Góc thật cf+ca cả hai đội (layers hoặc flat), lane nhãn L1/L2."""
+    for side in ("home", "away"):
+        team = (ctx.teams or {}).get(side) or {}
+        stats = team.get("stats")
+        flat = getattr(stats, "flat", {}) or {}
+        layers = flat.get("layers") or {}
+        ok = any(
+            _avg(src, "cornersFor") is not None
+            and _avg(src, "cornersAgainst") is not None
+            for src in layers.values() if isinstance(src, dict))
+        if not ok:
+            ok = (flat.get("avgCorners") is not None
+                  and flat.get("avgCornersAgainst") is not None)
+        if not ok:
+            corner_layers = team.get("corner_layers") or {}
+            ok = any(isinstance(v, dict) and v.get("cf") is not None
+                     and v.get("ca") is not None
+                     for v in corner_layers.values())
+        if not ok:
+            return False
+    return True
+
+
 def _score_context(ctx, state):
     """Ngữ cảnh chấm Confidence Score: pha, xG, thời tiết, trọng tài,
     XI chính thức, Lineup Shock derived, thống kê HT thật."""
@@ -633,9 +679,11 @@ def _score_context(ctx, state):
     return {
         "phase": state,
         "has_xg_10": {"home.xg_layers", "away.xg_layers"} <= used,
+        "has_corners": _has_corners_matchcontext(ctx),
         "has_weather": bool(ctx.weather),
         "has_referee": bool((ctx.referee or {}).get("stats")),
         "lineup_confirmed": bool(lineup.get("official")),
+        "official_lineup": bool(lineup.get("official")),
         # Lineup Shock derived thật (featured vắng mặt); thiếu nguồn -> None
         "lineup_shock": max(shock_vals) if shock_vals else None,
         "xg_h1": live.get("h1_home_xg"),
@@ -1093,9 +1141,17 @@ class MusePredictionPipeline:
             return {"is_updating": False, "status_label": "Dự đoán sớm",
                     "note": note}
         if phase == "LINEUP_CONFIRMED":
-            return {"is_updating": False,
-                    "status_label": "Đã chốt đội hình",
-                    "note": "Đã cập nhật theo đội hình và giá kèo sát giờ."}
+            # Pha LINEUP một mình không phải XI chính thức (lane
+            # nhãn L1/L2): chưa official thì không ghi đã chốt.
+            if ctx.get("official_lineup"):
+                return {"is_updating": False,
+                        "status_label": "Đã chốt đội hình",
+                        "note": "Đã cập nhật theo đội hình chính thức "
+                                "và giá kèo sát giờ."}
+            return {"is_updating": True,
+                    "status_label": "Chờ đội hình chính thức",
+                    "note": "Chưa có đội hình chính thức; kèo lượt này "
+                            "chỉ tham khảo nhẹ tới khi XI về."}
         if phase == "HALF_TIME":
             live = ctx.get("live") or {}
             ht_known = live.get("ht_home_score") is not None \
@@ -1139,6 +1195,11 @@ class MusePredictionPipeline:
             # cf+ca thật (layers FotMob/365/ESPN hoặc ledger Supabase).
             corner_layers = [team.get(k) or {} for k in
                              ("season", "venue", "recent", "recent5")]
+            # corner_layers persist/seed (DataBooster) cũng là dữ kiện
+            # thật: ctx chỉ mang corner_layers vẫn không missing oan.
+            corner_layers += [v for v in
+                              (team.get("corner_layers") or {}).values()
+                              if isinstance(v, dict)]
             if not any(l.get("cf") is not None and l.get("ca") is not None
                        for l in corner_layers):
                 missing.append(side + ".corners")
@@ -1166,14 +1227,36 @@ class MusePredictionPipeline:
                 "source": layer.get("xg_source") or (
                     "xg-that" if real else None),
             }
+            # Layers chuẩn season/venue/recent/recent10/recent5 cf+ca:
+            # gộp corner_layers (persist/seed/teamStats) với season/
+            # venue/recent/recent5 của ctx, recent10 alias của recent.
+            # Trước đây payload production chỉ phơi recent={n,cf} và
+            # missing corners dù lịch sử đã có ở nguồn khác.
+            raw_layers = team.get("corner_layers") or {}
+            canon_layers = {}
+            for dst, srcs in (("season", ("season",)),
+                              ("venue", ("venue",)),
+                              ("recent", ("recent", "recent10")),
+                              ("recent10", ("recent10", "recent")),
+                              ("recent5", ("recent5",))):
+                entry = {}
+                for src in srcs:
+                    for holder in (team.get(src),
+                                   raw_layers.get(src)):
+                        if not isinstance(holder, dict):
+                            continue
+                        for kk in ("n", "corner_n", "cf", "ca"):
+                            if entry.get(kk) is None and \
+                                    holder.get(kk) is not None:
+                                entry[kk] = holder[kk]
+                if entry.get("n") is None and \
+                        entry.get("corner_n") is not None:
+                    entry["n"] = entry["corner_n"]
+                if entry.get("cf") is not None or \
+                        entry.get("ca") is not None:
+                    canon_layers[dst] = entry
             out["corners"][side] = {
-                "layers": team.get("corner_layers") or {
-                    k: {kk: (team.get(k) or {}).get(kk)
-                        for kk in ("n", "corner_n", "cf", "ca")
-                        if (team.get(k) or {}).get(kk) is not None}
-                    for k in ("season", "venue", "recent", "recent5")
-                    if (team.get(k) or {}).get("cf") is not None
-                    or (team.get(k) or {}).get("ca") is not None},
+                "layers": canon_layers,
                 "source": team.get("corner_source"),
             }
             if team.get("elo") is not None:
@@ -1267,6 +1350,26 @@ class MusePredictionPipeline:
                     else "Sắp chốt Hiệp 1")
 
         def swr_payload(reason, suspended=True):
+            # Lane nhãn L1/L2: kèo giữ SWR ở EARLY/LINEUP là
+            # fallback -> luôn Tham khảo nhẹ, không giữ nhãn mạnh
+            # của lượt trước khi giá/dữ kiện đang khóa. HT giữ chuẩn.
+            shown_picks = prev_picks
+            if phase in ("EARLY", "LINEUP_CONFIRMED") and prev_picks:
+                shown_picks = deepcopy(prev_picks)
+                for pick in shown_picks:
+                    pick["confidence_label"] = "THAM KHẢO"
+                    pick["display_label"] = "Tham khảo nhẹ"
+                    pick["badge"] = "⚪ THAM KHẢO"
+                    pick["tier"] = "LOW"
+                    pick["is_fallback"] = True
+                    pick["label_gate_ok"] = False
+                    fails = list(pick.get("label_gate_fails") or [])
+                    if "kèo fallback giữ khung (SWR)" not in fails:
+                        fails.append("kèo fallback giữ khung (SWR)")
+                    pick["label_gate_fails"] = fails
+                    score = pick.get("confidence_score")
+                    if isinstance(score, (int, float)):
+                        pick["confidence_score"] = min(float(score), 59.0)
             ui_status = self._build_ui_status(
                 phase, minute, True, True, ctx, fail_reason=reason)
             if h1_only_stale:
@@ -1288,9 +1391,10 @@ class MusePredictionPipeline:
                     "updated_at", datetime.now(timezone.utc).isoformat()),
                 "odds_suspended": suspended, "fail_closed": True,
                 "kept_previous_picks": bool(prev_picks),
+                "is_fallback": bool(prev_picks),
                 "h1_picks_settled": h1_only_stale,
                 "ui_status": ui_status,
-                "top_picks": prev_picks,
+                "top_picks": shown_picks,
                 "engines_meta": prev_state.get("engines_meta", {}),
                 "storage": {"persistent": self.storage is not None,
                             "mode": "sqlite" if self.storage else "memory"},
@@ -1344,11 +1448,27 @@ class MusePredictionPipeline:
         for name, fields in live_missing.items():
             missing += ["live.%s.%s" % (name, f) for f in fields]
 
+        # Lane nhãn L1/L2: cờ đủ dữ kiện từ dữ kiện thật, không suy
+        # từ pha/engine has_lineup (engine gán has_lineup theo pha).
+        official_lineup = bool(ctx.get("official_lineup"))
+        has_xg_real = all(
+            any((ctx.get(s) or {}).get(k, {}).get("xgf") is not None
+                and not (ctx.get(s) or {}).get(k, {}).get(
+                    "xgf_estimated")
+                and not (ctx.get(s) or {}).get(k, {}).get(
+                    "xg_estimated")
+                for k in ("season", "recent"))
+            for s in ("home", "away"))
+        has_corners_real = not any(
+            m.endswith(".corners") for m in missing)
+
         alpha = alpha_for_phase(phase)
         family_map = {"CORNERS_OU": "Corner", "CORNERS_HDC": "Corner",
                       "CORNERS_1X2": "Corner", "CORNERS": "Corner",
+                      "CORNER_OU": "Corner", "CORNER_HDC": "Corner",
                       "CARDS_OU": "Card", "CARDS_HDC": "Card",
-                      "CARDS_1X2": "Card", "CARDS": "Card"}
+                      "CARDS_1X2": "Card", "CARDS": "Card",
+                      "CARD_OU": "Card", "CARD_HDC": "Card"}
         uncertainty = min(0.85, 0.22 + 0.05 * len(missing))
         ranker_candidates = []
         for engine_name, out in outs.items():
@@ -1376,6 +1496,7 @@ class MusePredictionPipeline:
                 opposite = [float(x) for x in cand.get("opposite_odds", [])
                             if isinstance(x, (int, float)) and x > 1.0]
                 mu_model = (mu.get("total_h1") if period == "H1"
+                            else mu.get("total_h2") if period == "H2"
                             else mu.get("total_ft"))
                 ranker_candidates.append({
                     "match_id": match_id,
@@ -1395,15 +1516,29 @@ class MusePredictionPipeline:
                     "p_implied": devig_odds(float(odds), opposite),
                     "opposite_odds": opposite,
                     "opening_odd": cand.get("opening_odds"),
+                    "previous_odd": cand.get("previous_odd"),
+                    "bookmaker": cand.get("bookmaker"),
+                    "provider": cand.get("provider"),
+                    "source": cand.get("source"),
+                    "alt_distance": cand.get("dist_from_main") or 0.0,
+                    "is_main_line": cand.get("is_main_line"),
+                    "consensus_books": cand.get("consensus_books"),
+                    "consensus_known": cand.get("consensus_books")
+                    is not None,
                     "p_secondary_model": cand.get("p_secondary_model"),
                     "mu_model": mu_model,
                     "mu_market": abs(cand["line"]) if cand.get("line")
                     is not None and str(cand.get("market_group") or "")
                     .endswith("OU") else None,
                     "uncertainty": uncertainty,
-                    "consensus_known": False, "stale_known": False,
+                    "stale_known": False,
                     "conflict_tags": list(cand.get("conflict_tags") or []),
-                    "lineup_confirmed": bool(cand.get("has_lineup")),
+                    # XI chỉ khi official thật; cand.has_lineup của
+                    # engine là suy từ pha nên không dùng cho nhãn.
+                    "lineup_confirmed": official_lineup,
+                    "official_lineup": official_lineup,
+                    "has_xg": has_xg_real,
+                    "has_corners": has_corners_real,
                     "lineup_shock": cand.get("lineup_shock"),
                     "context_matched": bool(cand.get("context_matched")),
                     "missing": missing, "missing_fields": missing,
@@ -1429,26 +1564,20 @@ class MusePredictionPipeline:
             "league": ctx.get("league_slug") or ctx.get("league_id"),
             "league_name": ctx.get("league_name"),
             "competition": ctx.get("competition"),
-            "official_lineup": bool(ctx.get("official_lineup")),
+            "official_lineup": official_lineup,
             "script_tag": outs["goals"].get("script_tag"),
             "missing": missing, "missing_fields": missing,
             # has_xg_10 là cờ xG THẬT cho ranker: estimated không
             # được hưởng, dù payload không còn ghi missing xg.
-            "has_xg_10": all(
-                any((ctx.get(s) or {}).get(k, {}).get("xgf") is not None
-                    and not (ctx.get(s) or {}).get(k, {}).get(
-                        "xgf_estimated")
-                    and not (ctx.get(s) or {}).get(k, {}).get(
-                        "xg_estimated")
-                    for k in ("season", "recent"))
-                for s in ("home", "away")),
+            "has_xg_10": has_xg_real,
+            "has_corners": has_corners_real,
             "xg_estimated": any(
                 v.get("estimated")
                 for v in self._data_quality(ctx)["xg"].values()),
             "has_weather": bool(ctx.get("weather")),
             "has_referee": "referee_stats" not in missing,
-            "lineup_confirmed": phase in ("LINEUP_CONFIRMED", "IN_PLAY",
-                                           "HALF_TIME"),
+            # Chỉ XI official thật; pha LINEUP chưa XI vẫn False.
+            "lineup_confirmed": official_lineup,
             "corners_h1": (live.get("ht_home_corners") or 0)
             + (live.get("ht_away_corners") or 0)
             if live.get("ht_home_corners") is not None else None,
@@ -1480,10 +1609,20 @@ class MusePredictionPipeline:
                 "selection": pick["selection"],
                 "side": pick["side"], "line": pick["line"],
                 "odds": pick["odd"], "engine": pick["engine"],
+                "bookmaker": (pick.get("candidate") or {}).get("bookmaker"),
+                "provider": (pick.get("candidate") or {}).get("provider"),
+                "source": (pick.get("candidate") or {}).get("source"),
                 "source_phase": phase,
                 "confidence_score": pick["score"],
                 "badge": badge_by_label[label], "tier": tier_by_label[label],
                 "confidence_label": label,
+                "display_label": pick.get("display_label"),
+                "label_gate_ok": pick.get("label_gate_ok", True),
+                "label_gate_fails": pick.get("label_gate_fails", []),
+                "is_fallback": bool(pick.get("is_fallback")),
+                "official_lineup": official_lineup,
+                "has_xg": has_xg_real,
+                "has_corners": has_corners_real,
                 "model_prob": pick["p_cal"],
                 "p_calibrated": pick["p_cal"],
                 "p_raw_model": pick["p_raw"], "alpha": pick["alpha"],
@@ -1539,6 +1678,14 @@ class MusePredictionPipeline:
             },
             "ui_status": self._build_ui_status(
                 phase, minute, False, used_fallback, ctx),
+            "official_lineup": official_lineup,
+            "has_xg": has_xg_real,
+            "has_corners": has_corners_real,
+            "is_fallback": bool(
+                used_fallback
+                or (final_picks and final_picks[0].get("is_fallback"))),
+            "label_gate_ok": ranked.get("label_gate_ok", True),
+            "label_gate_fails": ranked.get("label_gate_fails", []),
             "top_picks": final_picks,
             "engines_meta": engines_meta,
             "candidate_universe": universe,
@@ -1561,6 +1708,7 @@ if __name__ == "__main__":
     pipeline = MusePredictionPipeline(max_picks=2)
     base_ctx = {
         "phase": "LINEUP_CONFIRMED",
+        "official_lineup": True,
         "league": {
             "home_goals": 1.52, "away_goals": 1.22,
             "home_corners": 5.4, "away_corners": 4.4, "crosses": 18.0,

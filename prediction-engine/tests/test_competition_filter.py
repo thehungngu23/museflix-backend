@@ -269,7 +269,7 @@ def strong_bet(**kw):
                 opposite_odds=[1.95], opening_odds=2.05,
                 p_calibrated=0.72, p_secondary_model=0.70,
                 phase="EARLY", has_lineup=False, lineup_shock=0.0,
-                context_matched=True)
+                context_matched=True, has_xg=True, has_corners=True)
     base.update(kw)
     return BetCandidate(**base)
 
@@ -282,9 +282,11 @@ class TestCupConfidenceCap(unittest.TestCase):
         self.assertIn("THAM KHẢO", out["badge"])
         self.assertLessEqual(out["confidence_score"], 59.0)
         self.assertTrue(out["domestic_cup_cap"])
-        # Cùng kèo ở giải chính Lượt 1: không cap.
+        # Cùng kèo ở giải chính Lượt 1 đủ XI/xG/góc: không cap cúp
+        # (lane nhãn L1/L2: thiếu XI thì giải chính cũng Tham khảo).
         league_out = calculate_confidence_score(strong_bet(
-            competition_kind="domestic_league"))
+            competition_kind="domestic_league",
+            has_lineup=True, official_lineup=True))
         self.assertGreater(league_out["confidence_score"], 59.0)
         self.assertFalse(league_out["domestic_cup_cap"])
 

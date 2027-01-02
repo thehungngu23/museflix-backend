@@ -102,7 +102,9 @@ def normalize_market(m: dict, movement: dict | None = None) -> OddsMarket:
                                         or v.get("previous"))),
                     ("dist_from_main", dist), ("overround", overround),
                     ("opening_line", _f(v.get("openingLine"))),
-                    ("previous_line", _f(v.get("previousLine")))):
+                    ("previous_line", _f(v.get("previousLine"))),
+                    ("price_changed_at", v.get("priceChangedAt")),
+                    ("price_seen_at", v.get("priceSeenAt"))):
                 if getattr(prev, attr) is None and val is not None:
                     setattr(prev, attr, val)
             return
@@ -117,6 +119,8 @@ def normalize_market(m: dict, movement: dict | None = None) -> OddsMarket:
             overround=overround,
             opening_line=_f(v.get("openingLine")),
             previous_line=_f(v.get("previousLine")),
+            price_changed_at=v.get("priceChangedAt"),
+            price_seen_at=v.get("priceSeenAt"),
         )
         lines.append(seen[key])
 

@@ -17,7 +17,8 @@ class TestConfidenceScore(unittest.TestCase):
     def test_exact_maxima_45_25_15_15(self):
         s = score_candidate(cand(p_win=.95,p_cal=.95,p_implied=.50,previous_odd=2.0,
                                  lineup_confirmed=True,lineup_shock=.01,context_matched=True),
-                            {"phase":"LINEUP_CONFIRMED"})
+                            {"phase":"LINEUP_CONFIRMED","official_lineup":True,
+                             "has_xg_10":True,"has_corners":True})
         self.assertEqual(s["score_breakdown"], {"S_prob":45.0,"S_edge":25.0,
                          "S_market":15.0,"S_context":15.0,"P_risk":0.0})
         self.assertEqual(s["score"], 100.0)

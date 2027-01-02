@@ -15,6 +15,7 @@ from src.pipeline import MusePredictionPipeline  # noqa: E402
 
 BASE_CTX = {
     "phase": "LINEUP_CONFIRMED",
+    "official_lineup": True,
     "league": {"home_goals": 1.52, "away_goals": 1.22,
                "home_corners": 5.4, "away_corners": 4.4, "crosses": 18.0,
                "shots_blocked": 3.3, "home_cards": 1.85, "away_cards": 2.05,
