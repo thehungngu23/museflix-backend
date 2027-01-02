@@ -162,5 +162,15 @@ class TestPredictionCron(unittest.TestCase):
         self.assertFalse(calls[0]["match_data"]["has_lineup"])
 
 
+
+class TestFotmobAlias(unittest.TestCase):
+    def test_fotmob_alias_manchester_united_city(self):
+        from tri_source_enricher import is_team_match
+        self.assertFalse(is_team_match("Manchester United", "Manchester City"))
+        self.assertTrue(is_team_match("Man Utd", "Manchester United"))
+        self.assertTrue(is_team_match("Brighton & Hove Albion", "Brighton"))
+        self.assertFalse(is_team_match("Leeds United", "Manchester United"))
+
+
 if __name__ == "__main__":
     unittest.main()

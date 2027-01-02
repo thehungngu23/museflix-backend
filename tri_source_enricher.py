@@ -113,13 +113,18 @@ def is_team_match(target, cand):
     tt, ct = tokens(target), tokens(cand)
     if not tt or not ct:
         return False
-    if not (distinctive & set(tt)) <= set(ct):
+    # Candidate mang token phân biệt KHÁC target (Man City vs Man
+    # United) thì loại; candidate tên ngắn không token phân biệt
+    # (Brighton vs Brighton & Hove Albion) vẫn khớp qua token chính.
+    if (distinctive & set(ct)) and not (distinctive & set(tt)) <= set(ct):
         return False
     stop = {"fc", "club", "sporting", "sc", "cf", "ac", "as", "basketball", "bc", "bk", "kk", "tigers", "lions", "dragons", "eagles", "sharks", "ducks", "bears", "wolves", "kings", "knights", "sakers", "promy", "sonicboom", "kogas", "mobis", "phoebus", "thunders", "red", "boosters", "skywalkers", "breakers", "wildcats", "taipans", "bullets", "hawks", "phoenix", "jackjumpers", "36ers", "southern", "royal", "leopards"}
-    tw = [w for w in tt if len(w) > 2 and w not in stop] \
+    # Token chính (không phân biệt) phải khớp: Leeds United không
+    # được khớp Manchester United chỉ nhờ "united".
+    tw = [w for w in tt if len(w) > 2 and w not in stop
+          and w not in distinctive] \
         or [w for w in tt if len(w) > 1]
-    cs = " ".join(ct)
-    return any(w in cs for w in tw)
+    return any(w in ct for w in tw)
 
 
 def get_json(url, timeout=30):
@@ -671,6 +676,21 @@ def main():
                            if k in ("fotmob", "scores365")}
             h, a = normalize_name(m["home"]), normalize_name(m["away"])
             old_fm = old_sources.get("fotmob")
+            # File cũ sai cặp (Brighton-Man City trong file Brighton-
+            # Man Utd 02/01) có has_deep nên bị skip vĩnh viễn: lineup
+            # ghi tên hai đội mà lệch cặp active thì bỏ old_fm, hut lai.
+            if old_fm:
+                _lu = old_fm.get("lineup") or {}
+                _hn = ((_lu.get("homeTeam") or {}).get("name")
+                       or (_lu.get("homeTeam") or {}).get("teamName"))
+                _an = ((_lu.get("awayTeam") or {}).get("name")
+                       or (_lu.get("awayTeam") or {}).get("teamName"))
+                if _hn and _an and not (is_team_match(h, _hn)
+                                        and is_team_match(a, _an)):
+                    print(f"[fotmob] bo file cu sai cap {wid}: "
+                          f"{_hn} vs {_an} != {h} vs {a}")
+                    old_fm = None
+                    old_sources = dict(old_sources, fotmob=None)
             # BXH FotMob: file da sau (has_deep) van phai backfill
             # table.rows neu chua co, keo skip vinh vien khong bao
             # gio co rows. Chi ghi lai khi them duoc rows that, giu
