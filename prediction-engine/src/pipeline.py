@@ -824,9 +824,13 @@ class MusePredictionPipeline:
             self.storage = None
 
     def _load_prev_state(self, match_id: str) -> Dict[str, Any]:
-        """State gần nhất: RAM trước, thiếu thì đọc SQLite/Redis (restart)."""
+        """State gần nhất: RAM trước, thiếu thì đọc SQLite/Redis (restart).
+
+        RAM chỉ thắng khi có top_picks thật: state rỗng trong RAM
+        (legacy/lỗi cũ) không được che state có kèo trong storage.
+        """
         cached = self._state_store.get(match_id)
-        if cached:
+        if cached and cached.get("top_picks"):
             return cached
         if self.storage is not None:
             try:
@@ -861,21 +865,25 @@ class MusePredictionPipeline:
              _norm(p.get("selection"))) for p in picks or []))
 
     def _persist_state(self, match_id: str, payload: Dict[str, Any],
-                       prev_state: Dict[str, Any]) -> None:
+                       prev_state: Dict[str, Any],
+                       log_history: Optional[bool] = None) -> None:
         """Ghi RAM + SQLite/Redis; lỗi storage không làm vỡ dự đoán.
 
         pick_history chỉ ghi thêm dòng mới khi pha thay đổi (EARLY ->
         LINEUP_CONFIRMED -> IN_PLAY -> HALF_TIME) hoặc selection của
         bộ kèo thay đổi so với lần lưu trước. Poll live mỗi phút với
         cùng selection (dù odds/confidence nhảy) chỉ upsert state,
-        log_history=False, không nhân bản lịch sử.
+        log_history=False, không nhân bản lịch sử. SWR giữ kèo cũ qua
+        pha mới truyền log_history=False tường minh: cùng bộ kèo chỉ
+        đổi nhãn pha/đang-cập-nhật, không phải kèo mới để ghi sổ.
         """
         self._state_store[match_id] = deepcopy(payload)
         if self.storage is None:
             payload["storage"] = {"persistent": False, "mode": "memory"}
             return
-        changed = self._picks_signature(
-            payload.get("phase", ""), payload.get("top_picks", [])) != \
+        changed = log_history if log_history is not None else \
+            self._picks_signature(
+                payload.get("phase", ""), payload.get("top_picks", [])) != \
             self._picks_signature(prev_state.get("phase", ""),
                                   prev_state.get("top_picks", []))
         try:
@@ -1178,9 +1186,18 @@ class MusePredictionPipeline:
             return kept
         # Odd>=1.8 chỉ là điểm cộng ưu tiên: kèo cũ odd thấp hơn vẫn
         # hợp lệ để SWR giữ khung khi odds khóa, không tự gỡ làm rỗng.
-        prev_picks = [p for p in prev_picks
-                      if isinstance(p.get("odds"), (int, float))
-                      and p["odds"] > 1.0]
+        # Payload cũ/đường ghi khác dùng "odd" thay "odds": chuẩn hóa
+        # alias, không lọc mất kèo cũ thành khung trống.
+        normalized_prev = []
+        for pick in prev_picks:
+            if not isinstance(pick, dict):
+                continue
+            odds = pick.get("odds", pick.get("odd"))
+            if isinstance(odds, (int, float)) \
+                    and not isinstance(odds, bool) and odds > 1.0:
+                pick["odds"] = float(odds)
+                normalized_prev.append(pick)
+        prev_picks = normalized_prev
         # Lỗi 1 (Sếp chốt 23:23): KHÔNG xóa kèo H1 trước khi có kèo
         # mới thay thế. Cả Top đều H1 + phút 43+/HT + odds khóa chờ
         # lên kèo H2 mà xóa ngay thì prev_picks=[] -> khung trống
@@ -1231,10 +1248,22 @@ class MusePredictionPipeline:
                             "mode": "sqlite" if self.storage else "memory"},
             }
 
+        def return_swr(payload):
+            # SWR phải bền vững: GET/frontend đọc state đã lưu, nên
+            # pha mới (IN_PLAY/HT) + is_updating + pick cũ được ghi
+            # đè payload pha trước, không kẹt nhãn LINEUP cũ và không
+            # để đường ghi khác lấp bằng payload rỗng. Chỉ ghi khi có
+            # pick cũ thật; chưa từng có kèo thì không tạo state rỗng
+            # (GET 404 rõ ràng). Không ghi pick_history: cùng bộ kèo.
+            if payload.get("top_picks"):
+                self._persist_state(match_id, payload, prev_state,
+                                    log_history=False)
+            return payload
+
         if is_odds_suspended or not odds_feed:
             if prev_picks:
-                return swr_payload(
-                    "Odds đang khóa/rỗng — giữ kèo gần nhất, đang cập nhật.")
+                return return_swr(swr_payload(
+                    "Odds đang khóa/rỗng — giữ kèo gần nhất, đang cập nhật."))
             return swr_payload(
                 "Chưa có kèo nào được tính cho trận này và odds đang "
                 "khóa/rỗng — chờ odds mở lại, không bịa kèo.")
@@ -1345,7 +1374,7 @@ class MusePredictionPipeline:
                     "candidates": len(o.get("candidates", []))}
                 for n, o in outs.items()}
             payload["engines_meta"]["total_candidates_evaluated"] = 0
-            return payload
+            return return_swr(payload)
 
         context = {
             "match_id": match_id, "phase": phase, "minute": minute,
@@ -1384,7 +1413,7 @@ class MusePredictionPipeline:
                 "hiện có; giữ kèo cũ nếu có.", suspended=False)
             payload["candidate_universe"] = ranked.get("candidate_universe")
             payload["warnings"] = ranked.get("warnings", [])
-            return payload
+            return return_swr(payload)
 
         badge_by_label = {"TÍN CAO": "🟢 TÍN CAO",
                           "CÂN NHẮC": "🟡 CÂN NHẮC",

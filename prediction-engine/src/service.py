@@ -102,12 +102,27 @@ class PredictionService:
                 match_id, phase, result["pick"], now=now,
                 odds_locked=bool(body.get("odds_locked")),
                 stale_sec=body.get("stale_sec"))
+        display = self.state.get_display(match_id, now=now)
+        pick = (stored or {}).get("pick") or result.get("pick")
+        kept_stale = bool((stored or {}).get("kept_stale"))
+        revalidate = bool((stored or {}).get("revalidate_pending"))
+        if pick is None:
+            # Candidate rỗng/odds khóa chuyển pha: SWR trả pick cũ
+            # đang hiển thị, không trả None làm caller tưởng trống
+            # kèo rồi ghi đè. Chưa từng có pick thì None + is_updating.
+            kept = (display.get("current") or {}).get("pick")
+            if kept is not None:
+                pick = kept
+                kept_stale = True
+                revalidate = True
         return 200, {
             "title": TITLE, "score_note": SCORE_NOTE,
             "match_id": match_id, "phase": phase,
-            "pick": (stored or {}).get("pick") or result.get("pick"),
-            "kept_stale": bool((stored or {}).get("kept_stale")),
-            "revalidate_pending": bool((stored or {}).get("revalidate_pending")),
+            "pick": pick,
+            "kept_stale": kept_stale,
+            "kept_previous_picks": kept_stale,
+            "is_updating": bool(revalidate or pick is None),
+            "revalidate_pending": revalidate,
             "runner_up": result.get("runner_up"),
             "ranking": result.get("ranking"),
             "filtered": result.get("filtered"),
@@ -117,7 +132,7 @@ class PredictionService:
             "gate_fails": result.get("gate_fails"),
             "trace": result.get("trace"),
             "shadow_log": result.get("shadow_log"),
-            "display": self.state.get_display(match_id, now=now),
+            "display": display,
         }
 
     def advance_match(self, match_id, body):

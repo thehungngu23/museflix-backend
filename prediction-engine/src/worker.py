@@ -315,7 +315,17 @@ def due_triggers(match: Dict[str, Any], now_ts: float,
                            "FINISHED"}]
 
     def already(trigger: str) -> bool:
-        return f"{match_id}:{trigger}" in fired
+        record = fired.get(f"{match_id}:{trigger}")
+        if record is None:
+            return False
+        # Evaluate 200 nhưng top_picks rỗng (odds khóa/candidate
+        # rỗng lúc chuyển pha) chưa phải mốc xong: còn cửa sổ thì
+        # vòng sau revalidate tiếp tới khi có kèo, SWR giữ kèo cũ
+        # trong lúc chờ. FINISHED không cần kèo, bắn 1 lần là xong.
+        if trigger != "FINISHED" and isinstance(record, dict) \
+                and record.get("top_picks") == 0:
+            return False
+        return True
 
     # FINISHED — status kết thúc từ nguồn là chốt sổ đúng 1 lần/trận.
     # Không cần kickoff và không hạn chót; trận đã xong không bắn bù

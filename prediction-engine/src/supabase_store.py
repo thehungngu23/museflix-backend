@@ -158,6 +158,16 @@ class SupabaseStore:
             "limit": str(int(limit)),
         })
 
+    def get_prediction(self, match_id: str) -> Optional[Dict[str, Any]]:
+        """1 dòng muse_predictions theo match_id (SWR đọc xuyên
+        instance khi SQLite local miss); không có -> None."""
+        rows = self.select(PREDICTIONS_TABLE, {
+            "select": "*",
+            "match_id": "eq." + str(match_id),
+            "limit": "1",
+        })
+        return rows[0] if rows else None
+
     # ------------------------------------------------------- finished
     def upsert_finished(self, row: Dict[str, Any]) -> None:
         self.upsert(FINISHED_TABLE, row, "match_key")

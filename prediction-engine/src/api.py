@@ -74,6 +74,10 @@ from src.team_ratings import TeamRatingStore
 class EvaluateMatchRequest(BaseModel):
     match_id: str = Field(..., min_length=1, max_length=200,
                           description="ID duy nhất của trận đấu")
+    web_match_id: Optional[str] = Field(
+        default=None, max_length=200,
+        description="ID web Museflix đọc dự đoán; có mặt thì là ID "
+                    "chuẩn lưu trữ (thắng match_id nội bộ)")
     match_data: Dict[str, Any] = Field(
         ..., description="Dữ liệu trận đấu, thống kê, thời tiết, live")
     odds_data: Optional[List[Dict[str, Any]]] = Field(
@@ -738,17 +742,27 @@ def create_app(db_path: Optional[str] = None,
             raise HTTPException(status_code=422, detail={
                 "error": "validation_error",
                 "message": "match_id không được toàn khoảng trắng"})
+        # ID chuẩn = web_match_id khi nguồn cấp (cấp request hoặc
+        # trong match_data): frontend GET theo web_match_id, lưu theo
+        # match_id nội bộ là GET trống kèo dù LINEUP đã tính. Khớp
+        # luật worker._match_id (web thắng nội bộ).
+        web_match_id = _clean_id(req.web_match_id) or _clean_id(
+            (req.match_data or {}).get("web_match_id"))
+        canonical_id = web_match_id or req.match_id.strip()
         try:
             ctx, normalized_odds, is_suspended = build_engine_inputs(
                 req.match_data, req.odds_data,
                 rating_store=rating_store)
-            return pipeline.run_match(
-                match_id=req.match_id.strip(),
+            result = pipeline.run_match(
+                match_id=canonical_id,
                 ctx=ctx,
                 odds_feed=normalized_odds,
                 is_odds_suspended=is_suspended,
                 rating_store=rating_store,
             )
+            if web_match_id:
+                result["web_match_id"] = web_match_id
+            return result
         except HTTPException:
             raise
         except (ValueError, TypeError, KeyError, AttributeError,

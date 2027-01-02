@@ -194,6 +194,24 @@ def profit_units_for(result: str, odds: float) -> float:
     return 0.0  # PUSH / VOID hoàn tiền
 
 
+# Thứ tự pha cho guard SWR ở lớp storage: payload pha sớm hơn không
+# đè state pha muộn hơn (cron retry trễ), payload rỗng không đè kèo.
+_PHASE_ORDER = {"EARLY": 0, "LINEUP_CONFIRMED": 1, "LINEUP": 1,
+                "IN_PLAY": 2, "HALF_TIME": 3, "HT": 3}
+
+
+def _phase_order(phase: Any) -> int:
+    return _PHASE_ORDER.get(str(phase or "").strip().upper(), -1)
+
+
+def _payload_picks(payload: Any) -> List[Dict[str, Any]]:
+    if not isinstance(payload, dict):
+        return []
+    picks = payload.get("top_picks")
+    return [p for p in picks if isinstance(p, dict)] \
+        if isinstance(picks, list) else []
+
+
 def _parse_dt(value: Any) -> Optional[datetime]:
     if value is None or not str(value).strip():
         return None
@@ -377,13 +395,27 @@ class PredictionStorage:
                     updated_at = str(row.get("updated_at") or
                                      payload.get("updated_at") or "")
                     local = conn.execute(
-                        "SELECT updated_at FROM match_predictions "
+                        "SELECT updated_at, payload_json "
+                        "FROM match_predictions "
                         "WHERE match_id = ?", (match_id,)).fetchone()
                     remote_dt = _parse_dt(updated_at)
                     local_dt = _parse_dt(local["updated_at"]) \
                         if local else None
-                    if local is None or (remote_dt and (
-                            local_dt is None or remote_dt > local_dt)):
+                    # Guard SWR: payload Supabase rỗng top_picks (dù
+                    # updated_at mới hơn) không đè kèo tốt local.
+                    local_picks = []
+                    if local:
+                        try:
+                            local_picks = _payload_picks(json.loads(
+                                local["payload_json"]))
+                        except ValueError:
+                            local_picks = []
+                    remote_empty_over_local = bool(
+                        local_picks and not _payload_picks(payload))
+                    if not remote_empty_over_local and (
+                            local is None or (remote_dt and (
+                                local_dt is None
+                                or remote_dt > local_dt))):
                         conn.execute(
                             "INSERT OR REPLACE INTO match_predictions "
                             "(match_id, phase, minute, score, updated_at,"
@@ -603,13 +635,77 @@ class PredictionStorage:
                 if conn is not self._mem_conn:
                     conn.close()
         if not row:
-            return None
+            return self._fetch_state_from_supabase(match_id)
         data = json.loads(row["payload_json"])
+        if not _payload_picks(data):
+            # State local rỗng (legacy) không che kèo đã mirror ở
+            # instance khác: thử Supabase trước khi trả rỗng.
+            remote = self._fetch_state_from_supabase(match_id)
+            if remote is not None:
+                return remote
         self._redis_set(match_id, row["payload_json"])
         return data
 
+    def _fetch_state_from_supabase(
+            self, match_id: str) -> Optional[Dict[str, Any]]:
+        """Đọc xuyên Supabase khi SQLite local miss/rỗng.
+
+        Instance mới khởi động trước khi LINEUP được mirror (hydrate
+        lúc start chưa thấy) mà evaluate IN_PLAY odds rỗng thì phải
+        tìm thấy kèo cũ trên Supabase, không trả trống. Chỉ nhận
+        payload có top_picks thật; nạp xuống SQLite để lần sau local.
+        Lỗi Supabase -> None, status/last_error ghi ở client.
+        """
+        getter = getattr(self.supabase, "get_prediction", None) \
+            if self.supabase else None
+        if getter is None:
+            return None
+        try:
+            row = getter(match_id)
+        except Exception:
+            return None
+        if not isinstance(row, dict):
+            return None
+        payload = row.get("payload") or {}
+        if not _payload_picks(payload):
+            return None
+        payload.setdefault("match_id", match_id)
+        raw_json = json.dumps(payload, ensure_ascii=False)
+        with self._lock:
+            conn = self._connect()
+            try:
+                conn.execute(
+                    "INSERT OR REPLACE INTO match_predictions "
+                    "(match_id, phase, minute, score, updated_at,"
+                    " payload_json) VALUES (?, ?, ?, ?, ?, ?)",
+                    (match_id,
+                     row.get("phase") or payload.get("phase") or "EARLY",
+                     int(row.get("minute") or payload.get("minute")
+                         or 0),
+                     row.get("score") or payload.get("score") or "0-0",
+                     str(row.get("updated_at")
+                         or payload.get("updated_at")
+                         or datetime.now(timezone.utc).isoformat()),
+                     raw_json))
+                conn.commit()
+            finally:
+                if conn is not self._mem_conn:
+                    conn.close()
+        self._redis_set(match_id, raw_json)
+        return payload
+
     def save_state(self, match_id: str, payload: Dict[str, Any],
-                   log_history: bool = True) -> None:
+                   log_history: bool = True) -> bool:
+        """Lưu state SWR. Trả True khi đã ghi, False khi guard giữ cũ.
+
+        Guard cứng ở lớp storage (mọi caller): payload top_picks
+        rỗng không bao giờ ghi (không tạo state rỗng, không đè kèo
+        LINEUP/IN_PLAY tốt khi odds khóa), payload lùi pha không đè
+        state pha muộn hơn. Muốn báo đang cập nhật thì ghi payload
+        pha mới kèm pick cũ (pipeline SWR), không ghi rỗng.
+        """
+        if not _payload_picks(payload):
+            return False
         raw_json = json.dumps(payload, ensure_ascii=False)
         phase = payload.get("phase") or "EARLY"
         minute = int(payload.get("minute") or 0)
@@ -620,6 +716,18 @@ class PredictionStorage:
         with self._lock:
             conn = self._connect()
             try:
+                existing = conn.execute(
+                    "SELECT phase, payload_json FROM match_predictions "
+                    "WHERE match_id = ?", (match_id,)).fetchone()
+                if existing is not None:
+                    try:
+                        existing_picks = _payload_picks(json.loads(
+                            existing["payload_json"]))
+                    except ValueError:
+                        existing_picks = []
+                    if existing_picks and _phase_order(phase) < \
+                            _phase_order(existing["phase"]):
+                        return False
                 conn.execute(
                     """
                     INSERT INTO match_predictions (match_id, phase, minute,
@@ -670,6 +778,7 @@ class PredictionStorage:
 
         self._redis_set(match_id, raw_json)
         self.mirror_prediction(match_id)
+        return True
 
     def get_pick_history(self, match_id: str,
                          limit: int = 100) -> List[Dict[str, Any]]:
