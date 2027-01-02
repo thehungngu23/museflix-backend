@@ -35,7 +35,9 @@ class FakePostgrest:
     """PostgREST giả: upsert merge theo khóa, select trả mọi dòng."""
 
     KEYS = {"muse_predictions": "match_id",
-            "muse_finished_ledger": "match_key"}
+            "muse_finished_ledger": "match_key",
+            "muse_team_ratings": ("league_key", "team_key"),
+            "muse_team_rating_applied": "match_key"}
 
     def __init__(self, fail=False):
         self.tables = {name: {} for name in self.KEYS}
@@ -57,9 +59,11 @@ class FakePostgrest:
         rows = json.loads(body.decode())
         key = self.KEYS[table]
         for row in rows:
-            existing = self.tables[table].get(row[key], {})
+            row_key = tuple(row[k] for k in key) \
+                if isinstance(key, tuple) else row[key]
+            existing = self.tables[table].get(row_key, {})
             existing.update(copy.deepcopy(row))
-            self.tables[table][row[key]] = existing
+            self.tables[table][row_key] = existing
         return 201, b""
 
 

@@ -27,6 +27,11 @@ Sửa khi nối hệ (ghi rõ, không đổi lõi Sếp):
   SQLite và mỗi lần ghi/chấm mirror ngược lên (src/supabase_store.py).
   Supabase lỗi/chưa chạy migration -> SQLite gánh tiếp, trạng thái +
   lỗi nguyên văn ở ``supabase_status``/``supabase_error`` cho /health.
+- Elo động (02/01/2027, migration 018): bảng team_ratings +
+  team_rating_applied tạo cùng DB, hydrate từ muse_team_ratings/
+  muse_team_rating_applied sau phần 017 (lỗi 018 không che lỗi 017
+  và ngược lại); seed/cập nhật/mirror do src/team_ratings.py +
+  DataBooster giữ, storage chỉ bảo đảm bảng + hydrate lúc khởi động.
 """
 import json
 import os
@@ -45,8 +50,12 @@ except ImportError:
 
 try:
     from .supabase_store import SupabaseStore
+    from .team_ratings import (TEAM_RATING_APPLIED_SQL,
+                               TEAM_RATINGS_SQL, TeamRatingStore)
 except ImportError:  # import thẳng module storage (không qua package src)
     from supabase_store import SupabaseStore  # type: ignore
+    from team_ratings import (TEAM_RATING_APPLIED_SQL,  # type: ignore
+                              TEAM_RATINGS_SQL, TeamRatingStore)
 
 # Sentinel: supabase=_AUTO -> tự đọc env; supabase=False -> tắt hẳn
 # (test/local không muốn chạm Supabase thật); object -> dùng object đó.
@@ -215,7 +224,9 @@ class PredictionStorage:
             self.supabase = supabase
         else:
             self.supabase = None
-        self.supabase_hydrated = {"predictions": 0, "finished": 0}
+        self.supabase_hydrated = {"predictions": 0, "finished": 0,
+                                  "team_ratings": 0,
+                                  "team_rating_applied": 0}
 
         if db_path != ":memory:":
             os.makedirs(os.path.dirname(db_path) or ".", exist_ok=True)
@@ -238,6 +249,7 @@ class PredictionStorage:
 
         self._init_db()
         self._hydrate_from_supabase()
+        self._hydrate_team_ratings()
 
     @property
     def supabase_status(self) -> str:
@@ -328,6 +340,11 @@ class PredictionStorage:
                 conn.execute(
                     "CREATE INDEX IF NOT EXISTS idx_booster_pair "
                     "ON %s (pair_key, played_at)" % BOOSTER_TABLE)
+                conn.execute(TEAM_RATINGS_SQL)
+                conn.execute(TEAM_RATING_APPLIED_SQL)
+                conn.execute(
+                    "CREATE INDEX IF NOT EXISTS idx_team_ratings_league "
+                    "ON team_ratings (league_key, elo DESC)")
                 conn.commit()
             finally:
                 if conn is not self._mem_conn:
@@ -449,6 +466,24 @@ class PredictionStorage:
             finally:
                 if conn is not self._mem_conn:
                     conn.close()
+
+    def _hydrate_team_ratings(self) -> None:
+        """Hydrate Elo động (018) riêng sau 017: bảng chưa có ->
+        lỗi nguyên văn ở client, phần 017 đã nạp giữ nguyên."""
+        if not self.supabase:
+            return
+        if self.db_path == ":memory:":
+            store = TeamRatingStore(
+                self.db_path, supabase=self.supabase, hydrate=False,
+                conn=self._connect(), lock=self._lock)
+        else:
+            store = TeamRatingStore(
+                self.db_path, supabase=self.supabase, hydrate=False)
+        counts = store.hydrate_from_supabase()
+        self.supabase_hydrated["team_ratings"] = \
+            counts.get("team_ratings", 0)
+        self.supabase_hydrated["team_rating_applied"] = \
+            counts.get("team_rating_applied", 0)
 
     def mirror_prediction(self, match_id: str) -> bool:
         """Mirror payload SWR + toàn bộ pick_history của trận lên

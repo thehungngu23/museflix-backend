@@ -9,6 +9,9 @@ SUPABASE_SERVICE_ROLE_KEY đã có ở root museflix-backend) làm lớp bền:
   ``pick_history`` jsonb (mọi kèo đã ghi kèm id/chấm kết quả).
 - ``muse_finished_ledger``: 1 dòng/trận đã kết thúc — payload finished
   + trạng thái booster + cột chuẩn hóa trọng tài/H2H của DataBooster.
+- ``muse_team_ratings`` + ``muse_team_rating_applied`` (migration
+  018): Elo động theo (giải, đội) + sổ trận đã áp delta (idempotent,
+  giữ elo_after để khôi phục khi mirror hụt).
 
 SQLite vẫn là store làm việc (nhanh, test cũ nguyên vẹn): khởi động
 hydrate từ Supabase xuống SQLite, ghi SQLite xong mirror lên Supabase.
@@ -32,6 +35,8 @@ from typing import Any, Callable, Dict, List, Optional, Tuple
 
 PREDICTIONS_TABLE = "muse_predictions"
 FINISHED_TABLE = "muse_finished_ledger"
+TEAM_RATINGS_TABLE = "muse_team_ratings"
+TEAM_RATING_APPLIED_TABLE = "muse_team_rating_applied"
 
 # (method, url, headers, body_bytes|None) -> (status, body_bytes)
 Transport = Callable[[str, str, Dict[str, str], Optional[bytes]],
@@ -161,5 +166,28 @@ class SupabaseStore:
         return self.select(FINISHED_TABLE, {
             "select": "*",
             "order": "created_at.desc",
+            "limit": str(int(limit)),
+        })
+
+    # ---------------------------------------------------- team ratings
+    def upsert_team_rating(self, row: Dict[str, Any]) -> None:
+        self.upsert(TEAM_RATINGS_TABLE, row, "league_key,team_key")
+
+    def list_team_ratings(self, limit: int = 5000
+                          ) -> List[Dict[str, Any]]:
+        return self.select(TEAM_RATINGS_TABLE, {
+            "select": "*",
+            "order": "updated_at.desc",
+            "limit": str(int(limit)),
+        })
+
+    def upsert_team_rating_applied(self, row: Dict[str, Any]) -> None:
+        self.upsert(TEAM_RATING_APPLIED_TABLE, row, "match_key")
+
+    def list_team_rating_applied(self, limit: int = 10000
+                                 ) -> List[Dict[str, Any]]:
+        return self.select(TEAM_RATING_APPLIED_TABLE, {
+            "select": "*",
+            "order": "applied_at.asc",
             "limit": str(int(limit)),
         })

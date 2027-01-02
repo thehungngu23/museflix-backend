@@ -7,7 +7,8 @@ config/settings.yaml   trọng số Confidence Score, min_score, kích hoạt
 config/markets.yaml    7 nhóm 1X2/HDC/OU/BTTS/Corner/Card/DC x H1/FT/H2
 src/collectors/        pre_match (lịch/Elo/xG/trọng tài/thời tiết),
                        lineup (XI/chấn thương), live_odds (live/H1/kèo),
-                       derived (Elo tự tính last10, H2H decay, Lineup
+                       derived (Elo động team_ratings khi cấp store,
+                       fallback Elo tự tính last10, H2H decay, Lineup
                        Shock featured vắng, xi risk/boost, league avg
                        standings, odds-history opening/previous,
                        merge referee/weather mất giữa lượt)
@@ -144,3 +145,32 @@ import_error` nguyên văn (thiếu libgomp1 -> OSError libgomp.so.1)
 + `degraded[]`; root repo có `nixpacks.toml` aptPkgs libgomp1 để
 LightGBM nạp được trên Railway. Payload sai shape/type -> 422
 `validation_error`/`invalid_payload` kèm nguyên nhân, không 500 trơn.
+
+Elo động team_ratings (02/01/2027, migration 018): `src/team_ratings.py`
+giữ rating bền theo (giải, đội) trong SQLite `team_ratings` + sổ
+`team_rating_applied`, mirror Supabase `muse_team_ratings` +
+`muse_team_rating_applied` (`supabase-migrations/018_muse_team_ratings.sql`,
+Sếp chạy SQL Editor như 017; chưa chạy thì SQLite gánh + /health báo
+lỗi nguyên văn). Seed từ BXH thật (điểm/trận + hiệu số/trận, co về
+1500 theo played) trộn phong độ form/lastTen; mùa mới đá <5 trận
+blend prior từ tối đa 10 trận cuối mùa trước (trọng số (5-played)/10);
+sang mùa mới rating cũ regress 25% về 1500 làm prior nếu thiếu last10
+mùa trước. Mỗi trận FINISHED qua DataBooster cộng delta đúng một lần
+(K=20, sân nhà +60 trong kỳ vọng, hệ số chênh bàn; sổ applied theo
+match_key, trận đá trước mốc seed BXH bỏ qua chống đếm trùng).
+Dùng: `enrich_slate(ctxs, rating_store=TeamRatingStore(db_path))` /
+`predict_snapshot(..., rating_store=...)` / `predict_context(...,
+rating_store=...)`; không cấp store thì giữ nguyên Elo last10 cũ,
+nhãn nguồn phân biệt `elo-dong-team-ratings` vs `elo-tu-tinh-last10`.
+Hệ số seed là heuristic khởi tạo, chưa backtest — không phải Elo
+chính thức.
+
+Lọc đa giải (Sếp 19:27 02/01/2027, `src/competitions.py`): Elo/xG
+(seed/prior/mẫu lastTen-venue-recent/cập nhật FINISHED) chỉ từ
+Domestic League + UCL/UEL/UECL; Carabao/FA/Copa/giao hữu không cập
+nhật Elo (ghi sổ applied delta=0), không vào mẫu xG (xG teamStats
+cần seasonCoverage xác nhận scope giải đủ điều kiện khi trận cúp),
+trận cúp dự đoán bằng Elo giải chính. rest_days đếm mọi giải, nghỉ
+<=3 ngày fatigue x0.98/0.965/0.95 (3/2/<=1 ngày) vào mu goals.
+FA/Carabao/Copa Lượt 1 luôn THAM KHẢO (confidence score cap 59,
+tier LOW), chỉ Lượt 2 sau XI chính thức mới nâng tin cậy.

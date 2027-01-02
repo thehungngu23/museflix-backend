@@ -173,8 +173,22 @@ def _inventory(ctx: MatchContext) -> dict:
         chk(f"{side}.venue_form", bool(t["venue_last_five"]))
         chk(f"{side}.team_stats_flat", bool(st.flat))
         chk(f"{side}.layers_season_venue_recent", bool(st.layers))
-        chk(f"{side}.xg_layers", bool(st.xg_layers and any(
-            v for v in st.xg_layers.values() if isinstance(v, dict))))
+        # xG that: xgLayers {n,sum,avg} co avg so, hoac flat avgXg*.
+        # {n:0,avg:null} / estimated tu SOT khong tinh la xG that.
+        def _xg_real(v):
+            if isinstance(v, dict):
+                return _f(v.get("avg")) is not None
+            return _f(v) is not None
+        _xl = st.xg_layers or {}
+        _season = _xl.get("season") if isinstance(
+            _xl.get("season"), dict) else {}
+        chk(f"{side}.xg_layers", bool(
+            _xg_real(_xl.get("recent5For"))
+            or _xg_real(_xl.get("recent5Against"))
+            or _xg_real(_season.get("for"))
+            or _xg_real(_season.get("against"))
+            or _f(st.flat.get("avgXg")) is not None
+            or _f(st.flat.get("avgXgAgainst")) is not None))
         chk(f"{side}.ppda", st.flat.get("ppda") is not None)
         chk(f"{side}.featured", bool(t["featured"]))
         lu = (ctx.lineup.get(side) or {})

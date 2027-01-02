@@ -13,6 +13,13 @@ Mục đích: bổ sung (boost) hai lớp dữ kiện hay thiếu ở snapshot t
   đúng contract cards engine đang đọc (``avg_cards`` là điểm thẻ
   vàng + 2*đỏ, khớp pipeline/build_dataset). Chưa có dữ kiện -> ``None``
   (fail-closed, không bịa trung bình).
+- Elo động (02/01/2027, src/team_ratings.py): mỗi trận ghi qua đây
+  cập nhật ``team_ratings`` đúng một lần (sổ applied theo match_key,
+  POST lại không cộng delta hai lần; trận đá trước mốc seed BXH bị
+  bỏ qua để không đếm trùng). Lọc đa giải (Sếp 19:27): chỉ Domestic
+  League + UCL/UEL/UECL cập nhật Elo; Carabao/FA/Copa/giao hữu vẫn
+  vào sổ trọng tài/H2H nhưng Elo delta=0. ``get_elo`` trận cúp mượn
+  rating giải chính.
 - ``get_h2h(home, away)``: tổng hợp định hướng theo đội nhà/khách của
   trận SẮP đá (đảo sân vẫn quy về đúng phía), kèm ``goals``/``cards``/
   ``corners`` đúng shape engine đọc và danh sách trận gốc mới nhất trước.
@@ -46,9 +53,11 @@ from typing import Any, Dict, List, Optional
 try:
     from ..storage import BOOSTER_COLUMNS, BOOSTER_TABLE_SQL
     from ..supabase_store import SupabaseStore
+    from ..team_ratings import TeamRatingStore
 except ImportError:  # import thẳng module (không qua package src)
     from storage import BOOSTER_COLUMNS, BOOSTER_TABLE_SQL  # type: ignore
     from supabase_store import SupabaseStore  # type: ignore
+    from team_ratings import TeamRatingStore  # type: ignore
 
 _AUTO = object()
 
@@ -163,6 +172,17 @@ class DataBooster:
             os.makedirs(parent, exist_ok=True)
         self._init_db()
         self._hydrate_from_supabase()
+        # Elo động cùng file DB + cùng client Supabase; hydrate
+        # ratings chạy SAU finished để lỗi chưa chạy migration 018
+        # hiện ở supabase_status thay vì bị hydrate 017 che mất.
+        # db :memory: chia sẻ connection/lock với booster.
+        if self.db_path == ":memory:":
+            self.ratings = TeamRatingStore(
+                self.db_path, supabase=self.supabase or False,
+                conn=self._connect(), lock=self._lock)
+        else:
+            self.ratings = TeamRatingStore(
+                self.db_path, supabase=self.supabase or False)
 
     @property
     def supabase_status(self) -> str:
@@ -341,8 +361,16 @@ class DataBooster:
             "kickoffIso", "kickoff_time", "start_time", "datetime",
             "kickoff_ms", "kickoffMs")))
         league = _as_name(_first(sources, (
-            "league", "div", "competition", "league_name",
-            "leagueName", "league_id", "leagueId")))
+            "league", "div", "competition", "league_id", "leagueId",
+            "league_name", "leagueName")))
+        league_name = _as_name(_first(sources, (
+            "league_name", "leagueName", "competition_name",
+            "competitionName")))
+        # Nhãn mùa cho Elo rollover/prior (không vào cột booster,
+        # chỉ đi kèm row sang team_ratings.apply_finished).
+        season = _first(sources, (
+            "season", "season_name", "seasonName", "group",
+            "competition_season", "competitionSeason"))
         match_id = _first(sources, (
             "match_id", "matchId", "fixture_id", "fixtureId",
             "event_id", "eventId", "id"))
@@ -378,6 +406,7 @@ class DataBooster:
             "referee": referee,
             "referee_key": _norm_key(referee) or None,
             "home_goals": home_goals, "away_goals": away_goals,
+            "season": season, "league_name": league_name,
         }
         row["pair_key"] = "|".join(sorted((row["home_key"],
                                            row["away_key"])))
@@ -454,9 +483,37 @@ class DataBooster:
         # Mirror cả khi SQLite đã có (Supabase có thể thiếu do lần
         # ghi trước lỗi); upsert idempotent theo match_key.
         self._mirror_to_supabase(row)
+        # Elo động: áp cả khi booster đã có trận (lần trước có thể
+        # crash sau khi ghi booster mà chưa áp rating) — sổ applied
+        # trong team_ratings đảm bảo delta chỉ cộng đúng một lần.
+        # Lỗi DB rating nổi lên cho caller retry (502 ở api), không
+        # nuốt thành đã cập nhật.
+        self.last_elo_update = self.ratings.apply_finished(row)
+        self.ratings.mirror_match(row["match_key"])
         return inserted
 
     # ------------------------------------------------------------- Đọc
+    def get_team_rating(self, league: Any, team: Any
+                        ) -> Optional[Dict[str, Any]]:
+        """Rating Elo động hiện hành của 1 đội; None khi chưa seed/
+        chưa trận FINISHED nào (không bịa 1500)."""
+        return self.ratings.get(league, team)
+
+    def get_elo(self, home: Any, away: Any,
+                league: Optional[str] = None
+                ) -> Optional[Dict[str, Any]]:
+        """{home, away, source, n_home, n_away} đúng shape ctx.elo
+        goals engine đọc; thiếu một đội -> None (fail-closed)."""
+        h = self.ratings.get_for_match(league, home)
+        a = self.ratings.get_for_match(league, away)
+        if not h or not a:
+            return None
+        return {"home": h["elo"], "away": a["elo"],
+                "source": "elo-dong-team-ratings",
+                "n_home": h["matches"], "n_away": a["matches"],
+                "season_played_home": h.get("season_played"),
+                "season_played_away": a.get("season_played")}
+
     def _rows(self, where: str, params) -> List[Dict[str, Any]]:
         with self._lock:
             conn = self._connect()

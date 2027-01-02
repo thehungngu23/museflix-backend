@@ -23,7 +23,7 @@ from dataclasses import is_dataclass
 from typing import Any, Dict, List, Optional, Tuple
 
 _TEAM_NUM_FIELDS = ("elo", "possession", "ppda", "att_shock", "def_shock",
-                    "xi_corner_boost", "xi_card_risk")
+                    "xi_corner_boost", "xi_card_risk", "rest_days")
 
 
 def _num(value: Any) -> Optional[float]:
@@ -70,7 +70,91 @@ def _team_ctx(raw: Dict[str, Any]) -> Dict[str, Any]:
         value = _num(raw.get(field))
         if value is not None:
             team[field] = value
+    # Wiring production xG/Elo (02/01/2027): giữ name/standing/form/rank
+    # để rating_store seed Elo động từ BXH thật; trước đây _team_ctx
+    # vứt hết nên production luôn missing elo dù cron có standings.
+    if raw.get("name"):
+        team["name"] = str(raw["name"])
+    standing = raw.get("standing") if isinstance(
+        raw.get("standing"), dict) else None
+    if standing:
+        team["standing"] = dict(standing)
+    rank = _num(raw.get("rank"))
+    if rank is None and standing:
+        rank = _num(standing.get("rank"))
+    if rank is not None:
+        team["rank"] = int(rank)
+    form = raw.get("form")
+    if isinstance(form, (list, tuple)) and form:
+        team["form"] = list(form)
     return team
+
+
+def apply_rating_store(ctx: Dict[str, Any], rating_store: Any) -> Dict[str, Any]:
+    """Cấp Elo động (team_ratings) vào ctx dict production.
+
+    Đường snapshot dùng derived.apply_elo trên MatchContext; đường
+    production (cron -> adapter -> run_match) là dict nên seed ở đây:
+    standings_full có mặt -> seed_league toàn bảng (đối thủ tương lai
+    có base), thiếu -> ensure_team từng đội từ standing+form của
+    chính trận, cúp/giao hữu mượn rating giải chính qua get_for_match.
+    Elo nguồn thật đã có thì giữ nguyên, không đè. Thiếu dữ kiện seed
+    -> để trống (fail-closed, missing elo ghi thật), không bịa 1500.
+    Trả ctx["elo"] meta (rỗng nếu không cấp được cả hai đội)."""
+    if rating_store is None or not isinstance(ctx, dict):
+        return {}
+    league = ctx.get("league_slug") or ctx.get("league_id")
+    league_name = ctx.get("league_name")
+    full = ctx.get("standings_full")
+    if isinstance(full, list) and full:
+        try:
+            rating_store.seed_league(
+                league, full, season=ctx.get("season"),
+                as_of=ctx.get("kickoff"))
+        except Exception:
+            pass  # seed lỗi không làm vỡ evaluate; ensure_team dưới gánh
+    elo: Dict[str, Any] = dict(ctx.get("elo") or {}) \
+        if isinstance(ctx.get("elo"), dict) else {}
+    for side in ("home", "away"):
+        team = ctx.get(side) if isinstance(ctx.get(side), dict) else {}
+        if _num(team.get("elo")) is not None or \
+                _num(elo.get(side)) is not None:
+            if _num(team.get("elo")) is None:
+                team["elo"] = _num(elo.get(side))
+            elo.setdefault(side, team.get("elo"))
+            continue
+        name = team.get("name") or ctx.get(side + "_name") \
+            or ctx.get(side + "Name")
+        if not name:
+            continue
+        rating = None
+        try:
+            rating = rating_store.ensure_team(
+                league, name, standing=team.get("standing"),
+                form=team.get("form"), season=ctx.get("season"),
+                as_of=ctx.get("kickoff"), league_name=league_name)
+            if rating is None:
+                rating = rating_store.get_for_match(
+                    league, name, league_name)
+        except Exception:
+            rating = None
+        if rating and _num(rating.get("elo")) is not None:
+            team["elo"] = float(rating["elo"])
+            team["elo_source"] = "elo-dong-team-ratings"
+            elo[side] = team["elo"]
+            elo["seed_source_" + side] = rating.get("seed_source")
+            elo["n_" + side] = rating.get("matches")
+            elo["season_played_" + side] = rating.get("season_played")
+    if _num(elo.get("home")) is not None and \
+            _num(elo.get("away")) is not None:
+        elo.setdefault("source", "elo-dong-team-ratings")
+        elo.setdefault(
+            "note", "Elo dong team_ratings: seed BXH/phong do, cap "
+                    "nhat FINISHED K=20 san nha +60; khong phai Elo "
+                    "chinh thuc")
+        ctx["elo"] = elo
+        return elo
+    return {}
 
 
 def _live_ctx(raw_match: Dict[str, Any], stats: Dict[str, Any],
@@ -108,12 +192,36 @@ def _live_ctx(raw_match: Dict[str, Any], stats: Dict[str, Any],
         num = _num(stats.get(key))
         if num is not None:
             live[key] = num
+    # Enriched FotMob/365 [{name,home,away}] trong raw_match/stats:
+    # HT -> xG H1, đang đá -> home_xg/away_xg live; thiếu xG thật
+    # mới estimated từ shots_on_target+big_chances, gắn cờ rõ.
+    for cand in (raw_match.get("statistics"), stats.get("statistics"),
+                 (raw_match.get("supplement") or {}).get("statistics")
+                 if isinstance(raw_match.get("supplement"), dict)
+                 else None):
+        try:
+            from .collectors.derived import xg_from_enriched_statistics
+            meta = xg_from_enriched_statistics(cand)
+        except Exception:
+            meta = {}
+        if not meta:
+            continue
+        for side in ("home", "away"):
+            key = (f"h1_{side}_xg" if phase == "HALF_TIME"
+                   else f"{side}_xg")
+            if meta.get(side + "_xg") is not None and key not in live:
+                live[key] = meta[side + "_xg"]
+        if meta.get("estimated"):
+            live["xg_estimated"] = True
+            live["xg_source"] = meta.get("source")
+        break
     return live
 
 
 def build_engine_inputs(
     raw_match: Dict[str, Any],
     raw_odds: Optional[List[Dict[str, Any]]] = None,
+    rating_store: Any = None,
 ) -> Tuple[Dict[str, Any], List[Dict[str, Any]], bool]:
     """
     Chuyển dữ liệu JSON thô của trận đấu sang:
@@ -145,8 +253,28 @@ def build_engine_inputs(
         value = _num(league_raw.get(key))
         return value if value is not None else default
 
+    # Lọc đa giải: giữ slug/tên giải thật (league dict ở dưới chỉ là
+    # trung bình giải cho engine) để ranker cap cúp Lượt 1 và trace.
+    try:
+        from .competitions import classify_competition
+    except Exception:
+        classify_competition = None
+    league_slug = raw_match.get("league") \
+        if isinstance(raw_match.get("league"), str) else \
+        raw_match.get("league_slug") or raw_match.get("league_id")
+    league_name = raw_match.get("league_name") \
+        or raw_match.get("leagueName")
     ctx: Dict[str, Any] = {
         "phase": phase,
+        "league_slug": league_slug,
+        "league_name": league_name,
+        "competition": classify_competition(league_slug, league_name)
+        if classify_competition else None,
+        "official_lineup": bool(
+            raw_match.get("official_lineup")
+            or raw_match.get("lineup_official")
+            or (phase == "LINEUP_CONFIRMED"
+                and raw_match.get("has_lineup"))),
         "league": {
             "home_goals": _league("avg_home_goals", 1.50),
             "away_goals": _league("avg_away_goals", 1.20),
@@ -177,7 +305,73 @@ def build_engine_inputs(
         # thật. Thiếu tỷ số/góc/thẻ HT thì VẮNG khóa để engine
         # fail-closed, tuyệt đối không _int mặc định 0 bịa HT 0-0.
         "live": _live_ctx(raw_match, stats, phase),
+        # Cho rating_store seed Elo: BXH đầy đủ + mốc kickoff/mùa.
+        "standings_full": raw_match.get("standings_full")
+        if isinstance(raw_match.get("standings_full"), list) else None,
+        "kickoff": raw_match.get("kickoff"),
+        "season": raw_match.get("season"),
     }
+    # xG/xGA tiền trận: layer đã có xgf/xga thật thì giữ nguyên;
+    # thiếu mới estimated từ shots_on_target+big_chances (alias
+    # avgOnTarget/avgBigChances/shots_on_target/big_chances ở team
+    # hoặc stats home_*/away_*), gắn cờ estimated vào recent layer.
+    try:
+        from .collectors.derived import estimate_xg
+    except Exception:
+        estimate_xg = None
+    # Lọc đa giải xG: trận cúp/giao hữu mà seasonCoverage không xác
+    # nhận mẫu thuộc Domestic+UEFA thì không estimated xG từ
+    # avgOnTarget (mẫu có thể lẫn cúp đội hình xoay tua).
+    comp_kind = (ctx.get("competition") or {}).get("kind")
+    xg_scope_ok = comp_kind not in ("domestic_cup", "friendly",
+                                    "other")
+    if not xg_scope_ok and classify_competition is not None:
+        for src in (raw_match, stats):
+            cov = src.get("seasonCoverage") or src.get(
+                "season_coverage") or {}
+            if isinstance(cov, dict) and cov.get("league") and \
+                    classify_competition(
+                        cov["league"])["elo_xg_eligible"]:
+                xg_scope_ok = True
+    if estimate_xg is not None and xg_scope_ok:
+        for side in ("home", "away"):
+            raw_team = raw_match.get(side) \
+                if isinstance(raw_match.get(side), dict) else {}
+            team = ctx[side]
+            layers = [team.get(k) or {} for k in ("season", "recent")]
+            def _pick(*keys):
+                for src in (raw_team, stats):
+                    for k in keys:
+                        v = _num(src.get(k))
+                        if v is not None:
+                            return v
+                return None
+            for dst, sot_keys, bc_keys in (
+                    ("xgf",
+                     ("avgOnTarget", "avgShotsOnTarget", "shots_on_target",
+                      "shotsOnTarget", side + "_shots_on_target",
+                      side + "_avgOnTarget"),
+                     ("avgBigChances", "big_chances", "bigChances",
+                      side + "_big_chances", side + "_avgBigChances")),
+                    ("xga",
+                     ("avgOnTargetAgainst", "shots_on_target_against",
+                      side + "_shots_on_target_against",
+                      side + "_avgOnTargetAgainst"),
+                     ("avgBigChancesAgainst", "big_chances_against",
+                      side + "_big_chances_against",
+                      side + "_avgBigChancesAgainst"))):
+                if any(l.get(dst) is not None for l in layers):
+                    continue
+                est = estimate_xg(_pick(*sot_keys), _pick(*bc_keys))
+                if est is not None:
+                    recent = dict(team.get("recent") or {})
+                    recent[dst] = est
+                    recent[dst + "_estimated"] = True
+                    recent["xg_estimated"] = True
+                    recent["xg_source"] = (
+                        "estimated tu shots_on_target+big_chances "
+                        "(khong phai xG that)")
+                    team["recent"] = recent
     importance = _num(raw_match.get("importance"))
     if importance is not None:
         ctx["importance"] = importance
@@ -218,6 +412,11 @@ def build_engine_inputs(
 
     is_odds_suspended = (len(raw_list) == 0) or (
         len(normalized_odds) == 0 and suspended_count > 0)
+    # Elo động production: cấp rating_store thì seed/gắn elo vào ctx
+    # ngay tại adapter; run_match cũng nhận rating_store riêng cho
+    # caller dựng ctx tay. Không store -> giữ nguyên hành vi cũ.
+    if rating_store is not None:
+        apply_rating_store(ctx, rating_store)
     return ctx, normalized_odds, is_odds_suspended
 
 

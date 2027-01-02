@@ -281,6 +281,21 @@ def _avg(rows, key):
 def _team_data(info, side, name):
     standings = (info.get("standings") or {}).get(side) or {}
     team = {"name": name}
+    # Wiring xG/Elo production (02/01/2027): truyền rank/points BXH +
+    # form để adapter/run_match seed Elo động (team_ratings); trước
+    # đây chỉ gf/ga mùa nên production luôn missing elo.
+    standing = {k: standings[k] for k in (
+        "rank", "points", "played", "goalsFor", "goalsAgainst",
+        "goalDiff", "gd", "group")
+        if isinstance(standings.get(k), (int, float, str))
+        and standings.get(k) not in (None, "")}
+    if standing:
+        team["standing"] = standing
+        if isinstance(standings.get("rank"), (int, float)):
+            team["rank"] = int(standings["rank"])
+    form = (info.get("form") or {}).get(side)
+    if isinstance(form, list) and form:
+        team["form"] = [str(x) for x in form]
     played = standings.get("played")
     if isinstance(played, (int, float)) and played > 0:
         season = {"n": int(played)}
@@ -310,8 +325,22 @@ def _team_data(info, side, name):
             recent["ff"] = stats["avgFouls"]
         if isinstance(stats.get("avgXg"), (int, float)) and stats["avgXg"] > 0:
             recent["xgf"] = stats["avgXg"]
+        if isinstance(stats.get("avgXgAgainst"), (int, float)) and stats["avgXgAgainst"] > 0:
+            recent["xga"] = stats["avgXgAgainst"]
+        # Nguồn thật Brighton không có avgXg, chỉ avgOnTarget (+
+        # bigChances khi backend cấp): truyền nguyên để adapter
+        # estimated xG/xGA gắn cờ estimated, không missing xg oan.
+        for key in ("avgOnTarget", "avgBigChances", "bigChances",
+                    "avgOnTargetAgainst", "avgBigChancesAgainst",
+                    "bigChancesAgainst", "avgShots"):
+            if isinstance(stats.get(key), (int, float)) \
+                    and not isinstance(stats.get(key), bool) \
+                    and stats[key] >= 0:
+                team[key] = stats[key]
         if isinstance(stats.get("avgPossession"), (int, float)) and stats["avgPossession"] > 0:
             team["possession"] = stats["avgPossession"]
+        if isinstance(stats.get("ppda"), (int, float)) and stats["ppda"] > 0:
+            team["ppda"] = stats["ppda"]
     elo = info.get("elo") or {}
     if isinstance(elo, dict) and isinstance(elo.get(side), (int, float)):
         team["elo"] = elo[side]
@@ -327,6 +356,10 @@ def match_data_from_info(info, match):
     data = {
         "home": _team_data(info, "home", home),
         "away": _team_data(info, "away", away),
+        # Slug giải thật (eng.1) cho bucket Elo + lọc đa giải; thiếu
+        # slug thì adapter chỉ còn tên giải, cúp dễ seed nhầm bucket.
+        "league": match.get("league") or info.get("leagueSlug") or "",
+        "league_slug": match.get("league") or info.get("leagueSlug") or "",
         "league_name": info.get("leagueName") or match.get("league") or "",
         "kickoff": match.get("kickoff"),
         "status": match.get("status") or info.get("status") or "NS",
@@ -388,6 +421,21 @@ def match_data_from_info(info, match):
                 stats[dst] = live[src]
         if stats:
             data["stats"] = stats
+    # BXH đầy đủ (rút gọn field seed) để rating_store seed toàn giải
+    # một lần, đối thủ tương lai có base Elo sẵn.
+    full = ((info.get("standings") or {}).get("full") or [])
+    if isinstance(full, list) and full:
+        rows = []
+        for row in full:
+            if not isinstance(row, dict) or not (
+                    row.get("name") or row.get("team")):
+                continue
+            rows.append({k: row[k] for k in (
+                "name", "team", "rank", "points", "played",
+                "goalsFor", "goalsAgainst", "goalDiff", "gd", "group")
+                if row.get(k) not in (None, "")})
+        if rows:
+            data["standings_full"] = rows
     return data
 
 

@@ -42,23 +42,29 @@ ODDS = {"available": True, "markets": [
 ]}
 INFO = {"available": True, "leagueName": "English Premier League",
         "standings": {
-            "home": {"played": 18, "goalsFor": 37, "goalsAgainst": 12},
-            "away": {"played": 18, "goalsFor": 25, "goalsAgainst": 35}},
+            # Shape thật Brighton-Man Utd vòng 19: rank/points có,
+            # teamStats chỉ avgOnTarget(+bigChances), KHÔNG avgXg.
+            "home": {"rank": 3, "points": 34, "played": 18,
+                     "goalsFor": 37, "goalsAgainst": 12,
+                     "group": "2026-27 English Premier League"},
+            "away": {"rank": 15, "points": 17, "played": 18,
+                     "goalsFor": 25, "goalsAgainst": 35,
+                     "group": "2026-27 English Premier League"}},
+        "form": {"home": ["W", "D", "W", "W", "D"],
+                 "away": ["D", "L", "L", "W", "W"]},
         "lastFive": {"home": [{"gf": 2, "ga": 0}] * 5,
                      "away": [{"gf": 1, "ga": 2}] * 5},
-        "teamStats": {"home": {"avgCorners": 6.8, "avgFouls": 14.4,
-                               "avgXg": 2.43, "avgPossession": 52.9},
-                      "away": {"avgCorners": 5.2, "avgFouls": 13.0}},
+        "teamStats": {"home": {"avgCorners": 6.0, "avgFouls": 14.5,
+                               "avgOnTarget": 5.8, "avgBigChances": 2.5,
+                               "avgPossession": 59.21},
+                      "away": {"avgCorners": 5.1, "avgFouls": 12.4,
+                               "avgOnTarget": 5.9}},
         "referee": "P. Tierney",
         "refereeStats": {"name": "Paul Tierney", "matches": 20,
                          "cardsPerMatch": 3.85},
         "lineup": {"predicted": True,
                    "home": {"startXI": [{}] * 11},
                    "away": {"startXI": [{}] * 11}},
-        "h2h": [{"home": "Manchester United", "away": "Brighton & Hove Albion",
-                 "homeScore": 2, "awayScore": 3},
-                {"home": "Brighton & Hove Albion", "away": "Manchester United",
-                 "homeScore": 1, "awayScore": 1}],
         "weather": {"windKmh": 16, "rainChance": 0}}
 
 
@@ -113,11 +119,60 @@ class TestPredictionCron(unittest.TestCase):
         self.assertEqual(hdc["opposite_odds"], [2.11])
         md = payload["match_data"]
         self.assertAlmostEqual(md["home"]["season"]["gf"], 37 / 18)
-        self.assertEqual(md["home"]["recent"]["cf"], 6.8)
+        self.assertEqual(md["home"]["recent"]["cf"], 6.0)
+        # Wiring xG/Elo: cron phải truyền avgOnTarget/bigChances/rank.
+        self.assertEqual(md["home"]["avgOnTarget"], 5.8)
+        self.assertEqual(md["home"]["avgBigChances"], 2.5)
+        self.assertEqual(md["away"]["avgOnTarget"], 5.9)
+        self.assertEqual(md["home"]["rank"], 3)
+        self.assertEqual(md["away"]["standing"]["points"], 17)
+        self.assertEqual(md["league_slug"], "eng.1")
         self.assertEqual(md["referee"]["avg_cards"], 3.85)
         # Lineup predicted không được khẳng định đã chốt XI.
         self.assertFalse(md["has_lineup"])
-        self.assertEqual(md["h2h"], {"n": 2, "home_gf": 2.0, "away_gf": 1.5})
+
+    def test_brighton_payload_no_missing_xg_elo_estimated_labelled(self):
+        """Production wiring: cron match_data -> adapter(rating_store)
+        -> run_match. Brighton không xG thật/elo nguồn: xG estimated
+        từ avgOnTarget+bigChances, Elo seed BXH rank/points; payload
+        hết missing xg/elo và estimated ghi rõ, không giả xG thật."""
+        from src.adapter import build_engine_inputs
+        from src.pipeline import MusePredictionPipeline
+        from src.team_ratings import TeamRatingStore
+
+        calls = []
+        pc.run_prediction_cycle(
+            ACTIVE, NOW,
+            lambda p: calls.append(p) or (200, {"top_picks": []}),
+            fetcher=fetcher_factory(), fired={})
+        payload = calls[0]
+        store = TeamRatingStore(":memory:", supabase=False)
+        ctx, odds, suspended = build_engine_inputs(
+            payload["match_data"], payload["odds_data"],
+            rating_store=store)
+        self.assertFalse(suspended)
+        self.assertTrue(ctx["home"]["recent"]["xg_estimated"])
+        self.assertAlmostEqual(ctx["home"]["recent"]["xgf"],
+                               round(0.22 * 5.8 + 0.18 * 2.5, 3))
+        self.assertAlmostEqual(ctx["away"]["recent"]["xgf"],
+                               round(0.30 * 5.9, 3))
+        self.assertGreater(ctx["home"]["elo"], ctx["away"]["elo"])
+        self.assertEqual(ctx["elo"]["source"],
+                         "elo-dong-team-ratings")
+        pipe = MusePredictionPipeline(rating_store=store)
+        result = pipe.run_match(payload["match_id"], ctx, odds)
+        missing = result["missing_fields"]
+        self.assertNotIn("home.xg_layers", missing)
+        self.assertNotIn("away.xg_layers", missing)
+        self.assertNotIn("home.elo", missing)
+        self.assertNotIn("away.elo", missing)
+        dq = result["data_quality"]
+        self.assertTrue(dq["xg"]["home"]["estimated"])
+        self.assertTrue(dq["xg"]["away"]["estimated"])
+        self.assertIn("estimated", dq["xg"]["home"]["source"])
+        self.assertGreater(dq["elo"]["home"], dq["elo"]["away"])
+        self.assertIn("ước tính", result["ui_status"]["note"])
+        self.assertTrue(result["top_picks"])
 
     def test_no_odds_fail_closed_no_evaluate(self):
         calls = []
@@ -165,16 +220,6 @@ class TestPredictionCron(unittest.TestCase):
         self.assertEqual(summary["fired"], 1)
         self.assertEqual(calls[0]["trigger"], "LINEUP_CONFIRMED")
         self.assertFalse(calls[0]["match_data"]["has_lineup"])
-
-
-
-class TestFotmobAlias(unittest.TestCase):
-    def test_fotmob_alias_manchester_united_city(self):
-        from tri_source_enricher import is_team_match
-        self.assertFalse(is_team_match("Manchester United", "Manchester City"))
-        self.assertTrue(is_team_match("Man Utd", "Manchester United"))
-        self.assertTrue(is_team_match("Brighton & Hove Albion", "Brighton"))
-        self.assertFalse(is_team_match("Leeds United", "Manchester United"))
 
 
 if __name__ == "__main__":

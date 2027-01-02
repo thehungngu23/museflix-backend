@@ -234,12 +234,18 @@ def _layer_att_def(layer: Dict[str, Any]) -> Tuple[Optional[float],
     xgf = _num(layer, "xgf", "xg_for", "xg")
     ga = _num(layer, "ga", "goals_against", "against")
     xga = _num(layer, "xga", "xg_against")
+    # xG estimated (tu SOT/big chances) chi trong so 35%, khong
+    # huong 70% nhu xG that.
+    w_att = 0.35 if (layer.get("xgf_estimated")
+                     or layer.get("xg_estimated")) else 0.70
+    w_def = 0.35 if (layer.get("xga_estimated")
+                     or layer.get("xg_estimated")) else 0.70
     if gf is not None and xgf is not None:
-        att: Optional[float] = 0.70 * xgf + 0.30 * gf
+        att: Optional[float] = w_att * xgf + (1 - w_att) * gf
     else:
         att = xgf if xgf is not None else gf
     if ga is not None and xga is not None:
-        dfn: Optional[float] = 0.70 * xga + 0.30 * ga
+        dfn: Optional[float] = w_def * xga + (1 - w_def) * ga
     else:
         dfn = xga if xga is not None else ga
     return att, dfn
@@ -338,6 +344,14 @@ def _compute_goal_mu(ctx: Dict[str, Any]) -> Dict[str, Any]:
     if a_layers == 0:
         notes.append("thieu du lieu ban thang/xG doi khach: "
                      "dung trung binh giai")
+    for _side, _team in (("nha", home), ("khach", away)):
+        if any(isinstance(_team.get(k), dict) and (
+                _team[k].get("xg_estimated")
+                or _team[k].get("xgf_estimated")
+                or _team[k].get("xga_estimated"))
+               for k in ("season", "venue", "recent")):
+            notes.append(f"xG doi {_side} la estimated tu "
+                         "shots_on_target/big_chances, khong phai xG that")
 
     # 1. Mô hình tấn công - phòng ngự chuẩn hóa theo trung bình giải
     raw_h = (h_att / max(0.3, lg_home_g)) * (a_def / max(0.3, lg_home_g)) \
@@ -386,6 +400,32 @@ def _compute_goal_mu(ctx: Dict[str, Any]) -> Dict[str, Any]:
         * (1.0 + 0.25 * shock_weight * (a_def_shock or 0.0))
     raw_a *= (1.0 - 0.35 * shock_weight * (a_att_shock or 0.0)) \
         * (1.0 + 0.25 * shock_weight * (h_def_shock or 0.0))
+
+    # 3b. Thể lực: nghỉ <=3 ngày (rest_days đếm MỌI giải kể cả cúp/
+    # giao hữu, derived.rest_detail) giảm nhẹ mu đội đó. Thiếu
+    # rest_days -> factor 1.0 trung tính, không phạt oan.
+    def _fatigue(team):
+        rest = _num(team, "rest_days")
+        if rest is None:
+            return 1.0, None
+        if rest <= 1:
+            return 0.95, rest
+        if rest <= 2:
+            return 0.965, rest
+        if rest <= 3:
+            return 0.98, rest
+        return 1.0, rest
+
+    h_fatigue, h_rest = _fatigue(home)
+    a_fatigue, a_rest = _fatigue(away)
+    # Không nhân vào raw ở đây: fatigue áp ở mu cuối sau blend
+    # LightGBM (_run_goals_engine_impl) để hybrid không pha loãng.
+    if h_rest is not None and h_rest <= 3:
+        notes.append(f"doi nha nghi {h_rest} ngay (moi giai): "
+                     f"fatigue x{h_fatigue}")
+    if a_rest is not None and a_rest <= 3:
+        notes.append(f"doi khach nghi {a_rest} ngay (moi giai): "
+                     f"fatigue x{a_fatigue}")
 
     # 4. Thời tiết khắc nghiệt giảm nhẹ nhịp phối hợp
     weather = _to_dict(ctx.get("weather"))
@@ -440,6 +480,8 @@ def _compute_goal_mu(ctx: Dict[str, Any]) -> Dict[str, Any]:
         "max_shock": round(max_shock, 3),
         "shock_known": shock_known,
         "elo_diff": elo_diff,
+        "rest_days_home": h_rest, "rest_days_away": a_rest,
+        "fatigue_home": h_fatigue, "fatigue_away": a_fatigue,
         "weather_mult": round(weather_mult, 3),
         "sample_n": min(h_n, a_n),
         "season_n_min": season_n_min,
@@ -625,6 +667,11 @@ def _run_goals_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
     mu_info = _compute_goal_mu(c)
     mu_h_ft, mu_a_ft, model_mode, lgb_notes = _try_lgb_adjustment(
         c, mu_info, lgb_model_path, lgb_schema_path)
+    # Fatigue nghỉ <=3 ngày áp mu cuối (sau hybrid LightGBM).
+    mu_h_ft = _clamp(mu_h_ft * mu_info.get("fatigue_home", 1.0),
+                     0.15, 5.0)
+    mu_a_ft = _clamp(mu_a_ft * mu_info.get("fatigue_away", 1.0),
+                     0.1, 4.5)
     notes = list(mu_info["notes"]) + lgb_notes
     mu_h_sec, mu_a_sec = mu_info["mu_h_base"], mu_info["mu_a_base"]
 

@@ -64,6 +64,10 @@ from .confidence_scorer import (
     BetCandidate, PREFERRED_ODD, S_MARKET_PREFERRED_ODD_BONUS,
     calculate_confidence_score)
 from .devig import calibrate as _calibrate_logit
+try:
+    from ..competitions import classify_competition
+except ImportError:  # import thẳng module (không qua package src)
+    from competitions import classify_competition  # type: ignore
 
 # ---------------------------------------------------------------- mặc định
 DEFAULT_CONFIG = {
@@ -537,6 +541,20 @@ def score_candidate(candidate, context=None, config=None) -> dict:
                 model_gap = abs(model_gap) / 100.0
             p_secondary = p_cal - abs(model_gap)
 
+    # Lọc đa giải: cúp quốc nội Lượt 1 cap THAM KHẢO ở scorer; chỉ
+    # Lượt 2 sau XI chính thức (official_lineup/lineup_confirmed +
+    # pha LINEUP_CONFIRMED trở đi) mới nâng tin cậy.
+    comp_in = c.get("competition") or ctx.get("competition")
+    if isinstance(comp_in, dict) and comp_in.get("kind"):
+        competition = comp_in
+    else:
+        competition = classify_competition(
+            c.get("league") or ctx.get("league")
+            or c.get("league_slug") or ctx.get("league_slug"),
+            c.get("league_name") or ctx.get("league_name"))
+    official_lineup = bool(_flag("official_lineup")
+                           or lineup_confirmed)
+
     bet = BetCandidate(
         market_group=market_group,
         period=str(c.get("period") or "FT").upper(),
@@ -552,6 +570,8 @@ def score_candidate(candidate, context=None, config=None) -> dict:
         # để điều kiện shock < 0.05 của code gốc không tự thỏa.
         lineup_shock=lineup_shock if lineup_shock is not None else 0.05,
         context_matched=bool(context_matched),
+        competition_kind=competition.get("kind"),
+        official_lineup=official_lineup,
         is_quarter_line=quarter_line,
         conflict_tags=list(c.get("conflict_tags") or []),
     )
@@ -623,6 +643,9 @@ def score_candidate(candidate, context=None, config=None) -> dict:
             "maxima": {"S_prob": 45, "S_edge": 25, "S_market": 15,
                        "S_context": 15, "P_risk": 25},
         },
+        "competition": competition,
+        "domestic_cup_cap": confidence.get("domestic_cup_cap"),
+        "cap_reason": confidence.get("cap_reason"),
         "mu_model": mu_model, "mu_market": mu_market,
         "mu_rel_deviation": round(rel_mu, 4),
         "uncertainty": round(uncertainty, 4),

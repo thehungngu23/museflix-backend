@@ -2,7 +2,9 @@
 calibration -> ranker.
 
 Lane B 01/01/2027 bổ sung/nối dữ kiện thật còn thiếu:
-- derived (collectors.derived): Elo tự tính last10, H2H decay
+- derived (collectors.derived): Elo động team_ratings khi cấp
+  rating_store (seed BXH/phong độ + prior mùa trước + FINISHED qua
+  DataBooster), không cấp thì Elo tự tính last10 như cũ; H2H decay
   (bàn/thẻ/góc/phạm lỗi khi có field), Lineup Shock từ featured vắng
   mặt + injuries, xi_card_risk (playerHeat), xi_corner_boost (XI biên),
   league averages từ standings, goals layers fallback (standings/
@@ -29,10 +31,12 @@ from copy import deepcopy
 from datetime import datetime, timezone
 from typing import Any, Dict, List, Optional
 
-from .collectors.derived import (apply_odds_history, enrich_context,
-                                  enrich_slate)
+from .collectors.derived import (apply_elo, apply_odds_history,
+                                  enrich_context, enrich_slate,
+                                  xg_from_enriched_statistics)
 from .collectors.pre_match_api import load_snapshot
 from .adapter import MARKET_MAP as _MARKET_MAP
+from .adapter import apply_rating_store as _apply_rating_store
 from .adapter import normalize_selection as _selection
 from .core.confidence_scorer import devig_odds
 from .core.devig import PHASE_ALPHA, alpha_for_phase, calibrate
@@ -191,11 +195,32 @@ def _live_ctx(ctx, state):
                 out[f"ht_{side}_cards"] = cards
             if red is not None:
                 out[f"{side}_red_cards"] = int(red)
-    # xG H1 thật nếu nguồn cấp (snapshot hiện chưa có -> missing rõ)
+    # xG H1 thật nếu nguồn cấp; 0.0 là số thật, không dùng `or`.
     for side in ("home", "away"):
-        v = num(src, side, "xg") or num(stats, side, "xg")
+        v = num(src, side, "xg")
+        if v is None:
+            v = num(stats, side, "xg")
         if v is not None:
             out[f"h1_{side}_xg"] = v
+    # Enriched FotMob/365 [{name,home,away}]: HT thì là xG H1, đang đá
+    # là xG live tích luỹ (home_xg/away_xg); thiếu xG thật mới
+    # estimated từ shots_on_target+big_chances, gắn cờ rõ.
+    raw_info = ctx.raw_info or {}
+    for cand in (raw_info.get("statistics"),
+                 (raw_info.get("supplement") or {}).get("statistics")
+                 if isinstance(raw_info.get("supplement"), dict) else None,
+                 live.get("statistics")):
+        meta = xg_from_enriched_statistics(cand)
+        if not meta:
+            continue
+        for side in ("home", "away"):
+            key = f"h1_{side}_xg" if state == "HALF_TIME" else f"{side}_xg"
+            if meta.get(side + "_xg") is not None and key not in out:
+                out[key] = meta[side + "_xg"]
+        if meta.get("estimated"):
+            out["xg_estimated"] = True
+            out["xg_source"] = meta.get("source")
+        break
     return out
 
 
@@ -272,7 +297,8 @@ def _engine_ctx(ctx, state):
                     shock.get("defence_missing_quality"),
                 "xi_card_risk": shock.get("xi_card_risk"),
                 "xi_corner_boost": shock.get("xi_corner_boost"),
-                "rest_days": shock.get("rest_days")}
+                "rest_days": shock.get("rest_days"),
+                "fatigue_factor": shock.get("fatigue_factor")}
         # Goals layers fallback khi layers vắng/thiếu gf-ga (EPL flat):
         # standings/venueLastFive/lastTen thật + xG thật nếu có.
         fallback = (derived.get("goals_layers_fallback") or {}).get(side) \
@@ -284,10 +310,12 @@ def _engine_ctx(ctx, state):
                     if base[name].get(k) is not None:
                         merged[k] = base[name][k]
                 base[name] = merged
-            elif fallback.get(name, {}).get("xgf") is not None:
-                base[name]["xgf"] = fallback[name]["xgf"]
-                if fallback[name].get("xga") is not None:
-                    base[name]["xga"] = fallback[name]["xga"]
+            elif fallback.get(name, {}).get("xgf") is not None or \
+                    fallback.get(name, {}).get("xga") is not None:
+                for k in ("xgf", "xga", "xg_source", "xg_estimated",
+                          "xgf_estimated", "xga_estimated"):
+                    if fallback[name].get(k) is not None:
+                        base[name][k] = fallback[name][k]
         if not layers and flat:
             base["_flat"] = flat
         out[side] = base
@@ -610,6 +638,9 @@ def _match_context(ctx, state, forecasts):
     return {"match_id": ctx.fixture_id, "phase": state,
             "minute": live.get("minute"),
             "home": ctx.home, "away": ctx.away,
+            "league": ctx.league, "league_name": ctx.league_name,
+            "competition": (ctx.derived or {}).get("competition"),
+            "official_lineup": bool((ctx.lineup or {}).get("official")),
             "script_tag": forecasts["goals"].script_tag,
             "engine_script_tags": {n: f.script_tag
                                    for n, f in forecasts.items()},
@@ -617,7 +648,9 @@ def _match_context(ctx, state, forecasts):
             **_score_context(ctx, state)}
 
 
-def predict_context(ctx, state="EARLY", config=None):
+def predict_context(ctx, state="EARLY", config=None, rating_store=None):
+    if rating_store is not None and not ctx.elo:
+        apply_elo([ctx], rating_store=rating_store)
     if not ctx.derived:
         enrich_context(ctx)
     candidates, forecasts = build_candidates(ctx, state)
@@ -650,13 +683,13 @@ def predict_context(ctx, state="EARLY", config=None):
 
 
 def predict_snapshot(path, state="EARLY", config=None,
-                     odds_history_path=None):
+                     odds_history_path=None, rating_store=None):
     ctxs = load_snapshot(path, state=state)
     from pathlib import Path
     hist = Path(odds_history_path) if odds_history_path else \
         Path(path).parent / "odds-history.jsonl"
     history_info = apply_odds_history(ctxs, hist) if hist.exists() else None
-    enrich_slate(ctxs)
+    enrich_slate(ctxs, rating_store=rating_store)
     matches, universes = [], {}
     for ctx in ctxs:
         candidates, forecasts = build_candidates(ctx, state)
@@ -758,7 +791,12 @@ class MusePredictionPipeline:
         storage: Optional[PredictionStorage] = None,
         storage_path: Optional[str] = None,
         redis_url: Optional[str] = None,
+        rating_store: Any = None,
     ):
+        # Elo động production (team_ratings): api.create_app cấp store
+        # dùng chung DB/Supabase với storage; run_match nhận override
+        # từng lượt. Không store -> elo chỉ từ payload, thiếu ghi thật.
+        self.rating_store = rating_store
         self.max_picks = max_picks
         # Trong cùng pha IN_PLAY, kèo mới phải vượt kèo cũ ít nhất
         # min_switch_delta điểm mới đổi (chống nhấp nháy live). Delta
@@ -1006,8 +1044,13 @@ class MusePredictionPipeline:
                     or (ctx.get("referee") or {}).get("stats"):
                 have.append("trọng tài")
             home = ctx.get("home") or {}
-            if ((home.get("season") or {}).get("xgf") is not None):
+            _layers = [home.get(k) or {} for k in ("season", "recent")]
+            if any(l.get("xgf") is not None
+                   and not l.get("xgf_estimated")
+                   and not l.get("xg_estimated") for l in _layers):
                 have.append("xG")
+            elif any(l.get("xgf") is not None for l in _layers):
+                have.append("xG ước tính từ sút trúng đích")
             note = ("Phân tích từ phong độ hai đội"
                     + (", " + ", ".join(have) if have else "")
                     + " trước trận"
@@ -1049,11 +1092,43 @@ class MusePredictionPipeline:
             missing.append("referee_stats")
         for side in ("home", "away"):
             team = ctx.get(side) or {}
-            if (team.get("season") or {}).get("xgf") is None:
+            _layers = [team.get(k) or {} for k in ("season", "recent")]
+            # xG estimated từ avgOnTarget/bigChances ĐÃ vào engine thì
+            # không còn "missing" ở payload production; nhãn estimated
+            # ghi rõ ở data_quality/ui_status, không giả danh xG thật.
+            # (Inventory snapshot vẫn ghi xg_layers missing cho xG thật.)
+            if not any(l.get("xgf") is not None for l in _layers):
                 missing.append(side + ".xg_layers")
             if team.get("elo") is None and not (ctx.get("elo") or {}).get(side):
                 missing.append(side + ".elo")
         return missing
+
+    @staticmethod
+    def _data_quality(ctx: Dict[str, Any]) -> Dict[str, Any]:
+        """Nhãn nguồn xG/Elo trong payload: thật hay estimated/seed."""
+        out: Dict[str, Any] = {"xg": {}, "elo": ctx.get("elo") or {}}
+        for side in ("home", "away"):
+            team = ctx.get(side) or {}
+            layers = [team.get(k) or {} for k in ("season", "recent")]
+            real = next((l for l in layers
+                         if l.get("xgf") is not None
+                         and not l.get("xgf_estimated")
+                         and not l.get("xg_estimated")), None)
+            est = next((l for l in layers
+                        if l.get("xgf") is not None), None)
+            layer = real or est or {}
+            out["xg"][side] = {
+                "xgf": layer.get("xgf"), "xga": layer.get("xga"),
+                "estimated": bool(est and not real),
+                "source": layer.get("xg_source") or (
+                    "xg-that" if real else None),
+            }
+            if team.get("elo") is not None:
+                out["elo"].setdefault(side, team["elo"])
+                if team.get("elo_source"):
+                    out["elo"].setdefault("source",
+                                          team["elo_source"])
+        return out
 
     def run_match(
         self,
@@ -1061,6 +1136,7 @@ class MusePredictionPipeline:
         ctx: Dict[str, Any],
         odds_feed: Optional[List[Dict[str, Any]]] = None,
         is_odds_suspended: bool = False,
+        rating_store: Any = None,
     ) -> Dict[str, Any]:
         """Một đường production duy nhất (lane D P0-3):
         3 engine -> candidate triple -> calibration logit alpha ->
@@ -1162,6 +1238,14 @@ class MusePredictionPipeline:
             return swr_payload(
                 "Chưa có kèo nào được tính cho trận này và odds đang "
                 "khóa/rỗng — chờ odds mở lại, không bịa kèo.")
+
+        # Elo động: adapter đã cấp thì ctx có elo; caller dựng ctx tay
+        # (hoặc adapter không store) thì run_match tự seed từ
+        # standing/form qua rating_store của lượt này / của pipeline.
+        store = rating_store if rating_store is not None \
+            else self.rating_store
+        if store is not None:
+            _apply_rating_store(ctx, store)
 
         g_cfg = self.lgb_configs.get("goals", {})
         c_cfg = self.lgb_configs.get("corners", {})
@@ -1265,10 +1349,25 @@ class MusePredictionPipeline:
 
         context = {
             "match_id": match_id, "phase": phase, "minute": minute,
+            "league": ctx.get("league_slug") or ctx.get("league_id"),
+            "league_name": ctx.get("league_name"),
+            "competition": ctx.get("competition"),
+            "official_lineup": bool(ctx.get("official_lineup")),
             "script_tag": outs["goals"].get("script_tag"),
             "missing": missing, "missing_fields": missing,
-            "has_xg_10": "home.xg_layers" not in missing
-            and "away.xg_layers" not in missing,
+            # has_xg_10 là cờ xG THẬT cho ranker: estimated không
+            # được hưởng, dù payload không còn ghi missing xg.
+            "has_xg_10": all(
+                any((ctx.get(s) or {}).get(k, {}).get("xgf") is not None
+                    and not (ctx.get(s) or {}).get(k, {}).get(
+                        "xgf_estimated")
+                    and not (ctx.get(s) or {}).get(k, {}).get(
+                        "xg_estimated")
+                    for k in ("season", "recent"))
+                for s in ("home", "away")),
+            "xg_estimated": any(
+                v.get("estimated")
+                for v in self._data_quality(ctx)["xg"].values()),
             "has_weather": bool(ctx.get("weather")),
             "has_referee": "referee_stats" not in missing,
             "lineup_confirmed": phase in ("LINEUP_CONFIRMED", "IN_PLAY",
@@ -1357,6 +1456,7 @@ class MusePredictionPipeline:
             "trace": ranked.get("trace"),
             "filtered": ranked.get("filtered", []),
             "missing_fields": missing,
+            "data_quality": self._data_quality(ctx),
         }
         if final_picks:
             self._persist_state(match_id, result_payload, prev_state)

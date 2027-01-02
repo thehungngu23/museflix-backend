@@ -68,6 +68,7 @@ from src.pipeline import MusePredictionPipeline
 from src.service import PredictionService
 from src.storage import (FINISHED_LEDGER_SQL, PredictionStorage,
                          normalize_result)
+from src.team_ratings import TeamRatingStore
 
 
 class EvaluateMatchRequest(BaseModel):
@@ -502,11 +503,26 @@ def create_app(db_path: Optional[str] = None,
 
     app.add_exception_handler(RequestValidationError,
                               validation_error_handler)
+    # Elo động production: rating_store dùng chung DB + client
+    # Supabase với storage (hydrate 018 đã chạy trong storage;
+    # store này hydrate=False tránh nạp hai lần, seed/mirror ghi
+    # tiếp qua cùng client). :memory: phải chung connection.
+    if storage.db_path == ":memory:":
+        rating_store = TeamRatingStore(
+            storage.db_path, supabase=storage.supabase or False,
+            hydrate=False, conn=storage._connect(),
+            lock=storage._lock)
+    else:
+        rating_store = TeamRatingStore(
+            storage.db_path, supabase=storage.supabase or False,
+            hydrate=False)
     pipeline = MusePredictionPipeline(
-        max_picks=2, min_switch_delta=4.5, storage=storage)
+        max_picks=2, min_switch_delta=4.5, storage=storage,
+        rating_store=rating_store)
     # Gắn lên app.state để test/vận hành soi được đúng instance đang chạy.
     app.state.storage = storage
     app.state.pipeline = pipeline
+    app.state.rating_store = rating_store
     service = PredictionService()
     app.state.service = service
     # Tuần tự hóa /finished trong 1 process: hai POST trùng đồng thời
@@ -541,6 +557,13 @@ def create_app(db_path: Optional[str] = None,
                 "redis_status": storage.redis_status,
             },
             "redis_status": storage.redis_status,
+            "team_ratings": {
+                "supabase_status": rating_store.supabase_status,
+                "hydrated": storage.supabase_hydrated.get(
+                    "team_ratings"),
+                "applied_hydrated": storage.supabase_hydrated.get(
+                    "team_rating_applied"),
+            },
         }
 
 
@@ -717,12 +740,14 @@ def create_app(db_path: Optional[str] = None,
                 "message": "match_id không được toàn khoảng trắng"})
         try:
             ctx, normalized_odds, is_suspended = build_engine_inputs(
-                req.match_data, req.odds_data)
+                req.match_data, req.odds_data,
+                rating_store=rating_store)
             return pipeline.run_match(
                 match_id=req.match_id.strip(),
                 ctx=ctx,
                 odds_feed=normalized_odds,
                 is_odds_suspended=is_suspended,
+                rating_store=rating_store,
             )
         except HTTPException:
             raise

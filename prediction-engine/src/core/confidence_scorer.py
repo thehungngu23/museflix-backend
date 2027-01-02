@@ -21,6 +21,11 @@ phần biến động tối đa 12 + điểm cộng ưu tiên 3 khi odd>=1.8; od
 không bị chặn cứng, chỉ không nhận điểm cộng này. EARLY chưa XI là
 trạng thái bình thường của lượt 1 nên P_risk no_lineup=4, pha LINEUP
 mà chưa XI mới phạt 8.
+Lọc đa giải (Sếp 19:27 02/01/2027): cúp quốc nội (FA/Carabao/Copa)
+Lượt 1 (EARLY, chưa XI chính thức) luôn THAM KHẢO — score cap 59,
+tier LOW bất kể p/edge, vì đội hình xoay tua chưa biết. Chỉ Lượt 2
+(pha LINEUP/HT + has_lineup chính thức) mới nâng tin cậy bình
+thường. Cap chỉ nhãn/score, không loại kèo khỏi rank.
 Phân vai duy nhất (gộp bản thừa 23:12 01/01/2027): file này CHỈ chấm
 điểm (BetCandidate + calculate_confidence_score). Chọn kèo Top 1-2 là
 của src/core/ranker.py select_top_picks (utility duy nhất, shrinkage,
@@ -60,6 +65,9 @@ class BetCandidate:
     # p_push tách khỏi p_calibrated (=p_win đã calibration): W =
     # p_win + 0.5*p_push không bao giờ gán vào p_calibrated.
     p_push: float = 0.0
+    # Lọc đa giải: cúp quốc nội + XI chính thức hay chưa (Lượt 2).
+    competition_kind: Optional[str] = None
+    official_lineup: bool = False
     engine: Optional[str] = None
     side: Optional[str] = None
     line: Optional[float] = None
@@ -169,8 +177,21 @@ def calculate_confidence_score(
     raw_score = s_prob + s_edge + s_market + s_context - p_risk
     final_score = round(clamp(raw_score, 0.0, 100.0), 1)
 
+    # 7b. Cap cúp quốc nội Lượt 1: chưa XI chính thức thì luôn
+    # THAM KHẢO (score <=59 để mọi nhãn theo score khớp tier LOW).
+    cup_cap = bet.competition_kind == "domestic_cup" and not (
+        phase in ("LINEUP", "HT")
+        and (bet.official_lineup or bet.has_lineup))
+    if cup_cap:
+        risk_parts["domestic_cup_luot1_cap"] = round(
+            max(0.0, final_score - 59.0), 1)
+        final_score = min(final_score, 59.0)
+
     # 8. Phân tầng nhãn hiển thị
-    if (
+    if cup_cap:
+        tier = "LOW"
+        badge = "⚪ THAM KHẢO"
+    elif (
         final_score >= 75.0
         and bet.p_calibrated >= 0.65
         and edge >= 0.04
@@ -206,6 +227,11 @@ def calculate_confidence_score(
             "p_risk": round(p_risk, 1),
         },
         "risk_parts": risk_parts,
+        "competition_kind": bet.competition_kind,
+        "domestic_cup_cap": cup_cap,
+        "cap_reason": ("cup quoc noi Luot 1 chua XI chinh thuc: "
+                       "luon Tham khao, chi nang tin cay Luot 2 sau "
+                       "XI chinh thuc" if cup_cap else None),
         "odds_change_ratio": odds_change_ratio,
         "conflict_tags": list(bet.conflict_tags or []),
     }
