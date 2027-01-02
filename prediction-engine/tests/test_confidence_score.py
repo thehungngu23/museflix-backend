@@ -1,8 +1,8 @@
 import os, sys, unittest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
-from src.core.ranker import score_candidate, confidence_label
+from src.core.ranker import score_candidate, confidence_label, select_top_picks
 from src.core.confidence_scorer import (
-    calculate_confidence_score, norwich_sample_candidates, select_top_picks)
+    BetCandidate, calculate_confidence_score, norwich_sample_candidates)
 from src.pipeline import predict_snapshot
 
 def cand(**kw):
@@ -24,14 +24,16 @@ class TestConfidenceScore(unittest.TestCase):
     def test_norwich_code_sample_exact(self):
         candidates=norwich_sample_candidates()
         scored=[calculate_confidence_score(c) for c in candidates]
+        # Lane D thang diem hieu chuan lai (S_prob /0.35, S_edge /0.10).
         self.assertEqual([x["confidence_score"] for x in scored],
-                         [84.2,72.4,43.2])
+                         [94.9,81.9,54.8])
         self.assertEqual([x["badge"] for x in scored],
                          ["🟢 TÍN CAO","🟡 CÂN NHẮC","⚪ THAM KHẢO"])
         self.assertEqual(scored[0]["breakdown"],
-            {"s_prob":29.2,"s_edge":25.0,"s_market":15.0,
+            {"s_prob":39.9,"s_edge":25.0,"s_market":15.0,
+             "s_market_base":12.0,"s_market_odds_bonus":3.0,
              "s_context":15.0,"p_risk":0.0})
-        self.assertEqual(scored[1]["breakdown"]["s_prob"],24.4)
+        self.assertEqual(scored[1]["breakdown"]["s_prob"],33.9)
         self.assertEqual(scored[2]["risk_parts"],{"draw_risk":4.0})
         top=select_top_picks(candidates,max_picks=2)
         self.assertEqual([x["selection"] for x in top],
@@ -40,16 +42,17 @@ class TestConfidenceScore(unittest.TestCase):
         a=score_candidate(cand(market="Corner",line=9.5,odd=1.88,p_win=.71,
             p_cal=.71,p_implied=.51,odds_stable=True,lineup_confirmed=True,
             lineup_shock=.01,context_matched=True),{"phase":"IN_PLAY"})
-        self.assertEqual(a["score_breakdown"]["S_prob"],29.2)
-        self.assertEqual(a["score"],77.2)
+        self.assertEqual(a["score_breakdown"]["S_prob"],39.9)
+        self.assertEqual(a["score"],87.9)
         self.assertEqual(a["confidence_label"],"TÍN CAO")
-        self.assertEqual(a["score_detail"]["confidence"]["confidence_score"],77.2)
+        self.assertEqual(a["score_detail"]["confidence"]["confidence_score"],87.9)
     def test_safety_bonus_and_context_phases(self):
         early=score_candidate(cand(line=2.25,has_xg_10=True,has_weather=True,
                                    has_referee=True),{"phase":"EARLY"})
         self.assertEqual(early["score_detail"]["safety_bonus"],3.0)
         self.assertEqual(early["score_breakdown"]["S_context"],10.0)
-        self.assertEqual(early["score_breakdown"]["P_risk"],8.0)
+        # EARLY chua XI la binh thuong luot 1: P_risk no_lineup=4 (lane D).
+        self.assertEqual(early["score_breakdown"]["P_risk"],4.0)
         ht=score_candidate(cand(lineup_confirmed=True,lineup_shock=.01,corners_h1=6),
                            {"phase":"HALF_TIME"})
         self.assertEqual(ht["score_breakdown"]["S_context"],15.0)
@@ -58,10 +61,25 @@ class TestConfidenceScore(unittest.TestCase):
             model_disagreement=.11,previous_odd=1.70,odd=1.90),
             {"phase":"EARLY"})
         self.assertEqual(s["score_detail"]["risk_parts"],
-            {"no_lineup":8.0,"model_disagreement":12.0,
+            {"no_lineup":4.0,"model_disagreement":12.0,
              "odds_move_opposite":12.0})
         self.assertEqual(s["score_breakdown"]["P_risk"],25.0)
-        self.assertEqual(s["score_breakdown"]["S_market"],0.0)
+        # Biến động ngược: base 0, odd 1.90 vẫn nhận +3 ưu tiên.
+        self.assertEqual(s["score_breakdown"]["S_market"],3.0)
+    def test_preferred_odd_is_s_market_bonus_not_hard_filter(self):
+        def bet(odds):
+            return BetCandidate(
+                market_group="OU", period="FT", selection="Tài 2.5",
+                odds=odds, opposite_odds=[1.95], opening_odds=odds,
+                p_calibrated=.60, p_secondary_model=.59, phase="EARLY")
+        low=calculate_confidence_score(bet(1.75))["breakdown"]
+        preferred=calculate_confidence_score(bet(1.88))["breakdown"]
+        self.assertEqual(low["s_market_base"],5.0)
+        self.assertEqual(low["s_market_odds_bonus"],0.0)
+        self.assertEqual(low["s_market"],5.0)
+        self.assertEqual(preferred["s_market_base"],5.0)
+        self.assertEqual(preferred["s_market_odds_bonus"],3.0)
+        self.assertEqual(preferred["s_market"],8.0)
     def test_labels_and_gates(self):
         self.assertEqual(confidence_label(75),"TÍN CAO")
         self.assertEqual(confidence_label(60),"CÂN NHẮC")
@@ -77,7 +95,7 @@ class TestConfidenceScore(unittest.TestCase):
         slate=predict_snapshot(path)
         self.assertEqual(len(slate["picks"]),10)
         for pick in slate["picks"]:
-            self.assertGreaterEqual(pick["odd"],1.8)
+            self.assertGreater(pick["odd"],1.0)
             b=pick["score_breakdown"]
             self.assertLessEqual(b["S_prob"],45); self.assertLessEqual(b["S_edge"],25)
             self.assertLessEqual(b["S_market"],15); self.assertLessEqual(b["S_context"],15)

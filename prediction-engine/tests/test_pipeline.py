@@ -66,7 +66,7 @@ class TestPipelineUX(unittest.TestCase):
         for pick in res["top_picks"]:
             self.assertIn(pick["engine"], ("goals", "corners", "cards"))
             self.assertEqual(pick["source_phase"], "LINEUP_CONFIRMED")
-            self.assertEqual(pick["alpha"], 0.20)
+            self.assertEqual(pick["alpha"], 0.45)  # alpha LINEUP lane D
             # Calibration kéo p thô về thị trường: p_cal giữa p_raw và implied.
             lo = min(pick["p_raw_model"], pick["implied_prob"])
             hi = max(pick["p_raw_model"], pick["implied_prob"])
@@ -122,22 +122,51 @@ class TestPipelineUX(unittest.TestCase):
                                                           "IN_PLAY"))
 
     def test_h1_picks_cleaned_at_minute43_and_half_time(self):
+        # Lỗi 1 (Sếp chốt 23:23): không xóa kèo H1 trước khi có kèo
+        # mới thay thế, khung không được trống lúc nghỉ giữa hiệp.
         pipe = MusePredictionPipeline(max_picks=2)
         h1_odds = [{"market_group": "OU", "sub_type": "OU", "period": "H1",
                     "side": "OVER", "line": 1.0,
                     "selection_name": "Tài 1.0 Hiệp 1", "odds": 1.86,
-                    "opposite_odds": [2.02], "opening_odds": 1.90}]
+                    "opposite_odds": [2.02], "opening_odds": 1.90},
+                   {"market_group": "HDC", "sub_type": "HDC", "period": "H1",
+                    "side": "HOME", "line": -0.25,
+                    "selection_name": "Norwich -0.25 Hiệp 1", "odds": 1.91,
+                    "opposite_odds": [1.93], "opening_odds": 1.95}]
         ctx = {**copy.deepcopy(BASE_CTX), "phase": "IN_PLAY",
                "live": {"minute": 20, "home_score": 0, "away_score": 0}}
         first = pipe.run_match("m1", ctx, copy.deepcopy(h1_odds))
-        self.assertEqual(first["top_picks"][0]["period"], "H1")
-        # Phút 44 odds khóa: kèo H1 đã hết hạn, không giữ hiển thị nữa.
+        self.assertTrue(first["top_picks"])
+        self.assertTrue(all(p["period"] == "H1"
+                            for p in first["top_picks"]))
+        # Phút 44 odds khóa: giữ nguyên kèo H1 giữ khung, không rỗng.
         ctx44 = {**copy.deepcopy(BASE_CTX), "phase": "IN_PLAY",
                  "live": {"minute": 44, "home_score": 0, "away_score": 0}}
         res = pipe.run_match("m1", ctx44, odds_feed=None,
                              is_odds_suspended=True)
-        self.assertEqual(res["top_picks"], [])
-        # HT có odds FT: kèo mới FT, không còn H1.
+        self.assertEqual([p["selection"] for p in res["top_picks"]],
+                         [p["selection"] for p in first["top_picks"]])
+        self.assertTrue(res["h1_picks_settled"])
+        self.assertIn("Đang chốt kèo Hiệp 2",
+                      res["ui_status"]["status_label"])
+        # HT odds vẫn khóa chờ lên kèo H2: vẫn giữ kèo H1 đã chốt,
+        # nhãn đúng "Hết hiệp 1 — Đang chốt kèo Hiệp 2", không báo
+        # "Chưa có kèo nào được tính".
+        ht_locked = {**copy.deepcopy(BASE_CTX), "phase": "HALF_TIME",
+                     "live": {"minute": 45, "home_score": 1,
+                              "away_score": 0, "ht_home_score": 1,
+                              "ht_away_score": 0}}
+        res_locked = pipe.run_match("m1", ht_locked, odds_feed=None,
+                                    is_odds_suspended=True)
+        self.assertEqual(len(res_locked["top_picks"]),
+                         len(first["top_picks"]))
+        self.assertTrue(all(p["settled"]
+                            for p in res_locked["top_picks"]))
+        self.assertEqual(res_locked["ui_status"]["status_label"],
+                         "Hết hiệp 1 — Đang chốt kèo Hiệp 2")
+        self.assertNotIn("Chưa có kèo nào",
+                         res_locked["ui_status"]["note"])
+        # HT có odds FT: lúc này mới dọn H1, kèo mới FT thay thế.
         ht = {**copy.deepcopy(BASE_CTX), "phase": "HALF_TIME",
               "live": {"minute": 45, "home_score": 1, "away_score": 0,
                        "ht_home_score": 1, "ht_away_score": 0,
@@ -150,14 +179,17 @@ class TestPipelineUX(unittest.TestCase):
                          "Kèo Hiệp 2 (HT)")
 
     def test_missing_opening_odds_not_faked_stable(self):
-        pipe = MusePredictionPipeline()
-        cand = pipe._dict_to_candidate({
-            "market_group": "CORNERS_OU", "period": "FT",
-            "selection": "Tài Góc 9.5", "odds": 1.88,
-            "opposite_odds": [1.92], "p_calibrated": 0.62,
-            "phase": "EARLY", "has_lineup": False})
-        self.assertIsNone(cand.opening_odds)
-        self.assertIsNone(cand.p_secondary_model)
+        # Đường chết _dict_to_candidate đã xóa 23:20; opening thiếu
+        # được giữ None ở adapter và run_match không tự bịa odds ổn định.
+        from src.adapter import build_engine_inputs
+        _, odds, suspended = build_engine_inputs(
+            {"status": "NS"}, [{"market_group": "CORNERS",
+                                "sub_type": "CORNERS_OU", "period": "FT",
+                                "side": "OVER", "line": 9.5,
+                                "selection_name": "Tài Góc 9.5",
+                                "odds": 1.88, "opposite_odds": [1.92]}])
+        self.assertFalse(suspended)
+        self.assertIsNone(odds[0]["opening_odds"])
 
     def test_no_phase_regression(self):
         pipe = MusePredictionPipeline(max_picks=2)

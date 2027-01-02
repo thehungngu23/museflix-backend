@@ -4,3 +4,5 @@ uvicorn>=0.29  # chạy server: uvicorn src.api:app
 # httpx>=0.27  # chỉ để test: fastapi TestClient (tests/test_api.py)
 # redis>=5,<6  # tùy chọn: cache tốc độ cao cho src/storage.py;
 #               thiếu thư viện/không có server thì SQLite tự gánh
+numpy>=1.26,<3  # tools/train_lgb.py + LightGBM inference
+PyYAML>=6,<7  # src/collectors/pre_match_api.py load_yaml_config

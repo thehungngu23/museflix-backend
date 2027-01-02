@@ -51,9 +51,10 @@ Candidate (engine -> ranker): {"market_id","group","period","selection","line","
 Pick (ranker -> api/state): Candidate + {"round": 1|2|3, "state": str,
   "win_prob_pct": float (tỷ lệ ăn, không thổi), "why": str (vì sao, tiếng Việt dễ hiểu),
   "sanity_vs_book": str, "concentration_note": str|None}
-Luật Sếp áp ở ranker/state: đúng 1 Pick/trận/lượt, odd>=1.8, không bỏ trận,
-không max-edge, xét mọi market cùng kịch bản, trận chưa bóng lăn lúc capture
-lượt 1 mới vào sổ, trận đã vào sổ đi đủ 4 pha.
+Luật Sếp áp ở ranker/state: đúng 1 Pick chính/trận/lượt cho sổ (UI Top
+1-2), odd>=1.8 là điểm cộng ưu tiên trong S_market không chặn cứng,
+không bỏ trận, không max-edge, xét mọi market cùng kịch bản, trận chưa
+bóng lăn lúc capture lượt 1 mới vào sổ, trận đã vào sổ đi đủ 4 pha.
 """
 from __future__ import annotations
 from dataclasses import dataclass, field, asdict

@@ -10,8 +10,13 @@ Luật Sếp chốt (01/01/2027), áp đầy đủ trong file này:
    consensus xấu, stale (odds cũ/khóa), lệch mu (mu_model vs mu_market).
    Edge chỉ là thành phần phụ: thưởng = 0.30 * min(max(edge,0), 0.05),
    tối đa +0.015 — không bao giờ đủ sức lật một kèo W thấp hơn rõ.
-2. Mỗi trận mỗi pha đúng 1 kèo odd >= 1.8, không bỏ trận: không kèo nào
-   qua cổng vẫn xuất kèo tốt nhất hiện có, gắn nhãn fallback.
+2. Mỗi trận mỗi pha đúng 1 pick chính cho sổ (UI hiện Top 1-2, pick phụ
+   không vào mẫu số), không bỏ trận. Odd >= 1.8 là điểm cộng ưu tiên
+   +3 trong S_market, không chặn cứng. Utility nhận +0.003 khi đạt
+   ngưỡng và trừ mềm bậc hai 1.2*(khoảng odd thiếu)^2 (cap 0.45):
+   cửa ngon 1.65-1.75 chỉ trừ 0.027-0.003 nên vẫn thắng nếu xác suất
+   hơn rõ, nhưng odd 1.02-1.30 không nuốt bảng chỉ vì W cao. Chỉ lọc
+   min_odd khi người dùng chủ động bật filter riêng.
 3. Confidence Score theo BetCandidate code Sếp gửi 22:48 01/01/2027
    (src/core/confidence_scorer.py là nguồn chuẩn duy nhất):
    Score = clamp(S_prob + S_edge + S_market + S_context - P_risk, 0, 100),
@@ -42,8 +47,10 @@ Context (dict, tùy chọn):
      conflicting_script_tags, anchor (kèo chính đã chốt để lọc kèo phụ),
      missing_fields: [dữ kiện thiếu], data_complete: bool}
 Config (dict, tùy chọn — lane A nạp từ config/settings.yaml rồi truyền vào):
-    {min_odd, min_score, strong_min_w, max_uncertainty, max_stale_sec,
-     min_consensus, concentration_limit, ...} — mọi khóa đều có mặc định.
+    {preferred_odd, min_odd_filter_enabled, min_odd, min_score,
+     strong_min_w, max_uncertainty, max_stale_sec, min_consensus,
+     concentration_limit, ...} — mọi khóa đều có mặc định; filter odd
+     mặc định tắt.
 """
 from __future__ import annotations
 
@@ -53,18 +60,31 @@ import os
 from collections import Counter
 from copy import deepcopy
 
-from .confidence_scorer import BetCandidate, calculate_confidence_score
+from .confidence_scorer import (
+    BetCandidate, PREFERRED_ODD, S_MARKET_PREFERRED_ODD_BONUS,
+    calculate_confidence_score)
+from .devig import calibrate as _calibrate_logit
 
 # ---------------------------------------------------------------- mặc định
 DEFAULT_CONFIG = {
-    "min_odd": 1.8,               # mỗi trận mỗi pha đúng 1 kèo odd >= 1.8
+    "preferred_odd": PREFERRED_ODD,  # >= ngưỡng này: +3 S_market
+    "preferred_odd_utility_bonus": 0.003,  # đạt ngưỡng: thưởng nhỏ
+    "preferred_odd_shortfall_penalty": 1.2,  # hệ số bậc hai khoảng thiếu
+    "preferred_odd_shortfall_cap": 0.45,
+    "min_odd_filter_enabled": False,  # chỉ lọc khi người dùng bật riêng
+    "min_odd": PREFERRED_ODD,     # ngưỡng dùng khi filter riêng được bật
     "strong_min_w": 0.57,         # sàn W tham chiếu (TÍN CAO tự nó đã cao hơn)
-    "min_score": 75.0,            # ngưỡng TÍN CAO
+    "min_score": 75.0,            # ngưỡng TÍN CAO (settings min_score=45 là
+                                  # ngưỡng cảnh báo chất lượng, khác thang)
     "max_uncertainty": 0.45,      # cổng bất định (thang 0..1)
     "max_stale_sec": 900,         # odds cũ hơn 15 phút không gọi Mạnh
     "min_consensus": 0.45,        # consensus (0..1, cao = thị trường đồng thuận)
-    "edge_bonus_weight": 0.30,    # edge chỉ là thành phần phụ...
-    "edge_bonus_cap": 0.05,       # ...và bị cap ở edge 5 điểm %
+    "edge_bonus_weight": 0.25,    # edge chỉ là thành phần phụ...
+    "edge_bonus_cap": 0.06,       # ...và bị cap ở edge 6 điểm %
+    "selection_shrinkage": 0.75,  # shrink thêm p_cal về market khi CHỌN
+                                  # kèo (winner's curse): utility xếp theo
+                                  # p_rank, hiển thị vẫn p_cal/W thật
+    "candidates_target": 50,      # universe mục tiêu/trận; hụt phải cảnh báo
     "concentration_limit": 0.40,  # >40% pick cùng họ thị trường = lỗi model
     "engine_dominance_limit": 0.60,
     "diversity_close_gap": 0.02,  # utility chênh < 2 điểm % coi là "chênh nhỏ"
@@ -88,7 +108,12 @@ _ENGINE_BY_FAMILY = {
     "Corner": "corners", "Card": "cards",
 }
 
-# Cặp script_tag đối nghịch: candidate mang tag trái kịch bản trận bị lọc.
+# Cặp script_tag đối nghịch. Tag THẬT của 3 engine (lane D, audit P1-3:
+# bảng cũ home_press/open_game không khớp tag engine nên filter chết):
+#   goals:   high_total|mid_total|low_total + home_edge|away_edge|even
+#   corners: home_pressure|away_pressure|even_pressure + high|mid|low_total
+#   cards:   strict_ref|normal_ref|lenient_ref + high_cards|mid|low_cards
+# Tag cũ giữ để candidate ngoài hệ vẫn lọc được.
 _OPPOSITE_SCRIPTS = {
     "home_press": {"away_press", "home_sit_back", "away_dominant", "tight_game"},
     "away_press": {"home_press", "away_sit_back", "home_dominant", "tight_game"},
@@ -98,14 +123,44 @@ _OPPOSITE_SCRIPTS = {
     "tight_game": {"open_game", "end_to_end", "shootout"},
     "end_to_end": {"tight_game", "low_block", "cagey"},
     "low_block": {"open_game", "end_to_end"},
+    "high_total": {"low_total"},
+    "low_total": {"high_total"},
+    "home_edge": {"away_edge"},
+    "away_edge": {"home_edge"},
+    "home_pressure": {"away_pressure"},
+    "away_pressure": {"home_pressure"},
+    "high_cards": {"low_cards"},
+    "low_cards": {"high_cards"},
+    "strict_ref": {"lenient_ref"},
+    "lenient_ref": {"strict_ref"},
 }
+
+# Cặp conflict_tags đối nghịch (tag hướng kèo của 3 engine).
+_OPPOSITE_TAGS = {
+    "OVER_GOALS": "UNDER_GOALS", "UNDER_GOALS": "OVER_GOALS",
+    "HOME_WIN": "AWAY_WIN", "AWAY_WIN": "HOME_WIN",
+    "BTTS_YES": "BTTS_NO", "BTTS_NO": "BTTS_YES",
+    "OVER_CORNERS": "UNDER_CORNERS", "UNDER_CORNERS": "OVER_CORNERS",
+    "HOME_MORE_CORNERS": "AWAY_MORE_CORNERS",
+    "AWAY_MORE_CORNERS": "HOME_MORE_CORNERS",
+    "OVER_CARDS": "UNDER_CARDS", "UNDER_CARDS": "OVER_CARDS",
+    "HOME_MORE_CARDS": "AWAY_MORE_CARDS",
+    "AWAY_MORE_CARDS": "HOME_MORE_CARDS",
+}
+
+
+def _script_parts(tag):
+    return {t.strip() for t in str(tag or "").split("+") if t.strip()}
 
 
 def _cfg(config):
     cfg = dict(DEFAULT_CONFIG)
+    explicit_min_odd = False
+    explicit_filter_flag = False
     if config:
         flat = dict(config)
-        # Chấp nhận settings.yaml lồng nhau (lane A): engine.min_odd,
+        # Chấp nhận settings.yaml lồng nhau: engine.preferred_odd,
+        # engine.min_odd_filter_enabled/min_odd,
         # engine.concentration.max_same_market_share...
         engine_cfg = flat.pop("engine", None) or {}
         if isinstance(engine_cfg, dict):
@@ -114,8 +169,40 @@ def _cfg(config):
             if isinstance(conc, dict) and conc.get("max_same_market_share"):
                 flat.setdefault("concentration_limit",
                                 conc["max_same_market_share"])
+        explicit_min_odd = flat.get("min_odd") is not None
+        explicit_filter_flag = flat.get("min_odd_filter_enabled") is not None
         cfg.update({k: v for k, v in flat.items()
                     if v is not None and k in DEFAULT_CONFIG})
+    # Odd>=1.8 mặc định chỉ là điểm cộng ưu tiên. Truyền riêng min_odd
+    # (không kèm cờ tắt) được hiểu là người dùng chủ động bật filter;
+    # settings chuẩn luôn ghi rõ min_odd_filter_enabled=false.
+    if explicit_min_odd and not explicit_filter_flag:
+        cfg["min_odd_filter_enabled"] = True
+    flag = cfg.get("min_odd_filter_enabled")
+    if isinstance(flag, str):
+        cfg["min_odd_filter_enabled"] = flag.strip().lower() in (
+            "1", "true", "yes", "on")
+    else:
+        cfg["min_odd_filter_enabled"] = bool(flag)
+    for key in ("preferred_odd", "min_odd"):
+        try:
+            value = float(cfg.get(key) or PREFERRED_ODD)
+            cfg[key] = value if value > 1.0 else PREFERRED_ODD
+        except (TypeError, ValueError):
+            cfg[key] = PREFERRED_ODD
+    try:
+        cfg["preferred_odd_utility_bonus"] = _clamp(
+            float(cfg.get("preferred_odd_utility_bonus") or 0.0),
+            0.0, 0.01)
+    except (TypeError, ValueError):
+        cfg["preferred_odd_utility_bonus"] = 0.003
+    for key, default, hi in (
+            ("preferred_odd_shortfall_penalty", 1.2, 2.0),
+            ("preferred_odd_shortfall_cap", 0.45, 0.60)):
+        try:
+            cfg[key] = _clamp(float(cfg.get(key)), 0.0, hi)
+        except (TypeError, ValueError):
+            cfg[key] = default
     return cfg
 
 
@@ -224,14 +311,11 @@ def calibrated_probs(candidate):
         p_cal = _clamp(_f(p_cal_in), 0.001, 0.999)
         calibrated = True
     elif candidate.get("alpha") is not None:
-        # Calibration kéo về thị trường devig (p_market) nếu có, không chỉ
-        # về 0.5: logit(p_cal) = alpha*logit(p_raw) + (1-alpha)*logit(p_mkt).
-        # Alpha prematch 0.18 = model chỉ giữ 18% trọng số (backtest vòng 18).
+        # MỘT định nghĩa calibration duy nhất: devig.calibrate (logit
+        # blend về p_market devig). Không tự cài lại ở đây (lane C P0-2).
         p_mkt = candidate.get("p_market")
         p_mkt = _clamp(_f(p_mkt), 0.001, 0.999) if p_mkt is not None else 0.5
-        logit = (alpha * math.log(p_raw / (1.0 - p_raw))
-                 + (1.0 - alpha) * math.log(p_mkt / (1.0 - p_mkt)))
-        p_cal = 1.0 / (1.0 + math.exp(-logit))
+        p_cal = _calibrate_logit(p_raw, p_mkt, alpha=alpha)
         calibrated = True
     else:
         p_cal, calibrated = p_raw, False
@@ -266,11 +350,17 @@ def score_candidate(candidate, context=None, config=None) -> dict:
     if uncertainty > 1.0:  # chấp nhận thang 0..100 từ engine
         uncertainty /= 100.0
     uncertainty = _clamp(uncertainty, 0.0, 1.0)
+    consensus_known = c.get("consensus_known")
+    if consensus_known is None:
+        consensus_known = c.get("consensus") is not None
     consensus = _f(c.get("consensus"), 0.5)
     if consensus > 1.0:
         consensus /= 100.0
     consensus = _clamp(consensus, 0.0, 1.0)
     alt_distance = abs(_f(c.get("alt_distance")))
+    stale_known = c.get("stale_known")
+    if stale_known is None:
+        stale_known = c.get("stale_sec") is not None
     stale_sec = max(0.0, _f(c.get("stale_sec")))
     mu_model = _f(c.get("mu_model"))
     if not mu_model and (c.get("mu_home") is not None or c.get("mu_away") is not None):
@@ -283,16 +373,20 @@ def score_candidate(candidate, context=None, config=None) -> dict:
     # Bất đồng thị trường: edge vượt 3 điểm % bị nghi là model sai
     # (winner's curse) — phạt tăng dần, cap 6 điểm %.
     market_disagreement = min(0.06, 0.35 * max(0.0, abs(edge) - 0.03))
-    # Hòa tiền: vốn nằm chết, mất cơ hội — phạt nhẹ theo p_push.
-    push_penalty = 0.10 * p_push
+    # Hòa tiền: vốn nằm chết + W tính push là nửa thắng nên line nguyên
+    # nhiều push được ưu ái giả (lane C P1-1). Phạt 0.20*p_push: push
+    # chỉ còn đóng góp ròng +0.30 vào utility thay vì +0.50 của W.
+    push_penalty = 0.20 * p_push
     # Bất định của model (thiếu dữ kiện / mẫu nhỏ / biến động đội hình).
     uncertainty_penalty = 0.25 * uncertainty
     # Alt-line xa line chính của thị trường: thanh khoản/định giá kém tin.
     alt_penalty = min(0.06, 0.02 * alt_distance)
-    # Consensus xấu: các nhà cái không đồng thuận quanh line này.
-    consensus_penalty = 0.08 * (1.0 - consensus)
-    # Stale: odds cũ/khóa, giá có thể đã chạy.
-    stale_penalty = min(0.06, (stale_sec / 3600.0) * 0.02)
+    # Consensus xấu: chỉ phạt khi ĐO được; chưa rõ đồng thuận thì
+    # không phạt như consensus=0.5 thật (lane C P1-2).
+    consensus_penalty = 0.08 * (1.0 - consensus) if consensus_known else 0.0
+    # Stale: chỉ phạt khi biết tuổi odds thật.
+    stale_penalty = min(0.06, (stale_sec / 3600.0) * 0.02) \
+        if stale_known else 0.0
     if c.get("odds_locked"):
         stale_penalty = min(0.08, stale_penalty + 0.02)
     # Lệch mu: mu_model xa mu_market quá 10% tương đối thì trừ dần.
@@ -311,9 +405,45 @@ def score_candidate(candidate, context=None, config=None) -> dict:
         "stale": round(stale_penalty, 4),
         "mu_deviation": round(mu_penalty, 4),
     }
-    # Edge chỉ là thành phần phụ, có cap cứng.
-    edge_bonus = cfg["edge_bonus_weight"] * min(max(edge, 0.0), cfg["edge_bonus_cap"])
-    utility = w - sum(penalties.values()) + edge_bonus
+    # Selection shrinkage chống winner's curse: khi CHỌN kèo trong
+    # ~28-50 candidate tương quan, p_cal của kèo thắng cuộc bị thổi bởi
+    # chính việc chọn max. Utility xếp theo p_rank shrink thêm về
+    # p_market (hệ số 0.75); p_cal/W hiển thị giữ nguyên, trace ghi rõ.
+    p_mkt_rank = c.get("p_market", c.get("p_implied"))
+    shrink = _clamp(_f(cfg.get("selection_shrinkage"), 0.75), 0.0, 1.0)
+    if p_mkt_rank is not None:
+        p_rank_win = _calibrate_logit(p_win, _clamp(_f(p_mkt_rank), 0.001, 0.999),
+                                      alpha=shrink)
+    else:
+        p_rank_win = p_win
+    rest_rank = max(0.0, 1.0 - p_rank_win)
+    rest_cal = p_push + p_lose
+    p_rank_push = rest_rank * p_push / rest_cal if rest_cal > 0 else 0.0
+    w_rank = p_rank_win + 0.5 * p_rank_push
+    edge_rank = (p_rank_win * odd + p_rank_push - 1.0) if odd > 0 else edge
+    # Edge chỉ là thành phần phụ, có cap cứng, tính trên edge đã shrink.
+    edge_bonus = cfg["edge_bonus_weight"] * min(
+        max(edge_rank, 0.0), cfg["edge_bonus_cap"])
+    # Điểm cộng ưu tiên odd>=1.8: +3 nằm trong S_market. Utility là
+    # thang xác suất nên cần dịch ưu tiên mềm sang thang này: đạt
+    # ngưỡng +0.003; dưới ngưỡng trừ bậc hai 1.2*(khoảng thiếu)^2
+    # (1.75 trừ 0.003, 1.65 trừ 0.027, 1.45 trừ 0.147, cap 0.45).
+    # Không chặn cứng, nhưng odd rất thấp không thắng chỉ vì W cao.
+    preferred_odd = cfg["preferred_odd"]
+    preferred_odd_s_market_bonus = (
+        S_MARKET_PREFERRED_ODD_BONUS if odd >= preferred_odd else 0.0)
+    preferred_odd_utility_bonus = (
+        cfg["preferred_odd_utility_bonus"]
+        if odd >= preferred_odd else 0.0)
+    preferred_odd_shortfall_penalty = min(
+        cfg["preferred_odd_shortfall_cap"],
+        cfg["preferred_odd_shortfall_penalty"]
+        * max(0.0, preferred_odd - odd) ** 2)
+    preferred_odd_utility_adjustment = (
+        preferred_odd_utility_bonus
+        - preferred_odd_shortfall_penalty)
+    utility = (w_rank - sum(penalties.values()) + edge_bonus
+               + preferred_odd_utility_adjustment)
     # Confidence Score: dùng nguyên BetCandidate/calculate_confidence_score
     # trong confidence_scorer.py (code Sếp gửi 22:48), không giữ công thức song song.
     ctx = context or {}
@@ -393,6 +523,12 @@ def score_candidate(candidate, context=None, config=None) -> dict:
 
     p_secondary = _num("p_secondary_model", "p_model_alt",
                        "p_secondary", "secondary_prob")
+    if p_secondary is not None and cal["calibrated"]:
+        # p_secondary từ engine là p thô: calibration cùng alpha/market
+        # như p chính, nếu không khoảng lệch model bị thổi bởi chính
+        # shrinkage (phạt model_disagreement oan).
+        p_secondary = _calibrate_logit(
+            _clamp(p_secondary, 0.001, 0.999), p_implied, alpha=cal["alpha"])
     if p_secondary is None:
         model_gap = _num("model_disagreement", "model_gap",
                          "poisson_lightgbm_gap", "submodel_gap")
@@ -419,7 +555,8 @@ def score_candidate(candidate, context=None, config=None) -> dict:
         is_quarter_line=quarter_line,
         conflict_tags=list(c.get("conflict_tags") or []),
     )
-    confidence = calculate_confidence_score(bet)
+    confidence = calculate_confidence_score(
+        bet, preferred_odd=preferred_odd)
     breakdown = confidence["breakdown"]
     score_parts = {"S_prob": breakdown["s_prob"], "S_edge": breakdown["s_edge"],
                    "S_market": breakdown["s_market"],
@@ -453,8 +590,21 @@ def score_candidate(candidate, context=None, config=None) -> dict:
             % (cal["p_raw"], cal["alpha"], cal["p_cal"], score,
                label),
         "W": round(w, 4),
+        "W_definition": "W = p_win + 0.5*p_push (thắng hiệu dụng, "
+                        "không phải tỷ lệ thắng thuần, không phải score)",
+        "W_rank": round(w_rank, 4),
+        "p_rank_win": round(p_rank_win, 4),
+        "selection_shrinkage": shrink,
         "edge": round(edge, 4), "edge_raw": round(edge_raw, 4),
         "edge_bonus": round(edge_bonus, 4),
+        "preferred_odd": preferred_odd,
+        "preferred_odd_s_market_bonus": preferred_odd_s_market_bonus,
+        "preferred_odd_utility_bonus": round(
+            preferred_odd_utility_bonus, 4),
+        "preferred_odd_shortfall_penalty": round(
+            preferred_odd_shortfall_penalty, 4),
+        "preferred_odd_utility_adjustment": round(
+            preferred_odd_utility_adjustment, 4),
         "penalties": penalties,
         "penalty_total": round(sum(penalties.values()), 4),
         "utility": round(utility, 4),
@@ -477,8 +627,10 @@ def score_candidate(candidate, context=None, config=None) -> dict:
         "mu_rel_deviation": round(rel_mu, 4),
         "uncertainty": round(uncertainty, 4),
         "consensus": round(consensus, 4),
+        "consensus_known": bool(consensus_known),
         "alt_distance": alt_distance,
         "stale_sec": stale_sec,
+        "stale_known": bool(stale_known),
     }
 
 
@@ -493,8 +645,12 @@ def pair_conflict(a, b, context=None):
     cb = b.get("candidate", b) if isinstance(b, dict) else b
     fa, fb = market_family(ca.get("market")), market_family(cb.get("market"))
     script = str((context or {}).get("script_tag") or "")
-    press = script in ("home_press", "away_press", "home_dominant",
-                       "away_dominant", "open_game", "end_to_end")
+    parts = _script_parts(script) | _script_parts(ca.get("script_tag")) \
+        | _script_parts(cb.get("script_tag"))
+    press = bool(parts & {"home_press", "away_press", "home_dominant",
+                          "away_dominant", "open_game", "end_to_end",
+                          "home_pressure", "away_pressure", "home_edge",
+                          "away_edge", "high_total"})
 
     def line(c):
         return _f(c.get("line"))
@@ -541,26 +697,91 @@ def pair_conflict(a, b, context=None):
         if (_is_home(ca) and _is_away(cb)) or (_is_away(ca) and _is_home(cb)):
             if fa in ("1X2", "HDC", "Corner", "Card"):
                 return "Hai cửa chủ/khách đối đầu cùng thị trường %s" % fa
-    # script_tag đối nghịch nhau.
-    ta, tb = str(ca.get("script_tag") or ""), str(cb.get("script_tag") or "")
-    if ta and tb and tb in _OPPOSITE_SCRIPTS.get(ta, set()):
-        return "Kịch bản đối nghịch: %s vs %s" % (ta, tb)
+    # conflict_tags hướng kèo đối nghịch (gồm HOME_MORE_CORNERS/CARDS).
+    tags_a = set(ca.get("conflict_tags") or [])
+    tags_b = set(cb.get("conflict_tags") or [])
+    for t in tags_a:
+        if _OPPOSITE_TAGS.get(t) in tags_b:
+            return "Hướng kèo đối nghịch: %s vs %s" % (t, _OPPOSITE_TAGS[t])
+    # script_tag đối nghịch nhau (từng thành phần tag thật của engine).
+    for part in _script_parts(ca.get("script_tag")):
+        opp = _OPPOSITE_SCRIPTS.get(part, set()) \
+            & _script_parts(cb.get("script_tag"))
+        if opp:
+            return "Kịch bản đối nghịch: %s vs %s" % (part, sorted(opp)[0])
     return None
 
 
 def script_conflict(candidate, context=None):
-    """Candidate có ngược kịch bản trận đã suy không? Trả lý do hoặc None."""
+    """Candidate có ngược kịch bản trận đã suy không? Trả lý do hoặc None.
+
+    script_tag của engine mô tả KỊCH BẢN (mu tổng/ép sân/trọng tài),
+    không mô tả hướng kèo, nên lọc theo hướng kèo so với kịch bản của
+    chính engine đó (lane D sửa filter chết, audit P1-3):
+    - high_total/high_cards + Xỉu line <= mu_model: ngược kịch bản nhiều.
+    - low_total/low_cards + Tài line >= mu_model: ngược kịch bản ít.
+    - home_edge/home_pressure + cửa khách chấp/đồng banh (line<=0) hoặc
+      1X2 khách: ngược ép sân chủ; away_* đối xứng.
+    - strict_ref + Xỉu thẻ line <= mu; lenient_ref + Tài thẻ >= mu.
+    Chỉ lọc khi line nằm phía sai của mu model: kèo Xỉu line cao hơn mu
+    vẫn hợp kịch bản (ăn nhờ line, không nhờ hướng).
+    """
     ctx = context or {}
-    tag = str(candidate.get("script_tag") or "")
-    match_script = str(ctx.get("script_tag") or "")
-    if tag and match_script:
-        if tag in _OPPOSITE_SCRIPTS.get(match_script, set()):
-            return "Kèo theo kịch bản '%s' ngược kịch bản trận '%s'" % (tag, match_script)
+    c = candidate.get("candidate", candidate) \
+        if isinstance(candidate, dict) else candidate
+    tag = str(c.get("script_tag") or "")
+    parts = _script_parts(tag)
+    match_parts = _script_parts(ctx.get("script_tag"))
+    # Tag nguyên khối đối nghịch kịch bản trận (candidate ngoài hệ).
+    for part in parts:
+        if (_OPPOSITE_SCRIPTS.get(part, set()) & match_parts) or any(
+                part in _OPPOSITE_SCRIPTS.get(mp, set())
+                for mp in match_parts):
+            # Chỉ áp khi cùng họ thị trường với kịch bản trận hoặc tag
+            # không phải tag engine thật (tránh goals high_total lọc
+            # corners low_total: hai đại lượng khác nhau).
+            if part in ("open_game", "tight_game", "end_to_end",
+                        "low_block", "cagey", "home_press", "away_press"):
+                return ("Kèo theo kịch bản '%s' ngược kịch bản trận '%s'"
+                        % (tag, ctx.get("script_tag")))
     if tag and tag in set(ctx.get("conflicting_script_tags") or []):
         return "Kèo theo kịch bản '%s' nằm trong danh sách kịch bản bị loại" % tag
+    family = market_family(c.get("market"))
+    line = c.get("line")
+    line = _f(line) if line is not None else None
+    mu = _f(c.get("mu_model"))
+    if not mu and (c.get("mu_home") is not None or c.get("mu_away") is not None):
+        mu = _f(c.get("mu_home")) + _f(c.get("mu_away"))
+    total_high = bool(parts & {"high_total", "high_cards"})
+    total_low = bool(parts & {"low_total", "low_cards"})
+    if family in ("OU", "Corner", "Card") and line is not None and mu > 0:
+        if total_high and _is_under(c) and line <= mu:
+            return ("Kịch bản %s (mu %.2f) ngược Xỉu %.1f"
+                    % (tag, mu, line))
+        if total_low and _is_over(c) and line >= mu:
+            return ("Kịch bản %s (mu %.2f) ngược Tài %.1f"
+                    % (tag, mu, line))
+        if "strict_ref" in parts and family == "Card" \
+                and _is_under(c) and line <= mu:
+            return "Trọng tài nghiêm (strict_ref, mu thẻ %.2f) ngược Xỉu thẻ %.1f" % (mu, line)
+        if "lenient_ref" in parts and family == "Card" \
+                and _is_over(c) and line >= mu:
+            return "Trọng tài nhẹ tay (lenient_ref, mu thẻ %.2f) ngược Tài thẻ %.1f" % (mu, line)
+    if family in ("1X2", "HDC", "Corner", "Card"):
+        home_script = bool(parts & {"home_edge", "home_pressure"})
+        away_script = bool(parts & {"away_edge", "away_pressure"})
+        if home_script and _is_away(c) and (line is None or line <= 0):
+            return "Kịch bản chủ ép sân (%s) ngược cửa khách" % tag
+        if away_script and _is_home(c) and (line is None or line <= 0):
+            return "Kịch bản khách ép sân (%s) ngược cửa chủ" % tag
+    if family == "BTTS":
+        if "low_total" in parts and _is_yes(c):
+            return "Kịch bản ít bàn (%s) ngược BTTS Yes" % tag
+        if "high_total" in parts and _is_no(c):
+            return "Kịch bản nhiều bàn (%s) ngược BTTS No" % tag
     anchor = ctx.get("anchor")
     if anchor:
-        reason = pair_conflict(anchor, candidate, ctx)
+        reason = pair_conflict(anchor, c, ctx)
         if reason:
             return "Ngược kèo chính đã chốt: " + reason
     return None
@@ -661,20 +882,24 @@ def _gate(scored, context, cfg):
     """Kiểm cổng dữ kiện cho trần nhãn TÍN CAO. Trả (qua_cổng, [lý do]).
 
     Score tự quyết nhãn phân tầng; cổng này chỉ hạ trần TÍN CAO xuống
-    CÂN NHẮC khi dữ kiện không đáng tin (odd thấp, stale, thiếu dữ kiện).
+    CÂN NHẮC khi dữ kiện không đáng tin (stale, thiếu dữ kiện). Odd thấp
+    không phải lỗi cổng trừ khi người dùng bật filter min_odd riêng.
     """
     ctx = context or {}
     fails = []
-    if scored["odd"] < cfg["min_odd"]:
-        fails.append("odd %.2f < %.2f" % (scored["odd"], cfg["min_odd"]))
+    if cfg.get("min_odd_filter_enabled") \
+            and scored["odd"] < cfg["min_odd"]:
+        fails.append("odd %.2f < filter người dùng %.2f"
+                     % (scored["odd"], cfg["min_odd"]))
     if scored["uncertainty"] > cfg["max_uncertainty"]:
         fails.append("bất định %.2f > %.2f" % (scored["uncertainty"], cfg["max_uncertainty"]))
-    if scored["stale_sec"] > cfg["max_stale_sec"]:
+    if scored.get("stale_known") and scored["stale_sec"] > cfg["max_stale_sec"]:
         fails.append("odds cũ %.0fs > %.0fs" % (scored["stale_sec"], cfg["max_stale_sec"]))
-    if scored["consensus"] < cfg["min_consensus"]:
+    if scored.get("consensus_known") and scored["consensus"] < cfg["min_consensus"]:
         fails.append("consensus %.2f < %.2f" % (scored["consensus"], cfg["min_consensus"]))
-    if ctx.get("missing_fields") and not ctx.get("data_complete"):
-        fails.append("thiếu dữ kiện: %s" % ", ".join(map(str, ctx["missing_fields"])))
+    missing = ctx.get("missing_fields") or ctx.get("missing") or []
+    if missing and not ctx.get("data_complete"):
+        fails.append("thiếu dữ kiện: %s" % ", ".join(map(str, missing)))
     return (not fails), fails
 
 
@@ -722,19 +947,23 @@ def _trace(pick, runner_up, context, cfg, gate_fails, filtered, ranking):
                pick["penalty_total"], runner_up["penalty_total"], pick["edge_bonus"]))
     else:
         why = "Không có runner-up hợp lệ sau Conflict Filter; đây là kèo duy nhất còn lại."
-    missing = ctx.get("missing_fields") or []
+    missing = ctx.get("missing_fields") or ctx.get("missing") or \
+        (pick.get("candidate") or {}).get("missing") or []
     eng_dist = Counter(r["engine"] for r in ranking)
     fam_dist = Counter(r["family"] for r in ranking)
     return {
         "kich_ban_so": (
-            "Kịch bản trận: %s (script_tag=%s). Mu model %.2f so với mu thị "
-            "trường %.2f (lệch tương đối %.1f%%). Xác suất nội suy từ toàn bộ "
-            "thông số: thắng %.1f%%, hòa tiền %.1f%%, thua %.1f%% -> W hiệu "
-            "dụng %.1f%%."
+            "Kịch bản trận: %s (script_tag=%s). Mu model %.2f%s. Xác suất "
+            "nội suy từ toàn bộ thông số: thắng thuần %.1f%%, hòa tiền "
+            "%.1f%%, thua %.1f%% -> W = p_win + 0.5*p_push = %.1f%% "
+            "(W không phải tỷ lệ thắng thuần)."
             % (ctx.get("script") or "theo thông số hai đội và thị trường",
                ctx.get("script_tag") or pick["script_tag"] or "n/a",
-               pick["mu_model"], pick["mu_market"],
-               pick["mu_rel_deviation"] * 100,
+               pick["mu_model"],
+               (" so với mu thị trường %.2f (lệch tương đối %.1f%%)"
+                % (pick["mu_market"], pick["mu_rel_deviation"] * 100))
+               if pick["mu_market"] else
+               " (chưa có mu thị trường thật để so, không ghi 0.00)",
                pick["p_win"] * 100, pick["p_push"] * 100, pick["p_lose"] * 100,
                pick["W"] * 100)
             + " Calibration: %s%s. Chấm điểm/nhãn dùng p_cal, không dùng p_raw."
@@ -744,12 +973,20 @@ def _trace(pick, runner_up, context, cfg, gate_fails, filtered, ranking):
                     pick.get("confidence_label")),
                  "" if pick.get("calibrated") else " (engine chưa calibration)")),
         "ung_ho": (
-            "Ủng hộ: W %.1f%% ở odd %.2f, consensus %.2f, edge %+.1f%% "
-            "(chỉ tính thưởng phụ có cap +%.3f). Score %.1f/100 (%s) = "
+            "Ủng hộ: thắng thuần %.1f%%, hòa tiền %.1f%%, W %.1f%% ở odd "
+            "%.2f, %s, edge EV %+.1f%% (chỉ tính thưởng phụ có cap "
+            "+%.3f, utility xếp theo W_rank %.1f%% đã shrink chống "
+            "winner's curse). Score %.1f/100 (%s) = "
             "S_prob %.1f + S_edge %.1f + S_market %.1f + S_context %.1f "
-            "- P_risk %.1f; utility %.3f. Score không phải xác suất thắng."
-            % (pick["W"] * 100, pick["odd"], pick["consensus"],
-               pick["edge"] * 100, pick["edge_bonus"], pick["score"],
+            "- P_risk %.1f; utility %.3f. Score không phải xác suất thắng "
+            "và không phải W."
+            % (pick["p_win"] * 100, pick["p_push"] * 100,
+               pick["W"] * 100, pick["odd"],
+               ("consensus %.2f" % pick["consensus"])
+               if pick.get("consensus_known") else
+               "consensus chưa rõ (nguồn không cấp, không giả vờ 0.50)",
+               pick["edge"] * 100, pick["edge_bonus"],
+               pick.get("W_rank", pick["W"]) * 100, pick["score"],
                pick.get("confidence_label"),
                pick["score_breakdown"]["S_prob"],
                pick["score_breakdown"]["S_edge"],
@@ -757,10 +994,13 @@ def _trace(pick, runner_up, context, cfg, gate_fails, filtered, ranking):
                pick["score_breakdown"]["S_context"],
                pick["score_breakdown"]["P_risk"], pick["utility"])),
         "phan_bien": (
-            "Phản biện: tổng phạt %.3f (%s). Bất định %.2f, odds cũ %.0fs, "
+            "Phản biện: tổng phạt %.3f (%s). Bất định %.2f, %s, "
             "alt-line cách %.2f bước. %s"
             % (pick["penalty_total"], pen_txt, pick["uncertainty"],
-               pick["stale_sec"], pick["alt_distance"],
+               ("odds cũ %.0fs" % pick["stale_sec"])
+               if pick.get("stale_known") else
+               "tuổi odds chưa rõ (nguồn không cấp age_sec)",
+               pick["alt_distance"],
                ("Trượt cổng dữ kiện (hạ trần nhãn): " + "; ".join(gate_fails) + ".")
                if gate_fails else "Qua đủ cổng dữ kiện.")),
         "vi_sao_thang_runner_up": why,
@@ -788,6 +1028,8 @@ def shadow_log_entries(scored_list, context=None, pick=None):
             "side": s["side"], "line": s["line"], "odd": s["odd"],
             "bookmaker": s["bookmaker"],
             "p_raw": s["p_raw"], "alpha": s["alpha"], "p_cal": s["p_cal"],
+            "p_market": (s.get("candidate") or {}).get("p_market"),
+            "round_id": ctx.get("round_id"),
             "calibrated": s["calibrated"],
             "p_win": s["p_win"], "p_push": s["p_push"], "p_lose": s["p_lose"],
             "W": s["W"], "score": s["score"],
@@ -809,47 +1051,151 @@ def append_shadow_log(path, entries):
 
 
 # ------------------------------------------------------- xếp hạng 1 trận
-def rank_candidates(candidates, context=None, config=None, top_n=None) -> dict:
-    """Xếp hạng ~50 kèo của 1 trận/1 pha, xuất đúng 1 pick.
+def _period_closed_reason(scored, ctx):
+    """Period đã chốt theo pha/phút: H1 khi HT hoặc phút>=43, mọi period
+    khi FULL_TIME. Candidate H1 đã chốt bị loại cứng, không fallback
+    (lane C P0-1: pick kèo H1 đã chốt với W bịa 0.92)."""
+    phase = str(ctx.get("phase") or scored["candidate"].get("phase")
+                or "").upper()
+    minute = ctx.get("minute")
+    if minute is None:
+        minute = scored["candidate"].get("minute")
+    try:
+        minute = int(minute) if minute is not None else None
+    except (TypeError, ValueError):
+        minute = None
+    period = scored["period"]
+    if phase in ("FULL_TIME", "FT", "FINISHED"):
+        return "trận đã kết thúc (FULL_TIME), period %s đã chốt" % period
+    if period == "H1" and phase == "HALF_TIME":
+        return "period H1 đã chốt ở HALF_TIME"
+    if period == "H1" and minute is not None and minute >= 43:
+        return "period H1 sắp chốt (phút %d >= 43)" % minute
+    if period == "H2" and phase in ("EARLY", "LINEUP_CONFIRMED"):
+        return None  # kèo H2 trước trận là hợp lệ nếu nhà cái mở
+    return None
 
-    Trả: {pick, runner_up, ranking (top-N đã phạt đa dạng), filtered,
-          label, is_strong, is_fallback, gate_fails, trace, slate_hint}
-    Không bao giờ bỏ trận khi còn candidate: không kèo nào odd>=1.8 thì
-    vẫn pick kèo utility cao nhất và gắn fallback.
+
+def _universe(candidates, eligible, cfg, ctx):
+    target = int(cfg.get("candidates_target") or 50)
+    n = len(candidates)
+    preferred_odd_count = sum(
+        1 for c in candidates
+        if isinstance(c, dict)
+        and _f(c.get("odd", c.get("odds"))) >= cfg["preferred_odd"])
+    warning = None
+    if n < target:
+        warning = ("Candidate universe hụt: %d/%d candidate/trận "
+                   "(pool sau filter: %d; odd ưu tiên >=%.2f: %d). "
+                   "Snapshot/payload hiện tại chỉ có từng này line thật; "
+                   "không bịa alt-line. Cần ladder alt-line thật từ "
+                   "backend để đạt ~%d."
+                   % (n, target, len(eligible), cfg["preferred_odd"],
+                      preferred_odd_count, target))
+    return {"candidate_count": n, "eligible_count": len(eligible),
+            "preferred_odd": cfg["preferred_odd"],
+            "preferred_odd_count": preferred_odd_count,
+            "min_odd_filter_enabled": cfg["min_odd_filter_enabled"],
+            "min_odd": cfg["min_odd"],
+            "candidates_target": target,
+            "shortfall": max(0, target - n), "warning": warning}
+
+
+def _fail_result(ctx, cfg, candidates, filtered, reason, shadow=None):
+    return {"match_id": ctx.get("match_id"), "phase": ctx.get("phase"),
+            "pick": None, "top_picks": [], "runner_up": None,
+            "ranking": [], "filtered": filtered,
+            "label": "THAM KHẢO", "confidence_label": "THAM KHẢO",
+            "score": None, "is_strong": False, "is_fallback": True,
+            "fail_closed": True, "gate_fails": [reason],
+            "trace": None, "error": reason,
+            "shadow_log": shadow or [],
+            "candidate_universe": _universe(candidates, [], cfg, ctx)}
+
+
+def _top_picks_from_ranking(ranking, ctx, max_picks=2):
+    """Top 1-2 từ ranking utility: kèo 2 không xung đột kèo 1
+    (pair_conflict) và khác họ thị trường+period. Không max-score."""
+    picks = []
+    for entry in ranking:
+        if len(picks) >= max_picks:
+            break
+        if any(entry["family"] == p["family"]
+               and entry["period"] == p["period"] for p in picks):
+            continue
+        if any(pair_conflict(p["candidate"], entry["candidate"], ctx)
+               for p in picks):
+            continue
+        pick = deepcopy(entry)
+        pick["rank"] = len(picks) + 1
+        picks.append(pick)
+    return picks
+
+
+def rank_candidates(candidates, context=None, config=None, top_n=None) -> dict:
+    """Xếp hạng candidate của 1 trận/1 pha, xuất đúng 1 pick chính.
+
+    Luật hiện hành:
+    - odd >= 1.8 là điểm cộng ưu tiên trong S_market, không chặn cứng;
+      mọi cửa ngon odd thấp hơn vẫn vào pool. Chỉ khi người dùng bật
+      filter min_odd riêng mà không cửa nào qua mới pick=None kèm lý do.
+    - Period H1 đã chốt (HT/phút>=43) bị loại cứng.
+    - Chọn theo utility có selection shrinkage, không max-edge/max-score.
+    - Candidate universe hụt so với target 50 thì cảnh báo rõ.
     """
     cfg = _cfg(config)
     ctx = context or {}
     top_n = int(top_n or cfg["top_n"])
     candidates = list(candidates or [])
     if not candidates:
-        return {"pick": None, "runner_up": None, "ranking": [], "filtered": [],
-                "label": "THAM KHẢO", "confidence_label": "THAM KHẢO",
-                "is_strong": False,
-                "is_fallback": True, "gate_fails": ["không có candidate"],
-                "trace": None,
-                "error": "no_candidates: engine chưa trả kèo nào cho trận này"}
+        return _fail_result(ctx, cfg, candidates, [],
+                            "no_candidates: engine chưa trả kèo nào "
+                            "cho trận này (thiếu dữ kiện/odds, không bịa)")
 
     scored_all = [score_candidate(c, ctx, cfg) for c in candidates]
     kept, filtered = [], []
     for s in scored_all:
+        closed = _period_closed_reason(s, ctx)
+        if closed:
+            filtered.append({"candidate": s["candidate"], "reason": closed,
+                             "family": s["family"], "engine": s["engine"],
+                             "filter": "period_closed"})
+            continue
         reason = script_conflict(s["candidate"], ctx)
         if reason:
             filtered.append({"candidate": s["candidate"], "reason": reason,
-                             "family": s["family"], "engine": s["engine"]})
+                             "family": s["family"], "engine": s["engine"],
+                             "filter": "conflict"})
         else:
             kept.append(s)
     conflict_fallback = False
-    if not kept:  # lọc hết thì không bỏ trận: lấy lại kèo tốt nhất, gắn cờ
-        kept = scored_all
-        conflict_fallback = True
+    if not kept:
+        # Chỉ lấy lại candidate bị lọc xung đột kịch bản; period đã chốt
+        # không bao giờ được hồi sinh.
+        kept = [s for s in scored_all
+                if not _period_closed_reason(s, ctx)]
+        conflict_fallback = bool(kept)
+    if not kept:
+        return _fail_result(
+            ctx, cfg, candidates, filtered,
+            "fail_closed: mọi candidate thuộc period đã chốt "
+            "(H1 ở HT/phút>=43 hoặc trận đã kết thúc)",
+            shadow=shadow_log_entries(scored_all, ctx))
 
-    # Pool đủ odd tối thiểu; không có thì fallback toàn pool (không bỏ trận).
-    eligible = [s for s in kept if s["odd"] >= cfg["min_odd"]]
-    odd_fallback = not eligible
-    pool = eligible if eligible else kept
+    if cfg["min_odd_filter_enabled"]:
+        eligible = [s for s in kept if s["odd"] >= cfg["min_odd"]]
+    else:
+        eligible = list(kept)
+    if not eligible:
+        return _fail_result(
+            ctx, cfg, candidates, filtered,
+            "user_filter: không candidate nào odd>=%.2f (cao nhất %.2f); "
+            "filter min_odd do người dùng bật riêng, tắt filter để xét "
+            "mọi cửa hoặc giữ kèo cũ SWR nếu có"
+            % (cfg["min_odd"], max(s["odd"] for s in kept)),
+            shadow=shadow_log_entries(scored_all, ctx))
+    pool = eligible
 
-    # Xếp hạng top-N kiểu greedy có phạt đa dạng (không cùng thị trường,
-    # đa dạng Engine): mỗi bước chọn kèo adjusted-utility cao nhất còn lại.
     ranking, remaining = [], list(pool)
     while remaining and len(ranking) < top_n:
         best, best_adj, best_pen, best_reasons = None, None, 0.0, []
@@ -869,13 +1215,10 @@ def rank_candidates(candidates, context=None, config=None, top_n=None) -> dict:
     pick = ranking[0]
     runner_up = ranking[1] if len(ranking) > 1 else None
     gate_ok, gate_fails = _gate(pick, ctx, cfg)
-    is_fallback = bool(odd_fallback or conflict_fallback or not gate_ok)
-    # Nhãn duy nhất: phân tầng theo score thật. Fallback giữ nhãn theo điểm
-    # (THAM KHẢO/CÂN NHẮC), không tự nâng; trượt cổng dữ kiện thì hạ trần
-    # TÍN CAO -> CÂN NHẮC.
+    is_fallback = bool(conflict_fallback or not gate_ok)
     label = pick.get("confidence_label") or confidence_label(pick["score"])
     label_capped = False
-    if label == "TÍN CAO" and (not gate_ok or odd_fallback or conflict_fallback):
+    if label == "TÍN CAO" and (not gate_ok or conflict_fallback):
         label = "CÂN NHẮC"
         label_capped = True
     is_strong = label == "TÍN CAO"
@@ -885,6 +1228,10 @@ def rank_candidates(candidates, context=None, config=None, top_n=None) -> dict:
     pick["is_strong"] = is_strong
     pick["is_fallback"] = is_fallback
     pick["description"] = _describe(pick)
+    ranking[0] = pick
+    top_picks = _top_picks_from_ranking(ranking, ctx, max_picks=2)
+    if top_picks:
+        top_picks[0] = pick
     shadow = shadow_log_entries(scored_all, ctx)
     for entry in shadow:
         if (entry["family"], entry["period"], str(entry["side"]), entry["line"],
@@ -893,11 +1240,13 @@ def rank_candidates(candidates, context=None, config=None, top_n=None) -> dict:
             entry["is_pick"] = True
             entry["confidence_label"] = label
             break
+    universe = _universe(candidates, eligible, cfg, ctx)
 
     return {
         "match_id": ctx.get("match_id") or pick["match_id"],
         "phase": ctx.get("phase"),
         "pick": pick,
+        "top_picks": top_picks,
         "runner_up": runner_up,
         "ranking": ranking,
         "filtered": filtered,
@@ -906,23 +1255,109 @@ def rank_candidates(candidates, context=None, config=None, top_n=None) -> dict:
         "score": pick["score"],
         "is_strong": is_strong,
         "is_fallback": is_fallback,
+        "fail_closed": False,
         "gate_fails": gate_fails,
         "trace": _trace(pick, runner_up, ctx, cfg, gate_fails, filtered, ranking),
         "shadow_log": shadow,
+        "candidate_universe": universe,
+        "warnings": [universe["warning"]] if universe["warning"] else [],
         "engine_distribution_top": dict(Counter(r["engine"] for r in ranking)),
         "family_distribution_top": dict(Counter(r["family"] for r in ranking)),
     }
+
+
+def select_top_picks(candidates, max_picks=2, min_odd=None, phase=None,
+                     minute=None, context=None, config=None):
+    """Top 1-2 từ BetCandidate qua ranker utility duy nhất.
+
+    Mặc định không lọc odd. Truyền min_odd là bật filter riêng của
+    người dùng. p_calibrated của BetCandidate là p_win ĐÃ calibration
+    (không phải W); p_push tách riêng. Trả dict tương thích
+    calculate_confidence_score (badge/confidence_score/model_prob/
+    edge...) cộng p_win/p_push/p_lose/W/utility/engine.
+    """
+    cfg = _cfg(config)
+    if min_odd is not None:
+        cfg["min_odd"] = float(min_odd)
+        cfg["min_odd_filter_enabled"] = True
+    ctx = dict(context or {})
+    if phase:
+        ctx.setdefault("phase", phase)
+    if minute is not None:
+        ctx.setdefault("minute", minute)
+    dicts = []
+    for c in candidates or []:
+        if isinstance(c, dict):
+            dicts.append(c)
+            continue
+        family = {"CORNERS": "Corner", "CARDS": "Card"}.get(
+            str(c.market_group).upper().split("_")[0],
+            str(c.market_group).upper().split("_")[0])
+        p_win = _clamp(_f(c.p_calibrated), 0.001, 0.999)
+        p_push = _clamp(_f(getattr(c, "p_push", 0.0)), 0.0, 1.0 - p_win)
+        dicts.append({
+            "market": family, "market_group": c.market_group,
+            "period": c.period, "selection": c.selection,
+            "side": getattr(c, "side", None) or c.selection,
+            "line": getattr(c, "line", None), "odd": c.odds,
+            "p_win": p_win, "p_push": p_push,
+            "p_lose": max(0.0, 1.0 - p_win - p_push),
+            "p_cal": p_win, "alpha": 1.0,
+            "p_market": None,
+            "opposite_odds": list(c.opposite_odds or []),
+            "opening_odd": c.opening_odds,
+            "p_secondary_model": c.p_secondary_model,
+            "phase": c.phase, "lineup_confirmed": c.has_lineup,
+            "lineup_shock": c.lineup_shock,
+            "context_matched": c.context_matched,
+            "conflict_tags": list(c.conflict_tags or []),
+            "engine": getattr(c, "engine", None),
+            "script_tag": getattr(c, "script_tag", None),
+            "mu_model": getattr(c, "mu_model", None),
+            "uncertainty": getattr(c, "uncertainty", 0.30),
+            "consensus_known": False, "stale_known": False,
+        })
+        # p_market devig thật từ opposite_odds để shrinkage/edge đúng.
+        from .confidence_scorer import devig_odds
+        dicts[-1]["p_market"] = devig_odds(c.odds, list(c.opposite_odds or [])) \
+            if not isinstance(c, dict) else None
+        dicts[-1]["p_implied"] = dicts[-1]["p_market"]
+    if dicts and not ctx.get("phase"):
+        ctx["phase"] = dicts[0].get("phase") or "EARLY"
+    result = rank_candidates(dicts, ctx, cfg)
+    out = []
+    for pick in result.get("top_picks", [])[:max_picks]:
+        conf = pick["score_detail"]["confidence"]
+        item = dict(conf)
+        item.update({
+            "rank": pick["rank"],
+            "market_group": (pick["candidate"].get("market_group")
+                             or pick["family"]),
+            "period": pick["period"], "selection": pick["selection"],
+            "odds": pick["odd"], "engine": pick["engine"],
+            "p_win": pick["p_win"], "p_push": pick["p_push"],
+            "p_lose": pick["p_lose"], "W": pick["W"],
+            "W_definition": pick["W_definition"],
+            "p_cal": pick["p_cal"], "utility": pick["utility"],
+            "confidence_label": pick["confidence_label"],
+            "badge": conf["badge"] if pick["confidence_label"]
+                     in conf["badge"] else pick["confidence_label"],
+            "conflict_tags": list(
+                pick["candidate"].get("conflict_tags") or []),
+        })
+        out.append(item)
+    return out
 
 
 # ------------------------------------------------------- xếp hạng toàn slate
 def rank_slate(matches, config=None) -> dict:
     """Xếp pick cho nhiều trận cùng pha, có concentration + đa dạng Engine.
 
-    matches: [{context, candidates}, ...] hoặc {match_id: {context, candidates}}.
-    Thứ tự xử lý: trận có kèo tốt nhất (utility) trước. Khi chọn pick cho
-    từng trận, phạt đa dạng theo pick đã chốt của slate được trừ vào
-    utility — chỉ lật kèo khi chênh utility nhỏ; chênh lớn rõ thì giữ kèo
-    tốt nhất và để concentration check cảnh báo (không quota cứng mù).
+    Cùng đường rank_candidates cho từng trận (odd>=1.8 điểm cộng ưu
+    tiên, filter min_odd chỉ khi bật riêng, period đã chốt, conflict,
+    utility shrinkage); phạt đa dạng slate chỉ lật kèo
+    khi chênh utility nhỏ. Trận fail-closed giữ pick=None + lý do,
+    không bịa kèo thay thế.
     """
     cfg = _cfg(config)
     if isinstance(matches, dict):
@@ -937,8 +1372,13 @@ def rank_slate(matches, config=None) -> dict:
         ctx = item.get("context") or {}
         cands = item.get("candidates") or []
         scored = [score_candidate(c, ctx, cfg) for c in cands]
-        kept = [s for s in scored if not script_conflict(s["candidate"], ctx)] or scored
-        eligible = [s for s in kept if s["odd"] >= cfg["min_odd"]] or kept
+        kept = [s for s in scored
+                if not _period_closed_reason(s, ctx)
+                and not script_conflict(s["candidate"], ctx)]
+        if not kept:
+            kept = [s for s in scored if not _period_closed_reason(s, ctx)]
+        eligible = ([s for s in kept if s["odd"] >= cfg["min_odd"]]
+                    if cfg["min_odd_filter_enabled"] else list(kept))
         best_util = max((s["utility"] for s in eligible), default=-9)
         prepared.append({"context": ctx, "candidates": cands,
                          "eligible": eligible, "best_util": best_util})
@@ -947,11 +1387,18 @@ def rank_slate(matches, config=None) -> dict:
     results, chosen = [], []
     for item in prepared:
         ctx = item["context"]
-        if not item["eligible"]:
-            results.append({"match_id": ctx.get("match_id"), "pick": None,
-                            "error": "no_candidates"})
+        full = rank_candidates(item["candidates"], ctx, cfg)
+        if not item["eligible"] or not full.get("pick"):
+            results.append({
+                "match_id": ctx.get("match_id"), "phase": ctx.get("phase"),
+                "pick": None, "top_picks": [], "fail_closed": True,
+                "error": full.get("error") or "no_candidates",
+                "gate_fails": full.get("gate_fails", []),
+                "filtered": full.get("filtered", []),
+                "candidate_universe": full.get("candidate_universe"),
+                "warnings": full.get("warnings", []),
+                "shadow_log": full.get("shadow_log", [])})
             continue
-        # Chọn pick có phạt đa dạng slate; ghi rõ phạt vào pick để trace được.
         best, best_adj, best_pen, best_reasons = None, None, 0.0, []
         for s in item["eligible"]:
             pen, reasons = _diversity_penalty(
@@ -959,8 +1406,6 @@ def rank_slate(matches, config=None) -> dict:
             adj = s["utility"] - pen
             if best_adj is None or adj > best_adj:
                 best, best_adj, best_pen, best_reasons = s, adj, pen, reasons
-        # Trace đầy đủ từ rank_candidates, nhưng pick cuối là pick slate.
-        full = rank_candidates(item["candidates"], ctx, cfg)
         pick = deepcopy(best)
         pick["diversity_penalty"] = best_pen
         pick["diversity_reasons"] = best_reasons
@@ -973,32 +1418,62 @@ def rank_slate(matches, config=None) -> dict:
         pick["confidence_label"] = label
         pick["label"] = label
         pick["is_strong"] = label == "TÍN CAO"
-        pick["is_fallback"] = bool(not gate_ok or pick["odd"] < cfg["min_odd"])
+        pick["is_fallback"] = bool(not gate_ok)
         pick["description"] = _describe(pick)
         chosen.append(pick)
-        runner = None
         others = [s for s in item["eligible"] if s is not best]
-        if others:
-            runner = max(others, key=lambda s: s["utility"])
+        runner = max(others, key=lambda s: s["utility"]) if others else None
+        # Top2 không mâu thuẫn với pick slate cuối (không phải pick
+        # từng trận trước phạt đa dạng).
+        top_picks = [pick]
+        for entry in full.get("ranking", []):
+            if len(top_picks) >= 2:
+                break
+            if entry["family"] == pick["family"] \
+                    and entry["period"] == pick["period"]:
+                continue
+            if pair_conflict(pick["candidate"], entry["candidate"], ctx):
+                continue
+            second = deepcopy(entry)
+            second["rank"] = 2
+            top_picks.append(second)
+        pick["rank"] = 1
+        # Shadow is_pick phải là pick slate cuối, không phải pick lẻ.
+        shadow = full.get("shadow_log", [])
+        for entry in shadow:
+            entry["is_pick"] = bool(
+                (entry["family"], entry["period"], str(entry["side"]),
+                 entry["line"], entry["odd"])
+                == (pick["family"], pick["period"], str(pick["side"]),
+                    pick["line"], pick["odd"]))
+            if entry["is_pick"]:
+                entry["confidence_label"] = label
         results.append({
             "match_id": ctx.get("match_id") or pick["match_id"],
             "phase": ctx.get("phase"),
-            "pick": pick,
+            "pick": pick, "top_picks": top_picks,
             "runner_up": runner,
             "label": pick["label"],
             "confidence_label": pick["confidence_label"],
             "score": pick["score"],
             "is_strong": pick["is_strong"],
             "is_fallback": pick["is_fallback"],
+            "fail_closed": False,
             "gate_fails": gate_fails,
             "filtered": full["filtered"],
             "trace": _trace(pick, runner, ctx, cfg, gate_fails,
                             full["filtered"], full["ranking"]),
-            "shadow_log": full.get("shadow_log", []),
+            "candidate_universe": full.get("candidate_universe"),
+            "warnings": full.get("warnings", []),
+            "shadow_log": shadow,
         })
 
     report = slate_report(chosen, cfg)
+    universe_warnings = [r["candidate_universe"]["warning"]
+                         for r in results
+                         if (r.get("candidate_universe") or {}).get("warning")]
     return {"results": results, "picks": chosen, "slate": report,
             "shadow_log": [e for r in results for e in r.get("shadow_log", [])],
             "concentration_warnings": report["concentration_warnings"],
+            "candidate_universe_warnings": universe_warnings,
             "needs_rerun": report["needs_rerun"]}

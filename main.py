@@ -3,10 +3,17 @@ import os
 import httpx
 from datetime import datetime, timezone
 import odds_fallback
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "prediction-engine"))
+from src.api import create_app as create_prediction_app
+from src.pipeline import predict_context  # noqa: F401  (pipeline moi 3 engine)
 
 from supabase import create_client
 
 app = FastAPI(title="Museflix Sports Sync API")
+_prediction_app = create_prediction_app()
+app.include_router(_prediction_app.router)
+app.state.prediction_storage = _prediction_app.state.storage
 
 SUPABASE_URL = os.getenv("SUPABASE_URL", "")
 SUPABASE_SERVICE_ROLE_KEY = os.getenv("SUPABASE_SERVICE_ROLE_KEY", "")
@@ -74,7 +81,7 @@ async def fetch_from_espn(sport_key: str):
 
 @app.get("/")
 def read_root():
-    return {"status": "running", "service": "Museflix Sports Sync Backend"}
+    return {"status": "running", "service": "Museflix Sports Sync Backend", "prediction_engine": "mounted", "prediction_routes": ["/health", "/api/predictions/evaluate", "/api/predictions/{match_id}", "/api/predictions/finished", "/api/stats/winrate"]}
 
 @app.get("/api/cron/sync-sports")
 async def sync_sports():

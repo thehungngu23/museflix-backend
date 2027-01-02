@@ -1,4 +1,4 @@
-"""Test lane C: ranker + state manager + API + worker.
+"""Test lane C: ranker + state manager + service + worker.
 
 Chạy: python3 -m unittest discover -s tests -v   (từ gốc muse-prediction-engine)
 """
@@ -14,8 +14,8 @@ from src.core.ranker import (  # noqa: E402
     append_shadow_log, confidence_label, pair_conflict, rank_candidates,
     rank_slate, score_candidate, slate_report)
 from src.core.state_manager import StateManager  # noqa: E402
-from src.api.routes import PredictionService, handle_request  # noqa: E402
-import worker  # noqa: E402
+from src.service import PredictionService  # noqa: E402
+from src import worker  # noqa: E402
 
 KICKOFF = 1_800_000_000  # epoch cố định cho test
 
@@ -52,19 +52,41 @@ class TestConfidenceLabel(unittest.TestCase):
                  odds_stable=True, lineup_confirmed=True, lineup_shock=0.01,
                  context_matched=True),
             {"phase": "IN_PLAY"})
-        self.assertEqual(strong["score"], 77.2)
+        self.assertEqual(strong["score"], 87.9)  # thang lane D
         self.assertEqual(strong["confidence_label"], "TÍN CAO")
 
-    def test_fallback_label_by_real_score_not_raised(self):
-        # Không kèo nào odd>=1.8: vẫn pick 1 kèo, nhãn theo điểm thật.
+    def test_low_odd_candidates_still_pick_by_real_score(self):
+        # Odd>=1.8 chỉ là điểm cộng ưu tiên: toàn cửa 1.60-1.65 vẫn
+        # phải ra pick tốt nhất, nhãn theo điểm thật, không rỗng bảng.
         res = rank_candidates([cand(odd=1.60, p_win=0.66),
                                cand(market="BTTS", side="yes", line=None,
                                     odd=1.65, p_win=0.64)],
                               {"match_id": "m1", "phase": "EARLY"})
         self.assertIsNotNone(res["pick"])
-        self.assertTrue(res["is_fallback"])
-        self.assertIn(res["confidence_label"], ("THAM KHẢO", "CÂN NHẮC"))
-        self.assertNotEqual(res["confidence_label"], "TÍN CAO")
+        self.assertLess(res["pick"]["odd"], 1.8)
+        self.assertFalse(res["fail_closed"])
+        self.assertEqual(res["candidate_universe"]["eligible_count"], 2)
+        self.assertEqual(
+            res["candidate_universe"]["preferred_odd_count"], 0)
+        self.assertFalse(
+            res["candidate_universe"]["min_odd_filter_enabled"])
+        self.assertIn(res["confidence_label"],
+                      ("THAM KHẢO", "CÂN NHẮC", "TÍN CAO"))
+
+    def test_min_odd_filter_only_when_user_enables_it(self):
+        cands = [cand(odd=1.70, p_win=0.66),
+                 cand(market="Corner", side="over", line=9.5,
+                      odd=1.75, p_win=0.64, engine="corners")]
+        default = rank_candidates(
+            cands, {"match_id": "m1", "phase": "EARLY"})
+        self.assertIsNotNone(default["pick"])
+        filtered = rank_candidates(
+            cands, {"match_id": "m1", "phase": "EARLY"},
+            config={"min_odd_filter_enabled": True, "min_odd": 1.8})
+        self.assertIsNone(filtered["pick"])
+        self.assertTrue(filtered["fail_closed"])
+        self.assertIn("filter min_odd do người dùng bật riêng",
+                      filtered["error"])
 
 
 class TestCalibration(unittest.TestCase):
@@ -122,16 +144,23 @@ class TestRankerCore(unittest.TestCase):
         # Edge chỉ là thưởng phụ có cap.
         self.assertLessEqual(score_candidate(trap)["edge_bonus"], 0.015)
 
-    def test_exactly_one_pick_odd_min_and_trace_five_parts(self):
+    def test_exactly_one_main_pick_and_trace_five_parts(self):
         res = rank_candidates(
-            [cand(odd=1.70, p_win=0.66),               # odd thấp, bị loại khỏi pool
+            [cand(odd=1.70, p_win=0.66),  # cửa ngon odd thấp vẫn vào pool
              cand(market="Corner", side="over", line=9.5, odd=1.92,
                   p_win=0.60, engine="corners"),
              cand(market="Card", side="over", line=3.5, odd=2.05,
                   p_win=0.57, engine="cards")],
             {"match_id": "m1", "phase": "EARLY", "script_tag": "open_game",
              "script": "Hai đội đôi công", "missing_fields": ["gió sân"]})
-        self.assertGreaterEqual(res["pick"]["odd"], 1.8)
+        # Bonus odd>=1.8 không ép chọn kèo xác suất thấp hơn rõ.
+        self.assertEqual(res["pick"]["odd"], 1.70)
+        self.assertEqual(res["pick"]["preferred_odd_s_market_bonus"], 0.0)
+        self.assertGreaterEqual(res["runner_up"]["odd"], 1.8)
+        self.assertEqual(
+            res["runner_up"]["preferred_odd_s_market_bonus"], 3.0)
+        self.assertEqual(
+            res["runner_up"]["preferred_odd_utility_bonus"], 0.003)
         self.assertEqual(set(res["trace"]), {
             "kich_ban_so", "ung_ho", "phan_bien", "vi_sao_thang_runner_up",
             "thang_hoa_thua_va_thieu"})
@@ -327,13 +356,12 @@ class TestStateManager(unittest.TestCase):
 class TestApiWorker(unittest.TestCase):
     def test_api_frame_rank_and_slate(self):
         svc = PredictionService()
-        status, payload = handle_request(svc, "POST", "/api/matches", {
+        status, payload = svc.register({
             "match_id": "m1", "kickoff": KICKOFF, "now": KICKOFF - 7 * 3600,
             "home": "A", "away": "B"})
         self.assertEqual(status, 200)
         self.assertTrue(payload["in_ledger"])
-        status, payload = handle_request(
-            svc, "POST", "/api/predictions/m1/rank", {
+        status, payload = svc.rank_match("m1", {
                 "now": KICKOFF - 6 * 3600, "phase": "EARLY",
                 "context": {"script_tag": "open_game"},
                 "candidates": [cand(engine="goals"),
@@ -344,8 +372,7 @@ class TestApiWorker(unittest.TestCase):
         self.assertIn(payload["confidence_label"],
                       ("TÍN CAO", "CÂN NHẮC", "THAM KHẢO"))
         self.assertTrue(payload["shadow_log"])
-        status, frame = handle_request(svc, "GET", "/api/predictions",
-                                       query={"now": KICKOFF - 6 * 3600})
+        frame = svc.frame(now=KICKOFF - 6 * 3600)
         self.assertEqual(frame["matches"][0]["current"]["pick"]["match_id"], "m1")
 
     def test_worker_once_snapshot(self):
@@ -360,7 +387,7 @@ class TestApiWorker(unittest.TestCase):
         ]}
         with tempfile.TemporaryDirectory() as tmp:
             shadow = os.path.join(tmp, "shadow.jsonl")
-            payload = worker.run_once(snapshot, now=KICKOFF - 6 * 3600,
+            payload = worker.run_snapshot_once(snapshot, now=KICKOFF - 6 * 3600,
                                       shadow_log_path=shadow)
             self.assertTrue(os.path.exists(shadow))
         by_id = {r["match_id"]: r for r in payload["results"]}

@@ -134,6 +134,75 @@ class TestPipelineStorage(unittest.TestCase):
         self.assertEqual(
             len(PredictionStorage(db_path=self.db).get_pick_history("m1")), 2)
 
+    def _persist_payload(self, phase, selection, odds, minute=0,
+                         confidence=50.0):
+        return {
+            "match_id": "m1", "phase": phase, "minute": minute,
+            "score": "0-0",
+            "updated_at": "2027-01-01T16:%02d:00+00:00" % (minute % 60),
+            "top_picks": [
+                {"rank": 1, "market_group": "CORNERS_OU", "period": "FT",
+                 "selection": selection, "odds": odds,
+                 "model_prob": 0.55, "edge": 0.02,
+                 "confidence_score": confidence, "tier": "THAM KHẢO"},
+                {"rank": 2, "market_group": "HDC", "period": "FT",
+                 "selection": "Norwich chấp -0.75 Cả Trận",
+                 "odds": round(odds + 0.04, 2),
+                 "model_prob": 0.52, "edge": 0.01,
+                 "confidence_score": confidence - 5,
+                 "tier": "THAM KHẢO"},
+            ],
+        }
+
+    def test_in_play_poll_90_minutes_odds_tick_no_duplicate_history(self):
+        # Lỗi 3 (Sếp 23:23): worker poll IN_PLAY mỗi 60 giây, odds
+        # nhảy từng phút nhưng selection giữ nguyên -> pick_history
+        # chỉ 1 bộ dòng, không nhân bản ~90 bộ giống hệt làm sai
+        # winrate. State hiện tại vẫn phải cập nhật odds mới nhất.
+        pipe = MusePredictionPipeline(max_picks=2, storage_path=self.db)
+        prev_state = {}
+        logged = []
+        for minute in range(1, 91):
+            payload = self._persist_payload(
+                "IN_PLAY", "Tài Góc 9.5 Cả Trận",
+                odds=round(1.95 - minute * 0.005, 3), minute=minute,
+                confidence=50.0 + minute * 0.1)
+            pipe._persist_state("m1", payload, prev_state)
+            logged.append(payload["storage"]["history_logged"])
+            prev_state = copy.deepcopy(payload)
+        self.assertEqual(logged, [True] + [False] * 89)
+        store = PredictionStorage(db_path=self.db)
+        self.assertEqual(len(store.get_pick_history("m1")), 2)
+        latest = store.get_latest_state("m1")
+        self.assertEqual(latest["minute"], 90)
+        self.assertAlmostEqual(latest["top_picks"][0]["odds"], 1.50)
+
+    def test_history_logged_only_on_phase_or_selection_change(self):
+        pipe = MusePredictionPipeline(max_picks=2, storage_path=self.db)
+        steps = [
+            # (phase, selection, odds, kỳ vọng ghi lịch sử)
+            ("EARLY", "Tài Góc 9.5 Cả Trận", 1.95, True),
+            ("EARLY", "Tài Góc 9.5 Cả Trận", 1.90, False),   # odds nhảy
+            ("LINEUP_CONFIRMED", "Tài Góc 9.5 Cả Trận", 1.88, True),
+            ("LINEUP_CONFIRMED", "Tài Góc 9.5 Cả Trận", 1.85, False),
+            ("LINEUP_CONFIRMED", "Xỉu Góc 10.5 Cả Trận", 1.92, True),
+            ("IN_PLAY", "Xỉu Góc 10.5 Cả Trận", 1.80, True),  # đổi pha
+            ("IN_PLAY", "Xỉu Góc 10.5 Cả Trận", 1.75, False),
+            ("HALF_TIME", "Xỉu Góc 10.5 Cả Trận", 1.98, True),
+            ("HALF_TIME", "Xỉu Góc 10.5 Cả Trận", 1.96, False),
+        ]
+        prev_state = {}
+        for phase, selection, odds, expect_logged in steps:
+            payload = self._persist_payload(phase, selection, odds)
+            pipe._persist_state("m1", payload, prev_state)
+            self.assertEqual(payload["storage"]["history_logged"],
+                             expect_logged, (phase, selection, odds))
+            prev_state = copy.deepcopy(payload)
+        # 5 lần ghi x 2 kèo/lần = 10 dòng, không hơn.
+        self.assertEqual(
+            len(PredictionStorage(db_path=self.db).get_pick_history("m1")),
+            10)
+
     def test_no_storage_configured_stays_memory_only(self):
         pipe = MusePredictionPipeline(max_picks=2)
         res = pipe.run_match("m1", copy.deepcopy(BASE_CTX),

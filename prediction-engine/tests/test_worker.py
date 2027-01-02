@@ -1,11 +1,19 @@
-"""Test src/worker.py: mốc T-6h/T-40m/HT, chống trùng, retry, dry-run."""
+"""Test src/worker.py: mốc T-6h/T-40m/HT/FINISHED, web_match_id là ID
+chuẩn mọi đường (due/build/run/state/snapshot), chống trùng, retry,
+dry-run, định tuyến POST evaluate vs finished."""
+import json
 import os
 import sys
+import tempfile
 import unittest
+from unittest import mock
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
-from src.worker import build_payload, due_triggers, parse_kickoff, run_once
+from src import worker
+from src.worker import (build_payload, due_triggers, load_state,
+                        parse_kickoff, post_finished, post_payload,
+                        run_once, save_state)
 
 KICKOFF = parse_kickoff("2027-01-02T20:00:00+07:00")
 
@@ -110,6 +118,238 @@ class TestWorker(unittest.TestCase):
         payload = build_payload(m, "HALF_TIME")
         self.assertEqual(payload["odds_data"], [{"market_group": "OU"}])
         self.assertEqual(payload["match_data"]["minute"], 45)
+        self.assertEqual(payload["trigger"], "HALF_TIME")
+        self.assertEqual(payload["endpoint"], "/api/predictions/evaluate")
+        self.assertNotIn("match", payload)
+        self.assertNotIn("web_match_id", payload)
+
+
+class TestWebMatchId(unittest.TestCase):
+    """web_match_id thắng match_id/id nội bộ ở due/build/run/state."""
+
+    def web_match(self, **kw):
+        return match(match_id="internal-1", web_match_id="web-9", **kw)
+
+    def test_web_id_wins_payload_log_and_state(self):
+        fired, poster = {}, FakePoster()
+        log = run_once([self.web_match()], KICKOFF - 6 * 3600, fired, poster)
+        self.assertEqual(log[0]["action"], "fired")
+        self.assertEqual(log[0]["match_id"], "web-9")
+        self.assertEqual(log[0]["web_match_id"], "web-9")
+        payload = poster.calls[0]
+        self.assertEqual(payload["match_id"], "web-9")
+        self.assertEqual(payload["web_match_id"], "web-9")
+        self.assertEqual(payload["match_data"]["web_match_id"], "web-9")
+        self.assertEqual(list(fired), ["web-9:EARLY"])
+        self.assertEqual(fired["web-9:EARLY"]["web_match_id"], "web-9")
+        # Vòng sau không bắn trùng theo ID chuẩn.
+        log2 = run_once([self.web_match()], KICKOFF - 5 * 3600, fired, poster)
+        self.assertEqual(log2, [])
+        self.assertEqual(len(poster.calls), 1)
+
+    def test_due_checks_state_by_web_id_not_internal(self):
+        m = self.web_match()
+        # State cũ khóa theo ID nội bộ không chặn mốc theo ID chuẩn:
+        # dự đoán cũ nằm dưới ID web không đọc được, phải bắn lại đúng ID.
+        items = due_triggers(m, KICKOFF - 5 * 3600, {"internal-1:EARLY": {}})
+        self.assertEqual([i["trigger"] for i in items], ["EARLY"])
+        items = due_triggers(m, KICKOFF - 5 * 3600, {"web-9:EARLY": {}})
+        self.assertEqual(items, [])
+
+    def test_web_id_only_and_inside_match_data(self):
+        only_web = match(web_match_id="web-only")
+        del only_web["match_id"]
+        fired, poster = {}, FakePoster()
+        log = run_once([only_web], KICKOFF - 6 * 3600, fired, poster)
+        self.assertEqual(log[0]["action"], "fired")
+        self.assertEqual(poster.calls[0]["match_id"], "web-only")
+        self.assertIn("web-only:EARLY", fired)
+
+        in_md = match(match_data={"home": {}, "away": {},
+                                  "web_match_id": "web-md"})
+        payload = build_payload(in_md, "EARLY")
+        self.assertEqual(payload["match_id"], "web-md")
+        self.assertEqual(payload["web_match_id"], "web-md")
+
+    def test_numeric_web_id_canonicalized_to_str(self):
+        fired, poster = {}, FakePoster()
+        run_once([match(web_match_id=12345)], KICKOFF - 6 * 3600,
+                 fired, poster)
+        self.assertEqual(poster.calls[0]["match_id"], "12345")
+        self.assertIn("12345:EARLY", fired)
+
+    def test_state_file_roundtrip_keeps_web_key(self):
+        fired, poster = {}, FakePoster()
+        run_once([self.web_match(status="FT")], KICKOFF + 2 * 3600,
+                 fired, poster)
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "state.json")
+            save_state(path, fired)
+            loaded = load_state(path)
+        self.assertIn("web-9:FINISHED", loaded)
+        poster2 = FakePoster()
+        log = run_once([self.web_match(status="FT")], KICKOFF + 3 * 3600,
+                       loaded, poster2)
+        self.assertEqual(log, [])
+        self.assertEqual(poster2.calls, [])
+
+    def test_snapshot_uses_web_id(self):
+        snapshot = {"matches": [
+            {"match_id": "internal-1", "web_match_id": "web-9",
+             "home": "A", "away": "B", "kickoff": KICKOFF,
+             "candidates": []}]}
+        payload = worker.run_snapshot_once(snapshot, now=KICKOFF - 7 * 3600)
+        result = payload["results"][0]
+        self.assertEqual(result["match_id"], "web-9")
+        self.assertEqual(result["web_match_id"], "web-9")
+        self.assertTrue(result["in_ledger"])
+
+
+class TestFinishedTrigger(unittest.TestCase):
+    def finished_match(self, **kw):
+        base = {"status": "FT", "minute": 90,
+                "match_data": {"home": {}, "away": {},
+                               "score": {"home": 2, "away": 1}}}
+        base.update(kw)
+        return match(**base)
+
+    def test_finished_fires_once_with_match_in_payload(self):
+        m = self.finished_match(web_match_id="web-9")
+        fired = {"web-9:EARLY": {}, "web-9:LINEUP_CONFIRMED": {},
+                 "web-9:HALF_TIME": {}}
+        poster = FakePoster()
+        log = run_once([m], KICKOFF + 2 * 3600, fired, poster)
+        self.assertEqual([(e["trigger"], e["action"]) for e in log],
+                         [("FINISHED", "fired")])
+        self.assertEqual(log[0]["match_id"], "web-9")
+        payload = poster.calls[0]
+        self.assertEqual(payload["match_id"], "web-9")
+        self.assertEqual(payload["web_match_id"], "web-9")
+        self.assertEqual(payload["trigger"], "FINISHED")
+        self.assertEqual(payload["endpoint"], "/api/predictions/finished")
+        self.assertEqual(payload["match"], m)
+        self.assertEqual(payload["match"]["match_data"]["score"],
+                         {"home": 2, "away": 1})
+        self.assertEqual(payload["match_data"]["status"], "FT")
+        self.assertIn("web-9:FINISHED", fired)
+        # Payload là bản sao: sửa payload không đụng trận gốc.
+        payload["match"]["status"] = "NS"
+        self.assertEqual(m["status"], "FT")
+        # Đúng 1 lần/trận: vòng sau im lặng.
+        log2 = run_once([m], KICKOFF + 5 * 3600, fired, poster)
+        self.assertEqual(log2, [])
+        self.assertEqual(len(poster.calls), 1)
+
+    def test_finished_statuses_all_due(self):
+        for status in ("FT", "AET", "PEN", "FINISHED"):
+            with self.subTest(status=status):
+                items = due_triggers(self.finished_match(status=status),
+                                     KICKOFF + 3 * 3600, {})
+                self.assertEqual([(i["trigger"], i["due"]) for i in items],
+                                 [("FINISHED", True)])
+                payload = build_payload(self.finished_match(status=status),
+                                        "FINISHED")
+                self.assertEqual(payload["match_data"]["status"], status)
+
+    def test_finished_suppresses_earlier_triggers(self):
+        # Trận nhảy thẳng tới FT trong cửa sổ HT: chỉ chốt sổ, không
+        # bắn bù EARLY/LINEUP/HALF_TIME.
+        fired, poster = {}, FakePoster()
+        log = run_once([self.finished_match()], KICKOFF + 55 * 60,
+                       fired, poster)
+        self.assertEqual([e["trigger"] for e in log], ["FINISHED"])
+        self.assertEqual(len(poster.calls), 1)
+        self.assertEqual(list(fired), ["m1:FINISHED"])
+
+    def test_finished_without_kickoff_still_fires(self):
+        m = self.finished_match(web_match_id="web-9")
+        del m["kickoff"]
+        fired, poster = {}, FakePoster()
+        log = run_once([m], KICKOFF + 2 * 3600, fired, poster)
+        self.assertEqual(log[0]["action"], "fired")
+        self.assertIn("web-9:FINISHED", fired)
+
+    def test_finished_failed_post_retries_next_scan(self):
+        fired, poster = {}, FakePoster(statuses=(500, 500, 500))
+        log = run_once([self.finished_match()], KICKOFF + 2 * 3600,
+                       fired, poster, sleep=lambda s: None)
+        self.assertEqual(log[0]["action"], "failed_will_retry_next_scan")
+        self.assertNotIn("m1:FINISHED", fired)
+        poster2 = FakePoster()
+        log2 = run_once([self.finished_match()], KICKOFF + 2 * 3600 + 60,
+                        fired, poster2)
+        self.assertEqual(log2[0]["action"], "fired")
+        self.assertIn("m1:FINISHED", fired)
+
+    def test_finished_dry_run_no_post_no_mark(self):
+        fired, poster = {}, FakePoster()
+        log = run_once([self.finished_match()], KICKOFF + 2 * 3600,
+                       fired, poster, dry_run=True)
+        self.assertEqual([(e["trigger"], e["action"]) for e in log],
+                         [("FINISHED", "dry_run")])
+        self.assertEqual(poster.calls, [])
+        self.assertEqual(fired, {})
+
+    def test_no_id_at_all_skips_even_when_finished(self):
+        m = self.finished_match()
+        del m["match_id"]
+        items = due_triggers(m, KICKOFF + 2 * 3600, {})
+        self.assertEqual([(i["trigger"], i["due"]) for i in items],
+                         [(None, False)])
+
+
+class _FakeResponse:
+    status = 200
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *exc):
+        return False
+
+    def read(self):
+        return b'{"ok": true}'
+
+
+class TestPostRouting(unittest.TestCase):
+    def capture(self, fn, payload):
+        seen = {}
+
+        def fake_urlopen(req, timeout=None):
+            seen["url"] = req.full_url
+            seen["body"] = json.loads(req.data.decode("utf-8"))
+            return _FakeResponse()
+
+        with mock.patch.object(worker.urllib.request, "urlopen",
+                               fake_urlopen):
+            status, _ = fn("http://api.test:8000/", payload)
+        self.assertEqual(status, 200)
+        return seen
+
+    def test_post_payload_routes_finished_to_finished_endpoint(self):
+        m = match(status="FT", web_match_id="web-9",
+                  match_data={"home": {}, "away": {}})
+        payload = build_payload(m, "FINISHED")
+        seen = self.capture(post_payload, payload)
+        self.assertEqual(seen["url"],
+                         "http://api.test:8000/api/predictions/finished")
+        self.assertEqual(seen["body"]["match"]["web_match_id"], "web-9")
+        self.assertEqual(seen["body"]["match_id"], "web-9")
+        self.assertEqual(seen["body"]["web_match_id"], "web-9")
+        # Khóa định tuyến nội bộ không gửi lên API.
+        self.assertNotIn("trigger", seen["body"])
+        self.assertNotIn("endpoint", seen["body"])
+
+    def test_post_payload_routes_evaluate_and_post_finished(self):
+        seen = self.capture(post_payload, build_payload(match(), "EARLY"))
+        self.assertEqual(seen["url"],
+                         "http://api.test:8000/api/predictions/evaluate")
+        # Thiếu endpoint nhưng trigger FINISHED vẫn tới /finished.
+        seen = self.capture(post_payload, {"trigger": "FINISHED",
+                                           "match_id": "m1", "match": {}})
+        self.assertTrue(seen["url"].endswith("/api/predictions/finished"))
+        seen = self.capture(post_finished, {"match_id": "m1", "match": {}})
+        self.assertTrue(seen["url"].endswith("/api/predictions/finished"))
 
 
 if __name__ == "__main__":

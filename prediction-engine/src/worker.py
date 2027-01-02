@@ -1,14 +1,23 @@
 """Worker quét lịch thi đấu, gọi POST /api/predictions/evaluate đúng mốc.
 
 Bản Sếp yêu cầu 23:06 01/01/2027: tự động quét lịch và gọi evaluate ở
-T-6h (EARLY), T-40m (LINEUP_CONFIRMED) và HT (HALF_TIME).
+T-6h (EARLY), T-40m (LINEUP_CONFIRMED) và HT (HALF_TIME); trận kết thúc
+(FT/AET/PEN/FINISHED) bắn thêm mốc FINISHED đúng 1 lần/trận tới
+POST /api/predictions/finished để chốt sổ.
 
 Nguồn lịch (crawler của Museflix ghi ra, worker chỉ đọc — không tự bịa
 trận): file JSON ``--fixtures`` hoặc URL JSON ``--fixtures-url``. Mỗi trận:
 
-    {"match_id": "...", "kickoff": "2027-01-02T20:00:00+07:00" (hoặc ms),
+    {"web_match_id": "...", "match_id": "...",
+     "kickoff": "2027-01-02T20:00:00+07:00" (hoặc ms),
      "status": "NS|LIVE|HT|FT", "minute": 0, "has_lineup": false,
      "match_data": {...raw cho adapter...}, "odds_data": [...]}
+
+ID chuẩn của trận là ``web_match_id`` (ID web Museflix dùng để đọc
+GET /api/predictions/{id}) khi nguồn có cấp — ở cấp trận hoặc trong
+``match_data``; thiếu mới rơi về ``match_id``/``id``. Mọi đường (xét mốc,
+payload, log, khóa state chống bắn trùng, snapshot) đều dùng ID chuẩn
+này, không trộn ID nội bộ của nguồn vào.
 
 ``match_data``/``odds_data`` thiếu thì worker gửi phần trận còn lại làm
 match_data (adapter tự ghi thiếu dữ kiện, không bịa). File có thể là list
@@ -24,7 +33,12 @@ Luật mốc:
 - HALF_TIME: nguồn báo status HT/half_time là bắn ngay; nguồn không có
   status live thì ước lượng kickoff+50m (ghi rõ estimated trong log).
   Quá kickoff+80m chưa bắn thì bỏ mốc HT (đã sang H2 sâu).
-- Mỗi (match_id, mốc) bắn đúng 1 lần thành công: state file bền vững qua
+- FINISHED: nguồn báo FT/AET/PEN/FINISHED là bắn 1 lần/trận tới
+  /api/predictions/finished, payload kèm nguyên ``match`` gốc (tỉ số/
+  status thật của nguồn) để API chốt sổ; không cần kickoff, không hạn
+  chót (chốt muộn vẫn đúng), và trận đã kết thúc không bắn bù
+  EARLY/LINEUP/HALF_TIME nữa.
+- Mỗi (ID chuẩn, mốc) bắn đúng 1 lần thành công: state file bền vững qua
   restart; POST lỗi không đánh dấu đã bắn, vòng sau thử lại (retry trong
   vòng có backoff). --dry-run chỉ in việc sẽ bắn, không POST/không ghi state.
 
@@ -32,6 +46,12 @@ Chạy:
     uvicorn src.api:app --host 0.0.0.0 --port 8000        # terminal 1
     python3 -m src.worker --fixtures data/fixtures.json   # terminal 2, lặp
     python3 -m src.worker --fixtures data/fixtures.json --once --dry-run
+    python3 -m src.worker --snapshot snapshot.json [--now ISO] [--out out.json]
+        [--snapshot-state state.json] [--shadow-log shadow.jsonl]
+
+Worker duy nhất của hệ (worker.py gốc đã gộp vào đây 23:12 01/01/2027
+và xóa): fixtures mode gọi evaluate, snapshot mode rank candidate có
+sẵn qua PredictionService. Đừng tạo lại worker thứ hai ở gốc repo.
 
 API base: --api-base hoặc env MUSE_PREDICTION_API
 (mặc định http://127.0.0.1:8000). Stdlib only.
@@ -54,7 +74,10 @@ LINEUP_LEAD_SEC = 40 * 60
 LINEUP_WAIT_UNTIL_LEAD_SEC = 10 * 60   # chờ XI tới T-10m rồi bắn nguyên trạng
 HT_ESTIMATE_AFTER_SEC = 50 * 60        # không có status: ước lượng HT
 HT_DEADLINE_AFTER_SEC = 80 * 60        # quá mốc này bỏ HT
-TRIGGERS = ("EARLY", "LINEUP_CONFIRMED", "HALF_TIME")
+FINISHED_STATUSES = ("FT", "AET", "PEN", "FINISHED")
+TRIGGERS = ("EARLY", "LINEUP_CONFIRMED", "HALF_TIME", "FINISHED")
+EVALUATE_PATH = "/api/predictions/evaluate"
+FINISHED_PATH = "/api/predictions/finished"
 
 
 def parse_kickoff(value: Any) -> Optional[float]:
@@ -111,6 +134,36 @@ def _has_lineup(match: Dict[str, Any]) -> Optional[bool]:
     return None
 
 
+def _web_match_id(match: Dict[str, Any]) -> Optional[str]:
+    """web_match_id của nguồn (cấp trận hoặc trong match_data), dạng str."""
+    md = match.get("match_data")
+    for src in (match, md if isinstance(md, dict) else {}):
+        value = src.get("web_match_id")
+        if value is not None and str(value) != "":
+            return str(value)
+    return None
+
+
+def _match_id(match: Dict[str, Any]) -> Optional[str]:
+    """ID chuẩn của trận: web_match_id thắng match_id/id nội bộ.
+
+    Web Museflix đọc dự đoán theo web_match_id nên payload/state/log
+    phải khóa theo ID này; chỉ khi nguồn không cấp web_match_id mới
+    dùng match_id/id như cũ. Luôn trả str để khóa state và payload
+    khớp nhau kể cả khi nguồn cấp ID dạng số.
+    """
+    web = _web_match_id(match)
+    if web is not None:
+        return web
+    md = match.get("match_data")
+    for src in (match, md if isinstance(md, dict) else {}):
+        for key in ("match_id", "id"):
+            value = src.get(key)
+            if value is not None and str(value) != "":
+                return str(value)
+    return None
+
+
 def due_triggers(match: Dict[str, Any], now_ts: float,
                  fired: Dict[str, Any]) -> List[Dict[str, Any]]:
     """Các mốc đến hạn chưa bắn cho 1 trận tại now_ts.
@@ -118,28 +171,34 @@ def due_triggers(match: Dict[str, Any], now_ts: float,
     Trả list {trigger, reason, estimated?}; mốc đang chờ XI nằm ở
     reason="waiting_lineup" với due=False để log rõ, không bắn.
     """
-    match_id = match.get("match_id") or match.get("id")
-    # Hỗ trợ cả match_id và web_match_id
-    match_id = match.get("match_id") or match.get("web_match_id") or match.get("id")
-    # Tự động lấy kickoff nếu thiếu (giả sử có thể fetch từ match_data)
-    kickoff_raw = match.get("kickoff") or match.get("kickoffMs") or match.get("kickoff_ms") or match.get("date")
-    if not kickoff_raw:
-        md = match.get("match_data") or {}
-        kickoff_raw = md.get("kickoff")
-
-    kickoff_ts = parse_kickoff(kickoff_raw)
-    if not match_id or kickoff_ts is None:
+    match_id = _match_id(match)
+    kickoff_ts = parse_kickoff(
+        match.get("kickoff") or match.get("kickoffMs")
+        or match.get("kickoff_ms") or match.get("date"))
+    if not match_id:
         return [{"trigger": None, "due": False,
-                 "reason": "thiếu match_id/kickoff, bỏ qua"}]
+                 "reason": "thiếu web_match_id/match_id, bỏ qua"}]
     status = _status(match)
-    finished = status in ("FT", "AET", "PEN", "FINISHED")
+    finished = status in FINISHED_STATUSES
     out: List[Dict[str, Any]] = []
 
     def already(trigger: str) -> bool:
         return f"{match_id}:{trigger}" in fired
 
+    # FINISHED — status kết thúc từ nguồn là chốt sổ đúng 1 lần/trận.
+    # Không cần kickoff và không hạn chót; trận đã xong không bắn bù
+    # các mốc trước trận/HT nữa.
+    if finished:
+        if not already("FINISHED"):
+            out.append({"trigger": "FINISHED", "due": True,
+                        "reason": f"status {status} từ nguồn, chốt sổ 1 lần"})
+        return out
+    if kickoff_ts is None:
+        return [{"trigger": None, "due": False,
+                 "reason": "thiếu kickoff, bỏ qua"}]
+
     # EARLY — T-6h, bắn bù trước bóng lăn, không hồi tố sau kickoff.
-    if not already("EARLY") and not finished:
+    if not already("EARLY"):
         if kickoff_ts - EARLY_LEAD_SEC <= now_ts < kickoff_ts:
             late = now_ts - (kickoff_ts - EARLY_LEAD_SEC)
             out.append({"trigger": "EARLY", "due": True,
@@ -147,7 +206,7 @@ def due_triggers(match: Dict[str, Any], now_ts: float,
                         else f"bắn bù EARLY (muộn {int(late // 60)}m, chưa bóng lăn)"})
 
     # LINEUP_CONFIRMED — T-40m, chờ XI thật tới T-10m.
-    if not already("LINEUP_CONFIRMED") and not finished:
+    if not already("LINEUP_CONFIRMED"):
         if kickoff_ts - LINEUP_LEAD_SEC <= now_ts < kickoff_ts:
             lineup = _has_lineup(match)
             if lineup is False and now_ts < kickoff_ts - LINEUP_WAIT_UNTIL_LEAD_SEC:
@@ -159,7 +218,7 @@ def due_triggers(match: Dict[str, Any], now_ts: float,
                             else "T-40m, nguồn chưa ghi XI (bắn nguyên trạng)"})
 
     # HALF_TIME — status HT thật, hoặc ước lượng kickoff+50m khi thiếu status.
-    if not already("HALF_TIME") and not finished:
+    if not already("HALF_TIME"):
         md = match.get("match_data") or {}
         is_ht = status in ("HT", "HALF_TIME") or bool(
             match.get("half_time") or md.get("half_time") or md.get("is_halftime"))
@@ -174,16 +233,27 @@ def due_triggers(match: Dict[str, Any], now_ts: float,
 
 
 def build_payload(match: Dict[str, Any], trigger: str) -> Dict[str, Any]:
-    """Payload POST evaluate; gắn status/minute/has_lineup đúng mốc vào
-    match_data để adapter nhận diện pha, không sửa dữ kiện gốc khác."""
-    match_id = match.get("match_id") or match.get("id")
+    """Payload POST cho 1 mốc; gắn status/minute/has_lineup đúng mốc vào
+    match_data để adapter nhận diện pha, không sửa dữ kiện gốc khác.
+
+    ``match_id`` trong payload là ID chuẩn (web_match_id nếu nguồn có);
+    ``web_match_id`` chỉ xuất hiện khi nguồn thật sự cấp. Payload mang
+    ``trigger`` + ``endpoint`` để poster định tuyến: EARLY/LINEUP/HT tới
+    /api/predictions/evaluate, FINISHED tới /api/predictions/finished
+    kèm nguyên ``match`` gốc cho API chốt sổ theo tỉ số thật.
+    """
+    match_id = _match_id(match)
+    web_match_id = _web_match_id(match)
     raw_md = match.get("match_data")
     if isinstance(raw_md, dict):
         match_data = copy.deepcopy(raw_md)
     else:
         match_data = {k: copy.deepcopy(v) for k, v in match.items()
-                      if k not in ("match_id", "id", "kickoff", "kickoffMs",
-                                   "kickoff_ms", "odds_data")}
+                      if k not in ("web_match_id", "match_id", "id",
+                                   "kickoff", "kickoffMs", "kickoff_ms",
+                                   "odds_data")}
+    if web_match_id is not None:
+        match_data.setdefault("web_match_id", web_match_id)
     if trigger == "EARLY":
         match_data.setdefault("status", "NS")
         match_data.setdefault("minute", 0)
@@ -197,14 +267,33 @@ def build_payload(match: Dict[str, Any], trigger: str) -> Dict[str, Any]:
         match_data["status"] = "HT"
         match_data.setdefault("minute", 45)
         match_data["is_halftime"] = True
-    return {"match_id": str(match_id), "match_data": match_data,
-            "odds_data": copy.deepcopy(match.get("odds_data"))}
+    elif trigger == "FINISHED":
+        status = _status(match)
+        match_data["status"] = status if status in FINISHED_STATUSES else "FT"
+        match_data.setdefault("minute", 90)
+        match_data["is_finished"] = True
+    payload: Dict[str, Any] = {
+        "match_id": match_id,
+        "trigger": trigger,
+        "endpoint": FINISHED_PATH if trigger == "FINISHED" else EVALUATE_PATH,
+        "match_data": match_data,
+        "odds_data": copy.deepcopy(match.get("odds_data")),
+    }
+    if web_match_id is not None:
+        payload["web_match_id"] = web_match_id
+    if trigger == "FINISHED":
+        payload["match"] = copy.deepcopy(match)
+    return payload
 
 
-def post_evaluate(api_base: str, payload: Dict[str, Any],
-                  timeout: float = 20.0) -> Tuple[int, Dict[str, Any]]:
-    url = api_base.rstrip("/") + "/api/predictions/evaluate"
-    body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+def _post_json(api_base: str, path: str, payload: Dict[str, Any],
+               timeout: float = 20.0) -> Tuple[int, Dict[str, Any]]:
+    url = api_base.rstrip("/") + path
+    # trigger/endpoint là khóa định tuyến nội bộ của poster, không gửi
+    # lên API (tránh vỡ schema request phía API).
+    wire = {k: v for k, v in payload.items()
+            if k not in ("trigger", "endpoint")}
+    body = json.dumps(wire, ensure_ascii=False).encode("utf-8")
     req = urllib.request.Request(
         url, data=body, method="POST",
         headers={"Content-Type": "application/json", "Accept": "application/json"})
@@ -217,6 +306,30 @@ def post_evaluate(api_base: str, payload: Dict[str, Any],
         except Exception:
             detail = {}
         return exc.code, detail
+
+
+def post_evaluate(api_base: str, payload: Dict[str, Any],
+                  timeout: float = 20.0) -> Tuple[int, Dict[str, Any]]:
+    return _post_json(api_base, EVALUATE_PATH, payload, timeout=timeout)
+
+
+def post_finished(api_base: str, payload: Dict[str, Any],
+                  timeout: float = 20.0) -> Tuple[int, Dict[str, Any]]:
+    return _post_json(api_base, FINISHED_PATH, payload, timeout=timeout)
+
+
+def post_payload(api_base: str, payload: Dict[str, Any],
+                 timeout: float = 20.0) -> Tuple[int, Dict[str, Any]]:
+    """Poster mặc định của fixtures mode: định tuyến theo payload.
+
+    Chỉ hai endpoint đã biết; payload lạ/thiếu endpoint rơi về evaluate
+    như hành vi cũ, riêng trigger FINISHED luôn tới /finished.
+    """
+    path = payload.get("endpoint")
+    if path not in (EVALUATE_PATH, FINISHED_PATH):
+        path = (FINISHED_PATH if payload.get("trigger") == "FINISHED"
+                else EVALUATE_PATH)
+    return _post_json(api_base, path, payload, timeout=timeout)
 
 
 def load_state(path: Optional[str]) -> Dict[str, Any]:
@@ -243,13 +356,21 @@ def run_once(fixtures: List[Dict[str, Any]], now_ts: float,
              poster: Callable[[Dict[str, Any]], Tuple[int, Dict[str, Any]]],
              dry_run: bool = False, retries: int = 2,
              sleep: Callable[[float], None] = time.sleep) -> List[Dict[str, Any]]:
-    """Một vòng quét: bắn mọi mốc đến hạn, ghi fired khi POST thành công."""
+    """Một vòng quét: bắn mọi mốc đến hạn, ghi fired khi POST thành công.
+
+    Log và khóa state đều theo ID chuẩn (web_match_id nếu có) để khớp
+    due_triggers/build_payload; FINISHED đi qua cùng poster, payload tự
+    mang endpoint /api/predictions/finished + nguyên ``match`` gốc.
+    """
     log: List[Dict[str, Any]] = []
     for match in fixtures:
-        match_id = match.get("match_id") or match.get("id")
+        match_id = _match_id(match)
+        web_match_id = _web_match_id(match)
         for item in due_triggers(match, now_ts, fired):
             entry = {"match_id": match_id, "trigger": item["trigger"],
                      "reason": item["reason"]}
+            if web_match_id is not None:
+                entry["web_match_id"] = web_match_id
             if not item["due"]:
                 entry["action"] = "wait" if item["trigger"] else "skip"
                 log.append(entry)
@@ -271,15 +392,24 @@ def run_once(fixtures: List[Dict[str, Any]], now_ts: float,
                     sleep(2.0 * (attempt + 1))
             entry["http_status"] = status
             if 200 <= status < 300:
-                fired[f"{match_id}:{item['trigger']}"] = {
+                record = {
+                    "match_id": match_id,
+                    "trigger": item["trigger"],
                     "fired_at": datetime.fromtimestamp(
                         now_ts, tz=timezone.utc).isoformat(),
                     "reason": item["reason"],
                     "estimated": bool(item.get("estimated")),
                     "top_picks": len(resp.get("top_picks") or []),
                 }
+                if web_match_id is not None:
+                    record["web_match_id"] = web_match_id
+                fired[f"{match_id}:{item['trigger']}"] = record
                 entry["action"] = "fired"
                 entry["top_picks"] = len(resp.get("top_picks") or [])
+                if "settled" in resp:
+                    settled = resp["settled"]
+                    entry["settled"] = (settled if isinstance(settled, int)
+                                         else len(settled or []))
             else:
                 entry["action"] = "failed_will_retry_next_scan"
                 entry["error"] = resp.get("error") or resp.get("detail") or resp
@@ -287,10 +417,167 @@ def run_once(fixtures: List[Dict[str, Any]], now_ts: float,
     return log
 
 
+
+# ==============================================================================
+# SNAPSHOT MODE (gộp từ worker.py gốc lane C, xóa bản thừa 23:12 01/01/2027)
+# Worker duy nhất là file này. Hai chế độ, một entry point:
+# - fixtures mode (mặc định): quét lịch -> POST /api/predictions/evaluate.
+# - snapshot mode (--snapshot): một vòng trên snapshot candidate có sẵn
+#   (candidates/candidates_by_phase) qua PredictionService + StateManager:
+#   luật vào sổ (trận đã đá lúc capture đầu bị bỏ), advance 4 pha, SWR giữ
+#   kèo khi odds khóa, shadow log calibration. Không POST evaluate.
+# ==============================================================================
+
+def _snapshot_deps():
+    """Import lười: fixtures mode giữ stdlib-only, không kéo ranker/service."""
+    from .core.ranker import append_shadow_log
+    from .core.state_manager import (
+        PHASES, StateManager, EARLY_LEAD_SEC, LINEUP_LEAD_SEC, to_ts)
+    from .service import PredictionService, TITLE, SCORE_NOTE
+    return (append_shadow_log, PHASES, StateManager, EARLY_LEAD_SEC,
+            LINEUP_LEAD_SEC, to_ts, PredictionService, TITLE, SCORE_NOTE)
+
+
+def due_snapshot_actions(state, now_ts):
+    """Việc đến hạn cho 1 trận tại thời điểm now (theo lịch kích hoạt)."""
+    (_, PHASES, _, EARLY_LEAD_SEC, LINEUP_LEAD_SEC, _, _, _, _) = \
+        _snapshot_deps()
+    actions = []
+    schedule = [
+        ("EARLY", state.kickoff_ts - EARLY_LEAD_SEC, "T-6h"),
+        ("LINEUP_CONFIRMED", state.kickoff_ts - LINEUP_LEAD_SEC,
+         "T-40m (chờ XI chính thức)"),
+        ("IN_PLAY", state.kickoff_ts, "kickoff"),
+        ("HALF_TIME", state.kickoff_ts + 50 * 60, "HT dự kiến (+50m)"),
+    ]
+    current_idx = PHASES.index(state.phase)
+    for phase, at_ts, trigger in schedule:
+        if PHASES.index(phase) >= current_idx and now_ts >= at_ts:
+            actions.append({"phase": phase, "trigger": trigger,
+                            "due_since_sec": int(now_ts - at_ts)})
+    return actions
+
+
+
+def run_snapshot_once(snapshot, now=None, service=None, shadow_log_path=None):
+    """Một vòng worker trên snapshot dict. Trả payload khung hiển thị."""
+    (append_shadow_log, _, _, _, _, to_ts, PredictionService,
+     TITLE, SCORE_NOTE) = _snapshot_deps()
+    snapshot = snapshot or {}
+    now_value = now if now is not None else snapshot.get("now")
+    now_ts = to_ts(now_value) if now_value is not None else time.time()
+    service = service or PredictionService(config=snapshot.get("config"))
+    results = []
+
+    for match in snapshot.get("matches") or []:
+        # Cùng luật ID chuẩn với fixtures mode: web_match_id thắng.
+        match_id = _match_id(match)
+        web_match_id = _web_match_id(match)
+        if not match_id or not match.get("kickoff"):
+            results.append({"match_id": match_id,
+                            "error": "Thiếu web_match_id/match_id/kickoff, "
+                                     "bỏ qua."})
+            continue
+        # Capture đầu quyết định vào sổ hay bỏ (trận mới đá bỏ khỏi sổ).
+        state = service.state.register_match(
+            match_id, match["kickoff"], now=now_ts,
+            home=match.get("home", ""), away=match.get("away", ""))
+        if not state.in_ledger:
+            results.append({"match_id": match_id, "in_ledger": False,
+                            "excluded_reason": state.excluded_reason})
+            continue
+
+        actions = due_snapshot_actions(state, now_ts)
+        service.state.advance(
+            match_id, now=now_ts,
+            lineup_confirmed=bool(match.get("lineup_confirmed")),
+            half_time=bool(match.get("half_time")),
+            match_minute=match.get("match_minute"))
+
+        phase = state.phase
+        by_phase = match.get("candidates_by_phase") or {}
+        candidates = by_phase.get(phase)
+        if candidates is None:
+            candidates = match.get("candidates") or []
+        active = service.state.is_active(state, now_ts)
+        entry = {"match_id": match_id, "phase": phase, "active": active,
+                 "due_actions": actions, "in_ledger": True}
+        if web_match_id is not None:
+            entry["web_match_id"] = web_match_id
+        if active and candidates:
+            context = dict(match.get("context") or {})
+            context["match_id"] = match_id
+            if web_match_id is not None:
+                context.setdefault("web_match_id", web_match_id)
+            context.setdefault("phase", phase)
+            status, payload = service.rank_match(match_id, {
+                "candidates": candidates, "context": context, "phase": phase,
+                "now": now_ts,
+                "lineup_confirmed": bool(match.get("lineup_confirmed")),
+                "half_time": bool(match.get("half_time")),
+                "match_minute": match.get("match_minute"),
+                "odds_locked": bool(match.get("odds_locked")),
+                "stale_sec": match.get("stale_sec"),
+            })
+            entry.update({
+                "status": status,
+                "pick": payload.get("pick"),
+                "confidence_label": payload.get("confidence_label"),
+                "score": payload.get("score"),
+                "kept_stale": payload.get("kept_stale"),
+                "revalidate_pending": payload.get("revalidate_pending"),
+                "trace": payload.get("trace"),
+                "display": payload.get("display"),
+            })
+            if shadow_log_path and payload.get("shadow_log"):
+                append_shadow_log(shadow_log_path, payload["shadow_log"])
+                entry["shadow_logged"] = len(payload["shadow_log"])
+        elif not active:
+            entry["note"] = "Chưa tới T-6h, EARLY chưa kích hoạt."
+        else:
+            # Không candidate mới: SWR giữ kèo cũ nếu có, không trống kèo.
+            entry["note"] = "Snapshot không có candidate pha này; giữ kèo cũ nếu có (SWR)."
+            entry["display"] = service.state.get_display(match_id, now=now_ts)
+        results.append(entry)
+
+    return {"title": TITLE, "score_note": SCORE_NOTE, "now_ts": now_ts,
+            "results": results,
+            "frame": service.frame(now=now_ts),
+            "_service": service}
+
+
+
+def _run_snapshot_cli(args) -> int:
+    """CLI snapshot mode: --snapshot file [--now --out --snapshot-state
+    --shadow-log]. State là StateManager JSON (khác --state chống bắn
+    trùng của fixtures mode)."""
+    (_, _, StateManager, _, _, _, PredictionService, _, _) = \
+        _snapshot_deps()
+    with open(args.snapshot, encoding="utf-8") as fh:
+        snapshot = json.load(fh)
+    service = PredictionService(config=snapshot.get("config"))
+    if args.snapshot_state and os.path.exists(args.snapshot_state):
+        with open(args.snapshot_state, encoding="utf-8") as fh:
+            service.state = StateManager.from_dict(json.load(fh))
+    payload = run_snapshot_once(snapshot, now=args.now, service=service,
+                                shadow_log_path=args.shadow_log)
+    payload.pop("_service", None)
+    if args.snapshot_state:
+        with open(args.snapshot_state, "w", encoding="utf-8") as fh:
+            json.dump(service.state.to_dict(), fh,
+                      ensure_ascii=False, indent=2)
+    text = json.dumps(payload, ensure_ascii=False, indent=2, default=str)
+    if args.out:
+        with open(args.out, "w", encoding="utf-8") as fh:
+            fh.write(text)
+    print(text)
+    return 0
+
+
 def main(argv: Optional[List[str]] = None) -> int:
     parser = argparse.ArgumentParser(
         description="Worker DỰ ĐOÁN CỦA MUSE: quét lịch, gọi evaluate "
-                    "T-6h / T-40m / HT")
+                    "T-6h / T-40m / HT và finished khi trận kết thúc")
     parser.add_argument("--fixtures", default=None, help="file JSON lịch thi đấu")
     parser.add_argument("--fixtures-url", default=None,
                         help="URL JSON lịch thi đấu (crawler Museflix)")
@@ -306,12 +593,25 @@ def main(argv: Optional[List[str]] = None) -> int:
                         help="chỉ in mốc sẽ bắn, không POST/không ghi state")
     parser.add_argument("--now", default=None,
                         help="ISO-8601/epoch để test mốc (mặc định giờ thật)")
+    parser.add_argument("--snapshot", default=None,
+                        help="snapshot mode: file snapshot JSON candidate, "
+                             "chạy 1 vòng qua PredictionService rồi thoát")
+    parser.add_argument("--out", default=None,
+                        help="snapshot mode: ghi payload ra file JSON")
+    parser.add_argument("--snapshot-state", default=None,
+                        help="snapshot mode: file StateManager JSON")
+    parser.add_argument("--shadow-log", default=None,
+                        help="snapshot mode: file JSONL shadow log")
     args = parser.parse_args(argv)
+    if args.snapshot:
+        return _run_snapshot_cli(args)
     if not args.fixtures and not args.fixtures_url:
-        parser.error("cần --fixtures hoặc --fixtures-url (nguồn lịch thật)")
+        parser.error("cần --fixtures/--fixtures-url (nguồn lịch thật) "
+                     "hoặc --snapshot")
 
     fired = load_state(args.state)
-    poster = lambda payload: post_evaluate(args.api_base, payload)  # noqa: E731
+    # post_payload định tuyến evaluate vs finished theo payload.
+    poster = lambda payload: post_payload(args.api_base, payload)  # noqa: E731
     while True:
         now_ts = parse_kickoff(args.now) if args.now else time.time()
         if now_ts is None:

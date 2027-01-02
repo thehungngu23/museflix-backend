@@ -14,9 +14,14 @@ src/collectors/        pre_match (lịch/Elo/xG/trọng tài/thời tiết),
 src/engines/           goals Dixon-Coles, corners Bivariate Poisson
                        (bản Sếp 22:58 01/01/2027, LightGBM hook tùy chọn),
                        cards Poisson + LightGBM hybrid — 3 Engine độc lập
-models/                cards_lgb_schema.json (+ cards_lgb_home/away.txt
-                       sau khi train); thiếu model thì cards chạy
-                       statistical Poisson và ghi rõ trong notes
+models/                {goals,corners,cards}_lgb_{home,away}.txt (6 file)
+                       + {goals,corners,cards}_lgb_schema.json (3 file),
+                       đã train thật; schema features khớp 100% (cả thứ
+                       tự) với *_LGB_FEATURES trong từng engine và
+                       feature_name trong file model (kiểm 23:12
+                       01/01/2027, test_lgb_models xanh, hybrid chạy
+                       thật khi season_n>=5); thiếu model/thư viện/mẫu
+                       thì engine chạy statistical và ghi rõ trong notes
 tools/train_cards_lgb.py
                        train LightGBM thẻ (Poisson nhà/khách) trên JSONL
                        lịch sử thật, validation theo thời gian, chỉ lưu
@@ -24,12 +29,20 @@ tools/train_cards_lgb.py
 requirements.txt       lightgbm>=4.5,<5
 src/core/devig.py      khử biên + Calibration alpha theo pha + shadow/Brier/ECE
 src/core/confidence_scorer.py
-                       BetCandidate, devig, Confidence Score, Top 1-2
-src/core/ranker.py     xếp hạng ~50 kèo, Conflict Filter, đa dạng
-                       thị trường/logic/Engine
+                       CHỈ chấm điểm: BetCandidate, devig_odds,
+                       calculate_confidence_score (không chọn kèo)
+src/core/ranker.py     CHỌN kèo duy nhất: rank_candidates Top 1-2
+                       (odd>=1.8 điểm cộng ưu tiên, không chặn cứng),
+                       xếp hạng ~50 kèo, Conflict Filter, đa dạng
+                       thị trường/logic/Engine; select_top_picks chỉ là
+                       wrapper tương thích, pipeline không gọi
 src/core/state_manager.py  EARLY -> LINEUP_CONFIRMED -> IN_PLAY -> HALF_TIME,
                        Stale-While-Revalidate giữ kèo khi khóa odds
-src/api/routes.py      endpoint khung DỰ ĐOÁN CỦA MUSE
+src/service.py         PredictionService khung slate/sổ/advance/rank
+                       (logic, không routing; gộp từ api/routes.py cũ)
+src/adapter.py         MARKET_MAP + normalize_selection/alias đội
+                       (Man Utd/Wolves/Nottm Forest/PSG...), đọc ctx
+                       dataclass/dict/lồng nhau; chuẩn hóa raw payload
 src/pipeline.py        collectors -> engines -> calibration -> ranker;
                        MusePredictionPipeline (bản Sếp 23:01 01/01/2027):
                        3 engine -> calibration alpha -> Top 1-2, SWR giữ
@@ -42,16 +55,18 @@ src/storage.py         PredictionStorage (bản Sếp 23:04 01/01/2027):
                        bật bằng storage_path="data/muse_predictions.db"
                        (+ redis_url) hoặc env MUSE_PREDICTIONS_DB/REDIS_URL;
                        không bật thì chỉ RAM, không ghi file lậu
-src/api.py             FastAPI: POST /api/predictions/evaluate,
+src/api.py             FastAPI routing DUY NHẤT (package src/api/
+                       routes.py + stdlib handler đã xóa 23:12
+                       01/01/2027; uvicorn src.api:app):
+                       POST /api/predictions/evaluate,
                        GET /api/predictions/{match_id},
                        GET /api/stats/winrate (tỷ lệ ăn thực tế từ
                        pick_history theo 🟢 TÍN CAO/🟡 CÂN NHẮC/
                        ⚪ THAM KHẢO; kèo chưa chấm win_rate=null),
                        POST /api/stats/settle (worker/sổ chấm ghi
                        WIN/HALF_WIN/PUSH/HALF_LOSE/LOSE/VOID sau trận)
-worker.py              T-6h EARLY, T-40m LINEUP_CONFIRMED, kickoff, HT
-                       (lane C, snapshot candidate)
-src/worker.py          Worker Sếp yêu cầu 23:06 01/01/2027: quét lịch
+src/worker.py          Worker DUY NHẤT (worker.py gốc đã gộp + xóa
+                       23:12 01/01/2027): fixtures mode quét lịch
                        (--fixtures file / --fixtures-url JSON của crawler)
                        mỗi 60s, gọi POST /api/predictions/evaluate đúng
                        T-6h EARLY / T-40m LINEUP_CONFIRMED (chờ XI thật
@@ -59,19 +74,32 @@ src/worker.py          Worker Sếp yêu cầu 23:06 01/01/2027: quét lịch
                        kickoff+50m ghi estimated); bắn bù trước bóng lăn,
                        không hồi tố sau kickoff; state file chống bắn
                        trùng qua restart, POST lỗi thử lại vòng sau;
-                       --once/--dry-run để kiểm. Chạy:
+                       --once/--dry-run để kiểm; snapshot mode
+                       --snapshot snapshot.json rank candidate có sẵn
+                       qua PredictionService + shadow log. Chạy:
                        python3 -m src.worker --fixtures data/fixtures.json
 ```
 
 Confidence Score 0–100:
 `Score = clamp(S_prob + S_edge + S_market + S_context - P_risk, 0, 100)`
 S_prob≤45, S_edge≤25, S_market≤15, S_context≤15, P_risk≤25.
+S_market = phần biến động tối đa 12 + điểm cộng ưu tiên 3 khi odd≥1.8
+(cap 15); odd<1.8 chỉ không nhận điểm cộng này, không bị loại.
 Nhãn: 75–100 TÍN CAO (P_cal≥65%, Edge≥4%, đã có XI/HT rõ nét),
 60–74 CÂN NHẮC (P_cal≥58%, không phạt rủi ro nặng), <60 THAM KHẢO.
 Score ≠ xác suất thắng; tỷ lệ ăn W ghi riêng.
 
-Luật: nội suy mọi thông số, không max-edge, mỗi trận mỗi pha đúng 1 kèo
-odd≥1.8, vì sao + tỷ lệ ăn + phản biện, thiếu dữ kiện ghi rõ không bịa.
+Luật: nội suy mọi thông số, không max-edge. UI hiện Top 1–2 kèo không
+xung đột; mỗi trận mỗi pha chỉ pick chính rank 1 vào sổ/mẫu số, pick
+phụ rank 2 không tính mẫu số. Odd≥1.8 là điểm cộng ưu tiên trong
+S_market, không chặn cứng. Utility đạt ngưỡng nhận +0.003; dưới
+ngưỡng trừ mềm bậc hai 1.2×(khoảng thiếu)² (1.75 trừ 0.003, 1.65
+trừ 0.027, 1.45 trừ 0.147, cap 0.45) để cửa ngon 1.65–1.75 vẫn
+thắng khi xác suất hơn rõ, nhưng odd 1.02–1.30 không nuốt bảng chỉ
+vì W cao. Chỉ lọc
+`min_odd` khi người dùng chủ động bật filter riêng
+(`min_odd_filter_enabled=true` hoặc truyền `min_odd`). Mỗi pick ghi vì
+sao + tỷ lệ ăn + phản biện; thiếu dữ kiện ghi rõ, không bịa.
 
 LightGBM 3 engine (lane A 01/01/2027): dataset thật 12.212 trận
 (football-data.co.uk, 6 giải E0/E1/D1/I1/SP1/F1 × 6 mùa 2020/21–2025/26,
@@ -85,5 +113,19 @@ test). Cả 3 engine đạt và đã lưu model `models/{goals,corners,cards}_lg
 season_n≥5 hai đội, thiếu model/thư viện/mẫu thì statistical và ghi rõ
 model_mode. `tools/train_cards_lgb.py` cũ vẫn dùng được cho JSONL thẻ
 riêng nhưng train_lgb.py là đường chuẩn.
+
+Lane D sửa P0 audit (01/01/2027): calibration một định nghĩa duy nhất
+logit(p_cal)=alpha*logit(p_raw)+(1-alpha)*logit(p_market), alpha
+EARLY 0.40/LINEUP 0.45/IN_PLAY 0.50/HT 0.55 (bằng chứng mu valid+test
+lane A; chưa có ROI backtest vì dataset không có odds — shadow
+Brier/ECE phải xác nhận trước khi tăng alpha). Chọn kèo theo utility
+có selection shrinkage 0.75 chống winner's curse, không max-edge/
+max-score; Top 1-2 không mâu thuẫn. W=p_win+0.5*p_push tách rõ
+p_win/p_push/p_lose, Score khác W khác tỷ lệ thắng thuần; thang
+S_prob=45*clamp((p_cal-0.40)/0.35), S_edge=25*clamp(edge/0.10).
+HT/IN_PLAY thiếu live thật thì fail-closed (không bịa HT 0-0, lọc H1
+khi HT/phút>=43, giữ kèo cũ SWR). Candidate universe hụt so với
+target 50 thì cảnh báo trong output (snapshot hiện 28/trận, HT H2
+17-19/trận), không bịa alt-line.
 
 Chạy test: `python3 -m unittest discover -s tests`

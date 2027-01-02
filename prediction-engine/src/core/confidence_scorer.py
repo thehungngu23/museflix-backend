@@ -4,11 +4,40 @@
 (EARLY / LINEUP_CONFIRMED / IN_PLAY / HALF_TIME) với phase trong code gốc
 (EARLY / LINEUP / HT). Thiếu opening odds hoặc model đối chiếu thì để None:
 không tự bịa odds ổn định và không tự phạt lệch model.
+
+Lane D hiệu chuẩn lại thang điểm (01/01/2027, audit lane C P0-2): giữ
+nguyên maxima 45/25/15/15, P_risk<=25, ngưỡng nhãn 75/60 và cổng
+p_cal>=0.65/0.58 của Sếp, nhưng đổi độ dốc S_prob/S_edge cho khớp
+p_cal ĐÃ shrink về thị trường (alpha EARLY 0.40). Thang cũ
+S_prob=45*(p-0.45)/0.40 + S_edge=25*edge/0.12 thiết kế cho p chưa
+shrink kiểu Norwich 0.71/edge 20%: với p_cal thật của slate
+(0.50-0.58, edge 0-6%) score sập 0-20, 30/30 THAM KHẢO, nhãn không
+phân biệt được pick. Thang mới: S_prob=45*(p-0.40)/0.35 (p=0.55 ->
+19.3, 0.65 -> 32.1, 0.75 -> 45), S_edge=25*edge/0.10 (edge 4% ->
+10, 10% -> 25). Score vẫn KHÔNG phải xác suất thắng và không phải W.
+Thiếu opening odds: phần biến động của S_market=1 trung tính-thấp
+(thiếu dữ kiện không phải biến động ngược). S_market tối đa 15 gồm
+phần biến động tối đa 12 + điểm cộng ưu tiên 3 khi odd>=1.8; odd<1.8
+không bị chặn cứng, chỉ không nhận điểm cộng này. EARLY chưa XI là
+trạng thái bình thường của lượt 1 nên P_risk no_lineup=4, pha LINEUP
+mà chưa XI mới phạt 8.
+Phân vai duy nhất (gộp bản thừa 23:12 01/01/2027): file này CHỈ chấm
+điểm (BetCandidate + calculate_confidence_score). Chọn kèo Top 1-2 là
+của src/core/ranker.py select_top_picks (utility duy nhất, shrinkage,
+Conflict Filter) — bản select_top_picks ủy quyền từng nằm ở đây đã xóa
+để không còn hai cửa chọn kèo; pipeline import thẳng từ ranker.
 """
 from __future__ import annotations
 
 from dataclasses import dataclass, field
 from typing import Dict, List, Optional
+
+# Sếp chốt 23:12 01/01/2027: odd>=1.8 là điểm cộng ưu tiên trong
+# S_market, không phải sàn chặn cứng. Filter min_odd chỉ chạy khi
+# người dùng chủ động bật riêng ở ranker/API.
+PREFERRED_ODD = 1.8
+S_MARKET_PREFERRED_ODD_BONUS = 3.0
+S_MARKET_MAX = 15.0
 
 
 @dataclass
@@ -27,6 +56,16 @@ class BetCandidate:
     context_matched: bool = False # Dữ liệu chuyên biệt ủng hộ (thời tiết, trọng tài, xG H1)
     is_quarter_line: bool = False # Kèo chấp/tài xỉu có hoàn nửa tiền (-0.25, +0.25, 2.25…)
     conflict_tags: List[str] = field(default_factory=list)
+    # Lane D: trường phụ để ranker.select_top_picks chọn kèo.
+    # p_push tách khỏi p_calibrated (=p_win đã calibration): W =
+    # p_win + 0.5*p_push không bao giờ gán vào p_calibrated.
+    p_push: float = 0.0
+    engine: Optional[str] = None
+    side: Optional[str] = None
+    line: Optional[float] = None
+    uncertainty: float = 0.30
+    script_tag: Optional[str] = None
+    mu_model: Optional[float] = None
 
 
 def clamp(val: float, min_val: float, max_val: float) -> float:
@@ -57,7 +96,9 @@ def devig_odds(target_odds: float, other_odds: List[float]) -> float:
     return (1.0 / target_odds) / overround
 
 
-def calculate_confidence_score(bet: BetCandidate) -> Dict:
+def calculate_confidence_score(
+        bet: BetCandidate,
+        preferred_odd: float = PREFERRED_ODD) -> Dict:
     """Tính Confidence Score (0-100) và gắn nhãn TÍN CAO/CÂN NHẮC/THAM KHẢO."""
     phase = _phase(bet.phase)
 
@@ -65,26 +106,36 @@ def calculate_confidence_score(bet: BetCandidate) -> Dict:
     p_implied = devig_odds(bet.odds, bet.opposite_odds)
     edge = bet.p_calibrated - p_implied
 
-    # 2. Điểm Xác Suất Thực - S_prob (tối đa 45)
-    s_prob = 45.0 * clamp((bet.p_calibrated - 0.45) / 0.40, 0.0, 1.0)
+    # 2. Điểm Xác Suất Thực - S_prob (tối đa 45, thang lane D)
+    s_prob = 45.0 * clamp((bet.p_calibrated - 0.40) / 0.35, 0.0, 1.0)
     if bet.is_quarter_line:
         s_prob = min(45.0, s_prob + 3.0)
 
-    # 3. Điểm Lợi Thế Giá - S_edge (tối đa 25)
-    s_edge = 25.0 * clamp(edge / 0.12, 0.0, 1.0)
+    # 3. Điểm Lợi Thế Giá - S_edge (tối đa 25, thang lane D)
+    s_edge = 25.0 * clamp(edge / 0.10, 0.0, 1.0)
 
-    # 4. Điểm Đồng Thuận Thị Trường - S_market (tối đa 15)
+    # 4. Điểm Đồng Thuận Thị Trường - S_market (tối đa 15):
+    # phần biến động tối đa 12 + điểm cộng ưu tiên odd>=1.8 là 3.
+    # Odd thấp hơn vẫn được chấm/chọn bình thường, chỉ thiếu điểm cộng.
     if bet.opening_odds and bet.opening_odds > 0:
         odds_change_ratio = (bet.odds - bet.opening_odds) / bet.opening_odds
     else:
         odds_change_ratio = None
     if odds_change_ratio is not None and odds_change_ratio <= -0.03 \
             and 1.70 <= bet.odds <= 2.25:
-        s_market = 15.0
+        s_market_base = 12.0
     elif odds_change_ratio is not None and abs(odds_change_ratio) < 0.03:
-        s_market = 8.0
+        s_market_base = 5.0
+    elif odds_change_ratio is None:
+        # Thiếu opening thật: trung tính-thấp, không phạt như biến
+        # động ngược và không cộng như odds ổn định đã đo.
+        s_market_base = 1.0
     else:
-        s_market = 0.0
+        s_market_base = 0.0
+    s_market_odds_bonus = (
+        S_MARKET_PREFERRED_ODD_BONUS
+        if bet.odds >= preferred_odd else 0.0)
+    s_market = min(S_MARKET_MAX, s_market_base + s_market_odds_bonus)
 
     # 5. Điểm Ngữ Cảnh & Dữ Liệu - S_context (tối đa 15)
     s_context = 0.0
@@ -100,7 +151,9 @@ def calculate_confidence_score(bet: BetCandidate) -> Dict:
     # 6. Điểm Phạt Rủi Ro - P_risk (trừ tối đa 25)
     risk_parts: Dict[str, float] = {}
     if not bet.has_lineup and phase != "HT":
-        risk_parts["no_lineup"] = 8.0
+        # EARLY chưa XI là bình thường (lượt 1 trước đội hình): phạt
+        # nhẹ bất định. Tới pha LINEUP mà vẫn chưa XI mới phạt nặng.
+        risk_parts["no_lineup"] = 4.0 if phase == "EARLY" else 8.0
     if bet.lineup_shock >= 0.10:
         risk_parts["lineup_shock"] = 10.0
     if bet.p_secondary_model is not None and \
@@ -147,6 +200,8 @@ def calculate_confidence_score(bet: BetCandidate) -> Dict:
             "s_prob": round(s_prob, 1),
             "s_edge": round(s_edge, 1),
             "s_market": round(s_market, 1),
+            "s_market_base": round(s_market_base, 1),
+            "s_market_odds_bonus": round(s_market_odds_bonus, 1),
             "s_context": round(s_context, 1),
             "p_risk": round(p_risk, 1),
         },
@@ -154,52 +209,6 @@ def calculate_confidence_score(bet: BetCandidate) -> Dict:
         "odds_change_ratio": odds_change_ratio,
         "conflict_tags": list(bet.conflict_tags or []),
     }
-
-
-def select_top_picks(candidates: List[BetCandidate],
-                     max_picks: int = 2) -> List[Dict]:
-    """Chấm ~50 kèo ứng viên, trả Top 1-2 kèo không xung đột nhau."""
-    if not candidates:
-        return []
-
-    scored = [calculate_confidence_score(c) for c in candidates]
-    scored.sort(key=lambda x: x["confidence_score"], reverse=True)
-
-    opposite_tags = {
-        "OVER_GOALS": "UNDER_GOALS",
-        "UNDER_GOALS": "OVER_GOALS",
-        "HOME_WIN": "AWAY_WIN",
-        "AWAY_WIN": "HOME_WIN",
-        "BTTS_YES": "BTTS_NO",
-        "BTTS_NO": "BTTS_YES",
-        "OVER_CORNERS": "UNDER_CORNERS",
-        "UNDER_CORNERS": "OVER_CORNERS",
-        "OVER_CARDS": "UNDER_CARDS",
-        "UNDER_CARDS": "OVER_CARDS",
-    }
-
-    selected: List[Dict] = []
-    used_markets = set()
-    used_tags = set()
-
-    for item in scored:
-        if len(selected) >= max_picks:
-            break
-
-        market_key = f"{item['market_group']}_{item['period']}"
-        if market_key in used_markets:
-            continue
-
-        item_tags = set(item["conflict_tags"])
-        if any(opposite_tags.get(t) in used_tags for t in item_tags):
-            continue
-
-        item["rank"] = len(selected) + 1
-        selected.append(item)
-        used_markets.add(market_key)
-        used_tags.update(item_tags)
-
-    return selected
 
 
 def norwich_sample_candidates() -> List[BetCandidate]:
@@ -256,6 +265,7 @@ def norwich_sample_candidates() -> List[BetCandidate]:
 
 
 if __name__ == "__main__":
+    from .ranker import select_top_picks
     top_2 = select_top_picks(norwich_sample_candidates(), max_picks=2)
     for pick in top_2:
         print(

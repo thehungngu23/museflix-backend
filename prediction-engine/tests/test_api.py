@@ -22,7 +22,7 @@ os.environ["MUSE_PREDICTIONS_DB"] = os.path.join(
     tempfile.mkdtemp(prefix="muse-api-module-"), "module.db")
 try:
     from fastapi.testclient import TestClient  # noqa: E402
-    from src.api import create_app  # noqa: E402  (nạp lười src/api.py)
+    from src.api import create_app  # noqa: E402  (module duy nhất)
     _HAS_FASTAPI = True
 except ImportError:
     _HAS_FASTAPI = False

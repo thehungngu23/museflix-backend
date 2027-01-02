@@ -105,7 +105,9 @@ class TestNormalize(unittest.TestCase):
 class TestConfig(unittest.TestCase):
     def test_settings_and_12_markets(self):
         s = load_yaml_config(ROOT / "config/settings.yaml")
+        self.assertEqual(s["engine"]["preferred_odd"], 1.8)
         self.assertEqual(s["engine"]["min_odd"], 1.8)
+        self.assertFalse(s["engine"]["min_odd_filter_enabled"])
         self.assertEqual(s["states"], ["EARLY", "LINEUP_CONFIRMED", "IN_PLAY", "HALF_TIME"])
         cs=s["confidence_score"]; self.assertEqual(cs["S_prob_max"]+cs["S_edge_max"]+cs["S_market_max"]+cs["S_context_max"],100); self.assertEqual(cs["labels"]["TIN_CAO_from"],75)
         m = load_yaml_config(ROOT / "config/markets.yaml")["markets"]

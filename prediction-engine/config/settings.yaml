@@ -1,12 +1,19 @@
 # Muse Prediction Engine — settings (Sếp chốt 01/01/2027)
-# Luật cứng: mỗi trận mỗi lượt đúng 1 kèo, odd >= min_odd, không bỏ trận,
-# không chọn max-edge, không thổi %, thiếu dữ kiện ghi rõ (fail-closed).
+# Mỗi trận mỗi lượt đúng 1 pick chính cho sổ (UI hiện Top 1-2), không bỏ
+# trận, không chọn max-edge, không thổi %, thiếu dữ kiện ghi rõ.
+# Odd>=1.8 là điểm cộng ưu tiên trong S_market, không chặn cứng; filter
+# min_odd chỉ chạy khi người dùng chủ động bật riêng.
 engine:
-  min_odd: 1.8
+  preferred_odd: 1.8
+  preferred_odd_utility_bonus: 0.003
+  preferred_odd_shortfall_penalty: 1.2   # hệ số trừ mềm bậc hai khoảng thiếu
+  preferred_odd_shortfall_cap: 0.45
+  min_odd_filter_enabled: false
+  min_odd: 1.8                   # chỉ dùng khi min_odd_filter_enabled=true
   picks_per_match_per_round: 1
   never_skip_match: true
   select_by: ranker_score        # KHÔNG max edge (lỗi cũ vòng 19)
-  min_score: 45                  # ngưỡng cảnh báo chất lượng; dưới ngưỡng vẫn phải ra 1 kèo odd>=1.8 kèm ghi rõ yếu
+  min_score: 45                  # ngưỡng cảnh báo chất lượng; dưới ngưỡng vẫn ra pick tốt nhất hiện có kèm ghi rõ yếu
   candidates_target: 50          # ranker chấm ~50 kèo/trận (mọi market + alt-line ladder)
   probability_cap: 0.85          # chống thổi %: trần xác suất hiển thị
   sanity_max_deviation_vs_book: 0.18  # |p_model - p_devig nhà cái| vượt -> phạt điểm + ghi cảnh báo
@@ -33,12 +40,17 @@ freshness:
 # Nhãn: >=75 TÍN CAO, 60-74 CÂN NHẮC, <60 THAM KHẢO. Score != xác suất thắng.
 confidence_score:
   formula: "clamp(S_prob + S_edge + S_market + S_context - P_risk, 0, 100)"
-  S_prob_max: 45      # 45*clamp((P_cal-0.45)/0.40,0,1), +3 biên an toàn kèo hòa/ăn nửa (cap 45)
-  S_edge_max: 25      # 25*clamp((P_cal-P_implied)/0.12,0,1)
-  S_market_max: 15    # odds giảm đúng cửa + odd 1.75-2.15: 15; ổn định: 8; tăng ngược: 0
+  S_prob_max: 45      # lane D: 45*clamp((P_cal-0.40)/0.35,0,1), +3 kèo phần tư (cap 45)
+  S_edge_max: 25      # lane D: 25*clamp((P_cal-P_implied)/0.10,0,1)
+  S_market_max: 15    # biến động tối đa 12 (giảm đúng cửa vùng 1.70-2.25: 12; ổn định: 5; thiếu opening: 1; tăng ngược: 0) + 3 nếu odd>=1.8, cap 15
   S_context_max: 15   # EARLY đủ xG10+thời tiết+trọng tài: 10; XI shock<5% hoặc HT rõ: 15
-  P_risk_max: 25      # chưa XI/xG ít 10; chấp sâu/hòa cao 8 (1X2 thường 5); model lệch>10% 12; odds ngược>10% 15
+  P_risk_max: 25      # EARLY chưa XI 4, LINEUP chưa XI 8; model lệch>10% 12; odds ngược>=8% 12; 1X2 FT 4
   labels: {TIN_CAO_from: 75, CAN_NHAC_from: 60, THAM_KHAO_below: 60}
+calibration:
+  # Một định nghĩa duy nhất: logit(p_cal)=alpha*logit(p_raw)+(1-alpha)*logit(p_market)
+  # Alpha lane D theo bằng chứng mu valid/test lane A (xem src/core/devig.py).
+  alpha: {EARLY: 0.40, LINEUP_CONFIRMED: 0.45, IN_PLAY: 0.50, HALF_TIME: 0.55}
+  selection_shrinkage: 0.75   # shrink thêm khi chọn kèo chống winner's curse
 data_requirements:
   required_layers: [season, venue, recent]   # số cả mùa tách sân nhà/khách + gần nhất
   cards_require: [referee_stats, team_fouls, player_fouls_xi]

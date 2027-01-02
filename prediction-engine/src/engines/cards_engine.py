@@ -86,10 +86,7 @@ def _num(d: Dict[str, Any], *keys: str) -> Optional[float]:
 
 
 def _to_dict(obj: Any) -> Dict[str, Any]:
-    if obj is None or isinstance(obj, (str, int, float, bool, list, tuple)):
-        return {}
-
-    if obj is None or isinstance(obj, (str, int, float, bool, list, tuple)):
+    if obj is None:
         return {}
     if isinstance(obj, dict):
         return obj
@@ -549,15 +546,28 @@ def _run_cards_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
     mu_h_sec, mu_a_sec = mu_info["mu_h_base"], mu_info["mu_a_base"]
 
     live = _to_dict(c.get("live"))
-    minute = int(_num(live, "minute") or 0)
-    cur_h_cards = int(_num(live, "home_cards") or 0)
-    cur_a_cards = int(_num(live, "away_cards") or 0)
-    ht_h_cards = int(_num(live, "ht_home_cards")
-                     if _num(live, "ht_home_cards") is not None
-                     else cur_h_cards)
-    ht_a_cards = int(_num(live, "ht_away_cards")
-                     if _num(live, "ht_away_cards") is not None
-                     else cur_a_cards)
+    minute_raw = _num(live, "minute")
+    minute = int(minute_raw or 0)
+    # Presence-aware (lane D P0-1): thiếu thẻ live/HT là THIẾU.
+    cur_h_raw, cur_a_raw = _num(live, "home_cards"), _num(live, "away_cards")
+    cur_h_cards = int(cur_h_raw or 0)
+    cur_a_cards = int(cur_a_raw or 0)
+    ht_h_raw, ht_a_raw = _num(live, "ht_home_cards"), _num(live, "ht_away_cards")
+    if phase == "HALF_TIME":
+        if ht_h_raw is None:
+            ht_h_raw = cur_h_raw
+        if ht_a_raw is None:
+            ht_a_raw = cur_a_raw
+    ht_h_cards = int(ht_h_raw) if ht_h_raw is not None else None
+    ht_a_cards = int(ht_a_raw) if ht_a_raw is not None else None
+    live_missing = []
+    if phase == "HALF_TIME" and (ht_h_cards is None or ht_a_cards is None):
+        live_missing.append("ht_cards")
+    if phase == "IN_PLAY":
+        if minute_raw is None:
+            live_missing.append("minute")
+        if cur_h_raw is None or cur_a_raw is None:
+            live_missing.append("live_cards")
     h_score = int(_num(live, "home_score") or 0)
     a_score = int(_num(live, "away_score") or 0)
 
@@ -577,6 +587,9 @@ def _run_cards_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
             0, 0, mu_h_ft, mu_a_ft)
         notes.append(f"Pre-match ({phase}): H1 share={h1_share:.2f}, "
                      f"ref_mult={mu_info['ref_mult']}.")
+    elif phase == "HALF_TIME" and live_missing:
+        notes.append("FAIL-CLOSED HALF_TIME: thieu the HT that, khong "
+                     "bia 0-0, khong sinh candidate cards")
     elif phase == "HALF_TIME":
         ht_tot = ht_h_cards + ht_a_cards
         h1_fouls = int(_num(live, "home_fouls") or 0) \
@@ -600,6 +613,9 @@ def _run_cards_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
             ht_h_cards + rem_h, ht_a_cards + rem_a)
         notes.append(f"Half-Time re-pricing: HT cards="
                      f"{ht_h_cards}-{ht_a_cards}, heat_mult={heat_mult:.2f}.")
+    elif phase == "IN_PLAY" and live_missing:
+        notes.append("FAIL-CLOSED IN_PLAY: thieu %s that, khong sinh "
+                     "candidate cards" % "/".join(live_missing))
     elif phase == "IN_PLAY":
         eff_min = _clamp(float(minute), 1.0, 89.0)
         if eff_min <= 45.0:
@@ -611,7 +627,7 @@ def _run_cards_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
                                    and abs(h_score - a_score) <= 1) else 1.0
         rem_h = mu_h_ft * rem_weight * close_game_mult
         rem_a = mu_a_ft * rem_weight * close_game_mult
-        if eff_min < 45.0:
+        if eff_min < 43.0:  # phút 43+ kèo H1 đã đóng
             h1_rem_ratio = max(0.05, (45.0 - eff_min) / 45.0)
             grids["H1"] = (
                 _build_bivariate_card_grid(
@@ -681,15 +697,25 @@ def _run_cards_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
         is_quarter = False
         if sub_type in ("CARDS_OU", "OU"):
             is_over = (side == "OVER")
-            p_main = _eval_over_under(g_main, line, is_over, bh + ba)
-            p_sec = _eval_over_under(g_sec, line, is_over, bh + ba)
+            _over = _settle_dist(_total_dist(g_main, bh + ba), -line)
+            triple = _over if is_over else (_over[2], _over[1], _over[0])
+            _over_sec = _settle_dist(_total_dist(g_sec, bh + ba), -line)
+            p_main = triple[0]
+            p_sec = _over_sec[0] if is_over else _over_sec[2]
             is_quarter = (abs(line * 4.0) % 2 == 1)
             tags = ["OVER_CARDS"] if is_over else ["UNDER_CARDS"]
             market_group = "CARDS_OU"
         elif sub_type in ("CARDS_HDC", "HDC"):
             is_home = (side == "HOME")
-            p_main = _eval_handicap(g_main, line, is_home, bh, ba)
-            p_sec = _eval_handicap(g_sec, line, is_home, bh, ba)
+            _dist = _diff_dist(g_main, bh, ba)
+            if not is_home:
+                _dist = {-d: v for d, v in _dist.items()}
+            triple = _settle_dist(_dist, line)
+            _dist_sec = _diff_dist(g_sec, bh, ba)
+            if not is_home:
+                _dist_sec = {-d: v for d, v in _dist_sec.items()}
+            p_main = triple[0]
+            p_sec = _settle_dist(_dist_sec, line)[0]
             is_quarter = (abs(line * 4.0) % 2 == 1)
             tags = ["HOME_MORE_CARDS"] if (is_home and line <= 0) else (
                 ["AWAY_MORE_CARDS"] if (not is_home and line <= 0) else [])
@@ -697,6 +723,7 @@ def _run_cards_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
         elif sub_type in ("CARDS_1X2", "1X2", "MOST_CARDS"):
             p_main = _eval_most_cards_1x2(g_main, side, bh, ba)
             p_sec = _eval_most_cards_1x2(g_sec, side, bh, ba)
+            triple = (p_main, 0.0, 1.0 - p_main)
             tags = ["HOME_MORE_CARDS"] if side == "HOME" else (
                 ["AWAY_MORE_CARDS"] if side == "AWAY" else [])
             market_group = "CARDS_1X2"
@@ -719,6 +746,10 @@ def _run_cards_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
             # suất model thô, calibration alpha nằm ở ranker/devig.
             "p_calibrated": round(_clamp(p_main, 0.001, 0.999), 4),
             "p_raw_model": round(_clamp(p_main, 0.001, 0.999), 4),
+            "p_win": round(triple[0], 4), "p_push": round(triple[1], 4),
+            "p_lose": round(triple[2], 4),
+            "w_raw": round(triple[0] + 0.5 * triple[1], 4),
+            "side": side.lower(), "line": line, "engine": "cards",
             "p_secondary_model": round(_clamp(p_sec, 0.001, 0.999), 4),
             "phase": phase,
             "has_lineup": has_lineup,
@@ -728,8 +759,18 @@ def _run_cards_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
             "conflict_tags": tags,
         })
 
+    _total = mu_h_ft + mu_a_ft
+    _ref_mult = mu_info.get("ref_mult", 1.0)
+    _script = "%s+%s" % (
+        "strict_ref" if _ref_mult >= 1.08 else
+        "lenient_ref" if _ref_mult <= 0.93 else "normal_ref",
+        "high_cards" if _total >= 4.8 else
+        "low_cards" if _total <= 3.4 else "mid_cards")
+    if c.get("derby"):
+        _script += "+derby"
     return {
         "engine": "cards_engine",
+        "script_tag": _script,
         "model_mode": model_mode,
         "notes": notes,
         "mu": {
@@ -747,6 +788,8 @@ def _run_cards_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
         "_phase": phase,
         "_h1_share": h1_share,
         "_ht_cards": (ht_h_cards, ht_a_cards),
+        "_live_missing": live_missing,
+        "live_missing": live_missing,
     }
 
 
@@ -786,6 +829,7 @@ class CardsForecast:
     matrix_h1: List[List[float]] = field(default_factory=list)
     data_quality: float = 0.0
     notes: List[str] = field(default_factory=list)
+    live_missing: List[str] = field(default_factory=list)
     _grids: Dict[str, Any] = field(default_factory=dict, repr=False)
 
     @property
@@ -935,18 +979,15 @@ def forecast(ctx) -> CardsForecast:
     if "FT" in grids:
         _, _, bh, ba, exp_h_ft, exp_a_ft = grids["FT"]
         rem_h, rem_a = exp_h_ft - bh, exp_a_ft - ba
-    else:  # không xảy ra với 4 pha hiện tại
-        exp_h_ft = exp_a_ft = rem_h = rem_a = 0.0
+    else:  # fail-closed HT/IN_PLAY thiếu dữ kiện
+        exp_h_ft, exp_a_ft = result["mu"]["home_ft"], result["mu"]["away_ft"]
+        rem_h = rem_a = 0.0
     if "H1" in grids:
         _, _, _, _, exp_h_h1, exp_a_h1 = grids["H1"]
     else:
         ht_h, ht_a = result["_ht_cards"]
-        exp_h_h1, exp_a_h1 = float(ht_h), float(ht_a)
-        # H1 đã chốt: ma trận suy biến để prob_* H1 vẫn trả kết quả thật.
-        grid_h1 = [[0.0] * (ht_a + 1) for _ in range(ht_h + 1)]
-        grid_h1[ht_h][ht_a] = 1.0
-        grids = dict(grids)
-        grids["H1"] = (grid_h1, grid_h1, 0, 0, exp_h_h1, exp_a_h1)
+        exp_h_h1 = float(ht_h) if ht_h is not None else None
+        exp_a_h1 = float(ht_a) if ht_a is not None else None
 
     total = exp_h_ft + exp_a_ft
     ref_mult = mu_info["ref_mult"]
@@ -966,8 +1007,11 @@ def forecast(ctx) -> CardsForecast:
         mu_home_h1=exp_h_h1, mu_away_h1=exp_a_h1,
         mu_home_remaining=rem_h, mu_away_remaining=rem_a,
         h1_card_share=h1_share, referee_factor=ref_mult,
-        matrix_ft=grids["FT"][0], matrix_h1=grids["H1"][0],
-        data_quality=quality, notes=result["notes"], _grids=grids)
+        matrix_ft=grids["FT"][0] if "FT" in grids else [],
+        matrix_h1=grids["H1"][0] if "H1" in grids else [],
+        data_quality=quality, notes=result["notes"],
+        live_missing=list(result.get("_live_missing") or []),
+        _grids=grids)
 
 
 __all__ = ["ENGINE", "CardsForecast", "forecast", "poisson_pmf",

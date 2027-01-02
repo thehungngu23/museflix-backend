@@ -83,10 +83,7 @@ def _num(d: Dict[str, Any], *keys: str) -> Optional[float]:
 
 
 def _to_dict(obj: Any) -> Dict[str, Any]:
-    if obj is None or isinstance(obj, (str, int, float, bool, list, tuple)):
-        return {}
-
-    if obj is None or isinstance(obj, (str, int, float, bool, list, tuple)):
+    if obj is None:
         return {}
     if isinstance(obj, dict):
         return obj
@@ -587,15 +584,31 @@ def _run_corners_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
     mu_h_sec, mu_a_sec = mu_info["mu_h_base"], mu_info["mu_a_base"]
 
     live = _to_dict(c.get("live"))
-    minute = int(_num(live, "minute") or 0)
-    cur_h_c = int(_num(live, "home_corners") or 0)
-    cur_a_c = int(_num(live, "away_corners") or 0)
-    ht_h_c = int(_num(live, "ht_home_corners")
-                 if _num(live, "ht_home_corners") is not None else cur_h_c)
-    ht_a_c = int(_num(live, "ht_away_corners")
-                 if _num(live, "ht_away_corners") is not None else cur_a_c)
+    minute_raw = _num(live, "minute")
+    minute = int(minute_raw or 0)
+    # Presence-aware (lane D P0-1): thiếu góc live/HT là THIẾU, không
+    # mặc định 0. HT/IN_PLAY thiếu -> fail-closed không candidate.
+    cur_h_raw, cur_a_raw = _num(live, "home_corners"), _num(live, "away_corners")
+    cur_h_c = int(cur_h_raw or 0)
+    cur_a_c = int(cur_a_raw or 0)
+    ht_h_raw, ht_a_raw = _num(live, "ht_home_corners"), _num(live, "ht_away_corners")
+    if phase == "HALF_TIME":
+        if ht_h_raw is None:
+            ht_h_raw = cur_h_raw
+        if ht_a_raw is None:
+            ht_a_raw = cur_a_raw
+    ht_h_c = int(ht_h_raw) if ht_h_raw is not None else None
+    ht_a_c = int(ht_a_raw) if ht_a_raw is not None else None
     h_score = int(_num(live, "home_score") or 0)
     a_score = int(_num(live, "away_score") or 0)
+    live_missing = []
+    if phase == "HALF_TIME" and (ht_h_c is None or ht_a_c is None):
+        live_missing.append("ht_corners")
+    if phase == "IN_PLAY":
+        if minute_raw is None:
+            live_missing.append("minute")
+        if cur_h_raw is None or cur_a_raw is None:
+            live_missing.append("live_corners")
 
     # grids[period] = (grid_main, grid_secondary, base_h, base_a,
     #                  expected_h, expected_a)
@@ -613,6 +626,9 @@ def _run_corners_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
             0, 0, mu_h_ft, mu_a_ft)
         notes.append(f"Pre-match ({phase}): H1 share={h1_share:.2f}, "
                      f"weather_mult={mu_info['weather_mult']}.")
+    elif phase == "HALF_TIME" and live_missing:
+        notes.append("FAIL-CLOSED HALF_TIME: thieu goc HT that, khong "
+                     "bia 0-0, khong sinh candidate corners")
     elif phase == "HALF_TIME":
         # H1 đã kết thúc -> tính lại FT từ góc HT + kỳ vọng H2 theo
         # nhịp độ thực tế H1.
@@ -634,6 +650,9 @@ def _run_corners_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
             ht_h_c, ht_a_c, ht_h_c + rem_h, ht_a_c + rem_a)
         notes.append(f"Half-Time re-pricing: HT corners={ht_h_c}-{ht_a_c}, "
                      f"pace_mult={pace_mult:.2f}.")
+    elif phase == "IN_PLAY" and live_missing:
+        notes.append("FAIL-CLOSED IN_PLAY: thieu %s that, khong sinh "
+                     "candidate corners" % "/".join(live_missing))
     elif phase == "IN_PLAY":
         eff_min = _clamp(float(minute), 1.0, 89.0)
         if eff_min <= 45.0:
@@ -644,7 +663,7 @@ def _run_corners_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
         # Phút 70+ một đội bị dẫn 1 bàn -> tăng tốc ép góc
         late_h = 1.18 if (eff_min >= 70.0 and (a_score - h_score) == 1) else 1.0
         late_a = 1.18 if (eff_min >= 70.0 and (h_score - a_score) == 1) else 1.0
-        if eff_min < 45.0:
+        if eff_min < 43.0:  # phút 43+ kèo H1 đã đóng
             h1_rem_ratio = max(0.05, (45.0 - eff_min) / 45.0)
             grids["H1"] = (
                 _build_bivariate_corner_grid(
@@ -721,8 +740,11 @@ def _run_corners_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
             if side not in ("OVER", "UNDER"):
                 continue
             is_over = (side == "OVER")
-            p_main = _eval_over_under(g_main, line, is_over, bh + ba)
-            p_sec = _eval_over_under(g_sec, line, is_over, bh + ba)
+            _over = _settle_dist(_total_dist(g_main, bh + ba), -line)
+            triple = _over if is_over else (_over[2], _over[1], _over[0])
+            _over_sec = _settle_dist(_total_dist(g_sec, bh + ba), -line)
+            p_main = triple[0]
+            p_sec = _over_sec[0] if is_over else _over_sec[2]
             is_quarter = (abs(line * 4.0) % 2 == 1)
             tags = ["OVER_CORNERS"] if is_over else ["UNDER_CORNERS"]
             market_group = "CORNERS_OU"
@@ -730,8 +752,15 @@ def _run_corners_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
             if side not in ("HOME", "AWAY"):
                 continue
             is_home = (side == "HOME")
-            p_main = _eval_handicap(g_main, line, is_home, bh, ba)
-            p_sec = _eval_handicap(g_sec, line, is_home, bh, ba)
+            _dist = _diff_dist(g_main, bh, ba)
+            if not is_home:
+                _dist = {-d: v for d, v in _dist.items()}
+            triple = _settle_dist(_dist, line)
+            _dist_sec = _diff_dist(g_sec, bh, ba)
+            if not is_home:
+                _dist_sec = {-d: v for d, v in _dist_sec.items()}
+            p_main = triple[0]
+            p_sec = _settle_dist(_dist_sec, line)[0]
             is_quarter = (abs(line * 4.0) % 2 == 1)
             tags = ["HOME_MORE_CORNERS"] if (is_home and line <= 0) else (
                 ["AWAY_MORE_CORNERS"] if (not is_home and line <= 0) else [])
@@ -741,6 +770,7 @@ def _run_corners_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
                 continue
             p_main = _eval_most_corners_1x2(g_main, side, bh, ba)
             p_sec = _eval_most_corners_1x2(g_sec, side, bh, ba)
+            triple = (p_main, 0.0, 1.0 - p_main)
             tags = ["HOME_MORE_CORNERS"] if side == "HOME" else (
                 ["AWAY_MORE_CORNERS"] if side == "AWAY" else [])
             market_group = "CORNERS_1X2"
@@ -762,6 +792,10 @@ def _run_corners_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
             # suất model thô, calibration alpha nằm ở ranker/devig.
             "p_calibrated": round(_clamp(p_main, 0.001, 0.999), 4),
             "p_raw_model": round(_clamp(p_main, 0.001, 0.999), 4),
+            "p_win": round(triple[0], 4), "p_push": round(triple[1], 4),
+            "p_lose": round(triple[2], 4),
+            "w_raw": round(triple[0] + 0.5 * triple[1], 4),
+            "side": side.lower(), "line": line, "engine": "corners",
             "p_secondary_model": round(_clamp(p_sec, 0.001, 0.999), 4),
             "phase": phase,
             "has_lineup": has_lineup,
@@ -771,8 +805,15 @@ def _run_corners_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
             "conflict_tags": tags,
         })
 
+    _diff, _total = mu_h_ft - mu_a_ft, mu_h_ft + mu_a_ft
+    _script = "%s+%s" % (
+        "home_pressure" if _diff >= 1.5 else
+        "away_pressure" if _diff <= -1.5 else "even_pressure",
+        "high_total" if _total >= 11.0 else
+        "low_total" if _total <= 9.0 else "mid_total")
     return {
         "engine": "corners_engine",
+        "script_tag": _script,
         "model_mode": model_mode,
         "notes": notes,
         "mu": {
@@ -790,6 +831,8 @@ def _run_corners_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
         "_phase": phase,
         "_h1_share": h1_share,
         "_ht_corners": (ht_h_c, ht_a_c),
+        "_live_missing": live_missing,
+        "live_missing": live_missing,
     }
 
 
@@ -828,6 +871,7 @@ class CornersForecast:
     matrix_h1: List[List[float]] = field(default_factory=list)
     data_quality: float = 0.0
     notes: List[str] = field(default_factory=list)
+    live_missing: List[str] = field(default_factory=list)
     _grids: Dict[str, Any] = field(default_factory=dict, repr=False)
 
     @property
@@ -979,18 +1023,16 @@ def forecast(ctx) -> CornersForecast:
     if "FT" in grids:
         _, _, bh, ba, exp_h_ft, exp_a_ft = grids["FT"]
         rem_h, rem_a = exp_h_ft - bh, exp_a_ft - ba
-    else:  # không xảy ra với 4 pha hiện tại
-        exp_h_ft = exp_a_ft = rem_h = rem_a = 0.0
+    else:  # fail-closed HT/IN_PLAY thiếu dữ kiện
+        exp_h_ft, exp_a_ft = result["mu"]["home_ft"], result["mu"]["away_ft"]
+        rem_h = rem_a = 0.0
     if "H1" in grids:
         _, _, _, _, exp_h_h1, exp_a_h1 = grids["H1"]
     else:
+        # H1 đã chốt: không ma trận suy biến (lane C P0-1).
         ht_h, ht_a = result["_ht_corners"]
-        exp_h_h1, exp_a_h1 = float(ht_h), float(ht_a)
-        # H1 đã chốt: ma trận suy biến để prob_* H1 trả kết quả thật.
-        grid_h1 = [[0.0] * (ht_a + 1) for _ in range(ht_h + 1)]
-        grid_h1[ht_h][ht_a] = 1.0
-        grids = dict(grids)
-        grids["H1"] = (grid_h1, grid_h1, 0, 0, exp_h_h1, exp_a_h1)
+        exp_h_h1 = float(ht_h) if ht_h is not None else None
+        exp_a_h1 = float(ht_a) if ht_a is not None else None
 
     diff, total = exp_h_ft - exp_a_ft, exp_h_ft + exp_a_ft
     pressure = "home_pressure" if diff >= 1.5 else \
@@ -1005,9 +1047,12 @@ def forecast(ctx) -> CornersForecast:
         mu_home_h1=exp_h_h1, mu_away_h1=exp_a_h1,
         mu_home_remaining=rem_h, mu_away_remaining=rem_a,
         h1_corner_share=h1_share,
-        matrix_ft=grids["FT"][0], matrix_h1=grids["H1"][0],
+        matrix_ft=grids["FT"][0] if "FT" in grids else [],
+        matrix_h1=grids["H1"][0] if "H1" in grids else [],
         data_quality=mu_info["layers_present"] / 6.0,
-        notes=result["notes"], _grids=grids)
+        notes=result["notes"],
+        live_missing=list(result.get("_live_missing") or []),
+        _grids=grids)
 
 
 __all__ = ["ENGINE", "CornersForecast", "forecast", "poisson_pmf",

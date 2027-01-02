@@ -179,11 +179,15 @@ class TestAltLineSynthetic(unittest.TestCase):
 
 @unittest.skipUnless(EPL.exists(), "thieu snapshot that")
 class TestSlateSmoke(unittest.TestCase):
-    def test_predict_snapshot_picks_odd_floor(self):
+    def test_predict_snapshot_picks_preferred_odd_soft(self):
         slate = predict_snapshot(EPL)
         self.assertEqual(len(slate["results"]), 10)
-        for r in slate["results"]:
-            self.assertGreaterEqual(r["pick"]["odd"], 1.8)
+        odds = [r["pick"]["odd"] for r in slate["results"]]
+        # Không chặn cứng 1.8, nhưng ưu tiên mềm không để odd rất thấp
+        # nuốt slate; cửa ngon dưới ngưỡng vẫn được chọn.
+        self.assertTrue(any(odd < 1.8 for odd in odds), odds)
+        self.assertTrue(any(odd >= 1.8 for odd in odds), odds)
+        self.assertGreaterEqual(min(odds), 1.5, odds)
 
 
 if __name__ == "__main__":

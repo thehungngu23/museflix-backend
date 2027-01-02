@@ -32,7 +32,9 @@ from typing import Any, Dict, List, Optional
 from .collectors.derived import (apply_odds_history, enrich_context,
                                   enrich_slate)
 from .collectors.pre_match_api import load_snapshot
-from .core.confidence_scorer import BetCandidate, devig_odds, select_top_picks
+from .adapter import MARKET_MAP as _MARKET_MAP
+from .adapter import normalize_selection as _selection
+from .core.confidence_scorer import devig_odds
 from .core.devig import PHASE_ALPHA, alpha_for_phase, calibrate
 from .core.ranker import rank_candidates, rank_slate
 from .engines import cards_engine, corners_engine, goals_engine
@@ -43,78 +45,8 @@ from .storage import PredictionStorage
 
 ENGINES = (goals_engine, corners_engine, cards_engine)
 
-# id market nhà cái -> (engine, loại, period)
-_MARKET_MAP = {
-    "1x2": ("goals", "1X2", "FT"), "1x2-first-half": ("goals", "1X2", "H1"),
-    "1x2-second-half": ("goals", "1X2", "H2"),
-    "asian-handicap": ("goals", "HDC", "FT"),
-    "asian-handicap-first-half": ("goals", "HDC", "H1"),
-    "asian-handicap-second-half": ("goals", "HDC", "H2"),
-    "over-under": ("goals", "OU", "FT"),
-    "over-under-first-half": ("goals", "OU", "H1"),
-    "over-under-second-half": ("goals", "OU", "H2"),
-    "both-teams-to-score": ("goals", "BTTS", "FT"),
-    "both-teams-to-score-first-half": ("goals", "BTTS", "H1"),
-    "both-teams-to-score-second-half": ("goals", "BTTS", "H2"),
-    "double-chance": ("goals", "DC", "FT"),
-    "double-chance-first-half": ("goals", "DC", "H1"),
-    "double-chance-second-half": ("goals", "DC", "H2"),
-    "total-corners": ("corners", "CORNER_OU", "FT"),
-    "corners-first-half": ("corners", "CORNER_OU", "H1"),
-    "corners-second-half": ("corners", "CORNER_OU", "H2"),
-    "corners-spread": ("corners", "CORNER_HDC", "FT"),
-    "corners-spread-first-half": ("corners", "CORNER_HDC", "H1"),
-    "corners-spread-second-half": ("corners", "CORNER_HDC", "H2"),
-    "total-cards": ("cards", "CARD_OU", "FT"),
-    "cards-first-half": ("cards", "CARD_OU", "H1"),
-    "cards-second-half": ("cards", "CARD_OU", "H2"),
-}
-
-
-def _selection(ctx, market_id, selection):
-    s = str(selection).strip()
-    low = s.lower()
-    # Double-chance: "1X" / "X2" / "12" hoặc "Đội A hoặc Hòa"
-    if "double-chance" in market_id:
-        compact = re.sub(r"[^12x]", "", low)
-        if compact in ("1x", "x1"):
-            return "home_draw"
-        if compact in ("x2", "2x"):
-            return "draw_away"
-        if compact == "12":
-            return "home_away"
-        has_home = ctx.home and ctx.home.lower() in low
-        has_away = ctx.away and ctx.away.lower() in low
-        has_draw = "hòa" in low or "hoa" in low or "draw" in low
-        if has_home and has_draw:
-            return "home_draw"
-        if has_away and has_draw:
-            return "draw_away"
-        if has_home and has_away:
-            return "home_away"
-        return None
-    if low in ("hòa", "hoa", "draw", "x"):
-        return "draw"
-    if low.startswith("tài") or low.startswith("tai") or low == "over":
-        return "over"
-    if low.startswith("xỉu") or low.startswith("xiu") or low == "under":
-        return "under"
-    if low in ("có", "co", "yes"):
-        return "yes"
-    if low in ("không", "khong", "no"):
-        return "no"
-    # Tên ngắn nhà cái (Brighton/Bournemouth/Tottenham) vs tên đầy đủ:
-    # khớp khi phần tên trong selection là tiền tố token của tên đội
-    # hoặc bằng shortName trong standings.
-    sel_name = re.sub(r"[+-]?\d+(?:\.\d+)?\s*$", "", s).strip().lower()
-    for side, full in (("home", ctx.home), ("away", ctx.away)):
-        if not full:
-            continue
-        standing = ((ctx.teams.get(side) or {}).get("standing") or {})
-        aliases = {full.lower(), str(standing.get("shortName") or "").lower()}
-        if sel_name in aliases or full.lower().startswith(sel_name + " "):
-            return side
-    return None
+# Market map/selection normalization: src/adapter.py (MARKET_MAP,
+# normalize_selection) — pipeline không tự dịch tên nhà cái nữa.
 
 
 # ------------------------------------------------- H2 / DC định giá
@@ -174,6 +106,8 @@ def _grid_prob(grid, kind, selection, line, base_h=0, base_a=0):
 
 def _prob(forecast, engine_name, kind, selection, line, period):
     if period == "H2":
+        if forecast.mu_home_h1 is None or forecast.mu_away_h1 is None:
+            return None  # thiếu HT thật: không định giá H2 bịa
         # mu H2 = FT - H1 của chính engine; goals dùng Dixon-Coles
         # score_matrix công khai, góc/thẻ Poisson độc lập (nhãn approx
         # ở candidate + phạt bất định) vì engine chưa có grid H2.
@@ -435,6 +369,65 @@ def _consensus(market, line):
     return 0.5, cons.get("booksAvailable")
 
 
+def _conflict_tags(kind, sel, line):
+    """Tag hướng kèo khớp _OPPOSITE_TAGS của ranker (Top1-2 không
+    mâu thuẫn). Chỉ gắn khi hướng rõ; chấp được chấp (line>0) không
+    khẳng định đội mạnh hơn."""
+    if kind == "OU":
+        return ["OVER_GOALS"] if sel == "over" else ["UNDER_GOALS"]
+    if kind == "CORNER_OU":
+        return ["OVER_CORNERS"] if sel == "over" else ["UNDER_CORNERS"]
+    if kind == "CARD_OU":
+        return ["OVER_CARDS"] if sel == "over" else ["UNDER_CARDS"]
+    if kind == "BTTS":
+        return ["BTTS_YES"] if sel == "yes" else ["BTTS_NO"]
+    if kind in ("1X2", "HDC") and sel in ("home", "away") \
+            and (line is None or line <= 0):
+        return ["HOME_WIN"] if sel == "home" else ["AWAY_WIN"]
+    if kind == "CORNER_HDC" and sel in ("home", "away") \
+            and (line is None or line <= 0):
+        return ["HOME_MORE_CORNERS"] if sel == "home" \
+            else ["AWAY_MORE_CORNERS"]
+    return []
+
+
+def _candidate_universe(ctx, candidates, forecasts, state):
+    """Universe thật từ payload: đếm line/market có giá, market chưa
+    map, engine bị fail-closed; hụt target 50 thì cảnh báo rõ."""
+    from collections import Counter
+    market_ids = Counter(m.id for m in ctx.markets())
+    unmapped = sorted(mid for mid in market_ids if mid not in _MARKET_MAP)
+    live_missing = {name: list(getattr(f, "live_missing", []) or [])
+                    for name, f in forecasts.items()
+                    if getattr(f, "live_missing", None)}
+    preferred_odd_count = sum(
+        1 for c in candidates if c["odd"] >= 1.8)
+    target = 50
+    warning = None
+    if len(candidates) < target:
+        warning = (
+            "Candidate universe hụt: %d/%d candidate/trận (pool xét "
+            "chọn: %d; odd ưu tiên >=1.8: %d, market trong payload: "
+            "%s%s). Payload hiện tại chỉ có từng này line thật; không "
+            "bịa alt-line. Cần ladder alt-line/H2/DC/BTTS-H1 thật từ "
+            "backend sau redeploy để đạt ~%d." % (
+                len(candidates), target, len(candidates),
+                preferred_odd_count, ", ".join(sorted(market_ids)),
+                ("; market chưa map: " + ", ".join(unmapped))
+                if unmapped else "", target))
+    return {"candidate_count": len(candidates),
+            "eligible_count": len(candidates),
+            "preferred_odd": 1.8,
+            "preferred_odd_count": preferred_odd_count,
+            "min_odd_filter_enabled": False,
+            "candidates_target": target,
+            "shortfall": max(0, target - len(candidates)),
+            "markets_in_payload": dict(market_ids),
+            "unmapped_markets": unmapped,
+            "live_missing_by_engine": live_missing,
+            "warning": warning}
+
+
 def build_candidates(ctx, state="EARLY"):
     """Candidate khớp giá nhà cái thật từ 3 engine độc lập, gồm
     alt-line ladder (devig từng cặp line), H2, BTTS H1, double-chance."""
@@ -461,6 +454,14 @@ def build_candidates(ctx, state="EARLY"):
             continue
         engine_name, kind, period = spec
         f = forecasts[engine_name]
+        # Fail-closed live/HT (lane D P0-1): engine thiếu dữ kiện HT/
+        # live thật thì không sinh candidate của engine đó ở mọi period
+        # (FT/H2 đều phụ thuộc base count đã đá). Period H1 ở HT cũng
+        # đóng cứng kể cả khi payload còn giá H1 cũ.
+        if getattr(f, "live_missing", None):
+            continue
+        if period == "H1" and state == "HALF_TIME":
+            continue
         entries = [(m, ln) for m in markets for ln in m.lines if ln.odd]
         # Devig theo cặp line: OU/HDC cặp theo |line|, 1X2/DC/BTTS cả
         # nhóm. Không tách theo bookmaker: payload H2 mỗi cửa một nhà
@@ -545,6 +546,10 @@ def build_candidates(ctx, state="EARLY"):
                 "previous_line": ln.previous_line,
                 "mu_home": mu_home, "mu_away": mu_away,
                 "mu_model": mu_home + mu_away,
+                # Mu thị trường thật suy từ line OU; market khác không
+                # có mu tổng tương đương thì None, trace không ghi 0.00.
+                "mu_market": abs(ln.line) if kind.endswith("OU")
+                and ln.line is not None else None,
                 "uncertainty": uncertainty,
                 "data_completeness": completeness,
                 "context_quality": completeness,
@@ -555,11 +560,15 @@ def build_candidates(ctx, state="EARLY"):
                 "is_main_line": ln.is_main,
                 "stale_sec": float(m.age_sec) if m.age_sec is not None
                 else 0.0,
+                "stale_known": m.age_sec is not None,
+                "conflict_tags": _conflict_tags(kind, sel, ln.line),
                 "pricing_note": "H2 mu=FT-H1 approx" if period == "H2"
                 else None,
                 "p_secondary_model": p_secondary,
                 "opposite_odds": opposite,
                 "missing": list((ctx.inventory or {}).get("missing", [])),
+                "missing_fields": list(
+                    (ctx.inventory or {}).get("missing", [])),
             })
     return out, forecasts
 
@@ -591,54 +600,83 @@ def _score_context(ctx, state):
     }
 
 
+def _match_context(ctx, state, forecasts):
+    live = _live_ctx(ctx, state)
+    missing = list((ctx.inventory or {}).get("missing", []))
+    # Thiếu live/HT thật ghi vào missing_fields để trace/gate nói đúng.
+    for name, f in forecasts.items():
+        for field in getattr(f, "live_missing", []) or []:
+            missing.append("live.%s.%s" % (name, field))
+    return {"match_id": ctx.fixture_id, "phase": state,
+            "minute": live.get("minute"),
+            "home": ctx.home, "away": ctx.away,
+            "script_tag": forecasts["goals"].script_tag,
+            "engine_script_tags": {n: f.script_tag
+                                   for n, f in forecasts.items()},
+            "missing": missing, "missing_fields": missing,
+            **_score_context(ctx, state)}
+
+
 def predict_context(ctx, state="EARLY", config=None):
     if not ctx.derived:
         enrich_context(ctx)
     candidates, forecasts = build_candidates(ctx, state)
-    context = {"match_id": ctx.fixture_id, "phase": state,
-               "home": ctx.home, "away": ctx.away,
-               "script_tag": forecasts["goals"].script_tag,
-               "missing": list((ctx.inventory or {}).get("missing", [])),
-               **_score_context(ctx, state)}
+    context = _match_context(ctx, state, forecasts)
     result = rank_candidates(candidates, context, config)
+    universe = _candidate_universe(ctx, candidates, forecasts, state)
+    result["candidate_universe"] = universe
+    result["warnings"] = [universe["warning"]] if universe["warning"] else []
+    if universe["live_missing_by_engine"]:
+        result["warnings"].append(
+            "Fail-closed live/HT: engine thiếu dữ kiện thật %s; "
+            "candidate của engine đó bị loại, không bịa 0-0. Giữ kèo "
+            "cũ SWR ở lớp pipeline nếu đã có." % universe["live_missing_by_engine"])
     result["home"], result["away"] = ctx.home, ctx.away
     result["candidate_count"] = len(candidates)
     result["derived"] = ctx.derived
     result["elo"] = ctx.elo
-    result["engines"] = {name: {"mu_home_ft": round(f.mu_home_ft, 3),
-                                "mu_away_ft": round(f.mu_away_ft, 3),
-                                "mu_home_h1": round(f.mu_home_h1, 3),
-                                "mu_away_h1": round(f.mu_away_h1, 3),
-                                "script_tag": f.script_tag,
-                                "notes": list(getattr(f, "notes", []))}
-                         for name, f in forecasts.items()}
+    result["engines"] = {
+        name: {"mu_home_ft": round(f.mu_home_ft, 3),
+               "mu_away_ft": round(f.mu_away_ft, 3),
+               "mu_home_h1": round(f.mu_home_h1, 3)
+               if f.mu_home_h1 is not None else None,
+               "mu_away_h1": round(f.mu_away_h1, 3)
+               if f.mu_away_h1 is not None else None,
+               "script_tag": f.script_tag,
+               "live_missing": list(getattr(f, "live_missing", []) or []),
+               "notes": list(getattr(f, "notes", []))}
+        for name, f in forecasts.items()}
     return result
 
 
 def predict_snapshot(path, state="EARLY", config=None,
                      odds_history_path=None):
     ctxs = load_snapshot(path, state=state)
-    # Opening/previous first-observed từ odds-history thật cạnh
-    # snapshot (nếu có); không có file thì để None, không bịa.
     from pathlib import Path
     hist = Path(odds_history_path) if odds_history_path else \
         Path(path).parent / "odds-history.jsonl"
     history_info = apply_odds_history(ctxs, hist) if hist.exists() else None
-    enrich_slate(ctxs)  # Elo slate-level trước khi chấm
-    matches = []
+    enrich_slate(ctxs)
+    matches, universes = [], {}
     for ctx in ctxs:
-        candidates, _ = build_candidates(ctx, state)
-        matches.append({"context": {"match_id": ctx.fixture_id,
-                                    "phase": state,
-                                    "home": ctx.home, "away": ctx.away,
-                                    **_score_context(ctx, state)},
+        candidates, forecasts = build_candidates(ctx, state)
+        universes[ctx.fixture_id] = _candidate_universe(
+            ctx, candidates, forecasts, state)
+        matches.append({"context": _match_context(ctx, state, forecasts),
                         "candidates": candidates})
     slate = rank_slate(matches, config)
     by_id = {m["context"]["match_id"]: m["context"] for m in matches}
     for r in slate.get("results", []):
-        ctx = by_id.get((r.get("pick") or {}).get("match_id")) or {}
+        ctx = by_id.get(r.get("match_id")) or {}
         r["home"], r["away"] = ctx.get("home"), ctx.get("away")
+        universe = universes.get(r.get("match_id"))
+        if universe:
+            r["candidate_universe"] = universe
+            r["warnings"] = [universe["warning"]] \
+                if universe["warning"] else []
     slate["odds_history"] = history_info
+    slate["candidate_universe_warnings"] = [
+        u["warning"] for u in universes.values() if u["warning"]]
     slate["matches"] = [{"home": m["context"]["home"],
                          "away": m["context"]["away"],
                          "candidate_count": len(m["candidates"])}
@@ -660,19 +698,25 @@ def predict_snapshot(path, state="EARLY", config=None,
 #    _state_store, trả kèo gần nhất kèm odds_suspended=True và
 #    ui_status.is_updating=True. UI giữ kèo gốc + báo đang cập nhật.
 #    (Chưa từng có kèo thì trả rỗng kèm note rõ, không bịa kèo.)
-# 2. Chống nhảy kèo gây nhiễu (min_switch_delta=4.5): đang đá live /
-#    vừa chốt đội hình, kèo mới chỉ thay kèo cũ khi Confidence Score
-#    cao hơn ít nhất 4.5 điểm; HALF_TIME luôn làm mới theo H1 thật.
-# 3. Tự dọn kèo Hiệp 1: từ phút 43 hoặc khi vào HALF_TIME, mọi kèo
-#    period=H1 cũ bị gỡ khỏi cache, nhường chỗ kèo FT/H2 tính lại từ
-#    thống kê thực tế 45 phút đầu.
+# 2. Chống nhảy kèo gây nhiễu (min_switch_delta=4.5) CHỈ trong cùng
+#    pha IN_PLAY: kèo mới chỉ thay kèo cũ khi Confidence Score cao
+#    hơn ít nhất 4.5 điểm. Chuyển pha (đặc biệt EARLY ->
+#    LINEUP_CONFIRMED khi lộ đội hình) và HALF_TIME luôn làm mới ngay,
+#    không so điểm xuyên pha giữ lại kèo cũ đã tụt vì thiếu trụ cột
+#    (lỗi 2, Sếp chốt 23:23).
+# 3. Tự dọn kèo Hiệp 1 CHỈ khi đã có kèo thay thế: từ phút 43/HT,
+#    kèo period=H1 cũ bị gỡ khi new_picks FT/H2 tính xong (hoặc khi
+#    còn kèo FT cũ giữ khung). Nếu cả Top đều là H1 và odds đang khóa
+#    chờ lên kèo H2 thì giữ nguyên hiển thị kèm nhãn "Hết hiệp 1 —
+#    Đang chốt kèo Hiệp 2" + cờ settled, tuyệt đối không xóa trước
+#    làm khung trống đúng lúc nghỉ giữa hiệp (lỗi 1, Sếp chốt 23:23).
 #
 # Sửa khi nối hệ (ghi rõ, không đổi lõi Sếp):
 # - Smart quotes -> quotes Python chuẩn.
 # - opening_odds thiếu để None (bản gốc float(get(..., odds)) bịa odds
 #   ổn định -> S_market +8 oan); p_secondary_model thiếu để None.
 # - p_calibrated của 3 engine là xác suất model thô: pipeline calibration
-#   alpha theo pha (EARLY 0.18/LINEUP 0.20/IN_PLAY 0.28/HT 0.35, kéo về
+#   alpha theo pha (EARLY 0.40/LINEUP 0.45/IN_PLAY 0.50/HT 0.55, kéo về
 #   p_market devig) trước khi chấm, như ranker; pick ghi p_raw_model/alpha.
 # - lineup_shock thiếu để 0.05 (không tự thỏa shock<0.05 để cộng điểm XI).
 # - Candidate odds<=1.0 hoặc p ngoài (0,1) bị loại, không chấm rác.
@@ -683,7 +727,12 @@ def predict_snapshot(path, state="EARLY", config=None,
 #   chung làm mu thẻ phình (demo p Tài thẻ thô 94,7%). Cards chỉ nhận
 #   cpf/cpa/cards_for... thật; thiếu thì bỏ cf/ca, dùng mặc định giải +
 #   phạm lỗi/trọng tài, không lấy số góc làm số thẻ.
-# - predict_context/predict_snapshot phía trên giữ nguyên cho snapshot/ranker.
+# - Lane D: run_match đi qua ranker utility duy nhất như
+#   predict_context/predict_snapshot (odd>=1.8 điểm cộng ưu tiên trong
+#   S_market, không chặn cứng; shrinkage, Conflict Filter script_tag
+#   thật, HT/IN_PLAY fail-closed SWR).
+#   rank_candidates là đường chọn kèo duy nhất; select_top_picks
+#   chỉ là wrapper tương thích trong ranker, pipeline không gọi.
 
 _PHASE_ORDER = {"EARLY": 0, "LINEUP_CONFIRMED": 1, "IN_PLAY": 2,
                 "HALF_TIME": 3}
@@ -711,8 +760,10 @@ class MusePredictionPipeline:
         redis_url: Optional[str] = None,
     ):
         self.max_picks = max_picks
-        # Kèo mới phải vượt kèo cũ ít nhất min_switch_delta điểm mới đổi
-        # (tránh nhảy kèo liên tục gây nhiễu giao diện).
+        # Trong cùng pha IN_PLAY, kèo mới phải vượt kèo cũ ít nhất
+        # min_switch_delta điểm mới đổi (chống nhấp nháy live). Delta
+        # này không áp khi chuyển pha: đội hình chính thức lộ ra là
+        # thông tin mới, phải chấm lại và đổi kèo ngay nếu thứ hạng đổi.
         self.min_switch_delta = min_switch_delta
         self.lgb_configs = lgb_configs or {}
         # Cache RAM theo match_id + lưu trữ bền vững SQLite/Redis
@@ -752,16 +803,34 @@ class MusePredictionPipeline:
     @staticmethod
     def _picks_signature(phase: str,
                          picks: List[Dict[str, Any]]) -> tuple:
-        return (phase, tuple(
-            (p.get("market_group"), p.get("period"), p.get("selection"),
-             p.get("odds")) for p in picks))
+        """Khóa nhận diện bộ kèo cho pick_history (lỗi 3, Sếp 23:23).
+
+        Chỉ pha + danh tính kèo (market_group/period/selection, theo
+        thứ tự rank) mới tính là đổi. Odds KHÔNG nằm trong khóa: worker
+        poll IN_PLAY mỗi 60 giây, giá nhảy từng phút mà selection giữ
+        nguyên thì vẫn là cùng một kèo — đưa odds vào khóa là mỗi phút
+        INSERT thêm một bộ dòng giống hệt, nhân bản ~90 dòng/trận và
+        làm sai lệch GET /api/stats/winrate. Confidence/tier/minute/
+        score đổi cũng không ghi lịch sử mới; state hiện tại vẫn được
+        upsert mỗi lần poll, chỉ pick_history là không nhân bản.
+        """
+        def _norm(value: Any) -> str:
+            return " ".join(str(value or "").split()).casefold()
+
+        return (_norm(phase).upper(), tuple(
+            (_norm(p.get("market_group")).upper(),
+             _norm(p.get("period")).upper(),
+             _norm(p.get("selection"))) for p in picks or []))
 
     def _persist_state(self, match_id: str, payload: Dict[str, Any],
                        prev_state: Dict[str, Any]) -> None:
         """Ghi RAM + SQLite/Redis; lỗi storage không làm vỡ dự đoán.
 
-        pick_history chỉ ghi khi bộ kèo/pha thật sự đổi, chạy lại cùng
-        kèo (kept_previous, poll live) không nhân bản lịch sử.
+        pick_history chỉ ghi thêm dòng mới khi pha thay đổi (EARLY ->
+        LINEUP_CONFIRMED -> IN_PLAY -> HALF_TIME) hoặc selection của
+        bộ kèo thay đổi so với lần lưu trước. Poll live mỗi phút với
+        cùng selection (dù odds/confidence nhảy) chỉ upsert state,
+        log_history=False, không nhân bản lịch sử.
         """
         self._state_store[match_id] = deepcopy(payload)
         if self.storage is None:
@@ -782,40 +851,6 @@ class MusePredictionPipeline:
         except Exception as exc:
             payload["storage"] = {"persistent": False, "mode": "memory",
                                   "error": str(exc)}
-
-    def _dict_to_candidate(self, raw: Dict[str, Any]) -> BetCandidate:
-        phase = _norm_phase(raw.get("phase"))
-        odds = float(raw["odds"])
-        opposite = [float(x) for x in raw.get("opposite_odds", [])
-                    if isinstance(x, (int, float)) and x > 1.0]
-        # Calibration: p engine là p thô, kéo về thị trường devig theo alpha pha.
-        p_raw = float(raw["p_calibrated"])
-        p_market = devig_odds(odds, opposite)
-        alpha = alpha_for_phase(phase)
-        p_cal = calibrate(p_raw, p_market, alpha=alpha)
-        p_secondary = raw.get("p_secondary_model")
-        if p_secondary is not None:
-            p_secondary = calibrate(float(p_secondary), p_market, alpha=alpha)
-        opening = raw.get("opening_odds")
-        shock = raw.get("lineup_shock")
-        return BetCandidate(
-            market_group=raw["market_group"],
-            period=raw["period"],
-            selection=raw["selection"],
-            odds=odds,
-            opposite_odds=opposite,
-            # Thiếu opening odds thật thì None, không bịa odds ổn định.
-            opening_odds=float(opening) if opening else None,
-            p_calibrated=p_cal,
-            p_secondary_model=p_secondary,
-            phase=phase,
-            has_lineup=bool(raw.get("has_lineup", False)),
-            # Thiếu shock thật: 0.05 để không tự cộng điểm XI nguyên vẹn.
-            lineup_shock=float(shock) if shock is not None else 0.05,
-            context_matched=bool(raw.get("context_matched", False)),
-            is_quarter_line=bool(raw.get("is_quarter_line", False)),
-            conflict_tags=list(raw.get("conflict_tags", [])),
-        )
 
     @staticmethod
     def _engine_ctx(ctx: Dict[str, Any], engine: str) -> Dict[str, Any]:
@@ -855,75 +890,170 @@ class MusePredictionPipeline:
                     layer.pop("ca", None)
         return out
 
+    @staticmethod
+    def _pick_identity(pick: Dict[str, Any]) -> tuple:
+        """Khóa nhận diện cùng một cửa kèo giữa hai lần chấm.
+
+        Không dùng odds/score (hai thứ thay đổi mỗi lần chấm); dùng
+        market + period + selection + line + side. Selection chuẩn hóa
+        khoảng trắng/hoa-thường để nhãn nhà cái đổi nhẹ không làm mất
+        dấu vết kèo cũ.
+        """
+        selection = " ".join(
+            str(pick.get("selection") or "").strip().lower().split())
+        line = pick.get("line")
+        return (
+            str(pick.get("market_group") or pick.get("market") or "")
+            .strip().upper(),
+            str(pick.get("period") or "FT").strip().upper(),
+            selection,
+            float(line) if isinstance(line, (int, float))
+            and not isinstance(line, bool) else None,
+            str(pick.get("side") or "").strip().upper(),
+        )
+
+    def _pick_switch_decision(
+        self,
+        prev_picks: List[Dict[str, Any]],
+        new_picks: List[Dict[str, Any]],
+        phase: str,
+        prev_phase: Optional[str] = None,
+    ) -> tuple:
+        """Quyết định giữ/đổi kèo kèm lý do truy vết được.
+
+        Luật (lỗi 2, Sếp chốt 23:23 01/01/2027): min_switch_delta chỉ
+        chống nhấp nháy khi đang ở CÙNG pha IN_PLAY. Chuyển pha là
+        thông tin mới (EARLY -> LINEUP_CONFIRMED lộ đội hình, LINEUP
+        -> IN_PLAY bóng lăn, -> HALF_TIME có stats H1 thật) nên luôn
+        nhận bộ kèo mới, tuyệt đối không so new_top - prev_top xuyên
+        pha: kèo A 68 điểm EARLY tụt còn 62 khi thiếu tiền đạo, kèo B
+        lên 69 thì phải đổi sang B ngay dù 69 - 68 = 1 < 4.5.
+        """
+        phase = _norm_phase(phase)
+        if prev_phase is None and prev_picks:
+            prev_phase = prev_picks[0].get("source_phase")
+        prev_phase = _norm_phase(prev_phase) if prev_phase else None
+        if not prev_picks:
+            return False, "no_previous_picks"
+        if not new_picks:
+            # SWR: chưa có kèo mới thay thế thì giữ kèo cũ, khung
+            # không trống (cơ chế 1), kể cả khi đang chuyển pha.
+            return True, "no_new_picks_swr"
+        if phase == "HALF_TIME":
+            return False, "half_time_refresh"
+        if phase == "IN_PLAY" and any(
+                p.get("period") == "H1" for p in prev_picks):
+            return False, "expired_h1_pick"
+        if prev_phase is not None and prev_phase != phase:
+            return False, "phase_transition:%s->%s" % (prev_phase, phase)
+        if phase != "IN_PLAY":
+            # EARLY/LINEUP_CONFIRMED chấm lại là có dữ kiện mới
+            # (odds/đội hình sát giờ), không khóa kèo cũ bằng delta.
+            return False, "non_live_refresh:%s" % phase
+        prev_top = prev_picks[0]
+        prev_top_score = float(prev_top.get("confidence_score", 0.0) or 0.0)
+        new_top_score = float(
+            new_picks[0].get("confidence_score", 0.0) or 0.0)
+        # Cùng IN_PLAY nhưng chính kèo cũ đã bị chấm lại tụt mạnh
+        # (>= delta) thì điểm cũ là số stale: đổi ngay, không chờ kèo
+        # mới vượt điểm cũ đã hết đúng.
+        prev_identity = self._pick_identity(prev_top)
+        for cand in new_picks:
+            if self._pick_identity(cand) != prev_identity:
+                continue
+            rescored = float(cand.get("confidence_score", 0.0) or 0.0)
+            if prev_top_score - rescored >= self.min_switch_delta:
+                return False, "prev_pick_rescored_down:%.1f->%.1f" % (
+                    prev_top_score, rescored)
+            break
+        if (new_top_score - prev_top_score) < self.min_switch_delta:
+            return True, "min_switch_delta_hold_in_play"
+        return False, "new_pick_clearly_better_in_play"
+
     def _should_keep_previous_picks(
         self,
         prev_picks: List[Dict[str, Any]],
         new_picks: List[Dict[str, Any]],
         phase: str,
+        prev_phase: Optional[str] = None,
     ) -> bool:
-        """Giữ kèo cũ hay cập nhật kèo mới.
-
-        - HALF_TIME: luôn làm mới theo diễn biến thực tế H1.
-        - IN_PLAY / LINEUP_CONFIRMED: chỉ đổi nếu kèo mới vượt trội rõ
-          rệt (>= min_switch_delta) hoặc kèo cũ đã hết hiệu lực (sang
-          H2 thì phải bỏ kèo H1).
-        """
-        if not prev_picks:
-            return False
-        if not new_picks:
-            return True
-        if phase == "HALF_TIME":
-            return False
-        if phase in ("IN_PLAY", "HALF_TIME"):
-            if any(p.get("period") == "H1" for p in prev_picks):
-                return False
-        prev_top_score = float(prev_picks[0].get("confidence_score", 0.0))
-        new_top_score = float(new_picks[0].get("confidence_score", 0.0))
-        # Giữ nguyên kèo cũ nếu kèo mới không cao hơn đáng kể.
-        return (new_top_score - prev_top_score) < self.min_switch_delta
+        """Giữ kèo cũ hay cập nhật kèo mới (xem _pick_switch_decision)."""
+        keep, _reason = self._pick_switch_decision(
+            prev_picks, new_picks, phase, prev_phase=prev_phase)
+        return keep
 
     def _build_ui_status(
         self,
         phase: str,
-        minute: int,
+        minute: Optional[int],
         is_odds_suspended: bool,
         used_fallback: bool,
+        ctx: Optional[Dict[str, Any]] = None,
+        fail_reason: Optional[str] = None,
     ) -> Dict[str, Any]:
-        """Thông báo trạng thái ngắn gọn cho khung DỰ ĐOÁN CỦA MUSE."""
+        """Trạng thái khung DỰ ĐOÁN: chỉ khẳng định dữ kiện thật có mặt
+        (lane C P1-2: không nói 'phân tích xG/trọng tài/thời tiết' hay
+        'tính lại từ thống kê H1' khi nguồn thiếu)."""
+        ctx = ctx or {}
+        if fail_reason:
+            return {"is_updating": True, "status_label": "Đang cập nhật",
+                    "note": fail_reason}
         if phase == "EARLY":
-            return {
-                "is_updating": False,
-                "status_label": "Dự đoán sớm",
-                "note": "Phân tích từ dữ liệu phong độ, xG, trọng tài và "
-                        "thời tiết trước trận.",
-            }
+            have = []
+            if ctx.get("weather"):
+                have.append("thời tiết")
+            if (ctx.get("referee") or {}).get("avg_cards") is not None \
+                    or (ctx.get("referee") or {}).get("stats"):
+                have.append("trọng tài")
+            home = ctx.get("home") or {}
+            if ((home.get("season") or {}).get("xgf") is not None):
+                have.append("xG")
+            note = ("Phân tích từ phong độ hai đội"
+                    + (", " + ", ".join(have) if have else "")
+                    + " trước trận"
+                    + ("." if have else
+                       " (chưa có xG/trọng tài/thời tiết thật)."))
+            return {"is_updating": False, "status_label": "Dự đoán sớm",
+                    "note": note}
         if phase == "LINEUP_CONFIRMED":
-            return {
-                "is_updating": False,
-                "status_label": "Đã chốt đội hình",
-                "note": "Đã cập nhật đội hình ra sân chính thức và biến "
-                        "động tỷ lệ sát giờ.",
-            }
+            return {"is_updating": False,
+                    "status_label": "Đã chốt đội hình",
+                    "note": "Đã cập nhật theo đội hình và giá kèo sát giờ."}
         if phase == "HALF_TIME":
-            return {
-                "is_updating": False,
-                "status_label": "Kèo Hiệp 2 (HT)",
-                "note": "Đã tính toán lại toàn bộ thế trận từ thống kê "
-                        "thực tế Hiệp 1.",
-            }
-        # phase == "IN_PLAY"
+            live = ctx.get("live") or {}
+            ht_known = live.get("ht_home_score") is not None \
+                or live.get("home_score") is not None
+            return {"is_updating": not ht_known,
+                    "status_label": "Kèo Hiệp 2 (HT)",
+                    "note": ("Đã tính lại từ tỷ số/thống kê Hiệp 1 thật."
+                             if ht_known else
+                             "Chưa có thống kê Hiệp 1 thật; giữ kèo cũ, "
+                             "không bịa HT 0-0.")}
+        label_min = f"{minute}'" if minute is not None else "live"
         if is_odds_suspended or used_fallback:
-            return {
-                "is_updating": True,
-                "status_label": f"Đang đá · {minute}' · Đang cập nhật",
-                "note": "Đang chờ giá kèo mới sau tình huống trên sân — "
-                        "giữ nguyên kèo lợi thế gần nhất.",
-            }
-        return {
-            "is_updating": False,
-            "status_label": f"Đang đá · {minute}' · Live",
-            "note": "Kèo đang được theo dõi trực tiếp theo diễn biến trên sân.",
-        }
+            return {"is_updating": True,
+                    "status_label": f"Đang đá · {label_min} · Đang cập nhật",
+                    "note": "Đang chờ giá/dữ kiện mới — giữ nguyên kèo "
+                            "gần nhất."}
+        return {"is_updating": False,
+                "status_label": f"Đang đá · {label_min} · Live",
+                "note": "Kèo theo dõi trực tiếp theo diễn biến trên sân."}
+
+    @staticmethod
+    def _ctx_missing(ctx: Dict[str, Any], phase: str) -> List[str]:
+        missing = []
+        if not ctx.get("weather"):
+            missing.append("weather")
+        ref = ctx.get("referee") or {}
+        if ref.get("avg_cards") is None and not ref.get("stats"):
+            missing.append("referee_stats")
+        for side in ("home", "away"):
+            team = ctx.get(side) or {}
+            if (team.get("season") or {}).get("xgf") is None:
+                missing.append(side + ".xg_layers")
+            if team.get("elo") is None and not (ctx.get("elo") or {}).get(side):
+                missing.append(side + ".elo")
+        return missing
 
     def run_match(
         self,
@@ -932,152 +1062,302 @@ class MusePredictionPipeline:
         odds_feed: Optional[List[Dict[str, Any]]] = None,
         is_odds_suspended: bool = False,
     ) -> Dict[str, Any]:
-        """Chạy toàn bộ pipeline cho 1 trận, trả JSON chuẩn cho Frontend."""
+        """Một đường production duy nhất (lane D P0-3):
+        3 engine -> candidate triple -> calibration logit alpha ->
+        ranker utility (odd>=1.8 điểm cộng ưu tiên S_market, không chặn
+        cứng; shrinkage, Conflict Filter)
+        -> Top 1-2 không mâu thuẫn -> SWR/min_switch_delta.
+        Không còn đường max Confidence Score song song."""
         ctx = dict(ctx or {})
         phase = _norm_phase(ctx.get("phase"))
         ctx["phase"] = phase
         live = ctx.get("live") or {}
-        minute = int(live.get("minute", 0) or 0)
-        score_str = f"{live.get('home_score', 0)}-{live.get('away_score', 0)}"
+        minute_raw = live.get("minute")
+        minute = int(minute_raw) if isinstance(minute_raw, (int, float)) \
+            and not isinstance(minute_raw, bool) else None
+        if phase == "HALF_TIME" and minute is None:
+            minute = 45
+        # Tỷ số chỉ hiển thị khi nguồn cấp thật, không bịa 0-0.
+        if live.get("home_score") is not None \
+                and live.get("away_score") is not None:
+            score_str = f"{int(live['home_score'])}-{int(live['away_score'])}"
+        elif live.get("ht_home_score") is not None \
+                and live.get("ht_away_score") is not None:
+            score_str = (f"{int(live['ht_home_score'])}-"
+                         f"{int(live['ht_away_score'])}")
+        else:
+            score_str = None
 
         prev_state = self._load_prev_state(match_id)
         prev_picks: List[Dict[str, Any]] = deepcopy(
             prev_state.get("top_picks", []))
-
-        # Không lùi pha: giữ payload pha muộn hơn đã lưu.
         prev_phase = prev_state.get("phase")
         if prev_phase and _PHASE_ORDER.get(prev_phase, 0) > \
                 _PHASE_ORDER.get(phase, 0):
             kept = deepcopy(prev_state)
             kept["ui_status"] = {
-                "is_updating": True,
-                "status_label": "Đang cập nhật",
+                "is_updating": True, "status_label": "Đang cập nhật",
                 "note": f"Không lùi pha {prev_phase} -> {phase}; giữ kèo "
-                        "pha hiện tại.",
-            }
+                        "pha hiện tại."}
             return kept
+        # Odd>=1.8 chỉ là điểm cộng ưu tiên: kèo cũ odd thấp hơn vẫn
+        # hợp lệ để SWR giữ khung khi odds khóa, không tự gỡ làm rỗng.
+        prev_picks = [p for p in prev_picks
+                      if isinstance(p.get("odds"), (int, float))
+                      and p["odds"] > 1.0]
+        # Lỗi 1 (Sếp chốt 23:23): KHÔNG xóa kèo H1 trước khi có kèo
+        # mới thay thế. Cả Top đều H1 + phút 43+/HT + odds khóa chờ
+        # lên kèo H2 mà xóa ngay thì prev_picks=[] -> khung trống
+        # đúng lúc nghỉ giữa hiệp. Chỉ dọn H1 khi còn kèo FT/H2 cũ
+        # giữ khung; nếu chỉ còn H1 thì giữ hiển thị kèm cờ settled
+        # (HT) / sắp chốt (phút 43+) cho tới khi new_picks thay thế.
+        h1_expiring = phase == "HALF_TIME" or (
+            minute is not None and minute >= 43)
+        non_h1_prev = [p for p in prev_picks if p.get("period") != "H1"]
+        h1_only_stale = bool(h1_expiring and prev_picks
+                             and not non_h1_prev)
+        if h1_expiring and non_h1_prev:
+            prev_picks = non_h1_prev
+        elif h1_only_stale:
+            for p in prev_picks:
+                p["settled"] = phase == "HALF_TIME"
+                p["display_status"] = (
+                    "Đã chốt Hiệp 1" if phase == "HALF_TIME"
+                    else "Sắp chốt Hiệp 1")
 
-        # Tự dọn kèo Hiệp 1: phút 43+ hoặc nghỉ giữa hiệp thì kèo H1 hết hạn.
-        if minute >= 43 or phase == "HALF_TIME":
-            prev_picks = [p for p in prev_picks if p.get("period") != "H1"]
-
-        # 1. Nhà cái tạm khóa kèo / odds rỗng -> Stale-While-Revalidate:
-        # giữ top_picks gần nhất, không bao giờ trống khung khi đã có kèo.
-        if is_odds_suspended or not odds_feed:
+        def swr_payload(reason, suspended=True):
             ui_status = self._build_ui_status(
-                phase, minute, is_odds_suspended=True, used_fallback=True)
-            if not prev_picks:
-                ui_status = dict(ui_status)
-                ui_status["note"] = (
-                    "Chưa có kèo nào được tính cho trận này và odds đang "
-                    "khóa/rỗng — chờ odds mở lại, không bịa kèo.")
+                phase, minute, True, True, ctx, fail_reason=reason)
+            if h1_only_stale:
+                # Kèo H1 cũ chỉ còn vai trò giữ khung, không phải kèo
+                # đang chạy: nhãn nói thẳng đang chốt kèo Hiệp 2.
+                ui_status = {
+                    "is_updating": True,
+                    "status_label": (
+                        "Hết hiệp 1 — Đang chốt kèo Hiệp 2"
+                        if phase == "HALF_TIME" else
+                        f"Đang đá · {minute}' · Sắp hết hiệp 1 — "
+                        "Đang chốt kèo Hiệp 2"),
+                    "note": "Kèo Hiệp 1 đã chốt, đang chờ nhà cái mở "
+                            "kèo Hiệp 2 để thay thế. " + reason}
             return {
-                "match_id": match_id,
-                "phase": phase,
-                "minute": minute,
+                "match_id": match_id, "phase": phase, "minute": minute,
                 "score": score_str,
                 "updated_at": prev_state.get(
                     "updated_at", datetime.now(timezone.utc).isoformat()),
-                "odds_suspended": True,
+                "odds_suspended": suspended, "fail_closed": True,
+                "kept_previous_picks": bool(prev_picks),
+                "h1_picks_settled": h1_only_stale,
                 "ui_status": ui_status,
                 "top_picks": prev_picks,
                 "engines_meta": prev_state.get("engines_meta", {}),
-                "storage": {
-                    "persistent": self.storage is not None,
-                    "mode": "sqlite" if self.storage else "memory",
-                },
+                "storage": {"persistent": self.storage is not None,
+                            "mode": "sqlite" if self.storage else "memory"},
             }
 
-        # 2. Chạy độc lập cả 3 Engine.
+        if is_odds_suspended or not odds_feed:
+            if prev_picks:
+                return swr_payload(
+                    "Odds đang khóa/rỗng — giữ kèo gần nhất, đang cập nhật.")
+            return swr_payload(
+                "Chưa có kèo nào được tính cho trận này và odds đang "
+                "khóa/rỗng — chờ odds mở lại, không bịa kèo.")
+
         g_cfg = self.lgb_configs.get("goals", {})
         c_cfg = self.lgb_configs.get("corners", {})
         k_cfg = self.lgb_configs.get("cards", {})
-        goals_out = run_goals_engine(
-            self._engine_ctx(ctx, "goals"), odds_feed,
-            g_cfg.get("model_path"), g_cfg.get("schema_path"))
-        corners_out = run_corners_engine(
-            self._engine_ctx(ctx, "corners"), odds_feed,
-            c_cfg.get("model_path"), c_cfg.get("schema_path"))
-        cards_out = run_cards_engine(
-            self._engine_ctx(ctx, "cards"), odds_feed,
-            k_cfg.get("model_path"), k_cfg.get("schema_path"))
+        outs = {}
+        for name, runner, cfg in (
+                ("goals", run_goals_engine, g_cfg),
+                ("corners", run_corners_engine, c_cfg),
+                ("cards", run_cards_engine, k_cfg)):
+            outs[name] = runner(self._engine_ctx(ctx, name), odds_feed,
+                                cfg.get("model_path"), cfg.get("schema_path"))
 
-        # 3. Gom candidate từ 3 Engine, calibration, chấm Top 1-2 không xung đột.
-        raw_candidates: List[Dict[str, Any]] = []
-        for engine_name, out in (("goals", goals_out),
-                                 ("corners", corners_out),
-                                 ("cards", cards_out)):
+        # Fail-closed HT/IN_PLAY: mọi engine thiếu dữ kiện live thật
+        # (hoặc không engine nào sinh candidate) -> giữ kèo cũ SWR +
+        # nhãn thiếu, không pick mới bịa.
+        live_missing = {n: o.get("live_missing") for n, o in outs.items()
+                        if o.get("live_missing")}
+        missing = self._ctx_missing(ctx, phase)
+        for name, fields in live_missing.items():
+            missing += ["live.%s.%s" % (name, f) for f in fields]
+
+        alpha = alpha_for_phase(phase)
+        family_map = {"CORNERS_OU": "Corner", "CORNERS_HDC": "Corner",
+                      "CORNERS_1X2": "Corner", "CORNERS": "Corner",
+                      "CARDS_OU": "Card", "CARDS_HDC": "Card",
+                      "CARDS_1X2": "Card", "CARDS": "Card"}
+        uncertainty = min(0.85, 0.22 + 0.05 * len(missing))
+        ranker_candidates = []
+        for engine_name, out in outs.items():
+            if out.get("live_missing"):
+                continue
+            mu = out.get("mu") or {}
             for cand in out.get("candidates", []):
                 odds = cand.get("odds")
-                p_raw = cand.get("p_calibrated")
+                p_win = cand.get("p_win", cand.get("p_raw_model",
+                                                   cand.get("p_calibrated")))
                 if not isinstance(odds, (int, float)) or odds <= 1.0:
                     continue
-                if not isinstance(p_raw, (int, float)) \
-                        or not 0.0 < float(p_raw) < 1.0:
+                if not isinstance(p_win, (int, float)) \
+                        or not 0.0 < float(p_win) < 1.0:
                     continue
-                tagged = dict(cand)
-                tagged["_engine"] = engine_name
-                raw_candidates.append(tagged)
+                period = str(cand.get("period") or "FT").upper()
+                if period == "H1" and (phase == "HALF_TIME"
+                                       or (minute is not None
+                                           and minute >= 43)):
+                    continue
+                p_push = float(cand.get("p_push") or 0.0)
+                p_lose = float(cand.get("p_lose")
+                               if cand.get("p_lose") is not None
+                               else max(0.0, 1.0 - p_win - p_push))
+                opposite = [float(x) for x in cand.get("opposite_odds", [])
+                            if isinstance(x, (int, float)) and x > 1.0]
+                mu_model = (mu.get("total_h1") if period == "H1"
+                            else mu.get("total_ft"))
+                ranker_candidates.append({
+                    "match_id": match_id,
+                    "market": family_map.get(
+                        str(cand.get("market_group") or "").upper(),
+                        str(cand.get("market_group") or "").upper()),
+                    "market_group": cand.get("market_group"),
+                    "period": period, "selection": cand.get("selection"),
+                    "side": cand.get("side") or cand.get("selection"),
+                    "line": cand.get("line"), "odd": float(odds),
+                    "engine": engine_name,
+                    "script_tag": out.get("script_tag"),
+                    "p_win": float(p_win), "p_push": p_push,
+                    "p_lose": p_lose, "p_raw": float(p_win),
+                    "alpha": alpha,
+                    "p_market": devig_odds(float(odds), opposite),
+                    "p_implied": devig_odds(float(odds), opposite),
+                    "opposite_odds": opposite,
+                    "opening_odd": cand.get("opening_odds"),
+                    "p_secondary_model": cand.get("p_secondary_model"),
+                    "mu_model": mu_model,
+                    "mu_market": abs(cand["line"]) if cand.get("line")
+                    is not None and str(cand.get("market_group") or "")
+                    .endswith("OU") else None,
+                    "uncertainty": uncertainty,
+                    "consensus_known": False, "stale_known": False,
+                    "conflict_tags": list(cand.get("conflict_tags") or []),
+                    "lineup_confirmed": bool(cand.get("has_lineup")),
+                    "lineup_shock": cand.get("lineup_shock"),
+                    "context_matched": bool(cand.get("context_matched")),
+                    "missing": missing, "missing_fields": missing,
+                    "phase": phase, "minute": minute,
+                })
 
-        candidate_objs = [self._dict_to_candidate(item)
-                          for item in raw_candidates]
-        new_picks = select_top_picks(candidate_objs, max_picks=self.max_picks)
+        if not ranker_candidates:
+            reason = ("Thiếu dữ kiện live/HT thật (%s) — giữ kèo cũ, "
+                      "không bịa tỷ số/góc/thẻ HT để pick mới."
+                      % (live_missing or "không candidate hợp lệ"))
+            payload = swr_payload(reason, suspended=False)
+            payload["engines_meta"] = {
+                n: {"mode": o["model_mode"], "mu": o["mu"],
+                    "notes": o.get("notes", []),
+                    "live_missing": o.get("live_missing", []),
+                    "candidates": len(o.get("candidates", []))}
+                for n, o in outs.items()}
+            payload["engines_meta"]["total_candidates_evaluated"] = 0
+            return payload
 
-        # Gắn engine nguồn + pha sinh kèo + chuỗi calibration vào pick.
-        by_key = {}
-        for raw, obj in zip(raw_candidates, candidate_objs):
-            key = (obj.market_group, obj.period, obj.selection, obj.odds)
-            by_key.setdefault(key, (raw, obj))
-        for pick in new_picks:
-            pick["source_phase"] = phase
-            found = by_key.get((pick["market_group"], pick["period"],
-                                pick["selection"], pick["odds"]))
-            if found:
-                raw, obj = found
-                pick["engine"] = raw["_engine"]
-                pick["p_raw_model"] = round(float(raw["p_calibrated"]), 4)
-                pick["alpha"] = alpha_for_phase(phase)
-                pick["p_calibrated"] = round(obj.p_calibrated, 4)
-
-        # 4. Chống nhảy kèo liên tục khi đang đá live (min_switch_delta).
-        used_fallback = False
-        if self._should_keep_previous_picks(prev_picks, new_picks, phase):
-            final_picks = prev_picks
-            used_fallback = True
-        else:
-            final_picks = new_picks
-
-        now_iso = datetime.now(timezone.utc).isoformat()
-        engines_meta = {
-            "goals": {"mode": goals_out["model_mode"], "mu": goals_out["mu"],
-                      "notes": goals_out.get("notes", []),
-                      "candidates": len(goals_out.get("candidates", []))},
-            "corners": {"mode": corners_out["model_mode"],
-                        "mu": corners_out["mu"],
-                        "notes": corners_out.get("notes", []),
-                        "candidates": len(corners_out.get("candidates", []))},
-            "cards": {"mode": cards_out["model_mode"], "mu": cards_out["mu"],
-                      "notes": cards_out.get("notes", []),
-                      "candidates": len(cards_out.get("candidates", []))},
-            "total_candidates_evaluated": len(candidate_objs),
+        context = {
+            "match_id": match_id, "phase": phase, "minute": minute,
+            "script_tag": outs["goals"].get("script_tag"),
+            "missing": missing, "missing_fields": missing,
+            "has_xg_10": "home.xg_layers" not in missing
+            and "away.xg_layers" not in missing,
+            "has_weather": bool(ctx.get("weather")),
+            "has_referee": "referee_stats" not in missing,
+            "lineup_confirmed": phase in ("LINEUP_CONFIRMED", "IN_PLAY",
+                                           "HALF_TIME"),
+            "corners_h1": (live.get("ht_home_corners") or 0)
+            + (live.get("ht_away_corners") or 0)
+            if live.get("ht_home_corners") is not None else None,
+            "xg_h1": live.get("h1_home_xg"),
         }
-        ui_status = self._build_ui_status(
-            phase, minute, is_odds_suspended=False,
-            used_fallback=used_fallback)
+        ranked = rank_candidates(ranker_candidates, context)
+        if not ranked.get("pick"):
+            payload = swr_payload(
+                ranked.get("error") or "Không xếp được kèo từ candidate "
+                "hiện có; giữ kèo cũ nếu có.", suspended=False)
+            payload["candidate_universe"] = ranked.get("candidate_universe")
+            payload["warnings"] = ranked.get("warnings", [])
+            return payload
+
+        badge_by_label = {"TÍN CAO": "🟢 TÍN CAO",
+                          "CÂN NHẮC": "🟡 CÂN NHẮC",
+                          "THAM KHẢO": "⚪ THAM KHẢO"}
+        tier_by_label = {"TÍN CAO": "HIGH", "CÂN NHẮC": "MEDIUM",
+                         "THAM KHẢO": "LOW"}
+        new_picks = []
+        for pick in ranked.get("top_picks", [])[:self.max_picks]:
+            conf = pick["score_detail"]["confidence"]
+            label = pick["confidence_label"]
+            new_picks.append({
+                "rank": pick["rank"],
+                "market_group": pick["candidate"].get("market_group")
+                or pick["family"],
+                "period": pick["period"],
+                "selection": pick["selection"],
+                "side": pick["side"], "line": pick["line"],
+                "odds": pick["odd"], "engine": pick["engine"],
+                "source_phase": phase,
+                "confidence_score": pick["score"],
+                "badge": badge_by_label[label], "tier": tier_by_label[label],
+                "confidence_label": label,
+                "model_prob": pick["p_cal"],
+                "p_calibrated": pick["p_cal"],
+                "p_raw_model": pick["p_raw"], "alpha": pick["alpha"],
+                "implied_prob": pick["p_implied"], "edge": pick["edge"],
+                "p_win": pick["p_win"], "p_push": pick["p_push"],
+                "p_lose": pick["p_lose"], "W": pick["W"],
+                "W_definition": pick["W_definition"],
+                "utility": pick["utility"],
+                "breakdown": conf["breakdown"],
+                "risk_parts": conf["risk_parts"],
+                "conflict_tags": list(
+                    pick["candidate"].get("conflict_tags") or []),
+                "script_tag": pick["script_tag"],
+            })
+
+        used_fallback, switch_reason = self._pick_switch_decision(
+            prev_picks, new_picks, phase, prev_phase=prev_phase)
+        final_picks = prev_picks if used_fallback else new_picks
+
+        engines_meta = {
+            n: {"mode": o["model_mode"], "mu": o["mu"],
+                "notes": o.get("notes", []),
+                "script_tag": o.get("script_tag"),
+                "live_missing": o.get("live_missing", []),
+                "candidates": len(o.get("candidates", []))}
+            for n, o in outs.items()}
+        engines_meta["total_candidates_evaluated"] = len(ranker_candidates)
         result_payload = {
-            "match_id": match_id,
-            "phase": phase,
-            "minute": minute,
+            "match_id": match_id, "phase": phase, "minute": minute,
             "score": score_str,
-            "updated_at": now_iso,
-            "odds_suspended": False,
+            "updated_at": datetime.now(timezone.utc).isoformat(),
+            "odds_suspended": False, "fail_closed": False,
             "kept_previous_picks": used_fallback,
-            "ui_status": ui_status,
+            "pick_switch": {
+                "kept_previous": used_fallback,
+                "reason": switch_reason,
+                "prev_phase": prev_phase,
+                "phase": phase,
+                "min_switch_delta": self.min_switch_delta,
+            },
+            "ui_status": self._build_ui_status(
+                phase, minute, False, used_fallback, ctx),
             "top_picks": final_picks,
             "engines_meta": engines_meta,
+            "candidate_universe": ranked.get("candidate_universe"),
+            "warnings": ranked.get("warnings", []),
+            "trace": ranked.get("trace"),
+            "filtered": ranked.get("filtered", []),
+            "missing_fields": missing,
         }
-        # Cập nhật cache + lưu bền vững nếu có kèo hợp lệ. Kèo rỗng
-        # không ghi đè kèo tốt đã lưu (SWR sau restart còn kèo mà giữ).
         if final_picks:
             self._persist_state(match_id, result_payload, prev_state)
         return result_payload

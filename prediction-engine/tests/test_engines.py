@@ -135,7 +135,9 @@ class TestGoalsEngine(unittest.TestCase):
         f = goals_engine.forecast(ctx)
         self.assertEqual(f.mu_home_h1, 1.0)          # H1 settled
         self.assertGreater(f.mu_home_ft, 1.0)        # 2H still to come
-        self.assertEqual(f.prob_1x2("home", "H1")[0], 1.0)
+        # Lane D: H1 da chot khong con ma tran suy bien de dinh gia.
+        with self.assertRaises(ValueError):
+            f.prob_1x2("home", "H1")
         self.assertGreater(f.prob_1x2("home", "FT")[0], 0.5)
 
     def test_run_goals_engine_demo_contract(self):
@@ -351,7 +353,8 @@ class TestCornersEngine(unittest.TestCase):
         f = corners_engine.forecast(ctx)
         self.assertEqual((f.mu_home_h1, f.mu_away_h1), (4.0, 1.0))
         self.assertGreater(f.mu_home_ft, 4.0)
-        self.assertEqual(f.prob_ou(4.5, period="H1", side="over")[0], 1.0)
+        with self.assertRaises(ValueError):
+            f.prob_ou(4.5, period="H1", side="over")
 
     def test_no_smart_quotes_in_corners_engine(self):
         path = os.path.join(os.path.dirname(__file__), "..", "src",
@@ -427,7 +430,8 @@ class TestCardsEngine(unittest.TestCase):
         f = cards_engine.forecast(ctx)
         self.assertEqual((f.mu_home_h1, f.mu_away_h1), (1.0, 2.0))
         self.assertGreater(f.mu_home_ft, 1.0)
-        self.assertEqual(f.prob_ou(2.5, period="H1", side="over")[0], 1.0)
+        with self.assertRaises(ValueError):
+            f.prob_ou(2.5, period="H1", side="over")
 
     def test_no_smart_quotes_in_cards_engine(self):
         path = os.path.join(os.path.dirname(__file__), "..", "src",
@@ -544,11 +548,13 @@ class TestDevigAndCalibration(unittest.TestCase):
         self.assertGreater(devig.expected_value(triple, 1.8), 0.0)
 
     def test_prematch_alpha_pulls_strongly_to_market(self):
-        # Old failure shape: raw model 59% vs market ~50% on the line.
+        # Lane D alpha EARLY 0.40 (mu hybrid hieu chuan tren valid/test
+        # lane A; alpha 0.18 lam cong nhan khong the dat, audit P0-2).
+        # Van shrink manh ve thi truong: p_raw 0.59 -> p_cal ~0.536.
         p_cal = devig.calibrate(0.59, 0.50, phase="EARLY")
-        self.assertLess(abs(p_cal - 0.50), abs(0.59 - 0.50) * 0.25)
-        self.assertGreaterEqual(devig.PHASE_ALPHA["EARLY"], 0.16)
-        self.assertLessEqual(devig.PHASE_ALPHA["EARLY"], 0.20)
+        self.assertLess(abs(p_cal - 0.50), abs(0.59 - 0.50) * 0.5)
+        self.assertGreater(p_cal, 0.50)
+        self.assertEqual(devig.PHASE_ALPHA["EARLY"], 0.40)
         # Half-time: model has seen 45', alpha kept higher.
         self.assertGreater(devig.PHASE_ALPHA["HALF_TIME"], devig.PHASE_ALPHA["EARLY"])
         p_ht = devig.calibrate(0.59, 0.50, phase="HALF_TIME")
@@ -572,8 +578,10 @@ class TestDevigAndCalibration(unittest.TestCase):
         for key in ("p_raw", "alpha", "p_market", "p_cal", "outcome", "engine"):
             self.assertIn(key, rec)
         self.assertIsNone(rec["outcome"])  # filled after the match
+        # Mot dinh nghia calibration duy nhat: logit blend (lane D).
         self.assertAlmostEqual(
-            rec["p_cal"], rec["alpha"] * 0.59 + (1 - rec["alpha"]) * 0.50, places=12)
+            rec["p_cal"], devig.calibrate(0.59, 0.50, alpha=rec["alpha"]),
+            places=12)
 
     def test_brier_and_ece_on_known_records(self):
         # Hand-checkable: p=0.568 for all, 40% win (vong-18 aggregate shape,

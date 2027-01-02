@@ -83,10 +83,7 @@ def _num(d: Dict[str, Any], *keys: str) -> Optional[float]:
 
 
 def _to_dict(obj: Any) -> Dict[str, Any]:
-    if obj is None or isinstance(obj, (str, int, float, bool, list, tuple)):
-        return {}
-
-    if obj is None or isinstance(obj, (str, int, float, bool, list, tuple)):
+    if obj is None:
         return {}
     if isinstance(obj, dict):
         return obj
@@ -634,12 +631,30 @@ def _run_goals_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
     live = _to_dict(c.get("live"))
     minute_raw = _num(live, "minute")
     minute = int(minute_raw or 0)
-    cur_h = int(_num(live, "home_score") or 0)
-    cur_a = int(_num(live, "away_score") or 0)
+    # Presence-aware (lane D P0-1): thiếu tỷ số live/HT là THIẾU, không
+    # mặc định 0-0. HALF_TIME/IN_PLAY thiếu dữ kiện thật -> fail-closed
+    # (không dựng grid, không candidate), lớp trên giữ kèo cũ SWR.
+    cur_h_raw, cur_a_raw = _num(live, "home_score"), _num(live, "away_score")
+    cur_h = int(cur_h_raw or 0)
+    cur_a = int(cur_a_raw or 0)
     ht_h_raw = _num(live, "ht_home_score")
     ht_a_raw = _num(live, "ht_away_score")
-    ht_h = int(ht_h_raw if ht_h_raw is not None else cur_h)
-    ht_a = int(ht_a_raw if ht_a_raw is not None else cur_a)
+    if phase == "HALF_TIME":
+        # Ở HT, tỷ số hiện tại chính là tỷ số HT nếu nguồn cấp thật.
+        if ht_h_raw is None:
+            ht_h_raw = cur_h_raw
+        if ht_a_raw is None:
+            ht_a_raw = cur_a_raw
+    ht_h = int(ht_h_raw) if ht_h_raw is not None else None
+    ht_a = int(ht_a_raw) if ht_a_raw is not None else None
+    live_missing = []
+    if phase == "HALF_TIME" and (ht_h is None or ht_a is None):
+        live_missing.append("ht_score")
+    if phase == "IN_PLAY":
+        if minute_raw is None:
+            live_missing.append("minute")
+        if cur_h_raw is None or cur_a_raw is None:
+            live_missing.append("live_score")
     h1_xg_h = _num(live, "h1_home_xg", "home_xg")
     h1_xg_a = _num(live, "h1_away_xg", "away_xg")
     h_reds = int(_num(live, "home_red_cards") or 0)
@@ -668,10 +683,11 @@ def _run_goals_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
             0, 0, mu_h_ft, mu_a_ft)
         notes.append(f"Pre-match ({phase}): H1 share={h1_share:.2f}, "
                      f"max_shock={mu_info['max_shock']}.")
+    elif phase == "HALF_TIME" and live_missing:
+        notes.append("FAIL-CLOSED HALF_TIME: thieu ty so HT that "
+                     "(ht_home_score/ht_away_score), khong bia 0-0, "
+                     "khong sinh candidate goals")
     elif phase == "HALF_TIME":
-        if ht_h_raw is None or ht_a_raw is None:
-            notes.append("thieu ty so HT (ht_home_score/ht_away_score): "
-                         "dung ty so live hien tai")
         # Cộng tỷ số HT + kỳ vọng H2 chỉnh theo xG H1 và thẻ đỏ
         if h1_xg_h is not None and h1_xg_a is not None:
             h1_tot_xg = h1_xg_h + h1_xg_a
@@ -693,16 +709,18 @@ def _run_goals_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
         xg_txt = f"{h1_tot_xg:.2f}" if h1_tot_xg is not None else "thieu"
         notes.append(f"Half-Time re-pricing: HT score={ht_h}-{ht_a}, "
                      f"H1 xG={xg_txt}, tempo_mult={tempo_mult:.2f}.")
+    elif phase == "IN_PLAY" and live_missing:
+        notes.append("FAIL-CLOSED IN_PLAY: thieu %s that, khong bia "
+                     "ty so/phut, khong sinh candidate goals"
+                     % "/".join(live_missing))
     elif phase == "IN_PLAY":
-        if minute_raw is None:
-            notes.append("thieu phut live (minute)")
         eff_min = _clamp(float(minute), 1.0, 89.0)
         if eff_min <= 45.0:
             elapsed_w = (eff_min / 45.0) * h1_share
         else:
             elapsed_w = h1_share + ((eff_min - 45.0) / 45.0) * h2_share
         rem_w = max(0.04, 1.0 - elapsed_w)
-        if eff_min < 45.0:
+        if eff_min < 43.0:  # phút 43+ kèo H1 đã đóng
             h1_rem_ratio = max(0.04, (45.0 - eff_min) / 45.0)
             rem_h1_h = mu_h_ft * h1_share * h1_rem_ratio * red_h_att
             rem_h1_a = mu_a_ft * h1_share * h1_rem_ratio * red_a_att
@@ -792,14 +810,22 @@ def _run_goals_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
                 continue
             p_main = _eval_1x2(g_main, side, bh, ba)
             p_sec = _eval_1x2(g_sec, side, bh, ba)
+            triple = (p_main, 0.0, 1.0 - p_main)
             tags = ["HOME_WIN"] if side == "HOME" else (
                 ["AWAY_WIN"] if side == "AWAY" else [])
         elif sub_type == "HDC":
             if side not in ("HOME", "AWAY"):
                 continue
             is_home = side == "HOME"
-            p_main = _eval_handicap(g_main, line, is_home, bh, ba)
-            p_sec = _eval_handicap(g_sec, line, is_home, bh, ba)
+            _dist = _diff_dist(g_main, bh, ba)
+            if not is_home:
+                _dist = {-d: v for d, v in _dist.items()}
+            triple = _settle_dist(_dist, line)
+            _dist_sec = _diff_dist(g_sec, bh, ba)
+            if not is_home:
+                _dist_sec = {-d: v for d, v in _dist_sec.items()}
+            p_main = triple[0]
+            p_sec = _settle_dist(_dist_sec, line)[0]
             is_quarter = (abs(line * 4.0) % 2 == 1)
             tags = ["HOME_WIN"] if (is_home and line <= 0) else (
                 ["AWAY_WIN"] if (not is_home and line <= 0) else [])
@@ -807,8 +833,11 @@ def _run_goals_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
             if side not in ("OVER", "UNDER"):
                 continue
             is_over = side == "OVER"
-            p_main = _eval_over_under(g_main, line, is_over, bh + ba)
-            p_sec = _eval_over_under(g_sec, line, is_over, bh + ba)
+            _over = _settle_dist(_total_dist(g_main, bh + ba), -line)
+            triple = _over if is_over else (_over[2], _over[1], _over[0])
+            _over_sec = _settle_dist(_total_dist(g_sec, bh + ba), -line)
+            p_main = triple[0]
+            p_sec = _over_sec[0] if is_over else _over_sec[2]
             is_quarter = (abs(line * 4.0) % 2 == 1)
             tags = ["OVER_GOALS"] if is_over else ["UNDER_GOALS"]
         elif sub_type == "BTTS":
@@ -817,6 +846,7 @@ def _run_goals_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
             is_yes = side == "YES"
             p_main = _eval_btts(g_main, is_yes, bh, ba)
             p_sec = _eval_btts(g_sec, is_yes, bh, ba)
+            triple = (p_main, 0.0, 1.0 - p_main)
             # BTTS Yes vẫn đi cùng Xỉu 2.5 được (1-1): không gắn
             # OVER_GOALS để khỏi loại nhầm kèo không mâu thuẫn.
             tags = ["BTTS_YES"] if is_yes else ["BTTS_NO"]
@@ -832,7 +862,14 @@ def _run_goals_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
                               if isinstance(x, (int, float))
                               and not isinstance(x, bool)],
             "opening_odds": _num(m, "opening_odds"),
+            # p_calibrated/p_raw_model = p_win THÔ (chưa calibration);
+            # W tách riêng, không gán W vào p (lane D P1-1).
             "p_calibrated": round(_clamp(p_main, 0.001, 0.999), 4),
+            "p_raw_model": round(_clamp(p_main, 0.001, 0.999), 4),
+            "p_win": round(triple[0], 4), "p_push": round(triple[1], 4),
+            "p_lose": round(triple[2], 4),
+            "w_raw": round(triple[0] + 0.5 * triple[1], 4),
+            "side": side.lower(), "line": line, "engine": "goals",
             "p_secondary_model": round(_clamp(p_sec, 0.001, 0.999), 4),
             "phase": phase,
             "has_lineup": has_lineup,
@@ -842,8 +879,15 @@ def _run_goals_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
             "conflict_tags": tags,
         })
 
+    _total, _sup = mu_h_ft + mu_a_ft, mu_h_ft - mu_a_ft
+    _script = "%s+%s" % (
+        "high_total" if _total >= 2.9 else
+        "low_total" if _total <= 2.2 else "mid_total",
+        "home_edge" if _sup >= 0.7 else
+        "away_edge" if _sup <= -0.7 else "even")
     return {
         "engine": "goals_engine",
+        "script_tag": _script,
         "model_mode": model_mode,
         "notes": notes,
         "mu": {
@@ -862,6 +906,8 @@ def _run_goals_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
         "_h1_share": h1_share,
         "_rho": rho,
         "_ht_score": (ht_h, ht_a),
+        "_live_missing": live_missing,
+        "live_missing": live_missing,
     }
 
 
@@ -910,6 +956,7 @@ class GoalsForecast:
     score_matrix_h1: List[List[float]] = field(default_factory=list)
     data_quality: float = 0.0
     notes: List[str] = field(default_factory=list)
+    live_missing: List[str] = field(default_factory=list)
     _grids: Dict[str, Any] = field(default_factory=dict, repr=False)
 
     @property
@@ -1059,17 +1106,24 @@ def forecast(ctx) -> GoalsForecast:
     mu_info = result["_mu_info"]
     phase = result["_phase"]
 
-    _, _, bh_ft, ba_ft, exp_h_ft, exp_a_ft = grids["FT"]
-    rem_h, rem_a = exp_h_ft - bh_ft, exp_a_ft - ba_ft
+    if "FT" in grids:
+        _, _, bh_ft, ba_ft, exp_h_ft, exp_a_ft = grids["FT"]
+        rem_h, rem_a = exp_h_ft - bh_ft, exp_a_ft - ba_ft
+    else:
+        # Fail-closed HT/IN_PLAY thiếu dữ kiện: mu FT là mu trước trận
+        # tham chiếu, không có grid nào để định giá.
+        mu = result["mu"]
+        exp_h_ft, exp_a_ft = mu["home_ft"], mu["away_ft"]
+        rem_h = rem_a = 0.0
     if "H1" in grids:
         _, _, _, _, exp_h_h1, exp_a_h1 = grids["H1"]
     else:
+        # H1 đã chốt: KHÔNG dựng ma trận suy biến (lane C P0-1: ma trận
+        # suy biến + HT mặc định 0-0 sinh pick H1 W=0.92). prob_* H1
+        # raise qua _grid; mu_h1 là tỷ số HT thật nếu biết, else None.
         ht_h, ht_a = result["_ht_score"]
-        exp_h_h1, exp_a_h1 = float(ht_h), float(ht_a)
-        # H1 đã chốt: ma trận suy biến để prob_* H1 trả kết quả thật
-        grid_h1 = [[0.0] * (ht_a + 1) for _ in range(ht_h + 1)]
-        grid_h1[ht_h][ht_a] = 1.0
-        grids["H1"] = (grid_h1, grid_h1, 0, 0, exp_h_h1, exp_a_h1)
+        exp_h_h1 = float(ht_h) if ht_h is not None else None
+        exp_a_h1 = float(ht_a) if ht_a is not None else None
 
     total, sup = exp_h_ft + exp_a_ft, exp_h_ft - exp_a_ft
     total_tag = "high_total" if total >= 2.9 else \
@@ -1078,18 +1132,28 @@ def forecast(ctx) -> GoalsForecast:
         "away_edge" if sup <= -0.7 else "even"
     script_tag = f"{total_tag}+{sup_tag}"
 
-    grid_ft, _, bh, ba, _, _ = grids["FT"]
-    grid_h1, _, bh1, ba1, _, _ = grids["H1"]
+    if "FT" in grids:
+        grid_ft, _, bh, ba, _, _ = grids["FT"]
+        matrix_ft = _shifted_matrix(grid_ft, bh, ba)
+    else:
+        matrix_ft = []
+    if "H1" in grids:
+        grid_h1, _, bh1, ba1, _, _ = grids["H1"]
+        matrix_h1 = _shifted_matrix(grid_h1, bh1, ba1)
+    else:
+        matrix_h1 = []
     return GoalsForecast(
         model_mode=result["model_mode"], script_tag=script_tag, phase=phase,
         mu_home_ft=exp_h_ft, mu_away_ft=exp_a_ft,
         mu_home_h1=exp_h_h1, mu_away_h1=exp_a_h1,
         lambda_home_remaining=rem_h, lambda_away_remaining=rem_a,
         rho=result["_rho"], h1_goal_share=result["_h1_share"],
-        score_matrix_ft=_shifted_matrix(grid_ft, bh, ba),
-        score_matrix_h1=_shifted_matrix(grid_h1, bh1, ba1),
+        score_matrix_ft=matrix_ft,
+        score_matrix_h1=matrix_h1,
         data_quality=mu_info["layers_present"] / 6.0,
-        notes=result["notes"], _grids=grids)
+        notes=result["notes"],
+        live_missing=list(result.get("_live_missing") or []),
+        _grids=grids)
 
 
 __all__ = ["ENGINE", "GoalsForecast", "forecast", "score_matrix",

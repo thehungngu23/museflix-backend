@@ -6,10 +6,10 @@ Why this module exists (luat Sep 01/01/2027)
 --------------------------------------------
 * The model must be sanity-checked against the bookmaker, never inflated
   above it without evidence ("khong thoi %", "sanity vs nha cai").
-* Pre-match the model has only a small edge, so model probabilities are
-  blended *towards* the de-vigged market with a low model weight
-  ``alpha`` ~ 0.16-0.20 (backtested range).  At half-time the model has
-  seen 45 minutes of real play, so alpha is kept higher.
+* Model probabilities are blended *towards* the de-vigged market with
+  model weight ``alpha`` (lane D recalibration 01/01/2027, see
+  PHASE_ALPHA).  At half-time the model has seen 45 minutes of real
+  play, so alpha is kept higher.
 * Quarter / integer lines can push, so EV uses (p_win, p_push, p_lose)
   stake fractions, never a bare win probability.
 """
@@ -20,13 +20,29 @@ import math
 from typing import Iterable, List, Sequence, Tuple
 
 # Model weight when blending towards the de-vigged market, by phase.
-# EARLY / LINEUP_CONFIRMED: backtested alpha ~0.16-0.20.
-# IN_PLAY / HALF_TIME: model has observed the match, keep alpha higher.
+#
+# Lane D recalibration (01/01/2027), ONE definition everywhere:
+#   logit(p_cal) = alpha*logit(p_raw) + (1-alpha)*logit(p_market)
+# Old alpha EARLY 0.18 came from the round-18 anecdote (max-edge picks,
+# n=20, selection-biased) and made the label gates mathematically
+# unreachable: at odd 1.8 (p_market~0.52) p_cal>=0.65 needed
+# p_raw>=0.956, p_cal>=0.58 needed p_raw>=0.807 (lane C audit P0-2).
+# Evidence for a higher alpha: lane A hybrid mu calibration on
+# valid 2024/25 + test 2025/26 (2,003 matches each) -- mean predicted
+# vs actual total: goals 2.745/2.721 vs 2.722/2.724 (+0.8%/-0.1%),
+# corners 9.822/9.690 vs 9.724/9.748 (+1.0%/-0.6%), cards biased high
+# 4.403/4.296 vs 4.211/4.180 (+4.6%/+2.8%).  The mu model is aggregate-
+# calibrated, so 82% market weight double-shrinks it; but the market
+# still aggregates information the model lacks, so alpha stays < 0.5
+# pre-match.  With alpha EARLY 0.40: p_cal>=0.58 needs p_raw~0.67 and
+# p_cal>=0.65 needs p_raw~0.81 at odd 1.8 -- reachable, still rare.
+# This is NOT an ROI backtest (dataset has no odds by design); shadow
+# log Brier/ECE vs market must confirm before any alpha increase.
 PHASE_ALPHA = {
-    "EARLY": 0.18,
-    "LINEUP_CONFIRMED": 0.20,
-    "IN_PLAY": 0.28,
-    "HALF_TIME": 0.35,
+    "EARLY": 0.40,
+    "LINEUP_CONFIRMED": 0.45,
+    "IN_PLAY": 0.50,
+    "HALF_TIME": 0.55,
 }
 
 ProbTriple = Tuple[float, float, float]  # (p_win, p_push, p_lose)
@@ -190,18 +206,22 @@ def blend_with_market(
 ) -> float:
     """Shrink a model probability towards the de-vigged market probability.
 
-    p = alpha * p_model + (1 - alpha) * p_market.
-    Pre-match alpha ~0.18 (backtested 0.16-0.20): the market knows almost
-    everything, the model only nudges.  HALF_TIME alpha is higher because
-    the model has observed the first half.  This is the main guard against
-    the old failure mode (short-sample model claiming W59% against a
-    market line that was already right).
+    THE calibration definition for the whole system (lane D):
+        logit(p_cal) = alpha*logit(p_model) + (1-alpha)*logit(p_market)
+    Logit blending keeps p_cal strictly between p_model and p_market
+    and behaves sanely near 0/1, unlike the old linear blend that
+    coexisted with a logit blend in the ranker (lane C P0-2: same input
+    gave two different p_cal).  Ranker/pipeline/confidence all call
+    calibrate()/blend_with_market() here; nobody re-implements it.
     """
     if alpha is None:
         alpha = alpha_for_phase(phase)
     alpha = min(1.0, max(0.0, alpha))
-    p = alpha * p_model + (1.0 - alpha) * p_market
-    return min(1.0, max(0.0, p))
+    pm = min(0.999, max(0.001, float(p_model)))
+    pk = min(0.999, max(0.001, float(p_market)))
+    logit = (alpha * math.log(pm / (1.0 - pm))
+             + (1.0 - alpha) * math.log(pk / (1.0 - pk)))
+    return 1.0 / (1.0 + math.exp(-logit))
 
 
 def blend_probs(
@@ -247,10 +267,11 @@ def sanity_gap(p_model: float, p_market_devigged: float) -> float:
 # Calibration: alpha shrinkage now, Platt/isotonic hooks for later,
 # shadow records so the fit uses real logged outcomes (>= 4 rounds).
 #
-# Evidence (vong 18 backtest): model said ~56.8% average, won 40%, and
-# its Brier score lost to the market.  That is overconfidence of about
-# 16.8 percentage points, which is exactly why prematch alpha is only
-# 0.16-0.20: p_cal = alpha*p_raw + (1-alpha)*p_market_devigged.
+# Evidence (vong 18): model said ~56.8% average, won 40% on max-edge
+# picks (n=20, selection-biased).  That justified shrinking towards
+# the market, but alpha 0.18 over-shrank the lane-A hybrid whose mu is
+# aggregate-calibrated on 4,006 valid+test matches; lane D set alpha
+# EARLY 0.40 (see PHASE_ALPHA).  p_cal is the logit blend above.
 # Per-pick vong-18 records are not in lane B's scope, so a true Brier /
 # ECE for vong 18 cannot be computed here; brier_score()/ece() below
 # compute them from shadow records once they exist.  (Illustrative
@@ -271,8 +292,8 @@ def calibrate(
 ) -> float:
     """Calibrated probability: shrink raw model prob towards the market.
 
-    Prematch alpha ~0.18 (backtested 0.16-0.20); HALF_TIME alpha higher
-    (0.35) because the model has observed the first half.  Monotonic in
+    Alpha by phase in PHASE_ALPHA (EARLY 0.40, HALF_TIME 0.55).
+    Monotonic in
     p_raw for fixed market/alpha, and always between p_raw and p_market.
     """
     return blend_with_market(p_raw, p_market, alpha=alpha, phase=phase)
