@@ -55,6 +55,10 @@ INFO = {"available": True, "leagueName": "English Premier League",
         "lineup": {"predicted": True,
                    "home": {"startXI": [{}] * 11},
                    "away": {"startXI": [{}] * 11}},
+        "h2h": [{"home": "Manchester United", "away": "Brighton & Hove Albion",
+                 "homeScore": 2, "awayScore": 3},
+                {"home": "Brighton & Hove Albion", "away": "Manchester United",
+                 "homeScore": 1, "awayScore": 1}],
         "weather": {"windKmh": 16, "rainChance": 0}}
 
 
@@ -113,6 +117,7 @@ class TestPredictionCron(unittest.TestCase):
         self.assertEqual(md["referee"]["avg_cards"], 3.85)
         # Lineup predicted không được khẳng định đã chốt XI.
         self.assertFalse(md["has_lineup"])
+        self.assertEqual(md["h2h"], {"n": 2, "home_gf": 2.0, "away_gf": 1.5})
 
     def test_no_odds_fail_closed_no_evaluate(self):
         calls = []

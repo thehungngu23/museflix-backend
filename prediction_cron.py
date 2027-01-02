@@ -351,7 +351,22 @@ def match_data_from_info(info, match):
                            "n": ref.get("matches") or 0}
     h2h = info.get("h2h") or []
     if isinstance(h2h, list) and h2h:
-        data["h2h"] = {"n": len(h2h)}
+        # home_gf/away_gf theo hướng đội nhà trận này, từ tỉ số H2H thật.
+        home_goals, away_goals = [], []
+        for g in h2h:
+            if not isinstance(g, dict):
+                continue
+            hs, as_ = g.get("homeScore"), g.get("awayScore")
+            if not isinstance(hs, (int, float)) or not isinstance(as_, (int, float)):
+                continue
+            if norm_name(g.get("home")) == norm_name(home):
+                home_goals.append(hs); away_goals.append(as_)
+            elif norm_name(g.get("away")) == norm_name(home):
+                home_goals.append(as_); away_goals.append(hs)
+        data["h2h"] = {"n": len(home_goals) or len(h2h)}
+        if home_goals:
+            data["h2h"]["home_gf"] = sum(home_goals) / len(home_goals)
+            data["h2h"]["away_gf"] = sum(away_goals) / len(away_goals)
     lineup = info.get("lineup") or {}
     official = isinstance(lineup, dict) and lineup.get("predicted") is False
     starters = 0
