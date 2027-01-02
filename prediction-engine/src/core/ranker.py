@@ -34,7 +34,14 @@ Luật Sếp chốt (01/01/2027), áp đầy đủ trong file này:
    theo họ thị trường trong top-N), không mâu thuẫn logic (Conflict Filter
    theo kịch bản trận), đa dạng Engine (goals/corners/cards — phạt khi một
    engine chiếm áp đảo mà utility chênh nhỏ, báo phân bố engine).
-5. Concentration check toàn slate: >40% pick cùng một họ thị trường là dấu
+5. Cổng Tài thẻ (02/01/2027): L1/L2 (EARLY/LINEUP) cấm Tài thẻ
+   fallback — chỉ qua cổng chính khi non-fallback + label_gate_ok +
+   gate_ok + edge>=4% rõ + confidence>=65 + |Elo diff|<200 (thiếu Elo
+   = fail-closed). HT: Tài thẻ H2 (kể cả FT tại HT) chỉ khi H1>=2
+   điểm thẻ và trận giằng co (chênh tỉ số HT<=1); H1 0 thẻ + một
+   chiều (chênh tỉ số>=2 hoặc |Elo diff|>=200) thì ưu tiên mềm
+   Xỉu thẻ/bàn/góc (+0.03 utility), Tài các họ đó -0.03.
+6. Concentration check toàn slate: >40% pick cùng một họ thị trường là dấu
    hiệu lỗi model -> cảnh báo + cờ needs_rerun, ghi phơi nhiễm. Không quota
    cứng mù: phạt mềm + cảnh báo, utility chênh lớn rõ thì vẫn giữ kèo.
 
@@ -742,6 +749,141 @@ def score_candidate(candidate, context=None, config=None) -> dict:
     }
 
 
+
+# ------------------------------------------------------- cổng Tài thẻ
+def _is_over_cards(scored_or_cand):
+    c = scored_or_cand.get("candidate", scored_or_cand) \
+        if isinstance(scored_or_cand, dict) else {}
+    fam = scored_or_cand.get("family") or market_family(c.get("market"))
+    return fam == "Card" and _is_over(c)
+
+
+def _ctx_num(ctx, cand, *names):
+    for src in (cand or {}, ctx or {}):
+        for name in names:
+            if isinstance(src, dict) and src.get(name) is not None:
+                try:
+                    return float(src[name])
+                except (TypeError, ValueError):
+                    pass
+    return None
+
+
+def _elo_diff(ctx, cand=None):
+    v = _ctx_num(ctx, cand, "elo_diff", "eloDiff")
+    if v is not None:
+        return v
+    for src in (cand or {}, ctx or {}):
+        if not isinstance(src, dict):
+            continue
+        elo = src.get("elo")
+        if isinstance(elo, dict) and elo.get("home") is not None \
+                and elo.get("away") is not None:
+            return _f(elo["home"]) - _f(elo["away"])
+        h = src.get("home_elo", (src.get("home") or {}).get("elo")
+                    if isinstance(src.get("home"), dict) else None)
+        a = src.get("away_elo", (src.get("away") or {}).get("elo")
+                    if isinstance(src.get("away"), dict) else None)
+        if h is not None and a is not None:
+            return _f(h) - _f(a)
+    return None
+
+
+def _cards_h1(ctx, cand=None):
+    v = _ctx_num(ctx, cand, "cards_h1", "h1_cards", "ht_cards",
+                 "cards_ht")
+    if v is not None:
+        return v
+    h = _ctx_num(ctx, cand, "ht_home_cards", "home_cards_h1")
+    a = _ctx_num(ctx, cand, "ht_away_cards", "away_cards_h1")
+    if h is not None and a is not None:
+        return h + a
+    return None
+
+
+def _score_diff_ht(ctx, cand=None):
+    v = _ctx_num(ctx, cand, "score_diff_ht", "ht_score_diff",
+                 "score_diff")
+    if v is not None:
+        return abs(v)
+    h = _ctx_num(ctx, cand, "ht_home_score", "home_score_ht",
+                 "home_score")
+    a = _ctx_num(ctx, cand, "ht_away_score", "away_score_ht",
+                 "away_score")
+    if h is not None and a is not None:
+        return abs(h - a)
+    return None
+
+
+def cards_gate(scored, ctx):
+    """(allowed, reasons) cho Tài thẻ; họ khác luôn allowed."""
+    if not _is_over_cards(scored):
+        return True, []
+    cand = scored.get("candidate") or {}
+    phase = str((ctx or {}).get("phase") or cand.get("phase")
+                or "EARLY").upper()
+    period = str(scored.get("period") or cand.get("period")
+                 or "FT").upper()
+    reasons = []
+    if phase in ("EARLY", "LINEUP_CONFIRMED", "LINEUP"):
+        if scored.get("is_fallback") or not scored.get(
+                "label_gate_ok", True):
+            reasons.append("L1/L2 cấm Tài thẻ fallback")
+        if not scored.get("gate_ok", True):
+            reasons.append("Tài thẻ trượt cổng chính: "
+                           + "; ".join(scored.get("gate_fails") or []))
+        if _f(scored.get("edge")) < 0.04:
+            reasons.append("edge Tài thẻ %.3f < 4%% rõ"
+                           % _f(scored.get("edge")))
+        if _f(scored.get("score")) < 65.0:
+            reasons.append("confidence Tài thẻ %.1f < 65"
+                           % _f(scored.get("score")))
+        elo = _elo_diff(ctx, cand)
+        if elo is None:
+            reasons.append("thiếu Elo diff, fail-closed Tài thẻ L1/L2")
+        elif abs(elo) >= 200:
+            reasons.append("|Elo diff| %.0f >= 200" % abs(elo))
+    elif phase == "HALF_TIME" and period in ("H2", "FT"):
+        cards = _cards_h1(ctx, cand)
+        diff = _score_diff_ht(ctx, cand)
+        if cards is None:
+            reasons.append("thiếu thẻ H1 thật, fail-closed Tài thẻ H2")
+        elif cards < 2:
+            reasons.append("H1 %.0f điểm thẻ < 2, cấm Tài thẻ H2" % cards)
+        if diff is None:
+            elo = _elo_diff(ctx, cand)
+            if elo is None or abs(elo) >= 200:
+                reasons.append("không chứng minh giằng co HT "
+                               "(thiếu tỉ số HT/Elo cân)")
+        elif diff > 1:
+            reasons.append("HT chênh %.0f bàn, không giằng co" % diff)
+    return not reasons, reasons
+
+
+def ht_under_priority(scored, ctx):
+    """Ưu tiên mềm HT: H1 0 thẻ + một chiều -> Xỉu thẻ/bàn/góc."""
+    cand = scored.get("candidate") or {}
+    phase = str((ctx or {}).get("phase") or cand.get("phase")
+                or "").upper()
+    if phase != "HALF_TIME":
+        return 0.0, None
+    cards = _cards_h1(ctx, cand)
+    if cards is None or cards > 0:
+        return 0.0, None
+    diff = _score_diff_ht(ctx, cand)
+    elo = _elo_diff(ctx, cand)
+    one_sided = (diff is not None and diff >= 2) or \
+        (elo is not None and abs(elo) >= 200)
+    if not one_sided:
+        return 0.0, None
+    fam = scored.get("family") or market_family(cand.get("market"))
+    if fam in ("Card", "OU", "Corner"):
+        if _is_under(cand):
+            return 0.03, "HT 0 thẻ một chiều: ưu tiên Xỉu thẻ/bàn/góc"
+        if _is_over(cand):
+            return -0.03, "HT 0 thẻ một chiều: hạ Tài thẻ/bàn/góc"
+    return 0.0, None
+
 # ------------------------------------------------------- Conflict Filter
 def pair_conflict(a, b, context=None):
     """Hai kèo có mâu thuẫn logic không? Trả lý do (str) hoặc None.
@@ -1377,6 +1519,27 @@ def rank_candidates(candidates, context=None, config=None, top_n=None) -> dict:
             "mọi cửa hoặc giữ kèo cũ SWR nếu có"
             % (cfg["min_odd"], max(s["odd"] for s in kept)),
             shadow=shadow_log_entries(scored_all, ctx))
+    # Cổng Tài thẻ: loại khỏi pool (không chỉ cap nhãn) khi trượt;
+    # ghi filtered để trace/shadow nói rõ, không hồi sinh fallback.
+    gated = []
+    for s in eligible:
+        allowed, reasons = cards_gate(s, ctx)
+        if allowed:
+            gated.append(s)
+        else:
+            filtered.append({"candidate": s["candidate"],
+                             "reason": "; ".join(reasons),
+                             "family": s["family"],
+                             "engine": s["engine"],
+                             "filter": "cards_gate"})
+    if eligible and not gated:
+        return _fail_result(
+            ctx, cfg, candidates, filtered,
+            "cards_gate: mọi candidate là Tài thẻ trượt cổng "
+            "(L1/L2 fallback/edge/confidence/Elo hoặc HT H1<2 thẻ/"
+            "không giằng co); giữ kèo cũ SWR, không pick fallback",
+            shadow=shadow_log_entries(scored_all, ctx))
+    eligible = gated
     pool = eligible
 
     ranking, remaining = [], list(pool)
@@ -1384,10 +1547,15 @@ def rank_candidates(candidates, context=None, config=None, top_n=None) -> dict:
         best, best_adj, best_pen, best_reasons = None, None, 0.0, []
         for s in remaining:
             pen, reasons = _diversity_penalty(s, ranking, cfg, slate_total=top_n)
-            adj = s["utility"] - pen
+            ht_adj, ht_reason = ht_under_priority(s, ctx)
+            adj = s["utility"] - pen + ht_adj
             if best_adj is None or adj > best_adj:
                 best, best_adj, best_pen, best_reasons = s, adj, pen, reasons
         entry = deepcopy(best)
+        _ht_adj, _ht_reason = ht_under_priority(best, ctx)
+        entry["ht_under_priority"] = _ht_adj
+        if _ht_reason:
+            entry["ht_under_priority_reason"] = _ht_reason
         entry["diversity_penalty"] = best_pen
         entry["diversity_reasons"] = best_reasons
         entry["adjusted_utility"] = round(best_adj, 4)

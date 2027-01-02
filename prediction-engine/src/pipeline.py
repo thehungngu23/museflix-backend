@@ -665,6 +665,20 @@ def _has_corners_matchcontext(ctx):
     return True
 
 
+def _elo_diff_of(ctx):
+    """Elo home-away từ ctx dict production; thiếu một phía -> None."""
+    elo = ctx.get("elo") or {}
+    h = elo.get("home", (ctx.get("home") or {}).get("elo")
+                if isinstance(ctx.get("home"), dict) else None)
+    a = elo.get("away", (ctx.get("away") or {}).get("elo")
+                if isinstance(ctx.get("away"), dict) else None)
+    try:
+        return float(h) - float(a) if h is not None and a is not None \
+            else None
+    except (TypeError, ValueError):
+        return None
+
+
 def _score_context(ctx, state):
     """Ngữ cảnh chấm Confidence Score: pha, xG, thời tiết, trọng tài,
     XI chính thức, Lineup Shock derived, thống kê HT thật."""
@@ -691,6 +705,17 @@ def _score_context(ctx, state):
         "corners_h1": (live.get("ht_home_corners") or 0)
         + (live.get("ht_away_corners") or 0)
         if live.get("ht_home_corners") is not None else None,
+        # Cổng Tài thẻ ranker: Elo diff + thẻ/tỉ số H1 thật.
+        "elo_diff": ((ctx.elo or {}).get("home")
+                     - (ctx.elo or {}).get("away"))
+        if (ctx.elo or {}).get("home") is not None
+        and (ctx.elo or {}).get("away") is not None else None,
+        "cards_h1": (live.get("ht_home_cards") or 0)
+        + (live.get("ht_away_cards") or 0)
+        if live.get("ht_home_cards") is not None
+        and live.get("ht_away_cards") is not None else None,
+        "ht_home_score": live.get("ht_home_score"),
+        "ht_away_score": live.get("ht_away_score"),
     }
 
 
@@ -1582,6 +1607,16 @@ class MusePredictionPipeline:
             + (live.get("ht_away_corners") or 0)
             if live.get("ht_home_corners") is not None else None,
             "xg_h1": live.get("h1_home_xg"),
+            # Cổng Tài thẻ ranker: Elo diff + thẻ/tỉ số H1 thật.
+            "elo_diff": _elo_diff_of(ctx),
+            "cards_h1": (live.get("ht_home_cards") or 0)
+            + (live.get("ht_away_cards") or 0)
+            if live.get("ht_home_cards") is not None
+            and live.get("ht_away_cards") is not None else None,
+            "ht_home_score": live.get("ht_home_score",
+                                     live.get("home_score")),
+            "ht_away_score": live.get("ht_away_score",
+                                     live.get("away_score")),
         }
         ranked = rank_candidates(ranker_candidates, context)
         if not ranked.get("pick"):
@@ -1590,6 +1625,9 @@ class MusePredictionPipeline:
                 "hiện có; giữ kèo cũ nếu có.", suspended=False)
             payload["candidate_universe"] = ranked.get("candidate_universe")
             payload["warnings"] = ranked.get("warnings", [])
+            payload["filtered"] = ranked.get("filtered", [])
+            payload["missing_fields"] = missing
+            payload["data_quality"] = self._data_quality(ctx)
             return return_swr(payload)
 
         badge_by_label = {"TÍN CAO": "🟢 TÍN CAO",
