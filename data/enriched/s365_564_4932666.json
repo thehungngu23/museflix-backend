@@ -9,10 +9,10 @@
       "game_id": 4932666,
       "competition_id": 564,
       "competition": "Syria, Syrian Premier League",
-      "status": "Scheduled",
+      "status": "1st Half",
       "scores": {
-        "home": -1.0,
-        "away": -1.0,
+        "home": 0.0,
+        "away": 0.0,
         "stages": [
           {
             "id": 7,
@@ -32,9 +32,10 @@
             "id": 1,
             "name": "Current",
             "shortName": "Current",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0,
-            "isCurrent": true
+            "homeCompetitorScore": 0.0,
+            "awayCompetitorScore": 0.0,
+            "isCurrent": true,
+            "isLive": true
           }
         ]
       },
@@ -114,6 +115,17 @@
           },
           {
             "pos": 2,
+            "team": "Al Ittihad Aleppo",
+            "teamId": 6323,
+            "played": 12,
+            "won": 8,
+            "drawn": 3,
+            "lost": 1,
+            "gd": 11.0,
+            "points": 27.0
+          },
+          {
+            "pos": 3,
             "team": "Horriya",
             "teamId": 8771,
             "played": 12,
@@ -121,17 +133,6 @@
             "drawn": 2,
             "lost": 2,
             "gd": 13.0,
-            "points": 26.0
-          },
-          {
-            "pos": 3,
-            "team": "Al Ittihad Aleppo",
-            "teamId": 6323,
-            "played": 11,
-            "won": 8,
-            "drawn": 2,
-            "lost": 1,
-            "gd": 11.0,
             "points": 26.0
           },
           {
@@ -160,12 +161,12 @@
             "pos": 6,
             "team": "Al Shorta Damascus",
             "teamId": 8333,
-            "played": 11,
+            "played": 12,
             "won": 5,
-            "drawn": 1,
+            "drawn": 2,
             "lost": 5,
             "gd": 5.0,
-            "points": 16.0
+            "points": 17.0
           },
           {
             "pos": 7,
@@ -322,7 +323,7 @@
         "country": 125,
         "countryCode": "SY"
       },
-      "has_stats": true,
+      "has_stats": false,
       "has_lineups": false
     }
   }

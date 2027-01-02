@@ -5,16 +5,60 @@
   "away": "Brentwood Town",
   "sources": {
     "fotmob": {
-      "match_id": 5948476,
+      "match_id": 5948252,
       "lineup": {},
       "stats": null,
-      "h2h": false,
+      "h2h": {
+        "summary": [
+          0,
+          0,
+          1
+        ],
+        "matches": [
+          {
+            "time": {
+              "utcTime": "2026-09-22T18:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/brentwood-town-vs-maldon-tiptree/21a9118j#5948046",
+            "league": {
+              "name": "Isthmian Premier Division",
+              "id": "8947",
+              "pageUrl": "/leagues/8947/overview/isthmian-premier-division"
+            },
+            "home": {
+              "name": "Brentwood Town",
+              "id": "282343"
+            },
+            "status": {
+              "utcTime": "2026-09-22T18:45:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "5 - 1",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Maldon & Tiptree",
+              "id": "282501"
+            }
+          }
+        ]
+      },
       "table": {
         "leagueId": "941109",
         "url": "https://data.fotmob.com/tables.ext.941109.fot.gz",
         "teams": [
           282501,
-          282365
+          282343
         ],
         "tournamentNameForUrl": "Isthmian Premier Division",
         "parentLeagueId": 8947,
@@ -292,7 +336,332 @@
         "homeTopPlayers": [],
         "awayTopPlayers": []
       },
-      "team_form": null,
+      "team_form": [
+        [
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/282368.png",
+            "linkToMatch": "/matches/chatham-town-vs-maldon-tiptree/21ahfpec#5948179",
+            "date": {
+              "utcTime": "2026-11-21T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/282368/overview/chatham-town",
+            "tooltipText": {
+              "utcTime": "2026-11-21T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Chatham Town",
+              "homeTeamId": 282368,
+              "homeScore": "3",
+              "awayTeam": "Maldon & Tiptree",
+              "awayTeamId": 282501,
+              "awayScore": "3"
+            },
+            "score": "3 - 3",
+            "home": {
+              "id": "282368",
+              "name": "Chatham Town",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "282501",
+              "name": "Maldon & Tiptree",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10174.png",
+            "linkToMatch": "/matches/st-albans-vs-maldon-tiptree/jobqbqj#5948196",
+            "date": {
+              "utcTime": "2026-11-28T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/10174/overview/st-albans",
+            "tooltipText": {
+              "utcTime": "2026-11-28T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Maldon & Tiptree",
+              "homeTeamId": 282501,
+              "homeScore": "1",
+              "awayTeam": "St Albans",
+              "awayTeamId": 10174,
+              "awayScore": "2"
+            },
+            "score": "1 - 2",
+            "home": {
+              "id": "282501",
+              "name": "Maldon & Tiptree",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "10174",
+              "name": "St Albans",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/282365.png",
+            "linkToMatch": "/matches/enfield-town-vs-maldon-tiptree/21agfdu0#5948205",
+            "date": {
+              "utcTime": "2026-12-05T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/282365/overview/enfield-town",
+            "tooltipText": {
+              "utcTime": "2026-12-05T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Enfield Town",
+              "homeTeamId": 282365,
+              "homeScore": "5",
+              "awayTeam": "Maldon & Tiptree",
+              "awayTeamId": 282501,
+              "awayScore": "1"
+            },
+            "score": "5 - 1",
+            "home": {
+              "id": "282365",
+              "name": "Enfield Town",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "282501",
+              "name": "Maldon & Tiptree",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 1,
+            "resultString": "W",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/282369.png",
+            "linkToMatch": "/matches/cheshunt-vs-maldon-tiptree/21ahrt96#5948230",
+            "date": {
+              "utcTime": "2026-12-19T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/282369/overview/cheshunt",
+            "tooltipText": {
+              "utcTime": "2026-12-19T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Maldon & Tiptree",
+              "homeTeamId": 282501,
+              "homeScore": "1",
+              "awayTeam": "Cheshunt",
+              "awayTeamId": 282369,
+              "awayScore": "0"
+            },
+            "score": "1 - 0",
+            "home": {
+              "id": "282501",
+              "name": "Maldon & Tiptree",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "282369",
+              "name": "Cheshunt",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/626208.png",
+            "linkToMatch": "/matches/maldon-tiptree-vs-stanway-rovers/59o8d89r#5948241",
+            "date": {
+              "utcTime": "2026-12-28T13:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/626208/overview/stanway-rovers",
+            "tooltipText": {
+              "utcTime": "2026-12-28T13:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Stanway Rovers",
+              "homeTeamId": 626208,
+              "homeScore": "2",
+              "awayTeam": "Maldon & Tiptree",
+              "awayTeamId": 282501,
+              "awayScore": "0"
+            },
+            "score": "2 - 0",
+            "home": {
+              "id": "626208",
+              "name": "Stanway Rovers",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "282501",
+              "name": "Maldon & Tiptree",
+              "isOurTeam": true
+            }
+          }
+        ],
+        [
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8660.png",
+            "linkToMatch": "/matches/lewes-vs-brentwood-town/jg91vge#5948206",
+            "date": {
+              "utcTime": "2026-12-05T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8660/overview/lewes",
+            "tooltipText": {
+              "utcTime": "2026-12-05T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Lewes",
+              "homeTeamId": 8660,
+              "homeScore": "1",
+              "awayTeam": "Brentwood Town",
+              "awayTeamId": 282343,
+              "awayScore": "1"
+            },
+            "score": "1 - 1",
+            "home": {
+              "id": "8660",
+              "name": "Lewes",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "282343",
+              "name": "Brentwood Town",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/161809.png",
+            "linkToMatch": "/matches/carshalton-athletic-vs-brentwood-town/19b9bvr7#5948212",
+            "date": {
+              "utcTime": "2026-12-12T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/161809/overview/carshalton-athletic",
+            "tooltipText": {
+              "utcTime": "2026-12-12T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Brentwood Town",
+              "homeTeamId": 282343,
+              "homeScore": "3",
+              "awayTeam": "Carshalton Athletic",
+              "awayTeamId": 161809,
+              "awayScore": "4"
+            },
+            "score": "3 - 4",
+            "home": {
+              "id": "282343",
+              "name": "Brentwood Town",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "161809",
+              "name": "Carshalton Athletic",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10174.png",
+            "linkToMatch": "/matches/st-albans-vs-brentwood-town/jnk7g4m#5948107",
+            "date": {
+              "utcTime": "2026-12-15T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/10174/overview/st-albans",
+            "tooltipText": {
+              "utcTime": "2026-12-15T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "St Albans",
+              "homeTeamId": 10174,
+              "homeScore": "5",
+              "awayTeam": "Brentwood Town",
+              "awayTeamId": 282343,
+              "awayScore": "1"
+            },
+            "score": "5 - 1",
+            "home": {
+              "id": "10174",
+              "name": "St Albans",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "282343",
+              "name": "Brentwood Town",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8679.png",
+            "linkToMatch": "/matches/welling-united-vs-brentwood-town/jgccdv4#5948232",
+            "date": {
+              "utcTime": "2026-12-18T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/8679/overview/welling-united",
+            "tooltipText": {
+              "utcTime": "2026-12-18T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Welling United",
+              "homeTeamId": 8679,
+              "homeScore": "2",
+              "awayTeam": "Brentwood Town",
+              "awayTeamId": 282343,
+              "awayScore": "1"
+            },
+            "score": "2 - 1",
+            "home": {
+              "id": "8679",
+              "name": "Welling United",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "282343",
+              "name": "Brentwood Town",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/177063.png",
+            "linkToMatch": "/matches/aveley-vs-brentwood-town/1ch8bgcw#5948234",
+            "date": {
+              "utcTime": "2026-12-28T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/177063/overview/aveley",
+            "tooltipText": {
+              "utcTime": "2026-12-28T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Brentwood Town",
+              "homeTeamId": 282343,
+              "homeScore": "2",
+              "awayTeam": "Aveley",
+              "awayTeamId": 177063,
+              "awayScore": "4"
+            },
+            "score": "2 - 4",
+            "home": {
+              "id": "282343",
+              "name": "Brentwood Town",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "177063",
+              "name": "Aveley",
+              "isOurTeam": false
+            }
+          }
+        ]
+      ],
       "events": {
         "ongoing": true,
         "events": [],

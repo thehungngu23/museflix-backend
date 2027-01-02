@@ -9,36 +9,316 @@
       "game_id": 4932781,
       "competition_id": 7299,
       "competition": "Myanmar, National League - Regular Season",
-      "status": "Scheduled",
+      "status": "Ended",
       "scores": {
-        "home": -1.0,
-        "away": -1.0,
+        "home": 1.0,
+        "away": 1.0,
         "stages": [
           {
             "id": 7,
             "name": "Halftime",
             "shortName": "HT",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 0.0,
+            "awayCompetitorScore": 0.0,
+            "isEnded": true
           },
           {
             "id": 9,
             "name": "End of 90 Minutes",
             "shortName": "90 Min.",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 1.0,
+            "awayCompetitorScore": 1.0,
+            "isEnded": true
           },
           {
             "id": 1,
             "name": "Current",
             "shortName": "Current",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0,
-            "isCurrent": true
+            "homeCompetitorScore": 1.0,
+            "awayCompetitorScore": 1.0,
+            "isCurrent": true,
+            "isEnded": true
           }
         ]
       },
-      "statistics": [],
+      "statistics": [
+        {
+          "id": 10,
+          "name": "Possession",
+          "competitorId": 50901,
+          "isMajor": true,
+          "value": "54%",
+          "valuePercentage": 0.54,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 3,
+          "name": "Total Shots",
+          "competitorId": 50901,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "isMajor": true,
+          "value": "7",
+          "valuePercentage": 0.78,
+          "categoryOrder": 1,
+          "order": 2,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 4,
+          "name": "Shots On Target",
+          "competitorId": 50901,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "isMajor": true,
+          "value": "2",
+          "valuePercentage": 1.0,
+          "categoryOrder": 1,
+          "order": 3,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Corners",
+          "competitorId": 50901,
+          "value": "8",
+          "valuePercentage": 0.62,
+          "order": 5,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Offsides",
+          "competitorId": 50901,
+          "value": "3",
+          "valuePercentage": 0.75,
+          "order": 7,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Red Cards",
+          "competitorId": 50901,
+          "categoryId": 50,
+          "categoryName": "Discipline",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 5,
+          "order": 9,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Attacks",
+          "competitorId": 50901,
+          "value": "82",
+          "valuePercentage": 0.55,
+          "order": 10,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 5,
+          "name": "Shots Off Target",
+          "competitorId": 50901,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "value": "5",
+          "valuePercentage": 0.71,
+          "categoryOrder": 1,
+          "order": 11,
+          "markedTeam": 1
+        },
+        {
+          "id": 13,
+          "name": "Free Kicks",
+          "competitorId": 50901,
+          "value": "19",
+          "valuePercentage": 0.61,
+          "order": 15
+        },
+        {
+          "id": 15,
+          "name": "Throw-Ins",
+          "competitorId": 50901,
+          "categoryId": 47,
+          "categoryName": "Passes",
+          "value": "28",
+          "valuePercentage": 0.6,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 1
+        },
+        {
+          "id": 14,
+          "name": "Goal Kicks",
+          "competitorId": 50901,
+          "categoryId": 47,
+          "categoryName": "Passes",
+          "value": "8",
+          "valuePercentage": 0.36,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 2
+        },
+        {
+          "id": 1,
+          "name": "Yellow Cards",
+          "competitorId": 50901,
+          "categoryId": 50,
+          "categoryName": "Discipline",
+          "value": "3",
+          "valuePercentage": 0.5,
+          "categoryOrder": 5,
+          "order": 92
+        },
+        {
+          "id": 10,
+          "name": "Possession",
+          "competitorId": 97372,
+          "isMajor": true,
+          "value": "46%",
+          "valuePercentage": 0.46,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 3,
+          "name": "Total Shots",
+          "competitorId": 97372,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "isMajor": true,
+          "value": "2",
+          "valuePercentage": 0.22,
+          "categoryOrder": 1,
+          "order": 2,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 4,
+          "name": "Shots On Target",
+          "competitorId": 97372,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "isMajor": true,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 1,
+          "order": 3,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Corners",
+          "competitorId": 97372,
+          "value": "5",
+          "valuePercentage": 0.38,
+          "order": 5,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Offsides",
+          "competitorId": 97372,
+          "value": "1",
+          "valuePercentage": 0.25,
+          "order": 7,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Red Cards",
+          "competitorId": 97372,
+          "categoryId": 50,
+          "categoryName": "Discipline",
+          "value": "1",
+          "valuePercentage": 1.0,
+          "categoryOrder": 5,
+          "order": 9,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Attacks",
+          "competitorId": 97372,
+          "value": "66",
+          "valuePercentage": 0.45,
+          "order": 10,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 5,
+          "name": "Shots Off Target",
+          "competitorId": 97372,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "value": "2",
+          "valuePercentage": 0.29,
+          "categoryOrder": 1,
+          "order": 11,
+          "markedTeam": 1
+        },
+        {
+          "id": 13,
+          "name": "Free Kicks",
+          "competitorId": 97372,
+          "value": "12",
+          "valuePercentage": 0.39,
+          "order": 15
+        },
+        {
+          "id": 15,
+          "name": "Throw-Ins",
+          "competitorId": 97372,
+          "categoryId": 47,
+          "categoryName": "Passes",
+          "value": "19",
+          "valuePercentage": 0.4,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 1
+        },
+        {
+          "id": 14,
+          "name": "Goal Kicks",
+          "competitorId": 97372,
+          "categoryId": 47,
+          "categoryName": "Passes",
+          "value": "14",
+          "valuePercentage": 0.64,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 2
+        },
+        {
+          "id": 1,
+          "name": "Yellow Cards",
+          "competitorId": 97372,
+          "categoryId": 50,
+          "categoryName": "Discipline",
+          "value": "3",
+          "valuePercentage": 0.5,
+          "categoryOrder": 5,
+          "order": 92
+        }
+      ],
       "lineups": {},
       "members": [],
       "home_competitor": {
@@ -55,7 +335,7 @@
       "form": null,
       "last_lineups": null,
       "venue": null,
-      "has_stats": false,
+      "has_stats": true,
       "has_lineups": false
     }
   }

@@ -9,25 +9,18 @@
       "game_id": 4934009,
       "competition_id": 7910,
       "competition": "International, United Cup - Group Stage",
-      "status": "Set 1",
+      "status": "Ended",
       "scores": {
         "home": 0.0,
-        "away": 0.0,
+        "away": 2.0,
         "stages": [
-          {
-            "id": 34,
-            "name": "Game",
-            "shortName": "Game",
-            "homeCompetitorScore": 0.0,
-            "awayCompetitorScore": 0.0,
-            "isLive": true
-          },
           {
             "id": 27,
             "name": "Set 1",
             "shortName": "S1",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 3.0,
+            "awayCompetitorScore": 0.0,
+            "isEnded": true
           },
           {
             "id": 28,
@@ -48,9 +41,9 @@
             "name": "Sets",
             "shortName": "Sets",
             "homeCompetitorScore": 0.0,
-            "awayCompetitorScore": 0.0,
+            "awayCompetitorScore": 2.0,
             "isCurrent": true,
-            "isLive": true
+            "isEnded": true
           }
         ]
       },
@@ -109,20 +102,20 @@
         "rows": [
           {
             "pos": 1,
-            "team": "Kazakhstan",
-            "teamId": 12575,
-            "played": 0,
-            "won": 0,
+            "team": "Croatia",
+            "teamId": 57396,
+            "played": 1,
+            "won": 1,
             "drawn": 0,
             "lost": 0,
-            "gd": 0.0,
-            "points": 0.0
+            "gd": 1.0,
+            "points": 2.0
           },
           {
             "pos": 2,
-            "team": "Croatia",
-            "teamId": 57396,
-            "played": 0,
+            "team": "USA",
+            "teamId": 57412,
+            "played": 1,
             "won": 0,
             "drawn": 0,
             "lost": 0,
@@ -131,13 +124,13 @@
           },
           {
             "pos": 3,
-            "team": "USA",
-            "teamId": 57412,
-            "played": 0,
+            "team": "Kazakhstan",
+            "teamId": 12575,
+            "played": 2,
             "won": 0,
             "drawn": 0,
-            "lost": 0,
-            "gd": 0.0,
+            "lost": 1,
+            "gd": -1.0,
             "points": 0.0
           },
           {
@@ -175,6 +168,17 @@
           },
           {
             "pos": 1,
+            "team": "Denmark",
+            "teamId": 82855,
+            "played": 1,
+            "won": 1,
+            "drawn": 0,
+            "lost": 0,
+            "gd": 2.0,
+            "points": 2.0
+          },
+          {
+            "pos": 2,
             "team": "Canada",
             "teamId": 57400,
             "played": 0,
@@ -185,51 +189,29 @@
             "points": 0.0
           },
           {
-            "pos": 2,
+            "pos": 3,
             "team": "Italy",
             "teamId": 57397,
             "played": 1,
             "won": 0,
             "drawn": 0,
-            "lost": 0,
-            "gd": 0.0,
-            "points": 0.0
-          },
-          {
-            "pos": 3,
-            "team": "Denmark",
-            "teamId": 82855,
-            "played": 1,
-            "won": 0,
-            "drawn": 0,
-            "lost": 0,
-            "gd": 0.0,
+            "lost": 1,
+            "gd": -2.0,
             "points": 0.0
           },
           {
             "pos": 1,
-            "team": "France",
-            "teamId": 57401,
-            "played": 1,
-            "won": 0,
-            "drawn": 0,
-            "lost": 0,
-            "gd": 0.0,
-            "points": 0.0
-          },
-          {
-            "pos": 2,
             "team": "Great Britain",
             "teamId": 57410,
             "played": 1,
-            "won": 0,
+            "won": 1,
             "drawn": 0,
             "lost": 0,
-            "gd": 0.0,
-            "points": 0.0
+            "gd": 3.0,
+            "points": 2.0
           },
           {
-            "pos": 3,
+            "pos": 2,
             "team": "Australia",
             "teamId": 57408,
             "played": 0,
@@ -240,15 +222,26 @@
             "points": 0.0
           },
           {
-            "pos": 1,
-            "team": "Poland",
-            "teamId": 82856,
-            "played": 0,
+            "pos": 3,
+            "team": "France",
+            "teamId": 57401,
+            "played": 1,
             "won": 0,
             "drawn": 0,
-            "lost": 0,
-            "gd": 0.0,
+            "lost": 1,
+            "gd": -3.0,
             "points": 0.0
+          },
+          {
+            "pos": 1,
+            "team": "Switzerland",
+            "teamId": 82858,
+            "played": 1,
+            "won": 1,
+            "drawn": 0,
+            "lost": 0,
+            "gd": 1.0,
+            "points": 2.0
           },
           {
             "pos": 2,
@@ -263,13 +256,13 @@
           },
           {
             "pos": 3,
-            "team": "Switzerland",
-            "teamId": 82858,
-            "played": 0,
+            "team": "Poland",
+            "teamId": 82856,
+            "played": 1,
             "won": 0,
             "drawn": 0,
-            "lost": 0,
-            "gd": 0.0,
+            "lost": 1,
+            "gd": -1.0,
             "points": 0.0
           },
           {
@@ -307,7 +300,22 @@
           }
         ]
       },
-      "form": null,
+      "form": {
+        "home": [
+          {
+            "result": "L",
+            "opponent": "Denmark",
+            "score": "0 - 2"
+          }
+        ],
+        "away": [
+          {
+            "result": "W",
+            "opponent": "Italy",
+            "score": "0 - 2"
+          }
+        ]
+      },
       "last_lineups": null,
       "venue": null,
       "has_stats": false,

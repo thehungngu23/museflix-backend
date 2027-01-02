@@ -9,31 +9,34 @@
       "game_id": 4918916,
       "competition_id": 7897,
       "competition": "Turkiye, Sultanlar Ligi (W) - Regular Season",
-      "status": "Scheduled",
+      "status": "Set 3",
       "scores": {
-        "home": -1.0,
-        "away": -1.0,
+        "home": 1.0,
+        "away": 1.0,
         "stages": [
           {
             "id": 92,
             "name": "Set 1",
             "shortName": "S1",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 25.0,
+            "awayCompetitorScore": 12.0,
+            "isEnded": true
           },
           {
             "id": 93,
             "name": "Set 2",
             "shortName": "S2",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 20.0,
+            "awayCompetitorScore": 25.0,
+            "isEnded": true
           },
           {
             "id": 94,
             "name": "Set 3",
             "shortName": "S3",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 4.0,
+            "awayCompetitorScore": 6.0,
+            "isLive": true
           },
           {
             "id": 95,
@@ -53,9 +56,10 @@
             "id": 97,
             "name": "Sets",
             "shortName": "Sets",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0,
-            "isCurrent": true
+            "homeCompetitorScore": 1.0,
+            "awayCompetitorScore": 1.0,
+            "isCurrent": true,
+            "isLive": true
           }
         ]
       },
@@ -138,7 +142,7 @@
             "pos": 2,
             "team": "VakıfBank (W)",
             "teamId": 15707,
-            "played": 12,
+            "played": 13,
             "won": 12,
             "drawn": 0,
             "lost": 0,
@@ -149,12 +153,12 @@
             "pos": 3,
             "team": "THY (W)",
             "teamId": 72730,
-            "played": 14,
-            "won": 10,
+            "played": 15,
+            "won": 11,
             "drawn": 0,
             "lost": 4,
-            "gd": 15.0,
-            "points": 30.0
+            "gd": 17.0,
+            "points": 33.0
           },
           {
             "pos": 4,
@@ -204,7 +208,7 @@
             "pos": 8,
             "team": "Goztepe (W)",
             "teamId": 77827,
-            "played": 14,
+            "played": 15,
             "won": 6,
             "drawn": 0,
             "lost": 8,
@@ -226,7 +230,7 @@
             "pos": 10,
             "team": "Kuzeyboru (W)",
             "teamId": 72729,
-            "played": 14,
+            "played": 15,
             "won": 5,
             "drawn": 0,
             "lost": 9,
@@ -248,11 +252,11 @@
             "pos": 12,
             "team": "Afyon Bld. Yüntaş (W)",
             "teamId": 95068,
-            "played": 13,
+            "played": 14,
             "won": 4,
             "drawn": 0,
-            "lost": 9,
-            "gd": -14.0,
+            "lost": 10,
+            "gd": -16.0,
             "points": 10.0
           },
           {
@@ -270,7 +274,7 @@
             "pos": 14,
             "team": "Manisa BBSK (W)",
             "teamId": 95067,
-            "played": 12,
+            "played": 13,
             "won": 1,
             "drawn": 0,
             "lost": 11,

@@ -9,43 +9,411 @@
       "game_id": 4935371,
       "competition_id": 248,
       "competition": "WTA, Auckland, Hard",
-      "status": "Scheduled",
+      "status": "Interrupted",
       "scores": {
-        "home": -1.0,
-        "away": -1.0,
+        "home": 1.0,
+        "away": 1.0,
         "stages": [
+          {
+            "id": 34,
+            "name": "Game",
+            "shortName": "Game",
+            "homeCompetitorScore": 0.0,
+            "awayCompetitorScore": 40.0,
+            "isLive": true
+          },
           {
             "id": 27,
             "name": "Set 1",
             "shortName": "S1",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 4.0,
+            "awayCompetitorScore": 6.0,
+            "time": "49'",
+            "isEnded": true
           },
           {
             "id": 28,
             "name": "Set 2",
             "shortName": "S2",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 6.0,
+            "awayCompetitorScore": 4.0,
+            "time": "01:16",
+            "isEnded": true
           },
           {
             "id": 29,
             "name": "Set 3",
             "shortName": "S3",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 5.0,
+            "awayCompetitorScore": 5.0,
+            "time": "01:41",
+            "isEnded": true
           },
           {
             "id": 35,
             "name": "Sets",
             "shortName": "Sets",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0,
+            "homeCompetitorScore": 1.0,
+            "awayCompetitorScore": 1.0,
+            "time": "03:46",
             "isCurrent": true
           }
         ]
       },
-      "statistics": [],
+      "statistics": [
+        {
+          "id": 1,
+          "name": "Aces",
+          "competitorId": 69623,
+          "categoryId": 1,
+          "categoryName": "Serves",
+          "isMajor": true,
+          "value": "1",
+          "valuePercentage": 0.25,
+          "categoryOrder": 23,
+          "order": 1,
+          "markedTeam": 2
+        },
+        {
+          "id": 4,
+          "name": "Break Points Won",
+          "competitorId": 69623,
+          "categoryId": 2,
+          "categoryName": "Returns",
+          "isMajor": true,
+          "value": "6/17 (35%)",
+          "valuePercentage": 0.52,
+          "categoryOrder": 24,
+          "order": 1,
+          "markedTeam": 1
+        },
+        {
+          "id": 9,
+          "name": "Service Games",
+          "competitorId": 69623,
+          "categoryId": 4,
+          "categoryName": "Games",
+          "value": "9/18 (50%)",
+          "valuePercentage": 0.5,
+          "categoryOrder": 26,
+          "order": 1
+        },
+        {
+          "id": 20,
+          "name": "Total Points Won",
+          "competitorId": 69623,
+          "categoryId": 3,
+          "categoryName": "Points",
+          "value": "114/230 (50%)",
+          "valuePercentage": 0.5,
+          "categoryOrder": 25,
+          "order": 1
+        },
+        {
+          "id": 2,
+          "name": "Double Faults",
+          "competitorId": 69623,
+          "categoryId": 1,
+          "categoryName": "Serves",
+          "isMajor": true,
+          "value": "6",
+          "valuePercentage": 0.5,
+          "categoryOrder": 23,
+          "order": 2
+        },
+        {
+          "id": 5,
+          "name": "Max Points In a Row",
+          "competitorId": 69623,
+          "categoryId": 3,
+          "categoryName": "Points",
+          "value": "4",
+          "valuePercentage": 0.44,
+          "categoryOrder": 25,
+          "order": 2,
+          "markedTeam": 2
+        },
+        {
+          "id": 6,
+          "name": "Max Games In a Row",
+          "competitorId": 69623,
+          "categoryId": 4,
+          "categoryName": "Games",
+          "value": "4",
+          "valuePercentage": 0.5,
+          "categoryOrder": 26,
+          "order": 2
+        },
+        {
+          "id": 15,
+          "name": "1st Return Points Won",
+          "competitorId": 69623,
+          "categoryId": 2,
+          "categoryName": "Returns",
+          "value": "25/64 (39%)",
+          "valuePercentage": 0.51,
+          "categoryOrder": 24,
+          "order": 2,
+          "markedTeam": 1
+        },
+        {
+          "id": 7,
+          "name": "Service Points",
+          "competitorId": 69623,
+          "categoryId": 3,
+          "categoryName": "Points",
+          "value": "65/124 (52%)",
+          "valuePercentage": 0.49,
+          "categoryOrder": 25,
+          "order": 3,
+          "markedTeam": 2
+        },
+        {
+          "id": 16,
+          "name": "2nd Return Points Won",
+          "competitorId": 69623,
+          "categoryId": 2,
+          "categoryName": "Returns",
+          "value": "19/33 (58%)",
+          "valuePercentage": 0.5,
+          "categoryOrder": 24,
+          "order": 3,
+          "markedTeam": 2
+        },
+        {
+          "id": 12,
+          "name": "1st Serve Points Won",
+          "competitorId": 69623,
+          "categoryId": 1,
+          "categoryName": "Serves",
+          "value": "48/77 (62%)",
+          "valuePercentage": 0.5,
+          "categoryOrder": 23,
+          "order": 4
+        },
+        {
+          "id": 22,
+          "name": "Total Games Won",
+          "competitorId": 69623,
+          "categoryId": 4,
+          "categoryName": "Games",
+          "value": "15/30 (50%)",
+          "valuePercentage": 0.5,
+          "categoryOrder": 26,
+          "order": 4
+        },
+        {
+          "id": 78,
+          "name": "Points won in last 10",
+          "competitorId": 69623,
+          "categoryId": 3,
+          "categoryName": "Points",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 25,
+          "order": 5
+        },
+        {
+          "id": 13,
+          "name": "2nd Serve Points Won",
+          "competitorId": 69623,
+          "categoryId": 1,
+          "categoryName": "Serves",
+          "value": "17/41 (41%)",
+          "valuePercentage": 0.49,
+          "categoryOrder": 23,
+          "order": 5,
+          "markedTeam": 2
+        },
+        {
+          "id": 14,
+          "name": "Break Points Saved",
+          "competitorId": 69623,
+          "categoryId": 1,
+          "categoryName": "Serves",
+          "value": "13/19 (68%)",
+          "valuePercentage": 0.51,
+          "categoryOrder": 23,
+          "order": 6,
+          "markedTeam": 1
+        },
+        {
+          "id": 1,
+          "name": "Aces",
+          "competitorId": 30035,
+          "categoryId": 1,
+          "categoryName": "Serves",
+          "isMajor": true,
+          "value": "3",
+          "valuePercentage": 0.75,
+          "categoryOrder": 23,
+          "order": 1,
+          "markedTeam": 2
+        },
+        {
+          "id": 4,
+          "name": "Break Points Won",
+          "competitorId": 30035,
+          "categoryId": 2,
+          "categoryName": "Returns",
+          "isMajor": true,
+          "value": "6/19 (32%)",
+          "valuePercentage": 0.48,
+          "categoryOrder": 24,
+          "order": 1,
+          "markedTeam": 1
+        },
+        {
+          "id": 9,
+          "name": "Service Games",
+          "competitorId": 30035,
+          "categoryId": 4,
+          "categoryName": "Games",
+          "value": "9/18 (50%)",
+          "valuePercentage": 0.5,
+          "categoryOrder": 26,
+          "order": 1
+        },
+        {
+          "id": 20,
+          "name": "Total Points Won",
+          "competitorId": 30035,
+          "categoryId": 3,
+          "categoryName": "Points",
+          "value": "116/230 (50%)",
+          "valuePercentage": 0.5,
+          "categoryOrder": 25,
+          "order": 1
+        },
+        {
+          "id": 2,
+          "name": "Double Faults",
+          "competitorId": 30035,
+          "categoryId": 1,
+          "categoryName": "Serves",
+          "isMajor": true,
+          "value": "6",
+          "valuePercentage": 0.5,
+          "categoryOrder": 23,
+          "order": 2
+        },
+        {
+          "id": 5,
+          "name": "Max Points In a Row",
+          "competitorId": 30035,
+          "categoryId": 3,
+          "categoryName": "Points",
+          "value": "5",
+          "valuePercentage": 0.56,
+          "categoryOrder": 25,
+          "order": 2,
+          "markedTeam": 2
+        },
+        {
+          "id": 6,
+          "name": "Max Games In a Row",
+          "competitorId": 30035,
+          "categoryId": 4,
+          "categoryName": "Games",
+          "value": "4",
+          "valuePercentage": 0.5,
+          "categoryOrder": 26,
+          "order": 2
+        },
+        {
+          "id": 15,
+          "name": "1st Return Points Won",
+          "competitorId": 30035,
+          "categoryId": 2,
+          "categoryName": "Returns",
+          "value": "28/74 (38%)",
+          "valuePercentage": 0.49,
+          "categoryOrder": 24,
+          "order": 2,
+          "markedTeam": 1
+        },
+        {
+          "id": 7,
+          "name": "Service Points",
+          "competitorId": 30035,
+          "categoryId": 3,
+          "categoryName": "Points",
+          "value": "57/106 (54%)",
+          "valuePercentage": 0.51,
+          "categoryOrder": 25,
+          "order": 3,
+          "markedTeam": 2
+        },
+        {
+          "id": 16,
+          "name": "2nd Return Points Won",
+          "competitorId": 30035,
+          "categoryId": 2,
+          "categoryName": "Returns",
+          "value": "24/41 (59%)",
+          "valuePercentage": 0.5,
+          "categoryOrder": 24,
+          "order": 3,
+          "markedTeam": 2
+        },
+        {
+          "id": 12,
+          "name": "1st Serve Points Won",
+          "competitorId": 30035,
+          "categoryId": 1,
+          "categoryName": "Serves",
+          "value": "43/69 (62%)",
+          "valuePercentage": 0.5,
+          "categoryOrder": 23,
+          "order": 4
+        },
+        {
+          "id": 22,
+          "name": "Total Games Won",
+          "competitorId": 30035,
+          "categoryId": 4,
+          "categoryName": "Games",
+          "value": "15/30 (50%)",
+          "valuePercentage": 0.5,
+          "categoryOrder": 26,
+          "order": 4
+        },
+        {
+          "id": 78,
+          "name": "Points won in last 10",
+          "competitorId": 30035,
+          "categoryId": 3,
+          "categoryName": "Points",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 25,
+          "order": 5
+        },
+        {
+          "id": 13,
+          "name": "2nd Serve Points Won",
+          "competitorId": 30035,
+          "categoryId": 1,
+          "categoryName": "Serves",
+          "value": "14/33 (42%)",
+          "valuePercentage": 0.51,
+          "categoryOrder": 23,
+          "order": 5,
+          "markedTeam": 2
+        },
+        {
+          "id": 14,
+          "name": "Break Points Saved",
+          "competitorId": 30035,
+          "categoryId": 1,
+          "categoryName": "Serves",
+          "value": "11/17 (65%)",
+          "valuePercentage": 0.49,
+          "categoryOrder": 23,
+          "order": 6,
+          "markedTeam": 1
+        }
+      ],
       "lineups": {},
       "members": [],
       "home_competitor": {
@@ -66,7 +434,7 @@
         "name": "COURT 1",
         "shortName": "court-1"
       },
-      "has_stats": false,
+      "has_stats": true,
       "has_lineups": false
     }
   }

@@ -9,17 +9,18 @@
       "game_id": 4749066,
       "competition_id": 7635,
       "competition": "Italy, Primavera 1",
-      "status": "Scheduled",
+      "status": "Halftime",
       "scores": {
-        "home": -1.0,
-        "away": -1.0,
+        "home": 0.0,
+        "away": 0.0,
         "stages": [
           {
             "id": 7,
             "name": "Halftime",
             "shortName": "HT",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 0.0,
+            "awayCompetitorScore": 0.0,
+            "isLive": true
           },
           {
             "id": 9,
@@ -32,13 +33,263 @@
             "id": 1,
             "name": "Current",
             "shortName": "Current",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0,
-            "isCurrent": true
+            "homeCompetitorScore": 0.0,
+            "awayCompetitorScore": 0.0,
+            "isCurrent": true,
+            "isLive": true
           }
         ]
       },
-      "statistics": [],
+      "statistics": [
+        {
+          "id": 10,
+          "name": "Possession",
+          "competitorId": 27512,
+          "isMajor": true,
+          "value": "61%",
+          "valuePercentage": 0.61,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 3,
+          "name": "Total Shots",
+          "competitorId": 27512,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "isMajor": true,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 1,
+          "order": 2,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 4,
+          "name": "Shots On Target",
+          "competitorId": 27512,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "isMajor": true,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 1,
+          "order": 3,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Corners",
+          "competitorId": 27512,
+          "value": "4",
+          "valuePercentage": 0.67,
+          "order": 5,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Offsides",
+          "competitorId": 27512,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "order": 7,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Red Cards",
+          "competitorId": 27512,
+          "categoryId": 50,
+          "categoryName": "Discipline",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 5,
+          "order": 9,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Attacks",
+          "competitorId": 27512,
+          "value": "39",
+          "valuePercentage": 0.57,
+          "order": 10,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 13,
+          "name": "Free Kicks",
+          "competitorId": 27512,
+          "value": "4",
+          "valuePercentage": 0.5,
+          "order": 15
+        },
+        {
+          "id": 15,
+          "name": "Throw-Ins",
+          "competitorId": 27512,
+          "categoryId": 47,
+          "categoryName": "Passes",
+          "value": "13",
+          "valuePercentage": 0.42,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 2
+        },
+        {
+          "id": 14,
+          "name": "Goal Kicks",
+          "competitorId": 27512,
+          "categoryId": 47,
+          "categoryName": "Passes",
+          "value": "7",
+          "valuePercentage": 0.58,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 1
+        },
+        {
+          "id": 1,
+          "name": "Yellow Cards",
+          "competitorId": 27512,
+          "categoryId": 50,
+          "categoryName": "Discipline",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 5,
+          "order": 92
+        },
+        {
+          "id": 10,
+          "name": "Possession",
+          "competitorId": 13349,
+          "isMajor": true,
+          "value": "39%",
+          "valuePercentage": 0.39,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 3,
+          "name": "Total Shots",
+          "competitorId": 13349,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "isMajor": true,
+          "value": "1",
+          "valuePercentage": 1.0,
+          "categoryOrder": 1,
+          "order": 2,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 4,
+          "name": "Shots On Target",
+          "competitorId": 13349,
+          "categoryId": 46,
+          "categoryName": "Shots",
+          "isMajor": true,
+          "value": "1",
+          "valuePercentage": 1.0,
+          "categoryOrder": 1,
+          "order": 3,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Corners",
+          "competitorId": 13349,
+          "value": "2",
+          "valuePercentage": 0.33,
+          "order": 5,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Offsides",
+          "competitorId": 13349,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "order": 7,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Red Cards",
+          "competitorId": 13349,
+          "categoryId": 50,
+          "categoryName": "Discipline",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 5,
+          "order": 9,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Attacks",
+          "competitorId": 13349,
+          "value": "29",
+          "valuePercentage": 0.43,
+          "order": 10,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 13,
+          "name": "Free Kicks",
+          "competitorId": 13349,
+          "value": "4",
+          "valuePercentage": 0.5,
+          "order": 15
+        },
+        {
+          "id": 15,
+          "name": "Throw-Ins",
+          "competitorId": 13349,
+          "categoryId": 47,
+          "categoryName": "Passes",
+          "value": "18",
+          "valuePercentage": 0.58,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 2
+        },
+        {
+          "id": 14,
+          "name": "Goal Kicks",
+          "competitorId": 13349,
+          "categoryId": 47,
+          "categoryName": "Passes",
+          "value": "5",
+          "valuePercentage": 0.42,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 1
+        },
+        {
+          "id": 1,
+          "name": "Yellow Cards",
+          "competitorId": 13349,
+          "categoryId": 50,
+          "categoryName": "Discipline",
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 5,
+          "order": 92
+        }
+      ],
       "lineups": {},
       "members": [],
       "home_competitor": {
@@ -125,6 +376,17 @@
           },
           {
             "pos": 3,
+            "team": "Lecce U19",
+            "teamId": 68805,
+            "played": 17,
+            "won": 8,
+            "drawn": 6,
+            "lost": 3,
+            "gd": 11.0,
+            "points": 30.0
+          },
+          {
+            "pos": 4,
             "team": "Inter Milan U19",
             "teamId": 50053,
             "played": 15,
@@ -135,7 +397,7 @@
             "points": 29.0
           },
           {
-            "pos": 4,
+            "pos": 5,
             "team": "Genoa U19",
             "teamId": 67742,
             "played": 16,
@@ -144,17 +406,6 @@
             "lost": 4,
             "gd": 13.0,
             "points": 28.0
-          },
-          {
-            "pos": 5,
-            "team": "Lecce U19",
-            "teamId": 68805,
-            "played": 16,
-            "won": 7,
-            "drawn": 6,
-            "lost": 3,
-            "gd": 9.0,
-            "points": 27.0
           },
           {
             "pos": 6,
@@ -193,12 +444,12 @@
             "pos": 9,
             "team": "Bologna U19",
             "teamId": 13349,
-            "played": 15,
+            "played": 16,
             "won": 7,
-            "drawn": 1,
+            "drawn": 2,
             "lost": 7,
             "gd": 2.0,
-            "points": 22.0
+            "points": 23.0
           },
           {
             "pos": 10,
@@ -246,25 +497,25 @@
           },
           {
             "pos": 14,
-            "team": "Empoli U19",
-            "teamId": 67741,
-            "played": 15,
-            "won": 4,
-            "drawn": 5,
-            "lost": 6,
-            "gd": -6.0,
+            "team": "Juventus U19",
+            "teamId": 27512,
+            "played": 16,
+            "won": 3,
+            "drawn": 8,
+            "lost": 5,
+            "gd": -4.0,
             "points": 17.0
           },
           {
             "pos": 15,
-            "team": "Juventus U19",
-            "teamId": 27512,
-            "played": 15,
-            "won": 3,
-            "drawn": 7,
-            "lost": 5,
-            "gd": -4.0,
-            "points": 16.0
+            "team": "Empoli U19",
+            "teamId": 67741,
+            "played": 16,
+            "won": 4,
+            "drawn": 5,
+            "lost": 7,
+            "gd": -8.0,
+            "points": 17.0
           },
           {
             "pos": 16,

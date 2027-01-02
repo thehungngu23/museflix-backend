@@ -9,10 +9,10 @@
       "game_id": 4774059,
       "competition_id": 8304,
       "competition": "Japan, SV.League Women",
-      "status": "Set 2",
+      "status": "Ended",
       "scores": {
-        "home": 1.0,
-        "away": 0.0,
+        "home": 3.0,
+        "away": 2.0,
         "stages": [
           {
             "id": 92,
@@ -26,39 +26,42 @@
             "id": 93,
             "name": "Set 2",
             "shortName": "S2",
-            "homeCompetitorScore": 7.0,
-            "awayCompetitorScore": 10.0,
-            "isLive": true
+            "homeCompetitorScore": 25.0,
+            "awayCompetitorScore": 21.0,
+            "isEnded": true
           },
           {
             "id": 94,
             "name": "Set 3",
             "shortName": "S3",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 17.0,
+            "awayCompetitorScore": 25.0,
+            "isEnded": true
           },
           {
             "id": 95,
             "name": "Set 4",
             "shortName": "S4",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 21.0,
+            "awayCompetitorScore": 25.0,
+            "isEnded": true
           },
           {
             "id": 96,
             "name": "Set 5",
             "shortName": "S5",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 15.0,
+            "awayCompetitorScore": 13.0,
+            "isEnded": true
           },
           {
             "id": 97,
             "name": "Sets",
             "shortName": "Sets",
-            "homeCompetitorScore": 1.0,
-            "awayCompetitorScore": 0.0,
+            "homeCompetitorScore": 3.0,
+            "awayCompetitorScore": 2.0,
             "isCurrent": true,
-            "isLive": true
+            "isEnded": true
           }
         ]
       },
@@ -70,14 +73,14 @@
         "name": "Osaka Marvelous (W)",
         "record": {
           "loses": 4,
-          "wins": 16
+          "wins": 17
         }
       },
       "away_competitor": {
         "id": 83289,
         "name": "Victorina Himeji (W)",
         "record": {
-          "loses": 6,
+          "loses": 7,
           "wins": 14
         }
       },
@@ -130,26 +133,15 @@
             "pos": 1,
             "team": "Gunma Green Wings (W)",
             "teamId": 83282,
-            "played": 18,
+            "played": 19,
             "won": 13,
             "drawn": 0,
-            "lost": 5,
-            "gd": 20.0,
+            "lost": 6,
+            "gd": 18.0,
             "points": 39.0
           },
           {
             "pos": 2,
-            "team": "Kurobe AquaFairies (W)",
-            "teamId": 83280,
-            "played": 18,
-            "won": 10,
-            "drawn": 0,
-            "lost": 8,
-            "gd": 11.0,
-            "points": 32.0
-          },
-          {
-            "pos": 3,
             "team": "Nec Red Rockets (W)",
             "teamId": 48181,
             "played": 18,
@@ -160,7 +152,7 @@
             "points": 29.0
           },
           {
-            "pos": 4,
+            "pos": 3,
             "team": "Astemo Rivale (W)",
             "teamId": 83279,
             "played": 20,
@@ -171,15 +163,26 @@
             "points": 33.0
           },
           {
+            "pos": 4,
+            "team": "Kurobe AquaFairies (W)",
+            "teamId": 83280,
+            "played": 19,
+            "won": 10,
+            "drawn": 0,
+            "lost": 9,
+            "gd": 10.0,
+            "points": 33.0
+          },
+          {
             "pos": 5,
             "team": "Denso Airybees (W)",
             "teamId": 83287,
-            "played": 20,
-            "won": 7,
+            "played": 21,
+            "won": 8,
             "drawn": 0,
             "lost": 13,
-            "gd": -14.0,
-            "points": 22.0
+            "gd": -12.0,
+            "points": 25.0
           },
           {
             "pos": 6,
@@ -212,7 +215,7 @@
             "drawn": 0,
             "lost": 4,
             "gd": 19.0,
-            "points": 45.0
+            "points": 44.0
           },
           {
             "pos": 2,
@@ -234,18 +237,18 @@
             "drawn": 0,
             "lost": 7,
             "gd": 12.0,
-            "points": 39.0
+            "points": 40.0
           },
           {
             "pos": 4,
             "team": "Aleeza Aichi (W)",
             "teamId": 96041,
-            "played": 20,
-            "won": 12,
+            "played": 21,
+            "won": 13,
             "drawn": 0,
             "lost": 8,
-            "gd": 21.0,
-            "points": 41.0
+            "gd": 22.0,
+            "points": 43.0
           },
           {
             "pos": 5,
@@ -286,6 +289,11 @@
         "home": [
           {
             "result": "W",
+            "opponent": "Victorina Himeji (W)",
+            "score": "3 - 2"
+          },
+          {
+            "result": "W",
             "opponent": "Aleeza Aichi (W)",
             "score": "3 - 2"
           },
@@ -303,14 +311,14 @@
             "result": "W",
             "opponent": "Okayama Seagulls (W)",
             "score": "1 - 3"
-          },
-          {
-            "result": "W",
-            "opponent": "PFU Blue Cats (W)",
-            "score": "2 - 3"
           }
         ],
         "away": [
+          {
+            "result": "L",
+            "opponent": "Osaka Marvelous (W)",
+            "score": "3 - 2"
+          },
           {
             "result": "W",
             "opponent": "Kurobe AquaFairies (W)",
@@ -330,11 +338,6 @@
             "result": "L",
             "opponent": "Gunma Green Wings (W)",
             "score": "1 - 3"
-          },
-          {
-            "result": "W",
-            "opponent": "Okayama Seagulls (W)",
-            "score": "0 - 3"
           }
         ]
       },

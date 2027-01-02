@@ -9,17 +9,26 @@
       "game_id": 4933436,
       "competition_id": 7910,
       "competition": "International, United Cup - Group Stage",
-      "status": "Scheduled",
+      "status": "Set 1",
       "scores": {
-        "home": -1.0,
-        "away": -1.0,
+        "home": 0.0,
+        "away": 0.0,
         "stages": [
+          {
+            "id": 34,
+            "name": "Game",
+            "shortName": "Game",
+            "homeCompetitorScore": 0.0,
+            "awayCompetitorScore": 0.0,
+            "isLive": true
+          },
           {
             "id": 27,
             "name": "Set 1",
             "shortName": "S1",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0
+            "homeCompetitorScore": 0.0,
+            "awayCompetitorScore": 0.0,
+            "isLive": true
           },
           {
             "id": 28,
@@ -39,13 +48,64 @@
             "id": 35,
             "name": "Sets",
             "shortName": "Sets",
-            "homeCompetitorScore": -1.0,
-            "awayCompetitorScore": -1.0,
-            "isCurrent": true
+            "homeCompetitorScore": 0.0,
+            "awayCompetitorScore": 0.0,
+            "time": "0'",
+            "isCurrent": true,
+            "isLive": true
           }
         ]
       },
-      "statistics": [],
+      "statistics": [
+        {
+          "id": 1,
+          "name": "Aces",
+          "competitorId": 68654,
+          "categoryId": 1,
+          "categoryName": "Serves",
+          "isMajor": true,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 23,
+          "order": 1
+        },
+        {
+          "id": 2,
+          "name": "Double Faults",
+          "competitorId": 68654,
+          "categoryId": 1,
+          "categoryName": "Serves",
+          "isMajor": true,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 23,
+          "order": 2
+        },
+        {
+          "id": 1,
+          "name": "Aces",
+          "competitorId": 68716,
+          "categoryId": 1,
+          "categoryName": "Serves",
+          "isMajor": true,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 23,
+          "order": 1
+        },
+        {
+          "id": 2,
+          "name": "Double Faults",
+          "competitorId": 68716,
+          "categoryId": 1,
+          "categoryName": "Serves",
+          "isMajor": true,
+          "value": "0",
+          "valuePercentage": 0.0,
+          "categoryOrder": 23,
+          "order": 2
+        }
+      ],
       "lineups": {},
       "members": [],
       "home_competitor": {
@@ -66,7 +126,7 @@
         "name": "RAC Arena",
         "shortName": "rac-arena"
       },
-      "has_stats": false,
+      "has_stats": true,
       "has_lineups": false
     }
   }

@@ -5,16 +5,60 @@
   "away": "Whitby Town",
   "sources": {
     "fotmob": {
-      "match_id": 5949579,
+      "match_id": 5949436,
       "lineup": {},
       "stats": null,
-      "h2h": false,
+      "h2h": {
+        "summary": [
+          1,
+          0,
+          0
+        ],
+        "matches": [
+          {
+            "time": {
+              "utcTime": "2026-08-31T14:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "matchUrl": "/matches/whitby-vs-alfreton-town/1a66sx#5949228",
+            "league": {
+              "name": "Northern Premier Division",
+              "id": "8947",
+              "pageUrl": "/leagues/8947/overview/northern-premier-division"
+            },
+            "home": {
+              "name": "Whitby",
+              "id": "6195"
+            },
+            "status": {
+              "utcTime": "2026-08-31T14:00:00.000Z",
+              "timezone": "UTC",
+              "finished": true,
+              "started": true,
+              "cancelled": false,
+              "awarded": false,
+              "scoreStr": "1 - 4",
+              "reason": {
+                "short": "FT",
+                "shortKey": "fulltime_short",
+                "long": "Full-Time",
+                "longKey": "finished"
+              }
+            },
+            "finished": false,
+            "away": {
+              "name": "Alfreton Town",
+              "id": "6258"
+            }
+          }
+        ]
+      },
       "table": {
         "leagueId": "941116",
         "url": "https://data.fotmob.com/tables.ext.941116.fot.gz",
         "teams": [
           6258,
-          1291005
+          6195
         ],
         "tournamentNameForUrl": "Northern Premier Division",
         "parentLeagueId": 8947,
@@ -292,7 +336,332 @@
         "homeTopPlayers": [],
         "awayTopPlayers": []
       },
-      "team_form": null,
+      "team_form": [
+        [
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1186092.png",
+            "linkToMatch": "/matches/alfreton-town-vs-warrington-rylands/92k5nl6r#5949394",
+            "date": {
+              "utcTime": "2026-12-12T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/1186092/overview/warrington-rylands",
+            "tooltipText": {
+              "utcTime": "2026-12-12T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Warrington Rylands",
+              "homeTeamId": 1186092,
+              "homeScore": "7",
+              "awayTeam": "Alfreton Town",
+              "awayTeamId": 6258,
+              "awayScore": "2"
+            },
+            "score": "7 - 2",
+            "home": {
+              "id": "1186092",
+              "name": "Warrington Rylands",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "6258",
+              "name": "Alfreton Town",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6450.png",
+            "linkToMatch": "/matches/alfreton-town-vs-gainsborough/1c2ydo#5949377",
+            "date": {
+              "utcTime": "2026-12-15T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/6450/overview/gainsborough",
+            "tooltipText": {
+              "utcTime": "2026-12-15T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Gainsborough",
+              "homeTeamId": 6450,
+              "homeScore": "2",
+              "awayTeam": "Alfreton Town",
+              "awayTeamId": 6258,
+              "awayScore": "0"
+            },
+            "score": "2 - 0",
+            "home": {
+              "id": "6450",
+              "name": "Gainsborough",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "6258",
+              "name": "Alfreton Town",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/4451.png",
+            "linkToMatch": "/matches/lancaster-city-vs-alfreton-town/y59tl#5949414",
+            "date": {
+              "utcTime": "2026-12-19T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/4451/overview/lancaster-city",
+            "tooltipText": {
+              "utcTime": "2026-12-19T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Alfreton Town",
+              "homeTeamId": 6258,
+              "homeScore": "1",
+              "awayTeam": "Lancaster City",
+              "awayTeamId": 4451,
+              "awayScore": "1"
+            },
+            "score": "1 - 1",
+            "home": {
+              "id": "6258",
+              "name": "Alfreton Town",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "4451",
+              "name": "Lancaster City",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1291005.png",
+            "linkToMatch": "/matches/alfreton-town-vs-ilkeston-town/aqjzegqi#5949420",
+            "date": {
+              "utcTime": "2026-12-26T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/1291005/overview/ilkeston-town",
+            "tooltipText": {
+              "utcTime": "2026-12-26T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Ilkeston Town",
+              "homeTeamId": 1291005,
+              "homeScore": "5",
+              "awayTeam": "Alfreton Town",
+              "awayTeamId": 6258,
+              "awayScore": "0"
+            },
+            "score": "5 - 0",
+            "home": {
+              "id": "1291005",
+              "name": "Ilkeston Town",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "6258",
+              "name": "Alfreton Town",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/282510.png",
+            "linkToMatch": "/matches/alfreton-town-vs-leek-town/j5jb6gi#5949351",
+            "date": {
+              "utcTime": "2026-12-29T19:45:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/282510/overview/leek-town",
+            "tooltipText": {
+              "utcTime": "2026-12-29T19:45:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Leek Town",
+              "homeTeamId": 282510,
+              "homeScore": "3",
+              "awayTeam": "Alfreton Town",
+              "awayTeamId": 6258,
+              "awayScore": "2"
+            },
+            "score": "3 - 2",
+            "home": {
+              "id": "282510",
+              "name": "Leek Town",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "6258",
+              "name": "Alfreton Town",
+              "isOurTeam": true
+            }
+          }
+        ],
+        [
+          {
+            "result": 0,
+            "resultString": "D",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/282510.png",
+            "linkToMatch": "/matches/whitby-vs-leek-town/j58hal0#5949361",
+            "date": {
+              "utcTime": "2026-11-21T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/282510/overview/leek-town",
+            "tooltipText": {
+              "utcTime": "2026-11-21T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Whitby",
+              "homeTeamId": 6195,
+              "homeScore": "1",
+              "awayTeam": "Leek Town",
+              "awayTeamId": 282510,
+              "awayScore": "1"
+            },
+            "score": "1 - 1",
+            "home": {
+              "id": "6195",
+              "name": "Whitby",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "282510",
+              "name": "Leek Town",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/161818.png",
+            "linkToMatch": "/matches/whitby-vs-ashton-united/6hf9vqm#5949383",
+            "date": {
+              "utcTime": "2026-12-05T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/161818/overview/ashton-united",
+            "tooltipText": {
+              "utcTime": "2026-12-05T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Whitby",
+              "homeTeamId": 6195,
+              "homeScore": "0",
+              "awayTeam": "Ashton United",
+              "awayTeamId": 161818,
+              "awayScore": "3"
+            },
+            "score": "0 - 3",
+            "home": {
+              "id": "6195",
+              "name": "Whitby",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "161818",
+              "name": "Ashton United",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/129937.png",
+            "linkToMatch": "/matches/whitby-vs-quorn/498racd#5949393",
+            "date": {
+              "utcTime": "2026-12-12T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/129937/overview/quorn",
+            "tooltipText": {
+              "utcTime": "2026-12-12T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Whitby",
+              "homeTeamId": 6195,
+              "homeScore": "2",
+              "awayTeam": "Quorn",
+              "awayTeamId": 129937,
+              "awayScore": "4"
+            },
+            "score": "2 - 4",
+            "home": {
+              "id": "6195",
+              "name": "Whitby",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "129937",
+              "name": "Quorn",
+              "isOurTeam": false
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9895.png",
+            "linkToMatch": "/matches/whitby-vs-bury/252tie#5949410",
+            "date": {
+              "utcTime": "2026-12-19T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/9895/overview/bury",
+            "tooltipText": {
+              "utcTime": "2026-12-19T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Bury",
+              "homeTeamId": 9895,
+              "homeScore": "1",
+              "awayTeam": "Whitby",
+              "awayTeamId": 6195,
+              "awayScore": "0"
+            },
+            "score": "1 - 0",
+            "home": {
+              "id": "9895",
+              "name": "Bury",
+              "isOurTeam": false
+            },
+            "away": {
+              "id": "6195",
+              "name": "Whitby",
+              "isOurTeam": true
+            }
+          },
+          {
+            "result": -1,
+            "resultString": "L",
+            "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1804164.png",
+            "linkToMatch": "/matches/whitby-vs-redcar-athletic/kwt44j93#5949415",
+            "date": {
+              "utcTime": "2026-12-26T15:00:00.000Z",
+              "timezone": "UTC"
+            },
+            "teamPageUrl": "/teams/1804164/overview/redcar-athletic",
+            "tooltipText": {
+              "utcTime": "2026-12-26T15:00:00.000Z",
+              "timezone": "UTC",
+              "homeTeam": "Whitby",
+              "homeTeamId": 6195,
+              "homeScore": "1",
+              "awayTeam": "Redcar Athletic",
+              "awayTeamId": 1804164,
+              "awayScore": "2"
+            },
+            "score": "1 - 2",
+            "home": {
+              "id": "6195",
+              "name": "Whitby",
+              "isOurTeam": true
+            },
+            "away": {
+              "id": "1804164",
+              "name": "Redcar Athletic",
+              "isOurTeam": false
+            }
+          }
+        ]
+      ],
       "events": {
         "ongoing": true,
         "events": [],
