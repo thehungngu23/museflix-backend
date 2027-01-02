@@ -1,4 +1,5 @@
 from fastapi import FastAPI, HTTPException
+from fastapi.exceptions import RequestValidationError
 import os
 import httpx
 from datetime import datetime, timezone
@@ -6,11 +7,15 @@ import odds_fallback
 import sys
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "prediction-engine"))
 from src.api import create_app as create_prediction_app
+from src.api import validation_error_handler
 from src.pipeline import predict_context  # noqa: F401  (pipeline moi 3 engine)
 
 from supabase import create_client
 
 app = FastAPI(title="Museflix Sports Sync API")
+# include_router không mang exception handler của app con: đăng ký
+# tường minh để payload sai trả 422 validation_error có cấu trúc.
+app.add_exception_handler(RequestValidationError, validation_error_handler)
 _prediction_app = create_prediction_app()
 app.include_router(_prediction_app.router)
 app.state.prediction_storage = _prediction_app.state.storage

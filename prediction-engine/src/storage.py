@@ -21,6 +21,12 @@ Sửa khi nối hệ (ghi rõ, không đổi lõi Sếp):
   có kèo đã phát, chưa có thắng/thua nên không thể tính tỷ lệ ăn thật
   nếu không chấm kết quả sau trận. Kèo chưa chấm để win_rate=None,
   tuyệt đối không tính thành 0%.
+- Lớp bền Supabase (02/01/2027, Sếp duyệt): SQLite trên Railway
+  ephemeral nên khi có env SUPABASE_URL + SUPABASE_SERVICE_ROLE_KEY,
+  khởi động hydrate từ muse_predictions/muse_finished_ledger xuống
+  SQLite và mỗi lần ghi/chấm mirror ngược lên (src/supabase_store.py).
+  Supabase lỗi/chưa chạy migration -> SQLite gánh tiếp, trạng thái +
+  lỗi nguyên văn ở ``supabase_status``/``supabase_error`` cho /health.
 """
 import json
 import os
@@ -36,6 +42,69 @@ try:
 except ImportError:
     redis = None
     _HAS_REDIS = False
+
+try:
+    from .supabase_store import SupabaseStore
+except ImportError:  # import thẳng module storage (không qua package src)
+    from supabase_store import SupabaseStore  # type: ignore
+
+# Sentinel: supabase=_AUTO -> tự đọc env; supabase=False -> tắt hẳn
+# (test/local không muốn chạm Supabase thật); object -> dùng object đó.
+_AUTO = object()
+
+# DDL dùng chung api.py (ledger) + data_booster.py (bảng chuẩn hóa):
+# một định nghĩa duy nhất để hydrate/mirror không lệch schema.
+FINISHED_LEDGER_SQL = """
+    CREATE TABLE IF NOT EXISTS muse_finished_match_ledger (
+        match_id TEXT PRIMARY KEY,
+        web_match_id TEXT,
+        payload_json TEXT NOT NULL,
+        booster_status TEXT NOT NULL DEFAULT 'pending',
+        booster_done INTEGER NOT NULL DEFAULT 0,
+        booster_result_json TEXT,
+        created_at TEXT NOT NULL,
+        updated_at TEXT NOT NULL
+    )
+"""
+
+BOOSTER_TABLE = "data_booster_finished_matches"
+BOOSTER_COLUMNS = (
+    "match_key", "match_id", "played_at", "league", "league_key",
+    "home", "away", "home_key", "away_key", "pair_key",
+    "referee", "referee_key", "home_goals", "away_goals",
+    "home_yellow", "away_yellow", "home_red", "away_red",
+    "home_card_points", "away_card_points", "home_fouls",
+    "away_fouls", "home_corners", "away_corners", "created_at")
+
+BOOSTER_TABLE_SQL = """
+    CREATE TABLE IF NOT EXISTS data_booster_finished_matches (
+        match_key TEXT PRIMARY KEY,
+        match_id TEXT,
+        played_at TEXT,
+        league TEXT,
+        league_key TEXT,
+        home TEXT NOT NULL,
+        away TEXT NOT NULL,
+        home_key TEXT NOT NULL,
+        away_key TEXT NOT NULL,
+        pair_key TEXT NOT NULL,
+        referee TEXT,
+        referee_key TEXT,
+        home_goals INTEGER NOT NULL,
+        away_goals INTEGER NOT NULL,
+        home_yellow INTEGER,
+        away_yellow INTEGER,
+        home_red INTEGER,
+        away_red INTEGER,
+        home_card_points INTEGER,
+        away_card_points INTEGER,
+        home_fouls INTEGER,
+        away_fouls INTEGER,
+        home_corners INTEGER,
+        away_corners INTEGER,
+        created_at TEXT NOT NULL
+    )
+"""
 
 
 # Nhãn chuẩn của khung DỰ ĐOÁN CỦA MUSE. confidence_scorer lưu tier
@@ -133,12 +202,20 @@ class PredictionStorage:
     """SQLite bền vững + Redis cache tùy chọn cho trạng thái dự đoán."""
 
     def __init__(self, db_path: str = "data/muse_predictions.db",
-                 redis_url: Optional[str] = None):
+                 redis_url: Optional[str] = None,
+                 supabase: Any = _AUTO):
         self.db_path = db_path
         self.redis_client = None
         self.redis_status = "disabled"
         self._lock = threading.Lock()
         self._mem_conn: Optional[sqlite3.Connection] = None
+        if supabase is _AUTO:
+            self.supabase = SupabaseStore.from_env()
+        elif supabase:
+            self.supabase = supabase
+        else:
+            self.supabase = None
+        self.supabase_hydrated = {"predictions": 0, "finished": 0}
 
         if db_path != ":memory:":
             os.makedirs(os.path.dirname(db_path) or ".", exist_ok=True)
@@ -160,6 +237,18 @@ class PredictionStorage:
                     self.redis_status = f"unreachable ({exc}); SQLite only"
 
         self._init_db()
+        self._hydrate_from_supabase()
+
+    @property
+    def supabase_status(self) -> str:
+        if not self.supabase:
+            return ("disabled (thiếu SUPABASE_URL/"
+                    "SUPABASE_SERVICE_ROLE_KEY); SQLite only")
+        return self.supabase.status
+
+    @property
+    def supabase_error(self) -> Optional[str]:
+        return self.supabase.last_error if self.supabase else None
 
     def _connect(self) -> sqlite3.Connection:
         if self.db_path == ":memory:":
@@ -228,10 +317,219 @@ class PredictionStorage:
                     CREATE INDEX IF NOT EXISTS idx_pick_history_stats
                     ON pick_history (tier, result, captured_at)
                 """)
+                # Ledger finished + booster: tạo sẵn để hydrate từ
+                # Supabase ngay lúc khởi động, không chờ POST finished
+                # đầu tiên mới có bảng (api/data_booster dùng chung DDL).
+                conn.execute(FINISHED_LEDGER_SQL)
+                conn.execute(BOOSTER_TABLE_SQL)
+                conn.execute(
+                    "CREATE INDEX IF NOT EXISTS idx_booster_referee "
+                    "ON %s (referee_key, league_key)" % BOOSTER_TABLE)
+                conn.execute(
+                    "CREATE INDEX IF NOT EXISTS idx_booster_pair "
+                    "ON %s (pair_key, played_at)" % BOOSTER_TABLE)
                 conn.commit()
             finally:
                 if conn is not self._mem_conn:
                     conn.close()
+
+    # ------------------------------------------------ Supabase bền
+    def _hydrate_from_supabase(self) -> None:
+        """Nạp muse_predictions/muse_finished_ledger xuống SQLite.
+
+        Chỉ bổ sung phần SQLite chưa có (hoặc payload Supabase mới
+        hơn): dữ kiện local chưa mirror kịp lúc Supabase chết không
+        bị bản cũ trên Supabase ghi đè. Lỗi -> ghi trạng thái ở
+        client, SQLite chạy tiếp, không crash khởi động.
+        """
+        if not self.supabase:
+            return
+        try:
+            predictions = self.supabase.list_predictions()
+            finished = self.supabase.list_finished()
+        except Exception:
+            return  # status/last_error đã ghi ở SupabaseStore
+        with self._lock:
+            conn = self._connect()
+            try:
+                for row in predictions:
+                    match_id = row.get("match_id")
+                    if not match_id:
+                        continue
+                    payload = row.get("payload") or {}
+                    updated_at = str(row.get("updated_at") or
+                                     payload.get("updated_at") or "")
+                    local = conn.execute(
+                        "SELECT updated_at FROM match_predictions "
+                        "WHERE match_id = ?", (match_id,)).fetchone()
+                    remote_dt = _parse_dt(updated_at)
+                    local_dt = _parse_dt(local["updated_at"]) \
+                        if local else None
+                    if local is None or (remote_dt and (
+                            local_dt is None or remote_dt > local_dt)):
+                        conn.execute(
+                            "INSERT OR REPLACE INTO match_predictions "
+                            "(match_id, phase, minute, score, updated_at,"
+                            " payload_json) VALUES (?, ?, ?, ?, ?, ?)",
+                            (match_id,
+                             row.get("phase") or
+                             payload.get("phase") or "EARLY",
+                             int(row.get("minute") or
+                                 payload.get("minute") or 0),
+                             row.get("score") or
+                             payload.get("score") or "0-0",
+                             updated_at or datetime.now(
+                                 timezone.utc).isoformat(),
+                             json.dumps(payload, ensure_ascii=False)))
+                    for pick in row.get("pick_history") or []:
+                        if not isinstance(pick, dict) \
+                                or pick.get("id") is None:
+                            continue
+                        conn.execute(
+                            "INSERT OR IGNORE INTO pick_history (id,"
+                            " match_id, phase, captured_at, rank,"
+                            " market_group, period, selection, odds,"
+                            " model_prob, edge, confidence_score, tier,"
+                            " result, settled_at, profit_units)"
+                            " VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?,"
+                            " ?, ?, ?, ?, ?)",
+                            (int(pick["id"]),
+                             pick.get("match_id") or match_id,
+                             pick.get("phase") or "EARLY",
+                             pick.get("captured_at") or updated_at,
+                             int(pick.get("rank") or 1),
+                             pick.get("market_group") or "",
+                             pick.get("period") or "FT",
+                             pick.get("selection") or "",
+                             float(pick.get("odds") or 1.0),
+                             float(pick.get("model_prob") or 0.0),
+                             float(pick.get("edge") or 0.0),
+                             float(pick.get("confidence_score") or 0.0),
+                             pick.get("tier") or "THAM KHẢO",
+                             pick.get("result"),
+                             pick.get("settled_at"),
+                             pick.get("profit_units")))
+                    self.supabase_hydrated["predictions"] += 1
+                for row in finished:
+                    created = str(row.get("created_at") or
+                                  datetime.now(timezone.utc).isoformat())
+                    if row.get("match_id"):
+                        conn.execute(
+                            "INSERT OR IGNORE INTO "
+                            "muse_finished_match_ledger (match_id,"
+                            " web_match_id, payload_json, booster_status,"
+                            " booster_done, booster_result_json,"
+                            " created_at, updated_at)"
+                            " VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+                            (row["match_id"], row.get("web_match_id"),
+                             json.dumps(row.get("payload") or {},
+                                        ensure_ascii=False),
+                             row.get("booster_status") or "pending",
+                             1 if row.get("booster_done") else 0,
+                             json.dumps(row["booster_result"],
+                                        ensure_ascii=False)
+                             if row.get("booster_result") is not None
+                             else None,
+                             created,
+                             str(row.get("updated_at") or created)))
+                    if row.get("home") and row.get("away") \
+                            and row.get("home_goals") is not None \
+                            and row.get("away_goals") is not None \
+                            and row.get("match_key"):
+                        values = [row.get(c) for c in BOOSTER_COLUMNS]
+                        values[-1] = created
+                        conn.execute(
+                            "INSERT OR IGNORE INTO %s (%s) VALUES (%s)"
+                            % (BOOSTER_TABLE,
+                               ", ".join(BOOSTER_COLUMNS),
+                               ", ".join("?" * len(BOOSTER_COLUMNS))),
+                            values)
+                    self.supabase_hydrated["finished"] += 1
+                conn.commit()
+            finally:
+                if conn is not self._mem_conn:
+                    conn.close()
+
+    def mirror_prediction(self, match_id: str) -> bool:
+        """Mirror payload SWR + toàn bộ pick_history của trận lên
+        muse_predictions. False khi tắt/lỗi (SQLite vẫn là bản đúng
+        tại chỗ, lần ghi sau mirror lại toàn bộ nên tự lành)."""
+        if not self.supabase:
+            return False
+        with self._lock:
+            conn = self._connect()
+            try:
+                row = conn.execute(
+                    "SELECT * FROM match_predictions WHERE match_id = ?",
+                    (match_id,)).fetchone()
+                if row is None:
+                    return False
+                picks = [dict(r) for r in conn.execute(
+                    "SELECT * FROM pick_history WHERE match_id = ? "
+                    "ORDER BY id ASC", (match_id,)).fetchall()]
+                record = dict(row)
+            finally:
+                if conn is not self._mem_conn:
+                    conn.close()
+        updated_at = record["updated_at"]
+        if _parse_dt(updated_at) is None:
+            updated_at = datetime.now(timezone.utc).isoformat()
+        try:
+            self.supabase.upsert_prediction({
+                "match_id": match_id,
+                "phase": record["phase"],
+                "minute": record["minute"],
+                "score": record["score"],
+                "payload": json.loads(record["payload_json"]),
+                "pick_history": picks,
+                "updated_at": updated_at,
+            })
+            return True
+        except Exception:
+            return False
+
+    def mirror_finished(self, match_id: str) -> bool:
+        """Mirror dòng ledger finished (payload/status booster) lên
+        muse_finished_ledger, khóa 'id:<match_id>' khớp DataBooster
+        để cột chuẩn hóa trọng tài/H2H nằm cùng một dòng."""
+        if not self.supabase:
+            return False
+        with self._lock:
+            conn = self._connect()
+            try:
+                row = conn.execute(
+                    "SELECT * FROM muse_finished_match_ledger "
+                    "WHERE match_id = ?", (match_id,)).fetchone()
+                if row is None:
+                    return False
+                record = dict(row)
+            finally:
+                if conn is not self._mem_conn:
+                    conn.close()
+        try:
+            payload = json.loads(record["payload_json"])
+        except ValueError:
+            payload = {"raw": record["payload_json"]}
+        try:
+            result = json.loads(record["booster_result_json"]) \
+                if record.get("booster_result_json") else None
+        except ValueError:
+            result = None
+        try:
+            self.supabase.upsert_finished({
+                "match_key": "id:" + str(match_id),
+                "match_id": str(match_id),
+                "web_match_id": record.get("web_match_id"),
+                "payload": payload,
+                "booster_status": record.get("booster_status")
+                or "pending",
+                "booster_done": bool(record.get("booster_done")),
+                "booster_result": result,
+                "updated_at": datetime.now(timezone.utc).isoformat(),
+            })
+            return True
+        except Exception:
+            return False
 
     def _redis_get(self, match_id: str) -> Optional[str]:
         if not self.redis_client:
@@ -336,6 +634,7 @@ class PredictionStorage:
                     conn.close()
 
         self._redis_set(match_id, raw_json)
+        self.mirror_prediction(match_id)
 
     def get_pick_history(self, match_id: str,
                          limit: int = 100) -> List[Dict[str, Any]]:
@@ -386,7 +685,9 @@ class PredictionStorage:
             finally:
                 if conn is not self._mem_conn:
                     conn.close()
-        return dict(updated)
+        result_row = dict(updated)
+        self.mirror_prediction(result_row["match_id"])
+        return result_row
 
     def settle_picks(self, settlements: List[Dict[str, Any]]
                      ) -> List[Dict[str, Any]]:
@@ -429,6 +730,8 @@ class PredictionStorage:
             finally:
                 if conn is not self._mem_conn:
                     conn.close()
+        for match_id in {row["match_id"] for row in updated}:
+            self.mirror_prediction(match_id)
         return updated
 
     def get_winrate_stats(

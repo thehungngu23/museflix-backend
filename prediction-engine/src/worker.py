@@ -94,6 +94,11 @@ def parse_kickoff(value: Any) -> Optional[float]:
         return num / 1000.0 if num > 1e11 else num
     except ValueError:
         pass
+    # Date-only "2027-01-02" KHÔNG phải kickoff: hiểu thành nửa đêm UTC
+    # làm mọi mốc EARLY/LINEUP/HT qua từ sáng và cron bắn 0 (lỗi thật
+    # 02/01/2027). Thiếu giờ thì fail-closed trả None, log rõ thiếu kickoff.
+    if len(text) == 10 and text[4] == "-" and text[7] == "-":
+        return None
     try:
         dt = datetime.fromisoformat(text.replace("Z", "+00:00"))
     except ValueError:
@@ -121,9 +126,20 @@ def load_fixtures(path: Optional[str] = None,
     return [m for m in data if isinstance(m, dict)]
 
 
+_STATUS_MAP = {
+    "SCHEDULED": "NS", "PRE": "NS", "NOT_STARTED": "NS", "TBD": "NS",
+    "IN": "LIVE", "LIVE": "LIVE", "IN_PLAY": "LIVE", "1H": "LIVE",
+    "2H": "LIVE", "ET": "LIVE", "POST": "FT", "FINISHED": "FINISHED",
+    "FT": "FT", "AET": "AET", "PEN": "PEN", "HT": "HT",
+    "HALF_TIME": "HT", "HALFTIME": "HT", "HALF-TIME": "HT",
+}
+
+
 def _status(match: Dict[str, Any]) -> str:
     md = match.get("match_data") or {}
-    return str(match.get("status") or md.get("status") or "NS").upper()
+    raw = str(match.get("status") or match.get("phase")
+              or md.get("status") or md.get("phase") or "NS").upper()
+    return _STATUS_MAP.get(raw, raw)
 
 
 def _has_lineup(match: Dict[str, Any]) -> Optional[bool]:
@@ -162,6 +178,64 @@ def _match_id(match: Dict[str, Any]) -> Optional[str]:
             if value is not None and str(value) != "":
                 return str(value)
     return None
+
+
+def _norm_team(value: Any) -> str:
+    import re as _re
+    import unicodedata as _ud
+    text = _ud.normalize("NFKD", str(value or ""))
+    text = "".join(c for c in text if not _ud.combining(c)).lower()
+    text = _re.sub(r"[^a-z0-9]+", " ", text.replace("&", " and ")).strip()
+    text = _re.sub(r"\b(fc|afc|cf|sc|club|the)\b", " ", text)
+    text = _re.sub(r"\s+", " ", text).strip()
+    return {"brighton hove albion": "brighton",
+            "brighton and hove albion": "brighton",
+            "man utd": "manchester united",
+            "man united": "manchester united",
+            "man city": "manchester city",
+            "tottenham hotspur": "tottenham",
+            "wolverhampton wanderers": "wolverhampton",
+            "wolves": "wolverhampton"}.get(text, text)
+
+
+def dedupe_matches(matches: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+    """Khử trùng cùng trận nhiều ID (espn_ thắng af_ thắng mfx_ thắng
+    s365_): khóa (môn, nhà chuẩn, khách chuẩn, kickoff giờ hoặc ngày).
+    Bản thắng thiếu trường nào thì lấp từ bản thua, không ghi đè."""
+    def priority(m):
+        wid = str(_match_id(m) or "")
+        for i, prefix in enumerate(("espn_", "af_", "mfx_", "s365_")):
+            if wid.startswith(prefix):
+                return i
+        return 4
+
+    best: Dict[Any, Dict[str, Any]] = {}
+    order: List[Any] = []
+    for m in matches or []:
+        if not isinstance(m, dict):
+            continue
+        kick = parse_kickoff(m.get("kickoff") or m.get("kickoffMs")
+                             or m.get("kickoff_ms"))
+        when = int(kick // 3600) if kick else str(m.get("date") or "")[:10]
+        home = m.get("home") if isinstance(m.get("home"), str) else ""
+        away = m.get("away") if isinstance(m.get("away"), str) else ""
+        if home and away:
+            key = (str(m.get("sport") or "").lower(), _norm_team(home),
+                   _norm_team(away), when)
+        else:
+            key = ("id", _match_id(m))
+        if key not in best:
+            best[key] = dict(m)
+            order.append(key)
+            continue
+        cur = best[key]
+        winner, loser = (dict(m), cur) if priority(m) < priority(cur) \
+            else (cur, dict(m))
+        for k, v in loser.items():
+            if winner.get(k) in (None, "", [], {}) and v not in (None, "", [], {}):
+                winner[k] = v
+        best[key] = winner
+    return [best[k] for k in order]
 
 
 def due_triggers(match: Dict[str, Any], now_ts: float,
@@ -254,6 +328,25 @@ def build_payload(match: Dict[str, Any], trigger: str) -> Dict[str, Any]:
                                    "odds_data")}
     if web_match_id is not None:
         match_data.setdefault("web_match_id", web_match_id)
+    for side in ("home", "away"):
+        name = match.get(side)
+        if isinstance(name, str) and name:
+            cur = match_data.get(side)
+            if isinstance(cur, dict):
+                cur.setdefault("name", name)
+            elif not cur:
+                match_data[side] = {"name": name}
+    for src, dst in (("home_score", "home_score"), ("away_score", "away_score"),
+                     ("homeScore", "home_score"), ("awayScore", "away_score")):
+        if match_data.get(dst) in (None, "") and match.get(src) not in (None, ""):
+            try:
+                match_data[dst] = int(float(match[src]))
+            except (TypeError, ValueError):
+                pass
+    if match.get("kickoff"):
+        match_data.setdefault("kickoff", match["kickoff"])
+    if match.get("league"):
+        match_data.setdefault("league", match["league"])
     if trigger == "EARLY":
         match_data.setdefault("status", "NS")
         match_data.setdefault("minute", 0)
@@ -277,7 +370,7 @@ def build_payload(match: Dict[str, Any], trigger: str) -> Dict[str, Any]:
         "trigger": trigger,
         "endpoint": FINISHED_PATH if trigger == "FINISHED" else EVALUATE_PATH,
         "match_data": match_data,
-        "odds_data": copy.deepcopy(match.get("odds_data")),
+        "odds_data": copy.deepcopy(match.get("odds_data") or []),
     }
     if web_match_id is not None:
         payload["web_match_id"] = web_match_id
@@ -363,7 +456,7 @@ def run_once(fixtures: List[Dict[str, Any]], now_ts: float,
     mang endpoint /api/predictions/finished + nguyên ``match`` gốc.
     """
     log: List[Dict[str, Any]] = []
-    for match in fixtures:
+    for match in dedupe_matches(fixtures):
         match_id = _match_id(match)
         web_match_id = _web_match_id(match)
         for item in due_triggers(match, now_ts, fired):

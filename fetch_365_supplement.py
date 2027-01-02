@@ -100,8 +100,13 @@ def clean_base(rows):
         if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", date) or wid in seen:
             continue
         seen.add(wid)
-        out.append({"web_match_id": wid, "sport": sport,
-                    "home": home, "away": away, "date": date})
+        row_out = {"web_match_id": wid, "sport": sport,
+                   "home": home, "away": away, "date": date}
+        for key in ("kickoff", "status", "phase", "clock", "league",
+                    "home_score", "away_score", "minute"):
+            if row.get(key) not in (None, ""):
+                row_out[key] = row[key]
+        out.append(row_out)
     return out
 
 
@@ -130,7 +135,14 @@ def norm_key(sport, home, away, date):
         text = str(name).replace("đ", "d").replace("Đ", "D")
         text = "".join(c for c in unicodedata.normalize("NFD", text)
                        if unicodedata.category(c) != "Mn").lower()
-        return re.sub(r"[^a-z0-9]+", " ", text).strip()
+        text = re.sub(r"[^a-z0-9]+", " ", text).strip()
+        text = re.sub(r"\b(fc|afc|cf|sc|club|the)\b", " ", text)
+        text = re.sub(r"\s+", " ", text).strip()
+        return {"brighton and hove albion": "brighton",
+                "brighton hove albion": "brighton",
+                "man utd": "manchester united",
+                "man city": "manchester city",
+                "tottenham hotspur": "tottenham"}.get(text, text)
     return (sport, norm(home), norm(away), date)
 
 
@@ -185,6 +197,10 @@ def supplement_rows(now):
         rows.append({
             "web_match_id": f"s365_{comp_id}_{game['id']}",
             "sport": sport, "home": home, "away": away, "date": date,
+            "kickoff": kick.astimezone(datetime.timezone.utc).isoformat(),
+            "status": game.get("statusText") or "",
+            "home_score": (game.get("homeCompetitor") or {}).get("score"),
+            "away_score": (game.get("awayCompetitor") or {}).get("score"),
             "_competition": (BASKETBALL_COMPETITIONS.get(comp_id)
                              or game.get("competitionDisplayName") or "?"),
         })
@@ -217,8 +233,8 @@ def main():
             continue
         seen_ids.add(row["web_match_id"])
         seen_keys.add(key)
-        added.append({k: row[k] for k in
-                      ("web_match_id", "sport", "home", "away", "date")})
+        added.append({k: row[k] for k in row
+                      if k != "_competition" and row[k] not in (None, "")})
     merged = sorted(base + added, key=lambda r: (r["date"], r["web_match_id"]))
     if not merged:
         print("LOI: merged rong, khong ghi de file cu (fail-closed).")

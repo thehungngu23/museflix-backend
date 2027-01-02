@@ -129,3 +129,18 @@ target 50 thì cảnh báo trong output (snapshot hiện 28/trận, HT H2
 17-19/trận), không bịa alt-line.
 
 Chạy test: `python3 -m unittest discover -s tests`
+
+Supabase bền + LightGBM runtime (02/01/2027): SQLite trên Railway
+ephemeral nên khi có env `SUPABASE_URL` + `SUPABASE_SERVICE_ROLE_KEY`
+(env root museflix-backend sẵn có), storage hydrate từ
+`muse_predictions` (SWR payload + pick_history) và
+`muse_finished_ledger` (ledger finished + cột chuẩn hóa trọng
+tài/H2H của DataBooster) lúc khởi động, mirror mỗi lần ghi/chấm/
+finished; Supabase lỗi/chưa chạy migration
+`supabase-migrations/017_muse_predictions_finished_ledger.sql` thì
+SQLite gánh tiếp và `/health` báo `storage.supabase_status/error`
+nguyên văn. `/health` cũng trả `lightgbm.installed/version/
+import_error` nguyên văn (thiếu libgomp1 -> OSError libgomp.so.1)
++ `degraded[]`; root repo có `nixpacks.toml` aptPkgs libgomp1 để
+LightGBM nạp được trên Railway. Payload sai shape/type -> 422
+`validation_error`/`invalid_payload` kèm nguyên nhân, không 500 trơn.

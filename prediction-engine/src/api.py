@@ -58,57 +58,129 @@ import threading
 from datetime import datetime, timezone
 from typing import Any, Dict, List, Optional, Tuple
 
-from fastapi import FastAPI, HTTPException, Query
+from fastapi import FastAPI, HTTPException, Query, Request
+from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field, ValidationError
 
 from src.adapter import build_engine_inputs
 from src.pipeline import MusePredictionPipeline
 from src.service import PredictionService
-from src.storage import PredictionStorage, normalize_result
+from src.storage import (FINISHED_LEDGER_SQL, PredictionStorage,
+                         normalize_result)
 
 
 class EvaluateMatchRequest(BaseModel):
-    match_id: str = Field(..., min_length=1,
+    match_id: str = Field(..., min_length=1, max_length=200,
                           description="ID duy nhất của trận đấu")
     match_data: Dict[str, Any] = Field(
         ..., description="Dữ liệu trận đấu, thống kê, thời tiết, live")
     odds_data: Optional[List[Dict[str, Any]]] = Field(
-        default=None, description="Danh sách kèo hiện tại")
+        default=None, max_length=1000,
+        description="Danh sách kèo hiện tại")
 
 
 class SettlePickRequest(BaseModel):
-    pick_id: int = Field(..., ge=1,
+    pick_id: int = Field(..., ge=1, le=10**12,
                          description="id dòng pick_history cần chấm")
     result: str = Field(
-        ..., min_length=1,
+        ..., min_length=1, max_length=32,
         description="WIN/HALF_WIN/PUSH/HALF_LOSE/LOSE/VOID")
     settled_at: Optional[str] = Field(
-        default=None, description="ISO datetime lúc chấm; trống = giờ UTC")
+        default=None, max_length=64,
+        description="ISO datetime lúc chấm; trống = giờ UTC")
 
 
 class SettleBatchRequest(BaseModel):
     settlements: List[SettlePickRequest] = Field(
-        ..., min_length=1, description="Danh sách kết quả thật sau trận")
+        ..., min_length=1, max_length=200,
+        description="Danh sách kết quả thật sau trận")
+
+
+# ---------------------------------------------------------------------
+# Health LightGBM + hardening 422
+# ---------------------------------------------------------------------
+_MODELS_DIR = os.path.join(os.path.dirname(os.path.dirname(
+    os.path.abspath(__file__))), "models")
+_LGB_MODEL_FILES = tuple(
+    "%s_lgb_%s.txt" % (engine, side)
+    for engine in ("goals", "corners", "cards")
+    for side in ("home", "away"))
+
+
+def lightgbm_status(loader=None) -> Dict[str, Any]:
+    """Trạng thái LightGBM thật cho /health.
+
+    Import lỗi (thiếu gói, thiếu libgomp1 -> OSError libgomp.so.1...)
+    trả nguyên văn ``import_error`` để phân biệt chưa cài gói với
+    thiếu thư viện hệ thống, không nuốt thành 'not installed' chung
+    chung. Engine vẫn chạy statistical khi thiếu, health ghi rõ
+    degraded thay vì báo ok trơn.
+    """
+    models = {name: os.path.isfile(os.path.join(_MODELS_DIR, name))
+              for name in _LGB_MODEL_FILES}
+    try:
+        module = loader() if loader else importlib.import_module(
+            "lightgbm")
+    except Exception as exc:
+        return {
+            "installed": False,
+            "version": None,
+            "import_error": "%s: %s" % (type(exc).__name__, exc),
+            "models": models,
+            "models_present": sum(models.values()),
+            "mode": "statistical (LightGBM chưa nạp được)",
+        }
+    return {
+        "installed": True,
+        "version": getattr(module, "__version__", None),
+        "import_error": None,
+        "models": models,
+        "models_present": sum(models.values()),
+        "mode": "hybrid khi đủ mẫu (season_n>=5), statistical khi thiếu",
+    }
+
+
+def _validation_detail(exc: RequestValidationError) -> List[Dict[str, Any]]:
+    detail = []
+    for err in exc.errors():
+        item = {k: err.get(k) for k in ("type", "loc", "msg", "input")
+                if k in err}
+        if "ctx" in err:
+            item["ctx"] = {k: str(v) for k, v in err["ctx"].items()}
+        detail.append(item)
+    return detail
+
+
+async def validation_error_handler(request: Request,
+                                   exc: RequestValidationError):
+    """422 có cấu trúc dùng chung app engine + root museflix-backend.
+
+    Root main.py include_router không mang theo exception handler của
+    app con (kiểm thật 02/01/2027: qua mount vẫn trả detail mặc định
+    của FastAPI), nên root phải đăng ký handler này tường minh.
+    """
+    return JSONResponse(status_code=422, content={
+        "ok": False,
+        "error": "validation_error",
+        "detail": _validation_detail(exc),
+    })
+
+
+def _bad_payload(exc: Exception) -> HTTPException:
+    """Payload sai shape/type -> 422 rõ nguyên nhân, không 500 trơn."""
+    return HTTPException(status_code=422, detail={
+        "error": "invalid_payload",
+        "error_type": type(exc).__name__,
+        "message": str(exc),
+    })
 
 
 # ---------------------------------------------------------------------
 # POST /api/predictions/finished helpers
 # ---------------------------------------------------------------------
-# Tên bảng riêng, tránh đụng bảng finished của DataBooster nếu booster
-# ghi cùng file DB với schema khác.
-_FINISHED_LEDGER_SQL = """
-    CREATE TABLE IF NOT EXISTS muse_finished_match_ledger (
-        match_id TEXT PRIMARY KEY,
-        web_match_id TEXT,
-        payload_json TEXT NOT NULL,
-        booster_status TEXT NOT NULL DEFAULT 'pending',
-        booster_done INTEGER NOT NULL DEFAULT 0,
-        booster_result_json TEXT,
-        created_at TEXT NOT NULL,
-        updated_at TEXT NOT NULL
-    )
-"""
+# DDL ledger dùng chung với storage (hydrate Supabase tạo sẵn bảng).
+_FINISHED_LEDGER_SQL = FINISHED_LEDGER_SQL
 
 
 def _storage_conn(storage: PredictionStorage
@@ -160,7 +232,9 @@ def _ledger_insert(storage: PredictionStorage, match_id: str,
              now, now))
         return cur.rowcount == 1
 
-    return _ledger_op(storage, op)
+    inserted = _ledger_op(storage, op)
+    storage.mirror_finished(match_id)
+    return inserted
 
 
 def _ledger_get(storage: PredictionStorage,
@@ -187,6 +261,7 @@ def _ledger_set_booster(storage: PredictionStorage, match_id: str,
              datetime.now(timezone.utc).isoformat(), match_id))
 
     _ledger_op(storage, op)
+    storage.mirror_finished(match_id)
 
 
 def _clean_id(value: Any) -> Optional[str]:
@@ -285,6 +360,8 @@ def _prepare_settlements(storage: PredictionStorage, raw: Any,
         return []
     if not isinstance(raw, list):
         raise ValueError("settlements phải là danh sách")
+    if len(raw) > 200:
+        raise ValueError("settlements tối đa 200 dòng/lần")
     by_pick: Dict[int, Dict[str, Any]] = {}
     for item in raw:
         if not isinstance(item, dict):
@@ -380,12 +457,14 @@ def _attempt_booster(storage: PredictionStorage,
         params = inspect.signature(booster_cls).parameters
     except (TypeError, ValueError):
         params = {}
-    if "db_path" in params or any(
-            p.kind is inspect.Parameter.VAR_KEYWORD
-            for p in params.values()):
-        booster = booster_cls(db_path=storage.db_path)
-    else:
-        booster = booster_cls()
+    kwargs: Dict[str, Any] = {}
+    if "db_path" in params:
+        kwargs["db_path"] = storage.db_path
+    if "supabase" in params:
+        # Cùng client/trạng thái với storage; False = tắt hẳn khi
+        # storage không có Supabase, booster không tự đọc env lệch.
+        kwargs["supabase"] = storage.supabase or False
+    booster = booster_cls(**kwargs)
     process = getattr(booster, "process_finished_match", None)
     if not callable(process):
         return "unavailable", False, {
@@ -402,14 +481,27 @@ def _attempt_booster(storage: PredictionStorage,
 
 
 def create_app(db_path: Optional[str] = None,
-               redis_url: Optional[str] = None) -> FastAPI:
-    """Dựng FastAPI app + storage + pipeline riêng (test/deploy tách DB)."""
+               redis_url: Optional[str] = None,
+               supabase: Any = None) -> FastAPI:
+    """Dựng FastAPI app + storage + pipeline riêng (test/deploy tách DB).
+
+    ``supabase``: None = tự đọc env SUPABASE_URL +
+    SUPABASE_SERVICE_ROLE_KEY; False = tắt lớp bền Supabase;
+    object SupabaseStore = dùng object đó (test).
+    """
     app = FastAPI(title="Muse Sports Prediction API", version="1.0.0")
+    storage_kwargs: Dict[str, Any] = {}
+    if supabase is not None:
+        storage_kwargs["supabase"] = supabase
     storage = PredictionStorage(
         db_path=db_path or os.environ.get(
             "MUSE_PREDICTIONS_DB", "data/muse_predictions.db"),
         redis_url=redis_url if redis_url is not None
-        else os.environ.get("REDIS_URL"))
+        else os.environ.get("REDIS_URL"),
+        **storage_kwargs)
+
+    app.add_exception_handler(RequestValidationError,
+                              validation_error_handler)
     pipeline = MusePredictionPipeline(
         max_picks=2, min_switch_delta=4.5, storage=storage)
     # Gắn lên app.state để test/vận hành soi được đúng instance đang chạy.
@@ -425,8 +517,31 @@ def create_app(db_path: Optional[str] = None,
 
     @app.get("/health")
     def health() -> Dict[str, Any]:
-        return {"ok": True, "title": "DỰ ĐOÁN CỦA MUSE",
-                "redis_status": storage.redis_status}
+        lgb = lightgbm_status()
+        degraded = []
+        if not lgb["installed"]:
+            degraded.append("lightgbm_import_failed")
+        if lgb["models_present"] < len(_LGB_MODEL_FILES):
+            degraded.append("lightgbm_models_missing")
+        if not storage.supabase:
+            degraded.append("supabase_disabled_sqlite_ephemeral")
+        elif storage.supabase_status != "connected":
+            degraded.append("supabase_" + storage.supabase_status)
+        return {
+            "ok": True,
+            "title": "DỰ ĐOÁN CỦA MUSE",
+            "degraded": degraded,
+            "lightgbm": lgb,
+            "storage": {
+                "backend": "supabase+sqlite" if storage.supabase
+                else "sqlite",
+                "supabase_status": storage.supabase_status,
+                "supabase_error": storage.supabase_error,
+                "supabase_hydrated": storage.supabase_hydrated,
+                "redis_status": storage.redis_status,
+            },
+            "redis_status": storage.redis_status,
+        }
 
 
     # --- Khung slate/sổ (PredictionService, gộp từ routes.py cũ) ---
@@ -437,17 +552,29 @@ def create_app(db_path: Optional[str] = None,
 
     @app.post("/api/matches")
     def register_match(body: Dict[str, Any]):
-        status, payload = service.register(body)
+        try:
+            status, payload = service.register(body)
+        except (ValueError, TypeError, KeyError, AttributeError,
+                IndexError) as exc:
+            raise _bad_payload(exc)
         return JSONResponse(status_code=status, content=payload)
 
     @app.post("/api/predictions/{match_id}/rank")
     def rank_match(match_id: str, body: Dict[str, Any]):
-        status, payload = service.rank_match(match_id, body)
+        try:
+            status, payload = service.rank_match(match_id, body)
+        except (ValueError, TypeError, KeyError, AttributeError,
+                IndexError) as exc:
+            raise _bad_payload(exc)
         return JSONResponse(status_code=status, content=payload)
 
     @app.post("/api/predictions/{match_id}/advance")
     def advance_match(match_id: str, body: Dict[str, Any]):
-        status, payload = service.advance_match(match_id, body)
+        try:
+            status, payload = service.advance_match(match_id, body)
+        except (ValueError, TypeError, KeyError, AttributeError,
+                IndexError) as exc:
+            raise _bad_payload(exc)
         return JSONResponse(status_code=status, content=payload)
 
     @app.get("/api/predictions/{match_id}/display")
@@ -458,7 +585,11 @@ def create_app(db_path: Optional[str] = None,
 
     @app.post("/api/slate/rank")
     def rank_slate(body: Dict[str, Any]):
-        status, payload = service.rank_slate(body)
+        try:
+            status, payload = service.rank_slate(body)
+        except (ValueError, TypeError, KeyError, AttributeError,
+                IndexError) as exc:
+            raise _bad_payload(exc)
         return JSONResponse(status_code=status, content=payload)
 
     @app.post("/api/predictions/finished")
@@ -580,14 +711,27 @@ def create_app(db_path: Optional[str] = None,
         bảo Stale-While-Revalidate và tự lưu DB khi có kèo hợp lệ
         (history chỉ ghi khi kèo đổi, odds khóa không spam DB).
         """
-        ctx, normalized_odds, is_suspended = build_engine_inputs(
-            req.match_data, req.odds_data)
-        return pipeline.run_match(
-            match_id=req.match_id,
-            ctx=ctx,
-            odds_feed=normalized_odds,
-            is_odds_suspended=is_suspended,
-        )
+        if not req.match_id.strip():
+            raise HTTPException(status_code=422, detail={
+                "error": "validation_error",
+                "message": "match_id không được toàn khoảng trắng"})
+        try:
+            ctx, normalized_odds, is_suspended = build_engine_inputs(
+                req.match_data, req.odds_data)
+            return pipeline.run_match(
+                match_id=req.match_id.strip(),
+                ctx=ctx,
+                odds_feed=normalized_odds,
+                is_odds_suspended=is_suspended,
+            )
+        except HTTPException:
+            raise
+        except (ValueError, TypeError, KeyError, AttributeError,
+                IndexError, ZeroDivisionError) as exc:
+            # Smoke Railway 02/01 payload sai shape từng trả 500 trơn;
+            # dữ kiện vào sai kiểu/shape là lỗi caller -> 422 kèm
+            # nguyên nhân nguyên văn để sửa payload, không nuốt lỗi.
+            raise _bad_payload(exc)
 
     @app.get("/api/predictions/{match_id}")
     def get_match_prediction(match_id: str) -> Dict[str, Any]:

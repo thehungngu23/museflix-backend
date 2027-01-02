@@ -93,8 +93,15 @@ def clean_rows(rows):
         if wid in seen:
             continue
         seen.add(wid)
-        out.append({"web_match_id": wid, "sport": sport,
-                    "home": home, "away": away, "date": date})
+        row_out = {"web_match_id": wid, "sport": sport,
+                   "home": home, "away": away, "date": date}
+        # 02/01/2027: giu kickoff/status/league/ti so that cho prediction
+        # cron; cat 5 truong lam worker hieu date thanh nua dem, ban 0 moc.
+        for key in ("kickoff", "status", "phase", "clock", "league",
+                    "home_score", "away_score", "minute"):
+            if row.get(key) not in (None, ""):
+                row_out[key] = row[key]
+        out.append(row_out)
     out.sort(key=lambda r: (r["date"], r["web_match_id"]))
     return out
 
@@ -148,30 +155,40 @@ def rows_from_fixtures(events):
                 .encode()).hexdigest()[:16]
             wid = f"mfx_{league or slug_part(sport)}_{digest}"
         rows.append({"web_match_id": wid, "sport": sport,
-                     "home": home, "away": away, "date": date})
+                     "home": home, "away": away, "date": date,
+                     "kickoff": datetime.datetime.fromtimestamp(
+                         kick / 1000, datetime.timezone.utc).isoformat(),
+                     "status": ev.get("status") or "",
+                     "phase": ev.get("phase") or "",
+                     "clock": ev.get("clock") or "",
+                     "league": ev.get("league") or "",
+                     "home_score": ev.get("homeScore"),
+                     "away_score": ev.get("awayScore")})
     return clean_rows(rows)
 
 
 def fetch_matches():
     dates = dates_param()
-    url = f"{BASE}/api/sports/enriched/active-matches.json?dates={dates}"
-    print(f"Hut tran tu Railway: {url}")
-    try:
-        data = fetch_json(url)
-        rows = clean_rows(data.get("matches") if isinstance(data, dict) else data)
-        if rows:
-            return rows
-        print("Endpoint active-matches tra rong, thu duong fixtures tho...")
-    except Exception as err:
-        print(f"Endpoint active-matches loi ({err}), thu duong fixtures tho...")
+    # 02/01/2027: fixtures tho truoc vi co kickoff/status/league/ti so
+    # that; active-matches chi 5 truong (date-ngay) lam prediction cron
+    # ban 0 moc. Fixtures rong/loi moi roi ve active-matches.
     url = f"{BASE}/api/sports/fixtures?dates={dates}"
     print(f"Hut fixtures tho: {url}")
+    try:
+        data = fetch_json(url)
+        rows = rows_from_fixtures(data.get("events") if isinstance(data, dict) else [])
+        if rows:
+            return rows
+        print("Fixtures tra rong, thu active-matches...")
+    except Exception as err:
+        print(f"Fixtures loi ({err}), thu active-matches...")
+    url = f"{BASE}/api/sports/enriched/active-matches.json?dates={dates}"
+    print(f"Hut tran tu Railway: {url}")
     data = fetch_json(url)
-    rows = rows_from_fixtures(data.get("events") if isinstance(data, dict) else [])
+    rows = clean_rows(data.get("matches") if isinstance(data, dict) else data)
     if not rows:
         raise RuntimeError("Railway tra 0 tran o ca hai duong")
     return rows
-
 
 def existing_rows():
     try:

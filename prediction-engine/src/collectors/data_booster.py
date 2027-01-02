@@ -43,6 +43,15 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
+try:
+    from ..storage import BOOSTER_COLUMNS, BOOSTER_TABLE_SQL
+    from ..supabase_store import SupabaseStore
+except ImportError:  # import thẳng module (không qua package src)
+    from storage import BOOSTER_COLUMNS, BOOSTER_TABLE_SQL  # type: ignore
+    from supabase_store import SupabaseStore  # type: ignore
+
+_AUTO = object()
+
 ENV_DB_PATH = "MUSE_DATA_BOOSTER_DB"
 _ENV_FALLBACKS = ("DATA_BOOSTER_DB_PATH", "MUSE_PREDICTIONS_DB")
 _DEFAULT_DB = Path(__file__).resolve().parents[2] / "data" / \
@@ -128,7 +137,8 @@ def _avg(values: List[float]) -> Optional[float]:
 class DataBooster:
     """Kho trận đã kết thúc (SQLite) -> thống kê trọng tài + H2H."""
 
-    def __init__(self, db_path: Optional[str] = None):
+    def __init__(self, db_path: Optional[str] = None,
+                 supabase: Any = _AUTO):
         if not db_path:
             db_path = os.environ.get(ENV_DB_PATH)
         if not db_path:
@@ -139,10 +149,74 @@ class DataBooster:
         self.db_path = str(db_path) if db_path else str(_DEFAULT_DB)
         self._lock = threading.Lock()
         self._mem_conn: Optional[sqlite3.Connection] = None
+        # Lớp bền Supabase (02/01/2027): env sẵn có -> hydrate cột
+        # chuẩn hóa từ muse_finished_ledger + mirror mỗi trận ghi.
+        # supabase=False tắt hẳn; lỗi Supabase không chặn SQLite.
+        if supabase is _AUTO:
+            self.supabase = SupabaseStore.from_env()
+        elif supabase:
+            self.supabase = supabase
+        else:
+            self.supabase = None
         if self.db_path != ":memory:":
             parent = os.path.dirname(os.path.abspath(self.db_path))
             os.makedirs(parent, exist_ok=True)
         self._init_db()
+        self._hydrate_from_supabase()
+
+    @property
+    def supabase_status(self) -> str:
+        if not self.supabase:
+            return ("disabled (thiếu SUPABASE_URL/"
+                    "SUPABASE_SERVICE_ROLE_KEY); SQLite only")
+        return self.supabase.status
+
+    def _hydrate_from_supabase(self) -> None:
+        if not self.supabase:
+            return
+        try:
+            rows = self.supabase.list_finished()
+        except Exception:
+            return
+        with self._lock:
+            conn = self._connect()
+            try:
+                for row in rows:
+                    if not row.get("match_key") or not row.get("home") \
+                            or not row.get("away") \
+                            or row.get("home_goals") is None \
+                            or row.get("away_goals") is None:
+                        continue
+                    values = [row.get(c) for c in BOOSTER_COLUMNS]
+                    values[-1] = str(row.get("created_at") or
+                                     datetime.now(
+                                         timezone.utc).isoformat())
+                    conn.execute(
+                        "INSERT OR IGNORE INTO %s (%s) VALUES (%s)"
+                        % (_TABLE, ", ".join(BOOSTER_COLUMNS),
+                           ", ".join("?" * len(BOOSTER_COLUMNS))),
+                        values)
+                conn.commit()
+            finally:
+                if conn is not self._mem_conn:
+                    conn.close()
+
+    def _mirror_to_supabase(self, row: Dict[str, Any]) -> bool:
+        """Mirror cột chuẩn hóa vào muse_finished_ledger cùng dòng
+        ledger (khóa match_key); payload/status của ledger giữ nguyên
+        vì upsert chỉ SET cột có mặt trong body."""
+        if not self.supabase:
+            return False
+        record = {c: row.get(c) for c in BOOSTER_COLUMNS
+                  if c != "created_at"}
+        record["booster_status"] = "processed"
+        record["booster_done"] = True
+        record["updated_at"] = datetime.now(timezone.utc).isoformat()
+        try:
+            self.supabase.upsert_finished(record)
+            return True
+        except Exception:
+            return False
 
     # ------------------------------------------------------------ DB core
     def _connect(self) -> sqlite3.Connection:
@@ -164,35 +238,7 @@ class DataBooster:
         with self._lock:
             conn = self._connect()
             try:
-                conn.execute("""
-                    CREATE TABLE IF NOT EXISTS %s (
-                        match_key TEXT PRIMARY KEY,
-                        match_id TEXT,
-                        played_at TEXT,
-                        league TEXT,
-                        league_key TEXT,
-                        home TEXT NOT NULL,
-                        away TEXT NOT NULL,
-                        home_key TEXT NOT NULL,
-                        away_key TEXT NOT NULL,
-                        pair_key TEXT NOT NULL,
-                        referee TEXT,
-                        referee_key TEXT,
-                        home_goals INTEGER NOT NULL,
-                        away_goals INTEGER NOT NULL,
-                        home_yellow INTEGER,
-                        away_yellow INTEGER,
-                        home_red INTEGER,
-                        away_red INTEGER,
-                        home_card_points INTEGER,
-                        away_card_points INTEGER,
-                        home_fouls INTEGER,
-                        away_fouls INTEGER,
-                        home_corners INTEGER,
-                        away_corners INTEGER,
-                        created_at TEXT NOT NULL
-                    )
-                """ % _TABLE)
+                conn.execute(BOOSTER_TABLE_SQL)
                 conn.execute(
                     "CREATE INDEX IF NOT EXISTS idx_booster_referee "
                     "ON %s (referee_key, league_key)" % _TABLE)
@@ -390,13 +436,7 @@ class DataBooster:
         status chưa kết thúc, không khóa) -> ValueError, không ghi gì.
         """
         row = self._normalize(match)
-        columns = (
-            "match_key", "match_id", "played_at", "league", "league_key",
-            "home", "away", "home_key", "away_key", "pair_key",
-            "referee", "referee_key", "home_goals", "away_goals",
-            "home_yellow", "away_yellow", "home_red", "away_red",
-            "home_card_points", "away_card_points", "home_fouls",
-            "away_fouls", "home_corners", "away_corners", "created_at")
+        columns = BOOSTER_COLUMNS
         values = [row.get(c) for c in columns[:-1]]
         values.append(datetime.now(timezone.utc).isoformat())
         with self._lock:
@@ -407,10 +447,14 @@ class DataBooster:
                         _TABLE, ", ".join(columns),
                         ", ".join("?" * len(columns))), values)
                 conn.commit()
-                return cursor.rowcount == 1
+                inserted = cursor.rowcount == 1
             finally:
                 if conn is not self._mem_conn:
                     conn.close()
+        # Mirror cả khi SQLite đã có (Supabase có thể thiếu do lần
+        # ghi trước lỗi); upsert idempotent theo match_key.
+        self._mirror_to_supabase(row)
+        return inserted
 
     # ------------------------------------------------------------- Đọc
     def _rows(self, where: str, params) -> List[Dict[str, Any]]:

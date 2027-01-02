@@ -1,0 +1,7 @@
+# Railway/Nixpacks: LightGBM wheel cần libgomp.so.1 lúc import.
+# Thiếu gói hệ thống này thì pip install lightgbm vẫn xong nhưng
+# import lightgbm nổ OSError libgomp.so.1 và engine rơi về
+# statistical (health báo lightgbm.import_error nguyên văn).
+# aptPkgs ở phase setup được cài vào image build + runtime.
+[phases.setup]
+aptPkgs = ["libgomp1"]

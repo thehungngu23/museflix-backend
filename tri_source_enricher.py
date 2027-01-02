@@ -99,10 +99,26 @@ def normalize_name(n):
 
 
 def is_team_match(target, cand):
-    stop = {"fc", "united", "city", "club", "real", "sporting", "athletic", "sc", "cf", "ac", "as", "basketball", "bc", "bk", "kk", "tigers", "lions", "dragons", "eagles", "sharks", "ducks", "bears", "wolves", "kings", "knights", "sakers", "promy", "sonicboom", "kogas", "mobis", "phoebus", "thunders", "red", "boosters", "skywalkers", "breakers", "wildcats", "taipans", "bullets", "hawks", "phoenix", "jackjumpers", "36ers", "southern", "royal", "leopards"}
-    tw = [w for w in strip_accents(target).split() if len(w) > 2 and w not in stop] \
-        or [w for w in strip_accents(target).split() if len(w) > 1]
-    cs = strip_accents(cand)
+    # 02/01/2027: "united"/"city" từng nằm trong stop nên Manchester
+    # United khớp nhầm Manchester City (enriched Brighton sai cặp).
+    # Token phân biệt (united/city/rovers/wanderers/hotspur/albion...)
+    # có trong target thì bắt buộc có trong candidate (utd->united,
+    # man->manchester để "Man Utd"/"Man City" vẫn khớp đúng).
+    alias = {"utd": "united", "man": "manchester"}
+    def tokens(name):
+        return [alias.get(w, w) for w in
+                re.sub(r"[^a-z0-9]+", " ", strip_accents(name)).split()]
+    distinctive = {"united", "city", "rovers", "wanderers", "hotspur",
+                   "albion", "athletic", "real", "county", "town"}
+    tt, ct = tokens(target), tokens(cand)
+    if not tt or not ct:
+        return False
+    if not (distinctive & set(tt)) <= set(ct):
+        return False
+    stop = {"fc", "club", "sporting", "sc", "cf", "ac", "as", "basketball", "bc", "bk", "kk", "tigers", "lions", "dragons", "eagles", "sharks", "ducks", "bears", "wolves", "kings", "knights", "sakers", "promy", "sonicboom", "kogas", "mobis", "phoebus", "thunders", "red", "boosters", "skywalkers", "breakers", "wildcats", "taipans", "bullets", "hawks", "phoenix", "jackjumpers", "36ers", "southern", "royal", "leopards"}
+    tw = [w for w in tt if len(w) > 2 and w not in stop] \
+        or [w for w in tt if len(w) > 1]
+    cs = " ".join(ct)
     return any(w in cs for w in tw)
 
 
@@ -724,16 +740,27 @@ def main():
             for sp in sorted(active_by_sport)},
     }, ensure_ascii=False))
 
-    # Prediction-engine worker: cron enrich (*/30) goi pipeline moi.
-    # EARLY/LINEUP/HT -> /api/predictions/evaluate; FINISHED ->
-    # /api/predictions/finished (DataBooster idempotent + settle).
+    # Prediction cron that (02/01/2027): active chi co date-ngay nen
+    # worker cu ban 0 moc. prediction_cron hut fixtures that gan
+    # kickoff/status/ti so/league, tran toi moc moi hut odds-pl +
+    # match-info thanh odds_data/match_data roi worker ban
+    # EARLY/LINEUP/HT -> evaluate, FINISHED -> finished (idempotent).
+    # Thieu odds/league thi fail-closed bo moc, khong evaluate chay.
     try:
         import sys as _sys, time as _time
-        _sys.path.insert(0, os.path.join(os.path.dirname(__file__), "prediction-engine"))
-        from src.worker import run_once as _pred_run, post_payload as _pred_post
+        _root = os.path.dirname(os.path.abspath(__file__))
+        _sys.path.insert(0, _root)
+        _sys.path.insert(0, os.path.join(_root, "prediction-engine"))
+        from prediction_cron import run_prediction_cycle
+        from src.worker import load_state, post_payload, save_state
         _api = os.environ.get("MUSE_PREDICTION_API", "https://museflix-backend-production.up.railway.app")
-        _log = _pred_run(active_matches, _time.time(), {}, lambda p: _pred_post(_api, p))
-        print("PREDICTION_WORKER " + json.dumps(_log, ensure_ascii=False)[:4000])
+        _state_path = os.path.join(_root, "data", "prediction_worker_state.json")
+        _fired = load_state(_state_path)
+        _summary = run_prediction_cycle(
+            active_matches, _time.time(),
+            lambda p: post_payload(_api, p), fired=_fired)
+        save_state(_state_path, _summary.pop("fired_state", _fired))
+        print("PREDICTION_WORKER " + json.dumps(_summary, ensure_ascii=False)[:6000])
     except Exception as _err:
         print(f"[prediction-worker] loi: {type(_err).__name__}: {_err}")
 
