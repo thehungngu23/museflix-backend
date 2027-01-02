@@ -60,14 +60,14 @@
         "name": "Grand Rapids Gold",
         "record": {
           "loses": 4,
-          "wins": 0
+          "wins": 1
         }
       },
       "away_competitor": {
         "id": 44956,
         "name": "Windy City Bulls",
         "record": {
-          "loses": 2,
+          "loses": 3,
           "wins": 2
         }
       },
@@ -159,7 +159,7 @@
             "drawn": 0,
             "lost": 2,
             "gd": 2.0,
-            "points": 2.0
+            "points": 0.0
           },
           {
             "pos": 6,
@@ -181,17 +181,17 @@
             "drawn": 0,
             "lost": 2,
             "gd": -2.0,
-            "points": 2.0
+            "points": 0.0
           },
           {
             "pos": 8,
             "team": "Windy City Bulls",
             "teamId": 44956,
-            "played": 4,
+            "played": 5,
             "won": 2,
             "drawn": 0,
-            "lost": 2,
-            "gd": -6.0,
+            "lost": 3,
+            "gd": -27.0,
             "points": 0.0
           },
           {
@@ -236,7 +236,7 @@
             "drawn": 0,
             "lost": 3,
             "gd": -28.0,
-            "points": 1.0
+            "points": 0.0
           },
           {
             "pos": 13,
@@ -262,6 +262,17 @@
           },
           {
             "pos": 15,
+            "team": "Grand Rapids Gold",
+            "teamId": 22791,
+            "played": 5,
+            "won": 1,
+            "drawn": 0,
+            "lost": 4,
+            "gd": -35.0,
+            "points": 0.0
+          },
+          {
+            "pos": 16,
             "team": "Wisconsin Herd",
             "teamId": 50557,
             "played": 5,
@@ -269,17 +280,6 @@
             "drawn": 0,
             "lost": 4,
             "gd": -94.0,
-            "points": 1.0
-          },
-          {
-            "pos": 16,
-            "team": "Grand Rapids Gold",
-            "teamId": 22791,
-            "played": 4,
-            "won": 0,
-            "drawn": 0,
-            "lost": 4,
-            "gd": -56.0,
             "points": 0.0
           },
           {
@@ -452,6 +452,11 @@
       "form": {
         "home": [
           {
+            "result": "W",
+            "opponent": "Windy City Bulls",
+            "score": "119 - 98"
+          },
+          {
             "result": "L",
             "opponent": "Cleveland Charge",
             "score": "101 - 98"
@@ -470,14 +475,14 @@
             "result": "L",
             "opponent": "Valley Suns",
             "score": "127 - 109"
-          },
-          {
-            "result": "L",
-            "opponent": "Iowa Wolves",
-            "score": "133 - 121"
           }
         ],
         "away": [
+          {
+            "result": "L",
+            "opponent": "Grand Rapids Gold",
+            "score": "119 - 98"
+          },
           {
             "result": "W",
             "opponent": "Greensboro Swarm",
@@ -497,11 +502,6 @@
             "result": "L",
             "opponent": "Sioux Falls Skyforce",
             "score": "137 - 126"
-          },
-          {
-            "result": "L",
-            "opponent": "Cleveland Charge",
-            "score": "122 - 94"
           }
         ]
       },
@@ -511,9 +511,7 @@
         "name": "Van Andel Arena",
         "shortName": "van-andel-arena",
         "capacity": 12000,
-        "googlePlaceId": "ChIJLZwuYMStGYgRaeCU8945NPk",
-        "country": 18,
-        "countryCode": "US"
+        "googlePlaceId": "ChIJLZwuYMStGYgRaeCU8945NPk"
       },
       "has_stats": false,
       "has_lineups": false
