@@ -51,10 +51,14 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional
 
 try:
+    from ..match_status import FINISHED as _CANON_FINISHED
+    from ..match_status import status_from_match
     from ..storage import BOOSTER_COLUMNS, BOOSTER_TABLE_SQL
     from ..supabase_store import SupabaseStore
     from ..team_ratings import TeamRatingStore
 except ImportError:  # import thẳng module (không qua package src)
+    from match_status import FINISHED as _CANON_FINISHED  # type: ignore
+    from match_status import status_from_match  # type: ignore
     from storage import BOOSTER_COLUMNS, BOOSTER_TABLE_SQL  # type: ignore
     from supabase_store import SupabaseStore  # type: ignore
     from team_ratings import TeamRatingStore  # type: ignore
@@ -304,7 +308,18 @@ class DataBooster:
 
         status = _first(sources, ("status", "state", "phase",
                                   "match_status", "matchStatus"))
-        # Nguồn ESPN ghi STATUS_SCHEDULED/STATUS_IN_PROGRESS...
+        # Canonical dùng chung (src/match_status.py): xét MỌI trường
+        # status/phase/statusDetail, terminal thắng finished, nên
+        # full+canceled / in+halftime / suspended / postponed /
+        # abandoned đều bị từ chối, không ghi Elo/trọng tài như trận
+        # xong. Không có status nào nhận diện được thì giữ hành vi
+        # cũ (caller khẳng định đã xong, ví dụ dataset lịch sử).
+        canonical = status_from_match(match) \
+            if isinstance(match, dict) else None
+        if canonical is not None and canonical != _CANON_FINISHED:
+            raise ValueError(
+                "trận chưa kết thúc (status=%r, canonical=%s); "
+                "chỉ ghi trận FINISHED" % (status, canonical))
         status_key = re.sub(r"^status ", "", _norm_key(status))
         if status is not None and status_key in _UNFINISHED:
             raise ValueError(

@@ -35,6 +35,8 @@ from datetime import datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)),
                                 "prediction-engine"))
+from src.match_status import (  # noqa: E402
+    NO_PREDICTION_STATUSES, classify_live, label_vi, status_from_match)
 from src.worker import due_triggers, parse_kickoff, run_once  # noqa: E402
 
 NODE_BASE = os.environ.get(
@@ -143,6 +145,12 @@ def merge_fixtures(active, events):
         if not home or not away:
             continue
         day = datetime.fromtimestamp(kick_ts, timezone.utc).strftime("%Y-%m-%d")
+        # Canonical dùng chung: full+canceled -> CANCELLED,
+        # in+halftime -> HT, scheduled+delayed -> DELAYED...
+        canonical = status_from_match(ev) or "SCHEDULED"
+        live = classify_live(canonical, kick_ts,
+                             datetime.now(timezone.utc).timestamp(),
+                             sources=1)
         info = {
             "web_match_id": wid, "home": home, "away": away,
             "kickoff": datetime.fromtimestamp(kick_ts, timezone.utc).isoformat(),
@@ -150,6 +158,11 @@ def merge_fixtures(active, events):
             "league": ev.get("league") or "",
             "status": ev.get("status") or "", "phase": ev.get("phase") or "",
             "statusDetail": ev.get("statusDetail") or "",
+            "canonical_status": canonical,
+            "status_label": label_vi(canonical),
+            "is_live": live["is_live"],
+            "live_provisional": live["provisional"],
+            "live_delayed": live["delayed"],
             "period": ev.get("period"),
             "clock": ev.get("clock") or "",
             "minute": _minute_of(ev.get("clock"), ev.get("phase")),
@@ -187,7 +200,9 @@ def merge_fixtures(active, events):
                 m["alias_ids"] = [old_id] if old_id else []
                 m["web_match_id"] = info["web_match_id"]
             for key in ("kickoff", "league", "status", "phase",
-                        "statusDetail", "period", "clock",
+                        "statusDetail", "canonical_status",
+                        "status_label", "is_live", "live_provisional",
+                        "live_delayed", "period", "clock",
                         "minute", "home_score", "away_score"):
                 if info.get(key) not in (None, ""):
                     m[key] = info[key]
@@ -366,6 +381,8 @@ def match_data_from_info(info, match):
         "league_name": info.get("leagueName") or match.get("league") or "",
         "kickoff": match.get("kickoff"),
         "status": match.get("status") or info.get("status") or "NS",
+        "canonical_status": match.get("canonical_status") or "",
+        "status_label": match.get("status_label") or "",
         "phase": match.get("phase") or info.get("phase") or "",
         "statusDetail": match.get("statusDetail") or "",
         "period": match.get("period"),
@@ -487,6 +504,11 @@ def run_prediction_cycle(active, now_ts, poster, fetcher=fetch_json,
     due_rows = []
     for m in matches:
         if str(m.get("sport", "")).lower() not in ("football", "soccer"):
+            continue
+        # Hoãn/hủy/bỏ dở/tạm dừng: không Dự đoán, không FINISHED
+        # (worker cũng chặn, đây là lớp rõ ràng + đếm skip).
+        if m.get("canonical_status") in NO_PREDICTION_STATUSES:
+            skip("status_" + str(m["canonical_status"]).lower())
             continue
         items = [i for i in due_triggers(m, now_ts, {}) if i.get("due")
                  and (not triggers_only or i["trigger"] in triggers_only)]

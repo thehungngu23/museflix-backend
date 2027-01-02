@@ -134,7 +134,19 @@ _STATUS_MAP = {
     "FULL_TIME": "FT", "FINISHED": "FINISHED",
     "FT": "FT", "AET": "AET", "PEN": "PEN", "HT": "HT",
     "HALF_TIME": "HT", "HALFTIME": "HT", "HALF-TIME": "HT",
+    # Hoãn/hủy/bỏ dở/tạm dừng (02/01/2027): canonical rõ để
+    # due_triggers không bắn EARLY/LINEUP/HT và không chốt sổ như
+    # FINISHED. Bảng đầy đủ ở src/match_status.py.
+    "POSTPONED": "POSTPONED", "PST": "POSTPONED",
+    "CANCELLED": "CANCELLED", "CANCELED": "CANCELLED",
+    "CANC": "CANCELLED", "ABANDONED": "ABANDONED", "ABD": "ABANDONED",
+    "SUSPENDED": "SUSPENDED", "SUSP": "SUSPENDED",
+    "INTERRUPTED": "SUSPENDED", "INT": "SUSPENDED",
+    "DELAYED": "DELAYED",
 }
+# Status không bắn mốc Dự đoán nào và không phải FINISHED.
+NO_TRIGGER_STATUSES = ("POSTPONED", "CANCELLED", "ABANDONED",
+                       "SUSPENDED")
 
 
 def _status(match: Dict[str, Any]) -> str:
@@ -152,9 +164,15 @@ def _status(match: Dict[str, Any]) -> str:
     for src in (match, md):
         for key in ("phase", "statusDetail", "status_detail", "status"):
             raw = str(src.get(key) or "").strip().upper()
+            if raw.startswith("STATUS_"):
+                raw = raw[len("STATUS_"):]
             if raw:
                 values.append(_STATUS_MAP.get(raw, raw))
-    for wanted in (FINISHED_STATUSES, ("HT",)):
+    # Hoãn/hủy/bỏ dở thắng mọi trường còn lại (fixtures
+    # status=full + phase=canceled là CANCELLED, không FINISHED);
+    # tạm dừng thắng HT/LIVE cũ; DELAYED thắng SCHEDULED chung.
+    for wanted in (NO_TRIGGER_STATUSES[:3], FINISHED_STATUSES,
+                   ("SUSPENDED",), ("HT",), ("DELAYED",)):
         for value in values:
             if value in wanted:
                 return value
@@ -288,6 +306,13 @@ def due_triggers(match: Dict[str, Any], now_ts: float,
     status = _status(match)
     finished = status in FINISHED_STATUSES
     out: List[Dict[str, Any]] = []
+    # Hoãn/hủy/bỏ dở/tạm dừng: không mốc Dự đoán, không FINISHED
+    # (không ghi Elo/trọng tài như trận xong). Trận hoãn có lịch mới
+    # thì nguồn cấp kickoff/status mới, vòng sau xét lại bình thường.
+    if status in NO_TRIGGER_STATUSES:
+        return [{"trigger": None, "due": False,
+                 "reason": f"status {status}: không bắn Dự đoán/"
+                           "FINISHED"}]
 
     def already(trigger: str) -> bool:
         return f"{match_id}:{trigger}" in fired
