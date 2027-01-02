@@ -1115,7 +1115,14 @@ def _universe(candidates, eligible, cfg, ctx):
                    "backend để đạt ~%d."
                    % (n, target, len(eligible), cfg["preferred_odd"],
                       preferred_odd_count, target))
+    from collections import Counter as _Counter
+    by_market = dict(_Counter(
+        "%s.%s" % (str(c.get("market_group") or c.get("market")
+                       or "?").upper(),
+                   str(c.get("period") or "FT").upper())
+        for c in candidates if isinstance(c, dict)))
     return {"candidate_count": n, "eligible_count": len(eligible),
+            "candidates_by_market_period": by_market, "capped": False,
             "preferred_odd": cfg["preferred_odd"],
             "preferred_odd_count": preferred_odd_count,
             "min_odd_filter_enabled": cfg["min_odd_filter_enabled"],

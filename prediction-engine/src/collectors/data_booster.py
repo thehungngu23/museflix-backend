@@ -41,6 +41,7 @@ thẳng card points; chỉ có vàng thì không tự suy đỏ = 0.
 """
 from __future__ import annotations
 
+import json
 import os
 import re
 import sqlite3
@@ -70,6 +71,8 @@ _ENV_FALLBACKS = ("DATA_BOOSTER_DB_PATH", "MUSE_PREDICTIONS_DB")
 _DEFAULT_DB = Path(__file__).resolve().parents[2] / "data" / \
     "muse_predictions.db"
 _TABLE = "data_booster_finished_matches"
+_REFEREES_JSON = Path(__file__).resolve().parents[2] / "data" / "referees.json"
+_referee_seed_cache = None
 
 # Trạng thái rõ ràng CHƯA kết thúc: process_finished_match từ chối để
 # tỉ số live/dở dang không lọt vào thống kê trọng tài/H2H.
@@ -505,6 +508,7 @@ class DataBooster:
         # nuốt thành đã cập nhật.
         self.last_elo_update = self.ratings.apply_finished(row)
         self.ratings.mirror_match(row["match_key"])
+        self._mirror_referee_stats(row.get("referee"), row.get("league"))
         return inserted
 
     # ------------------------------------------------------------- Đọc
@@ -597,6 +601,417 @@ class DataBooster:
     # Alias ngắn cho chỗ gọi quen tên get_referee/referee_stats.
     get_referee = get_referee_stats
     referee_stats = get_referee_stats
+
+    # ------------------------------------------------- referee seed/boost
+    @staticmethod
+    def _seed_referees() -> List[Dict[str, Any]]:
+        global _referee_seed_cache
+        if _referee_seed_cache is not None:
+            return _referee_seed_cache
+        path = Path(os.environ.get("MUSE_REFEREES_JSON")
+                    or _REFEREES_JSON)
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+            rows = data.get("referees") if isinstance(data, dict) else data
+            _referee_seed_cache = [r for r in rows or []
+                                   if isinstance(r, dict)]
+        except Exception:
+            _referee_seed_cache = []
+        return _referee_seed_cache
+
+    @staticmethod
+    def _referee_name_matches(name: Any, row: Dict[str, Any]) -> bool:
+        key = _norm_key(_as_name(name))
+        if not key:
+            return False
+        names = [row.get("name")] + list(row.get("aliases") or [])
+        keys = {_norm_key(n) for n in names if n}
+        if key in keys:
+            return True
+        # ESPN hay rút gọn "P. Tierney"/"L Smith": khớp duy nhất theo
+        # chữ cái đầu + họ; mơ hồ (J Smith/J Brooks khác họ) không đoán.
+        parts = key.split()
+        if len(parts) == 2 and len(parts[0]) == 1:
+            return any(k.split()[-1:] == parts[1:]
+                       and k[:1] == parts[0] for k in keys if k)
+        return False
+
+    def _seed_referee_stats(self, name: Any,
+                            league: Optional[str] = None
+                            ) -> Optional[Dict[str, Any]]:
+        league_key = _norm_key(league)
+        # Seed hiện là EPL; giải khác không mượn stats EPL làm số thật.
+        if league_key and league_key not in (
+                "eng 1", "epl", "premier league",
+                "english premier league"):
+            return None
+        matches = [r for r in self._seed_referees()
+                   if self._referee_name_matches(name, r)]
+        if len(matches) != 1:
+            return None
+        row = dict(matches[0])
+        row["n_cards"] = row.get("n") or row.get("matches")
+        row["n_fouls"] = row.get("n") if row.get("avg_fouls") is not None else 0
+        return row
+
+    def _supabase_referee_stats(self, name: Any,
+                                league: Optional[str] = None
+                                ) -> Optional[Dict[str, Any]]:
+        if not self.supabase or not hasattr(
+                self.supabase, "get_referee_stats"):
+            return None
+        # Tên rút gọn cần resolve qua seed trước để lấy referee_key đủ.
+        seed = self._seed_referee_stats(name, league)
+        canonical = (seed or {}).get("name") or _as_name(name)
+        league_key = _norm_key(league) or "eng 1"
+        try:
+            row = self.supabase.get_referee_stats(
+                _norm_key(canonical), league_key)
+        except Exception:
+            return None  # migration 019 chưa chạy: JSON/SQLite gánh
+        if not row:
+            return None
+        out = dict(row)
+        out["n"] = out.get("n") or out.get("matches")
+        out["matches"] = out.get("matches") or out.get("n")
+        out["n_cards"] = out.get("n_cards") or out.get("n")
+        out["source"] = out.get("source") or "supabase referee_stats"
+        return out
+
+    def lookup_referee_stats(self, name: Any,
+                             league: Optional[str] = None
+                             ) -> Optional[Dict[str, Any]]:
+        """Tra trọng tài ở finished ledger/SQLite, Supabase
+        ``referee_stats`` và ``data/referees.json``; chọn mẫu thẻ lớn
+        nhất (seed mùa hiện tại thắng ledger mới ghi 1-2 trận, ledger
+        tích đủ lớn sẽ tự thắng seed). Không nguồn nào có -> None."""
+        candidates = []
+        for getter in (lambda: self.get_referee_stats(name, league),
+                       lambda: self._supabase_referee_stats(name, league),
+                       lambda: self._seed_referee_stats(name, league)):
+            try:
+                row = getter()
+            except Exception:
+                row = None
+            if row and row.get("avg_cards") is not None:
+                candidates.append(row)
+        if not candidates:
+            return None
+        return max(candidates, key=lambda r: (
+            r.get("n_cards") or r.get("n") or r.get("matches") or 0))
+
+    def _mirror_referee_stats(self, name: Any,
+                              league: Optional[str] = None) -> bool:
+        if not name or not self.supabase or not hasattr(
+                self.supabase, "upsert_referee_stats"):
+            return False
+        stats = self.get_referee_stats(name, league)
+        if not stats or stats.get("avg_cards") is None:
+            return False
+        row = {
+            "league_key": _norm_key(league) or "eng 1",
+            "referee_key": _norm_key(stats.get("name") or name),
+            "name": stats.get("name") or _as_name(name),
+            "league": league, "season": stats.get("season"),
+            "n": stats.get("n"), "matches": stats.get("matches"),
+            "avg_cards": stats.get("avg_cards"),
+            "avg_yellow": stats.get("avg_yellow"),
+            "avg_red": stats.get("avg_red"),
+            "avg_fouls": stats.get("avg_fouls"),
+            "source": stats.get("source"),
+            "updated_at": datetime.now(timezone.utc).isoformat(),
+        }
+        try:
+            self.supabase.upsert_referee_stats(row)
+            return True
+        except Exception:
+            return False
+
+    @staticmethod
+    def extract_referee_name(*sources: Any) -> Optional[str]:
+        """Bóc trọng tài chính từ ESPN officials[0].fullName,
+        FotMob/365 general.referee, refereeStats.name, referee
+        dict/str và các lớp supplement/info/fixture lồng nhau."""
+        queue = list(sources)
+        seen = 0
+        while queue and seen < 80:
+            src = queue.pop(0)
+            seen += 1
+            if src is None:
+                continue
+            if isinstance(src, (list, tuple)):
+                # officials: ưu tiên role referee/main, không có role
+                # thì phần tử đầu là trọng tài chính theo ESPN.
+                chosen = None
+                for item in src:
+                    role = str(_get(item, "role") or
+                               _get(item, "type") or
+                               _get(item, "position") or "").lower()
+                    if role in ("referee", "main referee", "main",
+                                "head referee"):
+                        chosen = item
+                        break
+                queue.insert(0, chosen if chosen is not None
+                             else (src[0] if src else None))
+                continue
+            direct = _as_name(_first([src], (
+                "referee_name", "refereeName", "fullName",
+                "full_name", "displayName")))
+            if direct:
+                return direct
+            for key in ("refereeStats", "referee_stats", "referee"):
+                value = _get(src, key)
+                name = _as_name(value)
+                if name:
+                    return name
+            general = _get(src, "general")
+            if general is not None:
+                name = _as_name(_get(general, "referee"))
+                if name:
+                    return name
+                queue.append(general)
+            officials = _get(src, "officials")
+            if officials:
+                queue.insert(0, officials)
+            for key in ("info", "fixture", "supplement", "raw_info",
+                        "raw_fixture", "match_data", "match", "data"):
+                value = _get(src, key)
+                if value is not None and value is not src:
+                    queue.append(value)
+        return None
+
+    def boost_context(self, ctx: Any) -> Any:
+        """Bắt buộc gọi trước CardsEngine: gắn tên + stats trọng tài
+        thật vào MatchContext hoặc ctx dict production.
+
+        Nguồn tên: ctx.referee, raw_info/raw_fixture, officials ESPN,
+        general.referee FotMob/365, refereeStats. Stats tra finished
+        ledger + Supabase referee_stats + data/referees.json. Đã có
+        avg_cards thật thì giữ nguyên, chỉ lấp tên/nguồn còn thiếu;
+        không tra được thì giữ missing rõ ràng, không bịa trung bình.
+        """
+        if ctx is None:
+            return ctx
+        is_dict = isinstance(ctx, dict)
+        referee = ctx.get("referee") if is_dict else getattr(
+            ctx, "referee", None)
+        if isinstance(referee, str):
+            referee = {"name": referee}
+        elif not isinstance(referee, dict):
+            referee = {}
+        else:
+            referee = dict(referee)
+        sources = [referee, ctx]
+        if is_dict:
+            sources += [ctx.get(k) for k in (
+                "raw_info", "raw_fixture", "info", "fixture",
+                "supplement", "general", "officials")]
+            league = (ctx.get("league_slug") or ctx.get("league_id")
+                      or ctx.get("league_name")
+                      or (ctx.get("league") if isinstance(
+                          ctx.get("league"), str) else None))
+        else:
+            sources += [getattr(ctx, k, None) for k in (
+                "raw_info", "raw_fixture")]
+            league = getattr(ctx, "league", None) or getattr(
+                ctx, "league_name", None)
+        name = referee.get("name") or self.extract_referee_name(*sources)
+        if name:
+            referee["name"] = name
+        stats = referee.get("stats") if isinstance(
+            referee.get("stats"), dict) else {}
+        avg = referee.get("avg_cards")
+        if avg is None:
+            avg = stats.get("avg_cards") or stats.get("avgCardPoints") \
+                or stats.get("cardsPerMatch") or stats.get("avgCards")
+        if name and avg is None:
+            found = self.lookup_referee_stats(name, league)
+            if found:
+                referee["name"] = found.get("name") or name
+                referee["avg_cards"] = found.get("avg_cards")
+                referee["avg_fouls"] = found.get("avg_fouls")
+                referee["n"] = found.get("n") or found.get("matches")
+                referee["matches"] = referee["n"]
+                referee["source"] = found.get("source")
+                referee["season"] = found.get("season")
+                referee["stats"] = {
+                    **stats,
+                    "name": referee["name"],
+                    "matches": referee["n"],
+                    "seasonMatches": referee["n"],
+                    "avg_cards": referee["avg_cards"],
+                    "avgCardPoints": referee["avg_cards"],
+                    "seasonAvgCardPoints": referee["avg_cards"],
+                    "cardsPerMatch": referee["avg_cards"],
+                    "avg_yellow": found.get("avg_yellow"),
+                    "avgYellow": found.get("avg_yellow"),
+                    "avg_red": found.get("avg_red"),
+                    "avgRed": found.get("avg_red"),
+                    "avg_fouls": referee["avg_fouls"],
+                    "avgFouls": referee["avg_fouls"],
+                    "source": referee["source"],
+                    "season": referee["season"],
+                }
+        elif avg is not None:
+            referee.setdefault("avg_cards", avg)
+            if not stats:
+                referee["stats"] = {
+                    "name": referee.get("name"),
+                    "matches": referee.get("n") or referee.get("matches"),
+                    "avgCardPoints": avg,
+                    "cardsPerMatch": avg,
+                    "avgFouls": referee.get("avg_fouls"),
+                    "source": referee.get("source"),
+                }
+        try:
+            self._boost_corners(ctx, league)
+        except Exception:
+            pass  # góc ledger lỗi không chặn trọng tài/CardsEngine
+        if is_dict:
+            ctx["referee"] = referee
+        else:
+            ctx.referee = referee
+            inventory = getattr(ctx, "inventory", None)
+            if isinstance(inventory, dict):
+                used = inventory.setdefault("used", [])
+                missing = inventory.setdefault("missing", [])
+                for field, ok in (
+                        ("referee_name", bool(referee.get("name"))),
+                        ("referee_stats", bool(
+                            referee.get("avg_cards") is not None
+                            or referee.get("stats")))):
+                    if ok:
+                        if field in missing:
+                            missing.remove(field)
+                        if field not in used:
+                            used.append(field)
+        return ctx
+
+
+    def get_team_corner_stats(self, team: Any,
+                              league: Optional[str] = None,
+                              venue: Optional[str] = None
+                              ) -> Dict[str, Any]:
+        """Góc for/against 5/10/mùa/sân từ finished ledger.
+
+        Ledger SQLite được hydrate từ Supabase muse_finished_ledger
+        nên đây là đường Supabase khi match-info FotMob/365 thiếu
+        layers. Chỉ trận FINISHED thật có cả hai số góc; lọc đúng
+        league khi có đủ mẫu, không mượn cúp/giao hữu đè giải chính
+        nếu league được cấp mà không có trận nào thì trả rỗng.
+        """
+        name = _as_name(team)
+        if not name:
+            return {}
+        key = _norm_key(name)
+        where, params = "(home_key = ? OR away_key = ?)", [key, key]
+        if league:
+            where += " AND league_key = ?"
+            params.append(_norm_key(league))
+        rows = [r for r in self._rows(where, params)
+                if r.get("home_corners") is not None
+                and r.get("away_corners") is not None]
+        rows.sort(key=lambda r: (r.get("played_at") or "",
+                                 r.get("created_at") or ""), reverse=True)
+        if not rows:
+            return {}
+
+        def entry(subset):
+            if not subset:
+                return {}
+            cf = [float(r["home_corners"] if r["home_key"] == key
+                        else r["away_corners"]) for r in subset]
+            ca = [float(r["away_corners"] if r["home_key"] == key
+                        else r["home_corners"]) for r in subset]
+            return {"n": len(subset), "cf": round(sum(cf) / len(cf), 3),
+                    "ca": round(sum(ca) / len(ca), 3)}
+
+        venue_rows = [r for r in rows if (
+            r["home_key"] == key if venue == "home"
+            else r["away_key"] == key)] if venue in ("home", "away") else []
+        return {
+            "season": entry(rows), "recent10": entry(rows[:10]),
+            "recent5": entry(rows[:5]), "venue": entry(venue_rows),
+            "source": "finished-ledger/supabase muse_finished_ledger",
+        }
+
+    def _boost_corners(self, ctx: Any, league: Any) -> None:
+        """Lấp cf/ca còn thiếu từ finished ledger/Supabase.
+
+        Số FotMob/365/teamStats đã có thì giữ nguyên, chỉ lấp ô trống
+        season/venue/recent(=recent10) + gắn recent5/corner_layers để
+        data_quality chứng minh nguồn và mẫu n.
+        """
+        if isinstance(ctx, dict):
+            for side in ("home", "away"):
+                team = ctx.get(side)
+                if not isinstance(team, dict):
+                    continue
+                name = team.get("name") or ctx.get(side + "_name")
+                stats = self.get_team_corner_stats(name, league, side)
+                if not stats:
+                    continue
+                layers = dict(team.get("corner_layers") or {})
+                for dst, src in (("season", "season"), ("venue", "venue"),
+                                 ("recent", "recent10")):
+                    entry = stats.get(src) or {}
+                    if not entry:
+                        continue
+                    target = team.setdefault(dst, {})
+                    for k in ("cf", "ca"):
+                        if target.get(k) is None and entry.get(k) is not None:
+                            target[k] = entry[k]
+                    if entry.get("n"):
+                        target.setdefault("corner_n", entry["n"])
+                    layers.setdefault(dst, entry)
+                if stats.get("recent5"):
+                    team.setdefault("recent5", stats["recent5"])
+                    layers.setdefault("recent5", stats["recent5"])
+                if stats.get("recent10"):
+                    layers.setdefault("recent10", stats["recent10"])
+                if layers:
+                    team["corner_layers"] = layers
+                    team.setdefault("corner_source", stats.get("source"))
+            return
+        # MatchContext: teams[side].stats.flat/layers (dict hoặc dataclass)
+        teams = getattr(ctx, "teams", None) or {}
+        for side in ("home", "away"):
+            team = teams.get(side) if isinstance(teams, dict) else None
+            if team is None:
+                continue
+            name = _get(team, "name") or getattr(ctx, side, None)
+            stats = self.get_team_corner_stats(name, league, side)
+            if not stats:
+                continue
+            team_stats = _get(team, "stats")
+            if team_stats is None:
+                continue
+            layers = _get(team_stats, "layers")
+            if not isinstance(layers, dict):
+                layers = {}
+                if isinstance(team_stats, dict):
+                    team_stats["layers"] = layers
+                else:
+                    try:
+                        team_stats.layers = layers
+                    except Exception:
+                        continue
+            venue_key = "seasonHome" if side == "home" else "seasonAway"
+            for dst, src in (("season", "season"), (venue_key, "venue"),
+                             ("recent10", "recent10"),
+                             ("recent5", "recent5")):
+                entry = stats.get(src) or {}
+                if not entry:
+                    continue
+                layer = layers.setdefault(dst, {})
+                if not isinstance(layer, dict):
+                    continue
+                layer.setdefault("n", entry.get("n"))
+                for metric, k in (("cornersFor", "cf"),
+                                  ("cornersAgainst", "ca")):
+                    if layer.get(metric) is None and entry.get(k) is not None:
+                        layer[metric] = {"avg": entry[k], "n": entry["n"],
+                                         "source": stats.get("source")}
 
     def get_h2h(self, home: Any, away: Any,
                 league: Optional[str] = None,

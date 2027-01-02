@@ -79,6 +79,7 @@ FINISHED_STATUSES = ("FT", "AET", "PEN", "FINISHED")
 TRIGGERS = ("EARLY", "LINEUP_CONFIRMED", "HALF_TIME", "FINISHED")
 EVALUATE_PATH = "/api/predictions/evaluate"
 FINISHED_PATH = "/api/predictions/finished"
+_DEFAULT_BOOSTER = None
 
 
 def parse_kickoff(value: Any) -> Optional[float]:
@@ -383,6 +384,22 @@ def due_triggers(match: Dict[str, Any], now_ts: float,
     return out
 
 
+def _boost_referee(match_data: Dict[str, Any]) -> Dict[str, Any]:
+    """Bắt buộc trước evaluate/CardsEngine: DataBooster gắn tên +
+    stats trọng tài từ officials/general/refereeStats, finished
+    ledger, Supabase referee_stats và data/referees.json. Import lười
+    để fixtures mode vẫn nhẹ; lỗi booster không chặn POST, API còn
+    boost lại lần nữa trong pipeline."""
+    global _DEFAULT_BOOSTER
+    try:
+        if _DEFAULT_BOOSTER is None:
+            from .collectors.data_booster import DataBooster
+            _DEFAULT_BOOSTER = DataBooster()
+        return _DEFAULT_BOOSTER.boost_context(match_data)
+    except Exception:
+        return match_data
+
+
 def build_payload(match: Dict[str, Any], trigger: str) -> Dict[str, Any]:
     """Payload POST cho 1 mốc; gắn status/minute/has_lineup đúng mốc vào
     match_data để adapter nhận diện pha, không sửa dữ kiện gốc khác.
@@ -405,6 +422,13 @@ def build_payload(match: Dict[str, Any], trigger: str) -> Dict[str, Any]:
                                    "odds_data")}
     if web_match_id is not None:
         match_data.setdefault("web_match_id", web_match_id)
+    for key in ("officials", "general", "referee", "refereeStats",
+                "referee_stats", "supplement", "info"):
+        if match_data.get(key) in (None, "", [], {}) and \
+                match.get(key) not in (None, "", [], {}):
+            match_data[key] = copy.deepcopy(match[key])
+    if isinstance(match.get("league"), str):
+        match_data.setdefault("league_slug", match["league"])
     for side in ("home", "away"):
         name = match.get(side)
         if isinstance(name, str) and name:
@@ -450,6 +474,8 @@ def build_payload(match: Dict[str, Any], trigger: str) -> Dict[str, Any]:
         match_data["status"] = status if status in FINISHED_STATUSES else "FT"
         match_data.setdefault("minute", 90)
         match_data["is_finished"] = True
+    if trigger != "FINISHED":
+        _boost_referee(match_data)
     payload: Dict[str, Any] = {
         "match_id": match_id,
         "trigger": trigger,

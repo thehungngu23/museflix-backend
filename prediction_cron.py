@@ -68,6 +68,16 @@ MARKET_MAP = {
     "corners-second-half": ("CORNERS", "CORNERS_OU", "H2"),
     "corners-spread-second-half": ("CORNERS", "CORNERS_HDC", "H2"),
     "cards-second-half": ("CARDS", "CARDS_OU", "H2"),
+    "double-chance": ("DC", "DC", "FT"),
+    "double-chance-first-half": ("DC", "DC", "H1"),
+    "double-chance-second-half": ("DC", "DC", "H2"),
+    # Alias id một số nguồn odds dùng; chỉ kích hoạt khi payload thật có.
+    "total-corners-first-half": ("CORNERS", "CORNERS_OU", "H1"),
+    "total-corners-second-half": ("CORNERS", "CORNERS_OU", "H2"),
+    "total-cards-first-half": ("CARDS", "CARDS_OU", "H1"),
+    "total-cards-second-half": ("CARDS", "CARDS_OU", "H2"),
+    "corners-total": ("CORNERS", "CORNERS_OU", "FT"),
+    "cards-total": ("CARDS", "CARDS_OU", "FT"),
 }
 
 _ALIASES = {
@@ -212,9 +222,27 @@ def merge_fixtures(active, events):
     return out, matched
 
 
-def _side_of(value, home, away):
+def _side_of(value, home, away, group=None):
     text = str(value or "").strip()
     low = norm_name(text)
+    if group == "DC":
+        compact = re.sub(r"[^12x]", "", text.lower())
+        if compact in ("1x", "x1"):
+            return "HOME_DRAW"
+        if compact in ("x2", "2x"):
+            return "DRAW_AWAY"
+        if compact == "12":
+            return "HOME_AWAY"
+        has_draw = bool(re.search(r"\b(hoa|draw)\b", low))
+        has_home = norm_name(home) in low
+        has_away = norm_name(away) in low
+        if has_home and has_draw and not has_away:
+            return "HOME_DRAW"
+        if has_away and has_draw and not has_home:
+            return "DRAW_AWAY"
+        if has_home and has_away and not has_draw:
+            return "HOME_AWAY"
+        return None
     if low.startswith("tai") or low == "over":
         return "OVER"
     if low.startswith("xiu") or low == "under":
@@ -242,51 +270,94 @@ def _line_of(value, main_line):
 
 
 def odds_to_feed(markets, home, away):
-    """markets odds-pl -> odds_data engine. Mỗi value 1 candidate, kèm
-    opposite_odds cùng market/line và nhãn nhà cái trong selection_name.
-    Ladder lines[] (nếu backend trả) nạp thêm, không trùng value+book."""
+    """markets odds-pl -> odds_data engine, KHÔNG cắt 12/24 cửa.
+
+    Giữ mọi market 1X2/HDC/OU/BTTS/DC/góc/thẻ H1/FT/H2, mọi alt-line
+    trong lines[] và mọi bookmaker thật payload cấp; chỉ khử trùng
+    tuyệt đối cùng group/subtype/period/side/line/bookmaker/odd.
+    Alias field value/selection/name và odd/odds/price đều nhận.
+    """
     feed, seen = [], set()
+
+    def groups_of(market):
+        groups = [(market.get("bookmaker") or market.get("book") or "",
+                   market.get("values") or market.get("selections") or [],
+                   market.get("mainLine") if market.get("mainLine") is not None
+                   else market.get("line"))]
+        for line in market.get("lines") or []:
+            if isinstance(line, dict):
+                groups.append((
+                    line.get("bookmaker") or line.get("book")
+                    or market.get("bookmaker") or "",
+                    line.get("values") or line.get("selections") or [],
+                    line.get("line") if line.get("line") is not None
+                    else line.get("mainLine")))
+        for book in market.get("bookmakers") or []:
+            if not isinstance(book, dict):
+                continue
+            bname = book.get("bookmaker") or book.get("name") or ""
+            groups.append((bname, book.get("values")
+                           or book.get("selections") or [],
+                           book.get("mainLine") if book.get("mainLine")
+                           is not None else book.get("line")))
+            for line in book.get("lines") or []:
+                if isinstance(line, dict):
+                    groups.append((line.get("bookmaker") or bname,
+                                   line.get("values")
+                                   or line.get("selections") or [],
+                                   line.get("line")))
+        return groups
+
     for market in markets or []:
         if not isinstance(market, dict):
             continue
-        mapped = MARKET_MAP.get(str(market.get("id") or ""))
+        mid = str(market.get("id") or market.get("market_id")
+                  or market.get("marketId") or market.get("type")
+                  or "").strip().lower()
+        mapped = MARKET_MAP.get(mid)
         if not mapped:
             continue
         group, sub_type, period = mapped
-        groups = [(market.get("bookmaker") or "", market.get("values") or [],
-                   market.get("mainLine"))]
-        for line in market.get("lines") or []:
-            if isinstance(line, dict):
-                groups.append((line.get("bookmaker") or market.get("bookmaker") or "",
-                               line.get("values") or [], line.get("line")))
-        for bookmaker, values, main_line in groups:
+        for bookmaker, values, main_line in groups_of(market):
             parsed = []
-            for v in values:
+            for v in values or []:
                 if not isinstance(v, dict):
                     continue
+                raw_odd = next((v[k] for k in ("odd", "odds", "price")
+                                if v.get(k) is not None), None)
                 try:
-                    odd = float(v.get("odd"))
+                    odd = float(raw_odd)
                 except (TypeError, ValueError):
                     continue
-                side = _side_of(v.get("value"), home, away)
+                label = next((v[k] for k in (
+                    "value", "selection", "selection_name", "name")
+                    if v.get(k) not in (None, "")), "")
+                side = _side_of(label, home, away, group)
                 if odd <= 1.01 or not side:
                     continue
-                parsed.append((str(v.get("value")), side,
-                               _line_of(v.get("value"), main_line), odd))
-            for value, side, line, odd in parsed:
-                key = (group, sub_type, period, side, line, bookmaker, odd)
+                line = v.get("line") if isinstance(
+                    v.get("line"), (int, float)) else _line_of(
+                        label, main_line)
+                parsed.append((str(label), side, float(line), odd,
+                               v.get("opening_odd") or v.get("openingOdd")))
+            for value, side, line, odd, opening in parsed:
+                key = (group, sub_type, period, side, line,
+                        str(bookmaker), odd)
                 if key in seen:
                     continue
                 seen.add(key)
-                selection = value if not bookmaker or bookmaker in value \
+                selection = value if not bookmaker or str(bookmaker) in value \
                     else f"{value} ({bookmaker})"
-                feed.append({
+                item = {
                     "market_group": group, "sub_type": sub_type,
                     "period": period, "side": side, "line": line,
                     "selection_name": selection, "odds": odd,
-                    "opposite_odds": [o for (_v, s, ln, o) in parsed
-                                      if s != side and abs(abs(ln) - abs(line)) < 1e-9],
-                })
+                    "opposite_odds": [o for (_v, s2, ln, o, _op) in parsed
+                                      if s2 != side and abs(abs(ln) - abs(line)) < 1e-9],
+                }
+                if isinstance(opening, (int, float)) and opening > 1.01:
+                    item["opening_odds"] = float(opening)
+                feed.append(item)
     return feed
 
 
@@ -359,6 +430,78 @@ def _team_data(info, side, name):
             team["possession"] = stats["avgPossession"]
         if isinstance(stats.get("ppda"), (int, float)) and stats["ppda"] > 0:
             team["ppda"] = stats["ppda"]
+    # Góc for/against đủ mùa/sân/recent10/recent5 từ teamStats.layers
+    # (ESPN summary local; FotMob/365 supplement cùng shape). Trước đây
+    # chỉ lấy avgCorners vào recent.cf, bỏ ca/season/venue nên Arsenal
+    # bị báo thiếu góc dù snapshot có đủ. recent của engine = recent10
+    # (mẫu ổn định), recent5 giữ riêng để truy vết/data_quality.
+    if stats:
+        layers = stats.get("layers") if isinstance(
+            stats.get("layers"), dict) else {}
+
+        def _layer_avg(layer, metric):
+            src = (layer or {}).get(metric) if isinstance(layer, dict) else None
+            if isinstance(src, dict):
+                val = src.get("avg")
+            else:
+                val = src
+            return float(val) if isinstance(val, (int, float)) \
+                and not isinstance(val, bool) else None
+
+        corner_layers = {}
+        venue_layer = "seasonHome" if side == "home" else "seasonAway"
+        for dst, src_name in (("season", "season"), ("venue", venue_layer),
+                              ("recent", "recent10"),
+                              ("recent5", "recent5"),
+                              ("recent10", "recent10")):
+            layer = layers.get(src_name) or {}
+            cf = _layer_avg(layer, "cornersFor")
+            ca = _layer_avg(layer, "cornersAgainst")
+            if cf is None and ca is None:
+                continue
+            entry = {}
+            if isinstance(layer.get("n"), (int, float)):
+                entry["n"] = int(layer["n"])
+            if cf is not None:
+                entry["cf"] = cf
+            if ca is not None:
+                entry["ca"] = ca
+            corner_layers[dst] = entry
+            if dst in ("season", "venue", "recent"):
+                target = team.setdefault(dst, {})
+                if cf is not None:
+                    target["cf"] = cf
+                if ca is not None:
+                    target["ca"] = ca
+                if entry.get("n"):
+                    target["corner_n"] = entry["n"]
+                    if dst == "recent":
+                        target["n"] = entry["n"]
+            elif dst == "recent5":
+                team["recent5"] = dict(entry)
+        # Flat fallback khi layers vắng: avgCornersAgainst + venue splits.
+        recent = team.setdefault("recent", {})
+        if recent.get("ca") is None and isinstance(
+                stats.get("avgCornersAgainst"), (int, float)):
+            recent["ca"] = stats["avgCornersAgainst"]
+            corner_layers.setdefault("recent", {})["ca"] = recent["ca"]
+        venue = team.setdefault("venue", {})
+        flat_cf = stats.get("avgCornersHome" if side == "home"
+                            else "avgCornersAway")
+        flat_ca = stats.get("avgCornersAgainstHome" if side == "home"
+                            else "avgCornersAgainstAway")
+        if venue.get("cf") is None and isinstance(flat_cf, (int, float)):
+            venue["cf"] = flat_cf
+        if venue.get("ca") is None and isinstance(flat_ca, (int, float)):
+            venue["ca"] = flat_ca
+        if corner_layers:
+            team["corner_layers"] = corner_layers
+            team["corner_source"] = stats.get("source") or "teamStats.layers"
+        for key in ("avgCrosses", "crosses", "avgShotsBlocked",
+                    "shotsBlocked", "avgBlockedShots"):
+            if isinstance(stats.get(key), (int, float)) \
+                    and not isinstance(stats.get(key), bool):
+                team[key] = stats[key]
     elo = info.get("elo") or {}
     if isinstance(elo, dict) and isinstance(elo.get(side), (int, float)):
         team["elo"] = elo[side]
@@ -399,11 +542,41 @@ def match_data_from_info(info, match):
             data["away_score"] = int(float(match["away_score"]))
         except (TypeError, ValueError):
             pass
-    ref = info.get("refereeStats") or {}
-    if isinstance(ref, dict) and isinstance(ref.get("cardsPerMatch"), (int, float)):
-        data["referee"] = {"name": ref.get("name") or info.get("referee") or "",
-                           "avg_cards": ref["cardsPerMatch"],
-                           "n": ref.get("matches") or 0}
+    # Trọng tài: giữ TÊN kể cả khi refereeStats thiếu cardsPerMatch
+    # (Brentford-Palace 02/01/2027 mất tên ở đây nên web báo thiếu
+    # trọng tài). Bóc ESPN officials[0].fullName, FotMob/365
+    # general.referee, supplement lồng nhau; DataBooster ở worker/API
+    # tra stats từ referees.json + Supabase referee_stats trước Cards.
+    try:
+        from src.collectors.data_booster import DataBooster
+        ref_name = DataBooster.extract_referee_name(info, match)
+    except Exception:
+        ref_name = None
+    ref = info.get("refereeStats") or info.get("referee_stats") or {}
+    if not isinstance(ref, dict):
+        ref = {}
+    referee = {"name": ref_name or ref.get("name") or ""}
+    avg_cards = next((ref[k] for k in (
+        "cardsPerMatch", "avgCardPoints", "avgCards", "avg_cards")
+        if isinstance(ref.get(k), (int, float))
+        and not isinstance(ref.get(k), bool)), None)
+    if avg_cards is not None:
+        referee["avg_cards"] = avg_cards
+    avg_fouls = next((ref[k] for k in ("avgFouls", "avg_fouls")
+                      if isinstance(ref.get(k), (int, float))
+                      and not isinstance(ref.get(k), bool)), None)
+    if avg_fouls is not None:
+        referee["avg_fouls"] = avg_fouls
+    if ref.get("matches") or ref.get("seasonMatches"):
+        referee["n"] = ref.get("matches") or ref.get("seasonMatches")
+    if ref:
+        referee["stats"] = ref
+    if referee["name"] or avg_cards is not None:
+        data["referee"] = referee
+    for key in ("officials", "general", "refereeStats", "supplement",
+                "statistics", "teamStats"):
+        if info.get(key) not in (None, "", [], {}):
+            data[key] = info[key]
     h2h = info.get("h2h") or []
     if isinstance(h2h, list) and h2h:
         # home_gf/away_gf theo hướng đội nhà trận này, từ tỉ số H2H thật.

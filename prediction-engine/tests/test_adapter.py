@@ -142,7 +142,7 @@ class TestLeagueCodeString(unittest.TestCase):
         raw["referee"] = "Paul Tierney"
         ctx, feed, suspended = build_engine_inputs(raw, RAW_ODDS)
         self.assertEqual(ctx["league"]["home_goals"], 1.50)
-        self.assertEqual(ctx["referee"], {})
+        self.assertEqual(ctx["referee"], {"name": "Paul Tierney"})
 
 
 if __name__ == "__main__":

@@ -141,6 +141,63 @@ def normalize_market(m: dict, movement: dict | None = None) -> OddsMarket:
                       consensus=m.get("consensus"))
 
 
+def _referee_name_from(value):
+    if isinstance(value, str):
+        return value.strip() or None
+    if isinstance(value, dict):
+        for key in ("fullName", "full_name", "name", "displayName",
+                    "title"):
+            if value.get(key):
+                return str(value[key]).strip() or None
+    return None
+
+
+def extract_referee(info: dict, fixture: dict | None = None) -> dict:
+    """Trọng tài chính từ mọi shape nguồn thật: ESPN Summary
+    officials[0].fullName (ưu tiên role referee), FotMob/Scores365
+    general.referee, supplement/general lồng nhau, refereeStats.name,
+    info.referee dict/str. Trả {name, stats}; thiếu tên vẫn giữ stats
+    nguồn cấp, không bịa."""
+    info, fixture = info or {}, fixture or {}
+    stats = info.get("refereeStats") or info.get("referee_stats") \
+        or fixture.get("refereeStats")
+    name = None
+    queue = [info, fixture]
+    seen = 0
+    while queue and seen < 60 and not name:
+        src = queue.pop(0); seen += 1
+        if not isinstance(src, dict):
+            continue
+        officials = src.get("officials")
+        if isinstance(officials, list) and officials:
+            chosen = next((o for o in officials if isinstance(o, dict)
+                           and str(o.get("role") or o.get("type")
+                                   or o.get("position") or "").lower()
+                           in ("referee", "main referee", "main",
+                               "head referee")), officials[0])
+            name = _referee_name_from(chosen)
+            if name:
+                break
+        general = src.get("general")
+        if isinstance(general, dict):
+            name = _referee_name_from(general.get("referee"))
+            if name:
+                break
+            queue.append(general)
+        for key in ("refereeStats", "referee_stats", "referee",
+                    "refereeName", "referee_name"):
+            name = _referee_name_from(src.get(key))
+            if name:
+                break
+        if name:
+            break
+        for key in ("supplement", "info", "fixture", "data",
+                    "match_data"):
+            if isinstance(src.get(key), dict):
+                queue.append(src[key])
+    return {"name": name, "stats": stats if isinstance(stats, dict) else None}
+
+
 def _team_ctx(info: dict, side: str) -> dict:
     ts = (info.get("teamStats") or {}).get(side) or {}
     venue_key = "homeHome" if side == "home" else "awayAway"
@@ -232,7 +289,7 @@ def normalize_item(item: dict, state: str = "EARLY") -> MatchContext:
         fetched_at=item.get("fetchedAt") or info.get("fetchedAt"),
         teams={"home": _team_ctx(info, "home"), "away": _team_ctx(info, "away")},
         h2h=info.get("h2h") or [],
-        referee={"name": info.get("referee"), "stats": info.get("refereeStats")},
+        referee=extract_referee(info, fx),
         weather=info.get("weather"), elo=info.get("elo"),
         lineup=normalize_lineup(info),
         injuries=info.get("injuries") or {"home": [], "away": []},

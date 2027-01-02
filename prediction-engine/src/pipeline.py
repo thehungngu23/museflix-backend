@@ -48,6 +48,24 @@ from .engines.goals_engine import run_goals_engine
 from .storage import PredictionStorage
 
 ENGINES = (goals_engine, corners_engine, cards_engine)
+_DEFAULT_BOOSTER = None
+
+
+def _boost_referee(ctx, booster=None):
+    """Bắt buộc trước CardsEngine mọi đường: DataBooster gắn tên +
+    stats trọng tài (finished ledger/Supabase referee_stats/
+    data/referees.json). Booster lỗi không làm vỡ evaluate nhưng
+    missing referee_stats vẫn ghi thật ở inventory/_ctx_missing."""
+    global _DEFAULT_BOOSTER
+    try:
+        if booster is None:
+            if _DEFAULT_BOOSTER is None:
+                from .collectors.data_booster import DataBooster
+                _DEFAULT_BOOSTER = DataBooster()
+            booster = _DEFAULT_BOOSTER
+        return booster.boost_context(ctx)
+    except Exception:
+        return ctx
 
 # Market map/selection normalization: src/adapter.py (MARKET_MAP,
 # normalize_selection) — pipeline không tự dịch tên nhà cái nữa.
@@ -648,9 +666,11 @@ def _match_context(ctx, state, forecasts):
             **_score_context(ctx, state)}
 
 
-def predict_context(ctx, state="EARLY", config=None, rating_store=None):
+def predict_context(ctx, state="EARLY", config=None, rating_store=None,
+                    booster=None):
     if rating_store is not None and not ctx.elo:
         apply_elo([ctx], rating_store=rating_store)
+    _boost_referee(ctx, booster)
     if not ctx.derived:
         enrich_context(ctx)
     candidates, forecasts = build_candidates(ctx, state)
@@ -668,6 +688,7 @@ def predict_context(ctx, state="EARLY", config=None, rating_store=None):
     result["candidate_count"] = len(candidates)
     result["derived"] = ctx.derived
     result["elo"] = ctx.elo
+    result["referee"] = ctx.referee
     result["engines"] = {
         name: {"mu_home_ft": round(f.mu_home_ft, 3),
                "mu_away_ft": round(f.mu_away_ft, 3),
@@ -683,13 +704,16 @@ def predict_context(ctx, state="EARLY", config=None, rating_store=None):
 
 
 def predict_snapshot(path, state="EARLY", config=None,
-                     odds_history_path=None, rating_store=None):
+                     odds_history_path=None, rating_store=None,
+                     booster=None):
     ctxs = load_snapshot(path, state=state)
     from pathlib import Path
     hist = Path(odds_history_path) if odds_history_path else \
         Path(path).parent / "odds-history.jsonl"
     history_info = apply_odds_history(ctxs, hist) if hist.exists() else None
     enrich_slate(ctxs, rating_store=rating_store)
+    for ctx in ctxs:
+        _boost_referee(ctx, booster)
     matches, universes = [], {}
     for ctx in ctxs:
         candidates, forecasts = build_candidates(ctx, state)
@@ -792,7 +816,9 @@ class MusePredictionPipeline:
         storage_path: Optional[str] = None,
         redis_url: Optional[str] = None,
         rating_store: Any = None,
+        booster: Any = None,
     ):
+        self.booster = booster
         # Elo động production (team_ratings): api.create_app cấp store
         # dùng chung DB/Supabase với storage; run_match nhận override
         # từng lượt. Không store -> elo chỉ từ payload, thiếu ghi thật.
@@ -1109,12 +1135,21 @@ class MusePredictionPipeline:
                 missing.append(side + ".xg_layers")
             if team.get("elo") is None and not (ctx.get("elo") or {}).get(side):
                 missing.append(side + ".elo")
+            # Góc: chỉ missing khi cả season/venue/recent đều không có
+            # cf+ca thật (layers FotMob/365/ESPN hoặc ledger Supabase).
+            corner_layers = [team.get(k) or {} for k in
+                             ("season", "venue", "recent", "recent5")]
+            if not any(l.get("cf") is not None and l.get("ca") is not None
+                       for l in corner_layers):
+                missing.append(side + ".corners")
         return missing
 
     @staticmethod
     def _data_quality(ctx: Dict[str, Any]) -> Dict[str, Any]:
         """Nhãn nguồn xG/Elo trong payload: thật hay estimated/seed."""
-        out: Dict[str, Any] = {"xg": {}, "elo": ctx.get("elo") or {}}
+        out: Dict[str, Any] = {"xg": {}, "elo": ctx.get("elo") or {},
+                               "referee": ctx.get("referee") or {},
+                               "corners": {}}
         for side in ("home", "away"):
             team = ctx.get(side) or {}
             layers = [team.get(k) or {} for k in ("season", "recent")]
@@ -1131,6 +1166,16 @@ class MusePredictionPipeline:
                 "source": layer.get("xg_source") or (
                     "xg-that" if real else None),
             }
+            out["corners"][side] = {
+                "layers": team.get("corner_layers") or {
+                    k: {kk: (team.get(k) or {}).get(kk)
+                        for kk in ("n", "corner_n", "cf", "ca")
+                        if (team.get(k) or {}).get(kk) is not None}
+                    for k in ("season", "venue", "recent", "recent5")
+                    if (team.get(k) or {}).get("cf") is not None
+                    or (team.get(k) or {}).get("ca") is not None},
+                "source": team.get("corner_source"),
+            }
             if team.get("elo") is not None:
                 out["elo"].setdefault(side, team["elo"])
                 if team.get("elo_source"):
@@ -1145,6 +1190,7 @@ class MusePredictionPipeline:
         odds_feed: Optional[List[Dict[str, Any]]] = None,
         is_odds_suspended: bool = False,
         rating_store: Any = None,
+        booster: Any = None,
     ) -> Dict[str, Any]:
         """Một đường production duy nhất (lane D P0-3):
         3 engine -> candidate triple -> calibration logit alpha ->
@@ -1153,6 +1199,8 @@ class MusePredictionPipeline:
         -> Top 1-2 không mâu thuẫn -> SWR/min_switch_delta.
         Không còn đường max Confidence Score song song."""
         ctx = dict(ctx or {})
+        _boost_referee(ctx, booster if booster is not None
+                       else self.booster)
         phase = _norm_phase(ctx.get("phase"))
         ctx["phase"] = phase
         live = ctx.get("live") or {}
@@ -1463,6 +1511,19 @@ class MusePredictionPipeline:
                 "candidates": len(o.get("candidates", []))}
             for n, o in outs.items()}
         engines_meta["total_candidates_evaluated"] = len(ranker_candidates)
+        universe = dict(ranked.get("candidate_universe") or {})
+        from collections import Counter as _Counter
+        universe["odds_feed_count"] = len(odds_feed or [])
+        universe["odds_by_market_period"] = dict(_Counter(
+            "%s.%s" % (str(o.get("sub_type") or o.get("market_group")
+                           or "?").upper(),
+                       str(o.get("period") or "FT").upper())
+            for o in (odds_feed or []) if isinstance(o, dict)))
+        universe["candidates_by_market_period"] = dict(_Counter(
+            "%s.%s" % (str(c.get("market_group") or c.get("market")
+                           or "?").upper(), c.get("period") or "FT")
+            for c in ranker_candidates))
+        universe["capped"] = False
         result_payload = {
             "match_id": match_id, "phase": phase, "minute": minute,
             "score": score_str,
@@ -1480,7 +1541,7 @@ class MusePredictionPipeline:
                 phase, minute, False, used_fallback, ctx),
             "top_picks": final_picks,
             "engines_meta": engines_meta,
-            "candidate_universe": ranked.get("candidate_universe"),
+            "candidate_universe": universe,
             "warnings": ranked.get("warnings", []),
             "trace": ranked.get("trace"),
             "filtered": ranked.get("filtered", []),

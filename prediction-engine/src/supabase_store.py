@@ -37,6 +37,7 @@ PREDICTIONS_TABLE = "muse_predictions"
 FINISHED_TABLE = "muse_finished_ledger"
 TEAM_RATINGS_TABLE = "muse_team_ratings"
 TEAM_RATING_APPLIED_TABLE = "muse_team_rating_applied"
+REFEREE_STATS_TABLE = "referee_stats"
 
 # (method, url, headers, body_bytes|None) -> (status, body_bytes)
 Transport = Callable[[str, str, Dict[str, str], Optional[bytes]],
@@ -201,3 +202,20 @@ class SupabaseStore:
             "order": "applied_at.asc",
             "limit": str(int(limit)),
         })
+
+    # ---------------------------------------------------- referee stats
+    def get_referee_stats(self, referee_key: str,
+                          league_key: Optional[str] = None
+                          ) -> Optional[Dict[str, Any]]:
+        """1 dòng referee_stats (migration 019) theo khóa tên đã
+        chuẩn hóa; bảng chưa chạy migration -> caller bắt lỗi và
+        rơi về referees.json/SQLite, không crash evaluate."""
+        params = {"select": "*", "referee_key": "eq." + str(referee_key),
+                  "limit": "1"}
+        if league_key:
+            params["league_key"] = "eq." + str(league_key)
+        rows = self.select(REFEREE_STATS_TABLE, params)
+        return rows[0] if rows else None
+
+    def upsert_referee_stats(self, row: Dict[str, Any]) -> None:
+        self.upsert(REFEREE_STATS_TABLE, row, "league_key,referee_key")

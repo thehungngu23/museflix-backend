@@ -838,8 +838,8 @@ def _run_goals_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
         sub_type = str(m.get("sub_type", m_group)).upper()
         if sub_type.startswith("GOALS_"):
             sub_type = sub_type[len("GOALS_"):]
-        if m_group not in ("1X2", "HDC", "OU", "BTTS", "GOALS") \
-                and sub_type not in ("1X2", "HDC", "OU", "BTTS"):
+        if m_group not in ("1X2", "HDC", "OU", "BTTS", "DC", "GOALS") \
+                and sub_type not in ("1X2", "HDC", "OU", "BTTS", "DC"):
             continue
         if sub_type == "GOALS":
             continue
@@ -897,6 +897,16 @@ def _run_goals_engine_impl(ctx, odds_feed=None, lgb_model_path=None,
             # BTTS Yes vẫn đi cùng Xỉu 2.5 được (1-1): không gắn
             # OVER_GOALS để khỏi loại nhầm kèo không mâu thuẫn.
             tags = ["BTTS_YES"] if is_yes else ["BTTS_NO"]
+        elif sub_type == "DC":
+            if side not in ("HOME_DRAW", "DRAW_AWAY", "HOME_AWAY"):
+                continue
+            parts = {"HOME_DRAW": ("HOME", "DRAW"),
+                     "DRAW_AWAY": ("DRAW", "AWAY"),
+                     "HOME_AWAY": ("HOME", "AWAY")}[side]
+            p_main = sum(_eval_1x2(g_main, x, bh, ba) for x in parts)
+            p_sec = sum(_eval_1x2(g_sec, x, bh, ba) for x in parts)
+            triple = (p_main, 0.0, 1.0 - p_main)
+            tags = []
         else:
             continue
         candidates.append({

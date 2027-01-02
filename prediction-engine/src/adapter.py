@@ -59,13 +59,109 @@ def detect_match_phase(raw_match: Dict[str, Any]) -> str:
     return "EARLY"
 
 
-def _team_ctx(raw: Dict[str, Any]) -> Dict[str, Any]:
+def _corner_layer_entry(layer: Any) -> Dict[str, Any]:
+    """{n,cf,ca} từ layer cornersFor/cornersAgainst {avg} hoặc cf/ca."""
+    if not isinstance(layer, dict):
+        return {}
+    out: Dict[str, Any] = {}
+    n = _num(layer.get("n") or layer.get("matches"))
+    if n is not None:
+        out["n"] = int(n)
+    for dst, keys in (("cf", ("cf", "cornersFor", "corners_for",
+                              "avgCorners", "avg_corners")),
+                      ("ca", ("ca", "cornersAgainst", "corners_against",
+                              "avgCornersAgainst", "avg_corners_against"))):
+        for key in keys:
+            val = layer.get(key)
+            if isinstance(val, dict):
+                val = val.get("avg")
+            num = _num(val)
+            if num is not None:
+                out[dst] = num
+                break
+    return out
+
+
+def _team_ctx(raw: Dict[str, Any], side: str = "home") -> Dict[str, Any]:
     raw = raw or {}
     team: Dict[str, Any] = {
-        "season": raw.get("season") or {},
-        "venue": raw.get("venue") or {},
-        "recent": raw.get("recent") or {},
+        "season": dict(raw.get("season") or {}),
+        "venue": dict(raw.get("venue") or {}),
+        "recent": dict(raw.get("recent") or {}),
     }
+    # Góc for/against mùa/sân/recent10/recent5: nhận cả shape cron đã
+    # map (corner_layers/recent5) lẫn teamStats.layers thô FotMob/365/
+    # ESPN khi caller gửi thẳng match-info. Không ghi đè số đã có.
+    stats = raw.get("teamStats") or raw.get("stats") or raw
+    if isinstance(stats, dict) and isinstance(stats.get(side), dict):
+        stats = stats[side]
+    layers = {}
+    if isinstance(raw.get("layers"), dict):
+        layers = raw["layers"]
+    elif isinstance(stats, dict) and isinstance(stats.get("layers"), dict):
+        layers = stats["layers"]
+    corner_layers: Dict[str, Any] = {}
+    if isinstance(raw.get("corner_layers"), dict):
+        corner_layers = {k: dict(v) for k, v in raw["corner_layers"].items()
+                         if isinstance(v, dict)}
+    venue_layer = "seasonHome" if side == "home" else "seasonAway"
+    for dst, src_name in (("season", "season"), ("venue", venue_layer),
+                          ("recent", "recent10"), ("recent10", "recent10"),
+                          ("recent5", "recent5")):
+        entry = _corner_layer_entry(layers.get(src_name))
+        if not entry:
+            entry = _corner_layer_entry(corner_layers.get(dst))
+        if not entry:
+            continue
+        corner_layers.setdefault(dst, entry)
+        if dst in ("season", "venue", "recent"):
+            target = team[dst]
+            for key in ("cf", "ca"):
+                if target.get(key) is None and entry.get(key) is not None:
+                    target[key] = entry[key]
+            if entry.get("n"):
+                target.setdefault("corner_n", entry["n"])
+                if dst == "recent":
+                    target["n"] = entry["n"]
+        elif dst == "recent5":
+            team["recent5"] = dict(entry)
+    if isinstance(raw.get("recent5"), dict) and raw["recent5"]:
+        team.setdefault("recent5", dict(raw["recent5"]))
+        corner_layers.setdefault("recent5", dict(raw["recent5"]))
+    # Flat fallback avgCorners/avgCornersAgainst + venue splits.
+    if isinstance(stats, dict):
+        if team["recent"].get("cf") is None:
+            cf = _num(stats.get("avgCorners") or stats.get("avg_corners"))
+            if cf is not None:
+                team["recent"]["cf"] = cf
+        if team["recent"].get("ca") is None:
+            ca = _num(stats.get("avgCornersAgainst")
+                      or stats.get("avg_corners_against"))
+            if ca is not None:
+                team["recent"]["ca"] = ca
+        cf_key = "avgCornersHome" if side == "home" else "avgCornersAway"
+        ca_key = ("avgCornersAgainstHome" if side == "home"
+                  else "avgCornersAgainstAway")
+        if team["venue"].get("cf") is None and _num(stats.get(cf_key)) is not None:
+            team["venue"]["cf"] = _num(stats.get(cf_key))
+        if team["venue"].get("ca") is None and _num(stats.get(ca_key)) is not None:
+            team["venue"]["ca"] = _num(stats.get(ca_key))
+    if corner_layers:
+        team["corner_layers"] = corner_layers
+        team["corner_source"] = (raw.get("corner_source")
+                                 or (stats.get("source")
+                                     if isinstance(stats, dict) else None)
+                                 or "teamStats.layers")
+    for dst, keys in (("crosses", ("crosses", "avgCrosses")),
+                      ("shots_blocked", ("shots_blocked", "shotsBlocked",
+                                         "avgShotsBlocked",
+                                         "avgBlockedShots"))):
+        for src in (raw, stats if isinstance(stats, dict) else {}):
+            val = next((_num(src.get(k)) for k in keys
+                        if _num(src.get(k)) is not None), None)
+            if val is not None:
+                team[dst] = val
+                break
     for field in _TEAM_NUM_FIELDS:
         value = _num(raw.get(field))
         if value is not None:
@@ -88,6 +184,45 @@ def _team_ctx(raw: Dict[str, Any]) -> Dict[str, Any]:
     if isinstance(form, (list, tuple)) and form:
         team["form"] = list(form)
     return team
+
+
+def _referee_ctx(raw_match: Dict[str, Any]) -> Dict[str, Any]:
+    """Giữ tên trọng tài kể cả khi chưa có stats để DataBooster tra
+    referees.json/Supabase trước CardsEngine. Bóc ESPN
+    officials[0].fullName, FotMob/365 general.referee,
+    refereeStats/referee dict hoặc chuỗi tên."""
+    try:
+        from .collectors.data_booster import DataBooster
+        name = DataBooster.extract_referee_name(raw_match)
+    except Exception:
+        name = None
+    ref = raw_match.get("referee") if isinstance(
+        raw_match.get("referee"), dict) else {}
+    stats = raw_match.get("refereeStats") or raw_match.get(
+        "referee_stats") or ref.get("stats") or {}
+    if not isinstance(stats, dict):
+        stats = {}
+    out = dict(ref)
+    if name:
+        out["name"] = name
+    avg = _num(out.get("avg_cards"))
+    if avg is None:
+        avg = _num(stats.get("avg_cards") or stats.get("avgCardPoints")
+                   or stats.get("cardsPerMatch") or stats.get("avgCards"))
+    if avg is not None:
+        out["avg_cards"] = avg
+    fouls = _num(out.get("avg_fouls") or stats.get("avg_fouls")
+                 or stats.get("avgFouls"))
+    if fouls is not None:
+        out["avg_fouls"] = fouls
+    n = _num(out.get("n") or out.get("matches") or stats.get("matches")
+             or stats.get("seasonMatches"))
+    if n is not None:
+        out["n"] = int(n)
+        out["matches"] = int(n)
+    if stats:
+        out["stats"] = dict(stats)
+    return out
 
 
 def apply_rating_store(ctx: Dict[str, Any], rating_store: Any) -> Dict[str, Any]:
@@ -218,6 +353,21 @@ def _live_ctx(raw_match: Dict[str, Any], stats: Dict[str, Any],
     return live
 
 
+def _raw_team(raw_match: Dict[str, Any], side: str) -> Dict[str, Any]:
+    """Team dict + teamStats[side] lồng vào để _team_ctx đọc layers."""
+    team = dict(raw_match.get(side) or {}) if isinstance(
+        raw_match.get(side), dict) else {}
+    team_stats = raw_match.get("teamStats")
+    if isinstance(team_stats, dict) and isinstance(
+            team_stats.get(side), dict) and "teamStats" not in team:
+        team["teamStats"] = team_stats[side]
+    if not team.get("name"):
+        name = raw_match.get(side + "_name") or raw_match.get(side + "Name")
+        if name:
+            team["name"] = name
+    return team
+
+
 def build_engine_inputs(
     raw_match: Dict[str, Any],
     raw_odds: Optional[List[Dict[str, Any]]] = None,
@@ -286,11 +436,11 @@ def build_engine_inputs(
             "away_cards": _league("avg_away_cards", 2.05),
             "fouls": _league("avg_fouls_team", 11.0),
         },
-        "home": _team_ctx(raw_match.get("home") or {}),
-        "away": _team_ctx(raw_match.get("away") or {}),
+        "home": _team_ctx(_raw_team(raw_match, "home"), "home"),
+        "away": _team_ctx(_raw_team(raw_match, "away"), "away"),
         # Thiếu trọng tài thì {} để cards engine ghi notes thiếu, không
         # bịa avg_cards 4.0 như số thật.
-        "referee": raw_match.get("referee") if isinstance(raw_match.get("referee"), dict) else {},
+        "referee": _referee_ctx(raw_match),
         "derby": bool(raw_match.get("derby", False)),
         "h2h": raw_match.get("h2h") if isinstance(raw_match.get("h2h"), dict) else {"n": 0},
         "weather": {
