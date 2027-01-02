@@ -123,9 +123,12 @@ def build_engine_inputs(
     """
     raw_match = raw_match or {}
     phase = detect_match_phase(raw_match)
-    stats = raw_match.get("stats") or {}
-    weather_raw = raw_match.get("weather") or {}
-    league_raw = raw_match.get("league") or {}
+    # Nguồn cron gắn league là mã chuỗi ("eng.1"), weather/stats/referee
+    # có thể lệch shape: chỉ dict mới đọc .get, còn lại coi như thiếu
+    # (02/01/2027 league chuỗi làm evaluate 422 AttributeError).
+    stats = raw_match.get("stats") if isinstance(raw_match.get("stats"), dict) else {}
+    weather_raw = raw_match.get("weather") if isinstance(raw_match.get("weather"), dict) else {}
+    league_raw = raw_match.get("league") if isinstance(raw_match.get("league"), dict) else {}
 
     # Phân tích thời tiết (VD: mưa phùn, gió 17km/h từ dữ liệu sân & thời tiết)
     wind_kmh = _num(weather_raw.get("wind_kmh",
@@ -159,9 +162,9 @@ def build_engine_inputs(
         "away": _team_ctx(raw_match.get("away") or {}),
         # Thiếu trọng tài thì {} để cards engine ghi notes thiếu, không
         # bịa avg_cards 4.0 như số thật.
-        "referee": raw_match.get("referee") or {},
+        "referee": raw_match.get("referee") if isinstance(raw_match.get("referee"), dict) else {},
         "derby": bool(raw_match.get("derby", False)),
-        "h2h": raw_match.get("h2h") or {"n": 0},
+        "h2h": raw_match.get("h2h") if isinstance(raw_match.get("h2h"), dict) else {"n": 0},
         "weather": {
             "rain": is_rain,
             "heavy_rain": is_heavy_rain,
@@ -169,7 +172,7 @@ def build_engine_inputs(
             "bad_weather": is_rain or wind_kmh >= 20.0,
             "condition": weather_raw.get("condition", ""),
         },
-        "market": raw_match.get("market_lines") or {},
+        "market": raw_match.get("market_lines") if isinstance(raw_match.get("market_lines"), dict) else {},
         # Live presence-aware (lane D P0-1): chỉ truyền field nguồn cấp
         # thật. Thiếu tỷ số/góc/thẻ HT thì VẮNG khóa để engine
         # fail-closed, tuyệt đối không _int mặc định 0 bịa HT 0-0.

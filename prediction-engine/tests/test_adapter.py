@@ -131,5 +131,19 @@ class TestAdapter(unittest.TestCase):
         self.assertEqual(res2["top_picks"], res["top_picks"])
 
 
+
+class TestLeagueCodeString(unittest.TestCase):
+    def test_league_code_string_not_crash(self):
+        # Cron fixtures gắn league="eng.1" (chuỗi): adapter phải coi
+        # như thiếu thông số giải, không AttributeError 422.
+        raw = copy.deepcopy(RAW_MATCH)
+        raw["league"] = "eng.1"
+        raw["weather"] = "nắng"
+        raw["referee"] = "Paul Tierney"
+        ctx, feed, suspended = build_engine_inputs(raw, RAW_ODDS)
+        self.assertEqual(ctx["league"]["home_goals"], 1.50)
+        self.assertEqual(ctx["referee"], {})
+
+
 if __name__ == "__main__":
     unittest.main()

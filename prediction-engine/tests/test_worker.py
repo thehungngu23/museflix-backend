@@ -21,7 +21,8 @@ KICKOFF = parse_kickoff("2027-01-02T20:00:00+07:00")
 def match(**kw):
     base = {"match_id": "m1", "kickoff": "2027-01-02T20:00:00+07:00",
             "status": "NS", "has_lineup": False,
-            "match_data": {"home": {}, "away": {}}, "odds_data": []}
+            "match_data": {"home": {}, "away": {}},
+            "odds_data": [{"market_group": "OU", "odds": 1.9}]}
     base.update(kw)
     return base
 
@@ -105,6 +106,19 @@ class TestWorker(unittest.TestCase):
         poster2 = FakePoster()
         log2 = run_once([match()], KICKOFF - 6 * 3600 + 60, fired, poster2)
         self.assertEqual(log2[0]["action"], "fired")
+
+    def test_evaluate_without_odds_fail_closed(self):
+        fired, poster = {}, FakePoster()
+        log = run_once([match(odds_data=[])], KICKOFF - 6 * 3600,
+                       fired, poster)
+        self.assertEqual(log[0]["action"], "skip_no_odds")
+        self.assertEqual(poster.calls, [])
+        self.assertEqual(fired, {})
+
+    def test_league_code_string_becomes_league_name(self):
+        payload = build_payload(match(league="eng.1"), "EARLY")
+        self.assertNotIn("league", payload["match_data"])
+        self.assertEqual(payload["match_data"]["league_name"], "eng.1")
 
     def test_dry_run_no_post_no_mark(self):
         fired, poster = {}, FakePoster()

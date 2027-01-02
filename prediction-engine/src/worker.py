@@ -345,8 +345,15 @@ def build_payload(match: Dict[str, Any], trigger: str) -> Dict[str, Any]:
                 pass
     if match.get("kickoff"):
         match_data.setdefault("kickoff", match["kickoff"])
-    if match.get("league"):
+    if isinstance(match.get("league"), dict):
         match_data.setdefault("league", match["league"])
+    elif match.get("league"):
+        # Mã giải chuỗi từ fixtures ("eng.1") là tên/mã, không phải
+        # dict thông số giải adapter chờ: gắn league_name, không
+        # gắn league chuỗi (evaluate từng 422 AttributeError).
+        match_data.setdefault("league_name", str(match["league"]))
+        if isinstance(match_data.get("league"), str):
+            match_data.pop("league", None)
     if trigger == "EARLY":
         match_data.setdefault("status", "NS")
         match_data.setdefault("minute", 0)
@@ -466,6 +473,17 @@ def run_once(fixtures: List[Dict[str, Any]], now_ts: float,
                 entry["web_match_id"] = web_match_id
             if not item["due"]:
                 entry["action"] = "wait" if item["trigger"] else "skip"
+                log.append(entry)
+                continue
+            # Evaluate không odds là pick rác/fail-closed rỗng và có
+            # thể đè SWR tốt: fail-closed tại worker (bước workflow
+            # chạy worker trên active_matches trần thành vô hại, vòng
+            # thật đi qua prediction_cron đã nạp odds). FINISHED
+            # không cần odds.
+            if item["trigger"] != "FINISHED" and not (match.get("odds_data") or []):
+                entry["action"] = "skip_no_odds"
+                entry["reason"] = (item["reason"] +
+                                   " | thiếu odds_data, không evaluate chay")
                 log.append(entry)
                 continue
             payload = build_payload(match, item["trigger"])
