@@ -159,19 +159,30 @@ async def fetch_from_espn(sport_key: str):
     cfg = SPORTS_CONFIG.get(sport_key)
     if not cfg:
         return []
-    matches = []
+    matches, errors = [], []
+    today = datetime.now(timezone.utc).strftime("%Y%m%d")
     async with httpx.AsyncClient(timeout=10.0,
                                  follow_redirects=True) as client:
         headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; "
                                  "Win64; x64)"}
         for league in cfg["leagues"]:
-            url = f"{_ESPN}/{cfg['sport']}/{league}/scoreboard"
-            resp = await client.get(url, headers=headers)
-            if resp.status_code != 200:
-                continue
-            for ev in resp.json().get("events", []):
+            events = None
+            for host in (_ESPN, _ESPN.replace("site.api", "site.web.api")):
+                url = (f"{host}/{cfg['sport']}/{league}/scoreboard"
+                       f"?dates={today}")
+                try:
+                    resp = await client.get(url, headers=headers)
+                except Exception as err:
+                    errors.append(f"{league}: {type(err).__name__}")
+                    continue
+                if resp.status_code == 200:
+                    events = resp.json().get("events", [])
+                    break
+                errors.append(f"{league}: HTTP {resp.status_code}")
+            for ev in events or []:
                 matches.append(normalize_espn_event(
                     ev, sport_key, league))
+    fetch_from_espn.last_errors = errors
     return matches
 
 
@@ -255,7 +266,9 @@ async def run_sync(sport_keys=None):
                 by_status.get(m["canonical_status"], 0) + 1
         results[sport_key] = {"status": "success",
                               "count": len(matches),
-                              "by_status": by_status}
+                              "by_status": by_status,
+                              "fetch_errors": getattr(
+                                  fetch_from_espn, "last_errors", [])}
     booster = record_finished_to_booster(all_rows)
     db_error = None
     if supabase and all_rows:
