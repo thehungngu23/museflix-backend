@@ -724,6 +724,19 @@ def main():
             for sp in sorted(active_by_sport)},
     }, ensure_ascii=False))
 
+    # Prediction-engine worker: cron enrich (*/30) goi pipeline moi.
+    # EARLY/LINEUP/HT -> /api/predictions/evaluate; FINISHED ->
+    # /api/predictions/finished (DataBooster idempotent + settle).
+    try:
+        import sys as _sys, time as _time
+        _sys.path.insert(0, os.path.join(os.path.dirname(__file__), "prediction-engine"))
+        from src.worker import run_once as _pred_run, post_payload as _pred_post
+        _api = os.environ.get("MUSE_PREDICTION_API", "https://museflix-backend-production.up.railway.app")
+        _log = _pred_run(active_matches, _time.time(), {}, lambda p: _pred_post(_api, p))
+        print("PREDICTION_WORKER " + json.dumps(_log, ensure_ascii=False)[:4000])
+    except Exception as _err:
+        print(f"[prediction-worker] loi: {type(_err).__name__}: {_err}")
+
 
 if __name__ == "__main__":
     main()
