@@ -83,7 +83,10 @@ def _num(d: Dict[str, Any], *keys: str) -> Optional[float]:
 
 
 def _to_dict(obj: Any) -> Dict[str, Any]:
-    if obj is None:
+    if obj is None or isinstance(obj, (str, int, float, bool, list, tuple)):
+        return {}
+
+    if obj is None or isinstance(obj, (str, int, float, bool, list, tuple)):
         return {}
     if isinstance(obj, dict):
         return obj

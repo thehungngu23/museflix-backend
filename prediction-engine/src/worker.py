@@ -119,9 +119,15 @@ def due_triggers(match: Dict[str, Any], now_ts: float,
     reason="waiting_lineup" với due=False để log rõ, không bắn.
     """
     match_id = match.get("match_id") or match.get("id")
-    kickoff_ts = parse_kickoff(
-        match.get("kickoff") or match.get("kickoffMs")
-        or match.get("kickoff_ms") or match.get("date"))
+    # Hỗ trợ cả match_id và web_match_id
+    match_id = match.get("match_id") or match.get("web_match_id") or match.get("id")
+    # Tự động lấy kickoff nếu thiếu (giả sử có thể fetch từ match_data)
+    kickoff_raw = match.get("kickoff") or match.get("kickoffMs") or match.get("kickoff_ms") or match.get("date")
+    if not kickoff_raw:
+        md = match.get("match_data") or {}
+        kickoff_raw = md.get("kickoff")
+
+    kickoff_ts = parse_kickoff(kickoff_raw)
     if not match_id or kickoff_ts is None:
         return [{"trigger": None, "due": False,
                  "reason": "thiếu match_id/kickoff, bỏ qua"}]
