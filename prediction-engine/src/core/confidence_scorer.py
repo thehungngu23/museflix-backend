@@ -107,11 +107,19 @@ def devig_odds(target_odds: float, other_odds: List[float]) -> float:
     if target_odds <= 1.0:
         return 1.0
 
-    all_odds = [target_odds] + [o for o in other_odds if o > 1.0]
-    raw_probs = [1.0 / o for o in all_odds]
+    others = [o for o in (other_odds or []) if o > 1.0]
+    if not others:
+        # Alt-line một phía (Villa -1 H1 @9.5, 02/01/2027): không có
+        # cửa đối ứng thì KHÔNG devig được. Chuẩn hoá một mình cho
+        # p_market=1.0, blend kéo p_raw 10% lên 94%, edge 797%.
+        # Trả implied thô 1/odd (hơi cao hơn devig thật, an toàn).
+        return 1.0 / target_odds
+    raw_probs = [1.0 / o for o in [target_odds] + others]
     overround = sum(raw_probs)
 
-    if overround <= 0:
+    if overround < 0.90:
+        # Cặp thiếu cửa (overround thật >= ~0.95 kể cả giá tốt nhất
+        # nhiều nhà cái): coi như một phía, không chuẩn hoá phồng.
         return 1.0 / target_odds
 
     return (1.0 / target_odds) / overround

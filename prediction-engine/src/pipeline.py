@@ -567,8 +567,13 @@ def build_candidates(ctx, state="EARLY"):
             best_pair = book_pair if len(book_pair) >= _need else (
                 groups.get(key) or {sel: ln.odd})
             overround = ln.overround if ln.overround and \
-                len(best_pair) >= 2 else \
+                len(best_pair) >= _need else \
                 sum(1.0 / o for o in best_pair.values()) or 1.0
+            if len(best_pair) < _need or overround < 0.90:
+                # Alt-line một phía/thiếu cửa: chuẩn hoá cho
+                # p_market=1.0 (Villa -1 H1 @9.5 p_raw 10% -> 94%).
+                # Không devig được thì p_market = implied thô 1/odd.
+                overround = 1.0
             p_win, p_push, p_lose = triple
             if period == "H1":
                 mu_home, mu_away = f.mu_home_h1, f.mu_away_h1

@@ -324,15 +324,30 @@ def calibrated_probs(candidate):
     p_cal_in = candidate.get("p_cal")
     if p_cal_in is None:
         p_cal_in = candidate.get("p_win_cal")
+    # Guard phi lý (Villa -1 H1 @9.5, 02/01/2027): p_market devig
+    # không bao giờ vượt implied thô 1/odd quá ~5% (overround>=0.95).
+    # Vượt xa = devig một phía/thiếu cửa -> thay bằng 1/odd.
+    odd_in = _f(candidate.get("odd") or candidate.get("odds"))
+    p_mkt_raw = candidate.get("p_market", candidate.get("p_implied"))
+    p_mkt = None
+    p_mkt_sanitized = False
+    if p_mkt_raw is not None:
+        p_mkt = _clamp(_f(p_mkt_raw), 0.001, 0.999)
+        if odd_in > 1.0 and p_mkt > 1.10 / odd_in:
+            p_mkt = 1.0 / odd_in
+            p_mkt_sanitized = True
     if p_cal_in is not None:
         p_cal = _clamp(_f(p_cal_in), 0.001, 0.999)
         calibrated = True
+        # p_cal cấp sẵn suy từ p_market hỏng (đã bị thay ở trên) thì
+        # tính lại blend; p_cal hợp lệ từ engine giữ nguyên.
+        if p_mkt_sanitized and p_mkt is not None:
+            p_cal = _calibrate_logit(p_raw, p_mkt, alpha=alpha)
     elif candidate.get("alpha") is not None:
         # MỘT định nghĩa calibration duy nhất: devig.calibrate (logit
         # blend về p_market devig). Không tự cài lại ở đây (lane C P0-2).
-        p_mkt = candidate.get("p_market")
-        p_mkt = _clamp(_f(p_mkt), 0.001, 0.999) if p_mkt is not None else 0.5
-        p_cal = _calibrate_logit(p_raw, p_mkt, alpha=alpha)
+        p_cal = _calibrate_logit(
+            p_raw, p_mkt if p_mkt is not None else 0.5, alpha=alpha)
         calibrated = True
     else:
         p_cal, calibrated = p_raw, False
@@ -427,6 +442,9 @@ def score_candidate(candidate, context=None, config=None) -> dict:
     # chính việc chọn max. Utility xếp theo p_rank shrink thêm về
     # p_market (hệ số 0.75); p_cal/W hiển thị giữ nguyên, trace ghi rõ.
     p_mkt_rank = c.get("p_market", c.get("p_implied"))
+    if p_mkt_rank is not None and odd > 1.0 \
+            and _f(p_mkt_rank) > 1.10 / odd:
+        p_mkt_rank = 1.0 / odd  # devig một phía, xem calibrated_probs
     shrink = _clamp(_f(cfg.get("selection_shrinkage"), 0.75), 0.0, 1.0)
     if p_mkt_rank is not None:
         p_rank_win = _calibrate_logit(p_win, _clamp(_f(p_mkt_rank), 0.001, 0.999),
@@ -470,6 +488,8 @@ def score_candidate(candidate, context=None, config=None) -> dict:
     p_implied = (_clamp(_f(p_implied_in), 0.001, 0.999)
                  if p_implied_in is not None
                  else (1.0 / odd if odd > 0 else 0.5))
+    if odd > 1.0 and p_implied > 1.10 / odd:
+        p_implied = 1.0 / odd  # devig một phía, xem calibrated_probs
 
     def _flag(*names):
         for name in names:
@@ -1540,6 +1560,28 @@ def rank_candidates(candidates, context=None, config=None, top_n=None) -> dict:
             "không giằng co); giữ kèo cũ SWR, không pick fallback",
             shadow=shadow_log_entries(scored_all, ctx))
     eligible = gated
+    # Chặn pick phi lý: EV > +60%/đơn vị ở thị trường thanh khoản là
+    # dấu hiệu dữ liệu/calibration hỏng (Villa -1 H1 edge +797%),
+    # không phải lợi thế thật. Loại cứng, ghi filtered, không hồi sinh.
+    sane = []
+    for s in eligible:
+        if _f(s.get("edge")) > 0.60:
+            filtered.append({"candidate": s["candidate"],
+                             "reason": "edge EV %.1f%% phi lý (>60%%), "
+                             "nghi calibration/devig hỏng"
+                             % (_f(s.get("edge")) * 100),
+                             "family": s["family"],
+                             "engine": s["engine"],
+                             "filter": "implausible_edge"})
+        else:
+            sane.append(s)
+    if eligible and not sane:
+        return _fail_result(
+            ctx, cfg, candidates, filtered,
+            "implausible_edge: mọi candidate có EV phi lý >60%; "
+            "giữ kèo cũ SWR, không pick",
+            shadow=shadow_log_entries(scored_all, ctx))
+    eligible = sane
     pool = eligible
 
     ranking, remaining = [], list(pool)
