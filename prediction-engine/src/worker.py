@@ -129,7 +129,8 @@ def load_fixtures(path: Optional[str] = None,
 _STATUS_MAP = {
     "SCHEDULED": "NS", "PRE": "NS", "NOT_STARTED": "NS", "TBD": "NS",
     "IN": "LIVE", "LIVE": "LIVE", "IN_PLAY": "LIVE", "1H": "LIVE",
-    "2H": "LIVE", "ET": "LIVE", "POST": "FT", "FINISHED": "FINISHED",
+    "2H": "LIVE", "ET": "LIVE", "POST": "FT", "FULL": "FT",
+    "FULL_TIME": "FT", "FINISHED": "FINISHED",
     "FT": "FT", "AET": "AET", "PEN": "PEN", "HT": "HT",
     "HALF_TIME": "HT", "HALFTIME": "HT", "HALF-TIME": "HT",
 }

@@ -255,7 +255,7 @@ class TestFinishedTrigger(unittest.TestCase):
         self.assertEqual(len(poster.calls), 1)
 
     def test_finished_statuses_all_due(self):
-        for status in ("FT", "AET", "PEN", "FINISHED"):
+        for status in ("FT", "AET", "PEN", "FINISHED", "full", "post"):
             with self.subTest(status=status):
                 items = due_triggers(self.finished_match(status=status),
                                      KICKOFF + 3 * 3600, {})
@@ -263,7 +263,9 @@ class TestFinishedTrigger(unittest.TestCase):
                                  [("FINISHED", True)])
                 payload = build_payload(self.finished_match(status=status),
                                         "FINISHED")
-                self.assertEqual(payload["match_data"]["status"], status)
+                self.assertEqual(payload["match_data"]["status"],
+                                 status if status in ("FT", "AET", "PEN",
+                                                      "FINISHED") else "FT")
 
     def test_finished_suppresses_earlier_triggers(self):
         # Trận nhảy thẳng tới FT trong cửa sổ HT: chỉ chốt sổ, không
